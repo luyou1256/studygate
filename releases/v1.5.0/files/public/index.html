@@ -1,0 +1,989 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今天的学习任务</title>
+<style>
+  :root {
+    --bg:#0f1115; --card:#171a21; --card2:#1e222b; --line:#2a2f3a;
+    --text:#e6e9ef; --dim:#9aa4b2; --accent:#4f8cff; --green:#38b26a;
+    --amber:#e0a83a; --red:#e05a5a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0 auto;background:var(--bg);color:var(--text);
+    font:15px/1.65 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;
+    padding:18px;width:100%;max-width:min(920px, 96vw);box-sizing:border-box}
+  h1{font-size:19px;margin:0 0 10px}
+  .row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .sub{color:var(--dim);font-size:13px}
+  .hero{background:linear-gradient(160deg,#1b2233,#151922);border:1px solid var(--line);
+    border-radius:16px;padding:18px;margin-bottom:16px}
+  .big{font-size:40px;font-weight:700;line-height:1.1}
+  .big small{font-size:15px;font-weight:400;color:var(--dim);margin-left:5px}
+  .bar{height:8px;background:#262b36;border-radius:99px;overflow:hidden;margin-top:12px}
+  .bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,#3f7bff,#6fc0ff);transition:width .4s}
+  .pill{display:inline-block;padding:2px 10px;border-radius:99px;font-size:12px;
+    background:#232936;color:var(--dim)}
+  .pill.ok{background:#17301f;color:var(--green)}
+  .pill.hot{background:#2b2418;color:var(--amber)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:12px}
+  button{font:inherit;cursor:pointer;border:0;border-radius:11px;padding:11px 18px;
+    background:var(--accent);color:#fff}
+  button.ghost{background:#232936;color:var(--text)}
+  button:disabled{background:#2c3340;color:#6b7482;cursor:not-allowed}
+  .subjectCard{display:block;width:100%;text-align:left;background:var(--card);
+    border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-bottom:11px;color:var(--text)}
+  .subjectCard:hover{border-color:#3a4456}
+  .subjectCard:disabled{opacity:.45;cursor:not-allowed}
+  .subjectCard .name{font-size:17px;font-weight:600}
+  .subjectCard .stat{color:var(--dim);font-size:13px;margin-top:3px}
+  .subjectCard .go{color:var(--accent);font-size:13px}
+  .opt.judge{font-size:19px;padding:20px;font-weight:600}
+  .qtext{font-size:21px;line-height:1.6;margin:4px 0 16px;word-break:break-word;white-space:pre-wrap}
+  #passageBox{background:#10131a;border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+    margin-bottom:14px;white-space:pre-wrap;line-height:2;font-size:16px;max-height:42vh;
+    overflow:auto;color:#cfd6e2}
+  .opt{display:block;width:100%;text-align:left;background:#10131a;border:1px solid var(--line);
+    color:var(--text);border-radius:11px;padding:12px 14px;margin-bottom:9px}
+  .opt:hover{border-color:#3f7bff}
+  input[type=text]{width:100%;padding:12px 14px;border-radius:11px;border:1px solid var(--line);
+    background:#10131a;color:var(--text);font:inherit;font-size:17px}
+  input[type=text]:focus{outline:none;border-color:var(--accent)}
+  #qinput textarea{width:100%;padding:12px 14px;border-radius:11px;border:1px solid var(--line);
+    background:#10131a;color:var(--text);font:inherit;font-size:16px;line-height:1.7;resize:vertical}
+  #qinput textarea:focus{outline:none;border-color:var(--accent)}
+  .fb{margin-top:14px;font-size:15px}
+  .fb .ok{color:var(--green)}
+  .fb .bad{color:var(--red)}
+  .answerBox{margin-top:10px;padding:12px 14px;border-radius:11px;background:#122b1c;
+    border:1px solid #1e4a30;font-size:16px}
+  .answerBox b{color:var(--green)}
+  .hidden{display:none!important}
+  #upMask{position:fixed;inset:0;z-index:9999;background:rgba(6,8,12,.97);display:flex;align-items:center;justify-content:center;padding:24px;text-align:center}
+  #upMask .upCard{max-width:460px}
+  #upMask .upTitle{font-size:26px;font-weight:700;margin-bottom:14px}
+  #upMask .upText{color:#cfd6e2;font-size:16px;line-height:1.9}
+  #upMask .upText b{color:#ffd166}
+  .toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);
+    background:#232936;border:1px solid var(--line);padding:11px 18px;border-radius:10px;
+    font-size:14px;opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw}
+  .toast.show{opacity:1}
+  .center{text-align:center;padding:26px 10px}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.72);display:flex;
+    align-items:center;justify-content:center;padding:16px;z-index:60}
+  .modal.hidden{display:none}
+  .sheet{background:#151922;border:1px solid var(--line);border-radius:18px;
+    padding:22px;width:min(1040px,96vw);max-height:90vh;overflow:auto;box-sizing:border-box}
+  .sheetHead{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+  .sheetTitle{font-size:14px;color:var(--dim)}
+  .closeBtn{background:#232936;border:1px solid var(--line);color:var(--text);border-radius:9px;
+    width:32px;height:32px;font-size:15px;cursor:pointer;line-height:1}
+  .wTheme{font-size:20px;font-weight:700;margin:6px 0}
+  .wPrompt{color:var(--dim);margin-bottom:16px;line-height:1.7}
+  .wq{margin-bottom:14px}
+  .wq .q{font-size:15px;margin-bottom:3px}
+  .wq .h{color:var(--dim);font-size:13px;margin-bottom:6px}
+  .wq textarea,#wContent{width:100%;padding:10px 12px;border-radius:10px;
+    border:1px solid var(--line);background:#10131a;color:var(--text);font:inherit;
+    line-height:1.9;resize:vertical}
+  .wq textarea{min-height:56px}
+  #wContent{min-height:260px}
+  .wbtn{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:10px 18px;
+    background:var(--accent);color:#fff;margin-top:12px}
+  .wbtn.ghost{background:#232936;color:var(--text);margin-right:8px}
+  .matchWrap{display:flex;gap:14px}
+  .qrow{display:flex;gap:18px;align-items:flex-start}
+  .qmain{flex:1;min-width:0}
+  .hintBox{flex:0 0 220px;width:220px;background:#141a24;border:1px solid #2b3446;
+    border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.85;color:#c3ccdb}
+  .hintBox .hintTitle{color:#7fc7ff;font-weight:600;margin-bottom:6px}
+  @media (max-width: 720px){
+    .qrow{flex-direction:column}
+    .hintBox{flex:none;width:100%}
+  }  .mcol{flex:1;display:flex;flex-direction:column;gap:10px}
+  .mitem{background:#10131a;border:1px solid var(--line);color:var(--text);border-radius:12px;
+    padding:15px 12px;font:inherit;text-align:center;transition:all .18s;cursor:pointer}
+  .mitem.pick{border-color:var(--accent);background:#16243d;transform:scale(1.02)}
+  .mitem.bad{border-color:var(--red);background:#2b1618;animation:shake .32s}
+  .mitem.gone{opacity:0;transform:scale(.85);pointer-events:none}
+  @keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+  .aids{background:#10131a;border:1px solid #2b3446;border-radius:12px;padding:12px 14px;margin-bottom:12px}
+  .aidTitle{font-size:12px;color:var(--dim);margin:6px 0 5px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+  .chip{font-size:12px;padding:3px 9px;border-radius:99px;background:#232936;color:#c3ccdb}
+  .chip.good{background:#1a2f22;color:#7fe0a5}
+  .sTxt{font-size:13px;color:#b9c3d3;line-height:1.8}
+  .frame{font-size:13px;color:#cfd8e6;background:#1a2130;border-left:3px solid #3f5c8a;border-radius:6px;padding:7px 10px;margin-bottom:6px;cursor:pointer}
+  .frame:hover{background:#202a3d}
+  .senseRow{font-size:12.5px;color:#c3ccdb;line-height:1.7;margin-bottom:6px}
+  .senseRow b{color:#7fc7ff;margin-right:4px}
+  .wTips{margin-top:8px}
+  .tipRow{font-size:13px;color:#e0c07a;line-height:1.8}
+  .prereqBox{margin-top:14px;padding:12px 14px;border:1px solid #3a3358;border-radius:12px;background:#191a2b}
+  .prereqBox .preTitle{color:#9db4ff;font-size:13px;margin-bottom:6px}
+  .linkBtn{background:none;border:0;color:#7fc7ff;font:inherit;font-size:13px;cursor:pointer;padding:0;text-decoration:underline}
+  .linkBtn:disabled{color:var(--dim);text-decoration:none;cursor:default}
+  .knowBox{margin-top:12px;padding:12px 14px;border:1px solid #2b3a4a;border-radius:12px;background:#121b26}
+  .knowTitle{color:#7fc7ff;font-size:13px;margin-bottom:6px}
+  .knowText{font-size:14px;line-height:1.85;color:#c8d2df}
+
+  /* ---------- 抄作文 ---------- */
+  .essayPage{max-width:1040px;margin:0 auto}
+  .eHead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+  .unitBox{margin-bottom:16px}
+  .unitHead{font-size:14px;color:#9db4ff;font-weight:600;margin:14px 2px 8px;letter-spacing:.5px}
+  .essayRow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 15px;
+    border:1px solid var(--line);border-radius:12px;background:#12161d;margin-bottom:8px;cursor:pointer;transition:border-color .15s,background .15s}
+  .essayRow:hover{border-color:#3f7bff;background:#141b28}
+  .essayRow.locked{opacity:.55;cursor:default}
+  .essayRow.locked:hover{border-color:var(--line);background:#12161d}
+  .essayRow .t{font-size:16px;font-weight:600;line-height:1.5}
+  .essayRow .m{font-size:12px;color:var(--dim);margin-top:2px}
+  .essayRow .st{flex:none;font-size:12px;padding:3px 11px;border-radius:99px;background:#232936;color:var(--dim);white-space:nowrap}
+  .essayRow .st.done{background:#17301f;color:var(--green)}
+  .essayRow .st.pending{background:#2b2418;color:var(--amber)}
+  .essayRow .st.rejected{background:#2b1a1d;color:#ff9b9b}
+  .eTitle{font-size:23px;font-weight:700;line-height:1.5;margin:2px 0 4px}
+  .eMeta{font-size:13px;color:var(--dim);margin-bottom:6px}
+  .ePaper{background:#12161d;border:1px solid var(--line);border-radius:16px;padding:6px 22px 10px}
+  .eRow{display:grid;grid-template-columns:minmax(0,1fr) 236px;gap:18px;padding:14px 0;border-bottom:1px dashed #232a36}
+  .eRow:last-child{border-bottom:0}
+  .ePara{font-size:19px;line-height:2.05;letter-spacing:.3px;text-indent:2em;word-break:break-word;color:#eef1f6}
+  .eNote{background:#141a24;border:1px solid #2b3446;border-left:3px solid #4f8cff;border-radius:10px;padding:9px 12px;font-size:13.5px;line-height:1.8;color:#c3ccdb;align-self:start}
+  .eNote b{display:block;font-size:11px;color:#7fc7ff;font-weight:600;margin-bottom:3px;letter-spacing:1px}
+  .eNote.empty{background:transparent;border:0;padding:0}
+  .eReview{margin-top:14px;background:#141a24;border:1px solid #2b3446;border-radius:12px;padding:14px 16px;font-size:14px;line-height:1.9;color:#c3ccdb;white-space:pre-wrap}
+  .eReview b{color:#7fc7ff;display:block;margin-bottom:4px}
+  .eBanner{border-radius:12px;padding:11px 14px;margin-bottom:12px;font-size:14px;line-height:1.7}
+  .eBanner.bad{background:#2b1a1d;border:1px solid #5a2c30;color:#ffb3b3}
+  .eBanner.wait{background:#2b2418;border:1px solid #5a4820;color:#f0cf8a}
+  .eBanner.ok{background:#17301f;border:1px solid #245a38;color:#9be7b8}
+  .eBar{position:sticky;bottom:0;margin-top:10px;padding:16px 0 8px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+    background:linear-gradient(180deg,rgba(15,17,21,0),rgba(15,17,21,.96) 38%)}
+  .eBar .wbtn{margin-top:0}
+  .eBar .doneTag{font-size:14px;color:var(--green);font-weight:600}
+  @media (max-width: 720px){
+    .ePaper{padding:4px 14px 8px}
+    .eRow{grid-template-columns:1fr;gap:6px;padding:11px 0}
+    .eNote.empty{display:none}
+    .ePara{font-size:18px;line-height:1.95}
+    .eTitle{font-size:20px}
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="row">
+    <div>
+      <div class="sub" id="dateline">加载中…</div>
+      <div class="big"><span id="remain">--</span><small>分钟</small></div>
+    </div>
+    <div style="text-align:right">
+      <div id="dayPill" class="pill">--</div><br>
+      <div id="earnPill" class="pill" style="margin-top:6px">--</div>
+    </div>
+  </div>
+  <div class="bar"><i id="bar"></i></div>
+</div>
+
+<!-- 选科目 -->
+<main id="home">
+  <div class="sub" style="margin-bottom:12px">选一个科目开始。每题答对得 2 分钟，答错会显示正确答案。</div>
+  <div id="subjectCards"></div>
+  <div id="writingSlot"></div>
+</main>
+
+<!-- 答题 -->
+<main id="quiz" class="hidden">
+  <div class="row" style="margin-bottom:12px;justify-content:flex-start">
+    <button class="ghost" id="backBtn">← 换科目</button>
+    <span class="pill" id="subjectPill"></span>
+    <span class="pill hot hidden" id="reviewPill">复习题 · 巩固记忆</span>
+    <span class="pill hidden" id="practicePill" style="cursor:pointer" title="点击退出专项"></span>
+    <button class="linkBtn hidden" id="knowBtn" onclick="showKnowledge()">📘 知识点</button>
+  </div>
+  <div class="card">
+    <div class="qrow">
+      <div class="qmain">
+        <div id="passageBox" class="hidden"></div>
+    <div id="revealRow" class="hidden"><button id="revealBtn" class="linkBtn"></button></div>
+        <div class="qtext" id="qtext"></div>
+        <div id="qinput"></div>
+        <div class="fb" id="feedback"></div>
+        <div style="margin-top:16px" id="actionRow">
+          <button id="submitBtn">提交</button>
+        </div>
+      </div>
+      <aside class="hintBox hidden" id="hintBox"></aside>
+    </div>
+  </div>
+</main>
+
+<!-- 结束 -->
+<main id="done" class="hidden">
+  <div class="card center">
+    <div style="font-size:18px;margin-bottom:8px" id="doneTitle">今天就到这里</div>
+    <div class="sub" id="doneReason"></div>
+    <div style="margin-top:18px"><button id="doneBack">返回科目</button></div>
+  </div>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<!-- 知识点 -->
+<div class="modal hidden" id="knowModal">
+  <div class="sheet" style="width:min(620px,94vw)">
+    <div class="sheetHead">
+      <span class="sheetTitle" id="knowTitle"></span>
+      <button class="closeBtn" onclick="closeKnowledge()" title="关闭">✕</button>
+    </div>
+    <div class="knowText" id="knowBody" style="line-height:2"></div>
+  </div>
+</div>
+
+<!-- 抄作文：范文列表 -->
+<main id="essayListView" class="essayPage hidden">
+  <div class="eHead">
+    <button class="ghost" onclick="backHome()">← 返回</button>
+    <div class="pill">抄作文 · 家长检查通过 +40 分钟</div>
+  </div>
+  <div class="eTitle" style="margin-bottom:2px">抄作文</div>
+  <div class="sub" style="margin-bottom:12px">选一篇，照着抄在作业本上。抄完点「我抄完了」，等家长真人检查；通过后奖励 40 分钟。同一篇抄过就不能再抄了。</div>
+  <div id="essayListBody"><div class="sub">加载中…</div></div>
+</main>
+
+<!-- 抄作文：范文展示 -->
+<main id="essayDetailView" class="essayPage hidden">
+  <div class="eHead">
+    <button class="ghost" onclick="openEssayList()">← 返回列表</button>
+    <div class="pill" id="eDetailPill">范文</div>
+  </div>
+  <div id="essayDetailBody"></div>
+</main>
+
+<div id="upMask" class="hidden">
+  <div class="upCard">
+    <div class="upTitle">🔒 需要更新后才能继续</div>
+    <div class="upText" id="upMaskText"></div>
+    <div style="margin-top:20px"><button class="ghost" onclick="refreshUpdate()">我已请家长更新，重新检查</button></div>
+  </div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+let subjectNow = '';
+let current = null;
+let busy = false;
+let practiceTopic = null;
+let peeked = false;
+let currentPrereq = null;
+let curKnowledge = null;
+
+/** 点"知识点"看这道题考的是什么（本地内容，不跳浏览器） */
+function showKnowledge() {
+  if (!curKnowledge) return;
+  $('knowTitle').textContent = '📘 ' + (curKnowledge.name || '知识点');
+  $('knowBody').textContent = curKnowledge.description || '这个知识点暂时没有更多说明。';
+  $('knowModal').classList.remove('hidden');
+}
+
+function closeKnowledge() {
+  $('knowModal').classList.add('hidden');
+}
+
+function toast(msg) {
+  const t = $('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(t._t);
+  t._t = setTimeout(() => t.classList.remove('show'), 2400);
+}
+
+function esc(s) {
+  return String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+}
+
+// 答案输入框禁止粘贴、拖拽、自动填充
+['paste', 'drop'].forEach((ev) =>
+  document.addEventListener(
+    ev,
+    (e) => {
+      if (e.target && e.target.tagName === 'INPUT') {
+        e.preventDefault();
+        if (ev === 'paste') toast('答案要自己敲，不能粘贴');
+      }
+    },
+    true
+  )
+);
+document.addEventListener(
+  'beforeinput',
+  (e) => {
+    if (e.target && e.target.tagName === 'INPUT' &&
+        (e.inputType === 'insertFromPaste' || e.inputType === 'insertFromDrop')) {
+      e.preventDefault();
+      toast('答案要自己敲，不能粘贴');
+    }
+  },
+  true
+);
+
+// ---------------------------------------------------------------- 顶部状态
+function renderHeader(d) {
+  const s = d.state;
+  $('dateline').textContent = s.date + ' · ' + s.dayLabel + (s.note ? '（' + s.note + '）' : '');
+
+  if (s.unlimited) {
+    $('remain').textContent = '不限';
+    $('bar').style.width = '100%';
+    $('bar').style.background = 'linear-gradient(90deg,#38b26a,#7ee2a8)';
+  } else {
+    $('remain').textContent = s.remainingMinutes;
+    const pct = s.totalSeconds ? Math.max(0, Math.min(100, (s.remainingSeconds / s.totalSeconds) * 100)) : 0;
+    $('bar').style.width = pct + '%';
+    $('bar').style.background = pct < 20
+      ? 'linear-gradient(90deg,#e05a5a,#f0908a)'
+      : 'linear-gradient(90deg,#3f7bff,#6fc0ff)';
+  }
+
+  $('dayPill').textContent = s.dayLabel;
+  $('dayPill').className = 'pill ' + (s.dayType === 'weekday' ? '' : s.dayType === 'free' ? 'ok' : 'hot');
+  $('earnPill').textContent = s.unlimited
+    ? '免管日'
+    : `已赚 ${s.earnedMinutes} / ${s.earnCap} 分`;
+  $('earnPill').className = 'pill ' + (s.earnedMinutes >= s.earnCap ? '' : 'ok');
+}
+
+// ---------------------------------------------------------------- 选科目
+function show(view) {
+  for (const v of ['home', 'quiz', 'done', 'essayListView', 'essayDetailView']) $('' + v).classList.toggle('hidden', v !== view);
+}
+
+async function loadSubjects() {
+  const r = await fetch('/api/quiz/subjects');
+  const d = await r.json();
+  renderHeader(d);
+
+  if (d.childName) {
+    $('dateline').textContent += ` · ${d.childName} ${d.grade} 年级`;
+  }
+
+  if (!d.setupDone) {
+    $('subjectCards').innerHTML = `<div class="card" style="border-color:#5a4a1e;background:#241f14">
+      <div style="font-weight:600;margin-bottom:6px">这台电脑还没完成设置</div>
+      <div class="sub">请家长打开 <b>http://127.0.0.1:8787/parent</b>，登录后填写孩子的名字和年级。</div>
+    </div>`;
+    return;
+  }
+
+  const shown = d.subjects.filter((s) => (d.bankCounts[s.subject] || 0) > 0);
+  $('subjectCards').innerHTML = (shown.length ? shown : d.subjects)
+    .map((s) => {
+      const bank = d.bankCounts[s.subject] || 0;
+      const noBank = bank === 0;
+      const full = !d.state.unlimited && s.remaining <= 0;
+      const dis = noBank || full;
+      const stat = noBank
+        ? '这个年级还没有题库'
+        : full
+        ? d.state.earnedMinutes >= d.state.earnCap
+          ? '今天总时长已赚满'
+          : '这科今天的额度用完了'
+        : `还能赚 ${s.remaining} 分 · 约 ${s.questionsLeft} 题 · 旧题 ${s.reviewsUsed}/${s.reviewCap}`;
+      return `<button class="subjectCard" ${dis ? 'disabled' : ''} data-subject="${s.subject}">
+        <div class="row">
+          <div>
+            <div class="name">${s.subject}</div>
+            <div class="stat">${stat}</div>
+          </div>
+          <div class="go">${dis ? '' : '开始 →'}</div>
+        </div>
+      </button>`;
+    })
+    .join('');
+
+  document.querySelectorAll('.subjectCard').forEach((b) => {
+    if (b.disabled) return;
+    b.onclick = () => startQuiz(b.dataset.subject);
+  });
+}
+
+// ---------------------------------------------------------------- 答题
+async function startQuiz(subject) {
+  subjectNow = subject;
+  practiceTopic = null;
+  show('quiz');
+  await loadNext();
+}
+
+/** 专项练习：只练一个知识点（追根因用） */
+function practicePrereq() {
+  if (!currentPrereq) return;
+  practiceTopic = {
+    id: currentPrereq.id,
+    name: currentPrereq.name,
+    subject: currentPrereq.subject
+  };
+  subjectNow = currentPrereq.subject;
+  show('quiz');
+  loadNext();
+}
+
+async function loadNext() {
+  busy = false;
+  $('feedback').innerHTML = '';
+  $('qtext').textContent = '正在出题…';
+  $('qinput').innerHTML = '';
+  $('actionRow').innerHTML = '<button id="submitBtn" disabled>提交</button>';
+
+  const url =
+    '/api/quiz/next?subject=' +
+    encodeURIComponent(subjectNow) +
+    (practiceTopic ? '&topic=' + encodeURIComponent(practiceTopic.id) : '');
+  const r = await fetch(url);
+  const d = await r.json();
+
+  // 专项练习标记
+  if (practiceTopic) {
+    $('practicePill').textContent = '专项 · ' + practiceTopic.name;
+    $('practicePill').classList.remove('hidden');
+  } else {
+    $('practicePill').classList.add('hidden');
+    $('practicePill').textContent = '';
+  }
+
+  // 知识点按钮：只有带知识点的题才有
+  curKnowledge = (d.question && d.question.knowledge) || null;
+  $('knowBtn').classList.toggle('hidden', !curKnowledge);
+
+  if (d.state) renderHeader({ state: d.state });
+
+  if (d.done) {
+    show('done');
+    $('doneTitle').textContent = subjectNow + '：' + d.reason;
+    $('doneReason').textContent = d.state && !d.state.unlimited
+      ? `今天已赚 ${d.state.earnedMinutes} / ${d.state.earnCap} 分钟`
+      : '';
+    return;
+  }
+
+  current = d.question;
+  $('subjectPill').textContent = subjectNow + ' · ' + (d.question.value || 2) + ' 分/题';
+  $('reviewPill').classList.toggle('hidden', !d.question.isReview);
+
+  // 阅读理解：先给文章
+  const pbox = $('passageBox');
+  if (d.question.passage) {
+    pbox.textContent = d.question.passage;
+    pbox.classList.remove('hidden');
+  } else {
+    pbox.classList.add('hidden');
+    pbox.textContent = '';
+  }
+
+  // 「我记不住了」按钮
+  peeked = false;
+  const rrow = $('revealRow');
+  if (d.question.canReveal) {
+    const btn = $('revealBtn');
+    btn.textContent = '我记不住了，需要看原文';
+    btn.disabled = false;
+    btn.onclick = () => doReveal(d.question.questionId);
+    rrow.classList.remove('hidden');
+  } else {
+    rrow.classList.add('hidden');
+  }
+  $('qtext').textContent = d.question.prompt;
+
+  if (d.question.type === 'match') {
+    renderMatch(d.question);
+    return;
+  }
+
+  const hb = $('hintBox');
+  if (d.question.hint) {
+    hb.innerHTML = '<div class="hintTitle">💡 口诀</div>' + esc(d.question.hint);
+    hb.classList.remove('hidden');
+  } else {
+    hb.innerHTML = '';
+    hb.classList.add('hidden');
+  }
+
+  const box = $('qinput');
+  box.innerHTML = '';
+  if (d.question.options && d.question.options.length) {
+    d.question.options.forEach((opt, i) => {
+      const b = document.createElement('button');
+      const isJudge = d.question.type === 'judge';
+      b.className = isJudge ? 'opt judge' : 'opt';
+      b.textContent = isJudge ? opt : String.fromCharCode(65 + i) + '. ' + opt;
+      b.onclick = () => {
+        box.querySelectorAll('.opt').forEach((x) => (x.style.borderColor = '#2a2f3a'));
+        b.style.borderColor = '#4f8cff';
+        box.dataset.picked = String(i);
+      };
+      box.appendChild(b);
+    });
+    box.dataset.picked = '';
+  } else {
+    if (d.question.type === 'short') {
+      const ta = document.createElement('textarea');
+      ta.rows = 3;
+      ta.placeholder = '写出你的答案（写要点就行，不用和标准答案一字不差），Ctrl+Enter 提交';
+      ta.spellcheck = false;
+      ta.onkeydown = (e) => {
+        if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) submit();
+      };
+      box.appendChild(ta);
+      setTimeout(() => ta.focus(), 50);
+    } else {
+      const input = document.createElement('input');
+      input.type = 'text';
+      input.placeholder = '填写答案后回车';
+      input.autocomplete = 'off';
+      input.spellcheck = false;
+      input.onkeydown = (e) => {
+        if (e.key === 'Enter') submit();
+      };
+      box.appendChild(input);
+      setTimeout(() => input.focus(), 50);
+    }
+  }
+
+  $('actionRow').innerHTML = '<button id="submitBtn">提交</button>';
+  $('submitBtn').onclick = submit;
+}
+
+function getAnswer() {
+  const box = $('qinput');
+  if (current.options && current.options.length) return box.dataset.picked || '';
+  const input = box.querySelector('input, textarea');
+  return input ? input.value : '';
+}
+
+async function submit() {
+  if (busy || !current) return;
+  const answer = getAnswer();
+  if (answer === '' || answer == null) {
+    toast('先作答再提交');
+    return;
+  }
+  busy = true;
+  $('submitBtn').disabled = true;
+
+  const r = await fetch('/api/quiz/answer', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ token: current.token, answer, peeked })
+  });
+  handleAnswer(await r.json());
+}
+
+/** 看原文（点了之后这题答对只算 1 分钟） */
+async function doReveal(id) {
+  const r = await fetch('/api/quiz/reveal?id=' + encodeURIComponent(id));
+  const d = await r.json();
+  const btn = $('revealBtn');
+
+  if (d.ok) {
+    const box = $('passageBox');
+    box.textContent = (d.kind === 'poem' ? '《' + d.title + '》\n\n' : '') + d.text;
+    box.classList.remove('hidden');
+    peeked = true;
+    btn.textContent = '已看原文 · 这题答对得 1 分钟';
+    btn.disabled = true;
+  } else if (d.reason === 'textbook') {
+    toast('这篇课文原文还没收录，翻一下课本《' + d.title + '》读一遍吧');
+  } else {
+    toast('这道题没有原文可看');
+  }
+}
+
+/** 交卷结果统一处理 */
+function handleAnswer(d) {
+  if (d.error) {
+    $('feedback').innerHTML = `<span class="bad">${esc(d.error)}</span>`;
+    busy = false;
+    return;
+  }
+
+  if (d.state) renderHeader({ state: d.state });
+
+  if (d.correct) {
+    const praise = ['答对了！', '漂亮！', '记住了！', '稳！'][Math.floor(Math.random() * 4)];
+    const gain = d.granted > 0 ? `获得 ${d.granted} 分钟` : '今天额度已满';
+    let extra = '';
+    if (d.mastered) extra = ' · 这题已经记牢了';
+    else if (d.streak > 0) extra = ` · 再连对 ${3 - d.streak} 次就算掌握`;
+    const aiNote = d.gradedBy === 'ai'
+      ? `<div class="sub" style="margin-top:6px">AI 判分：意思对（${esc(d.aiReason || '答到要点就算对')}）</div>`
+      : '';
+    $('feedback').innerHTML = `<span class="ok">✓ ${praise} ${gain}${extra}</span>${aiNote}`;
+    $('actionRow').innerHTML = '';
+    setTimeout(loadNext, d.mastered ? 1400 : 1000);
+  } else {
+    const tip = d.stopToday
+      ? '这题今天先到这，过一两天还会再考你。'
+      : '记牢它，一会儿还会再考你一次。';
+    currentPrereq = d.prereq || null;
+    const preBox = currentPrereq
+      ? `<div class="prereqBox">
+           <div class="preTitle">💡 可能卡在更基础的地方</div>
+           <div><b>${esc(currentPrereq.name)}</b>（${currentPrereq.grade} 年级${currentPrereq.term === 'B' ? '下' : '上'}册）</div>
+           ${currentPrereq.reason ? `<div class="sub">${esc(currentPrereq.reason)}</div>` : ''}
+           <button class="wbtn" onclick="practicePrereq()">先练这个 →</button>
+         </div>`
+      : '';
+    const aiWrong = d.gradedBy === 'ai' && d.aiReason
+      ? `<span class="bad">✗ 没答到点上</span><div class="sub" style="margin-top:6px">AI 判分：${esc(d.aiReason)}</div>`
+      : '<span class="bad">✗ 答错了</span>';
+    const fbNote = d.gradedBy === 'fallback'
+      ? '<div class="sub" style="margin-top:8px;color:#e6b800">AI 判分暂时不可用（没配 API Key 或网络不通），这题先按参考答案对照。如果意思对了，请家长口头算对。</div>'
+      : '';
+    $('feedback').innerHTML =
+      aiWrong + fbNote +
+      (d.expected ? `<div class="answerBox">正确答案：<b>${esc(d.expected)}</b></div>` : '') +
+      (d.explanation ? `<div class="sub" style="margin-top:8px">${esc(d.explanation)}</div>` : '') +
+      `<div class="sub" style="margin-top:8px">${tip}</div>` +
+      preBox;
+    $('actionRow').innerHTML = '<button id="nextBtn">记住正确答案，下一题 →</button>';
+    $('nextBtn').onclick = loadNext;
+  }
+}
+
+// ---------------------------------------------------------------- 连线题
+function renderMatch(q) {
+  const pairs = q.options;
+  const box = $('qinput');
+  box.innerHTML =
+    '<div class="matchWrap"><div class="mcol" id="mLeft"></div><div class="mcol" id="mRight"></div></div>';
+  $('actionRow').innerHTML = '';
+
+  const left = pairs.map((p, i) => ({ id: i, text: p.en }));
+  const right = pairs.map((p, i) => ({ id: i, text: p.cn })).sort(() => Math.random() - 0.5);
+
+  const mk = (item, side) => {
+    const b = document.createElement('button');
+    b.className = 'mitem';
+    b.dataset.id = String(item.id);
+    b.dataset.side = side;
+    b.textContent = item.text;
+    return b;
+  };
+  left.forEach((it) => $('mLeft').appendChild(mk(it, 'L')));
+  right.forEach((it) => $('mRight').appendChild(mk(it, 'R')));
+
+  let picked = null;
+  let remain = pairs.length;
+  let mistakes = 0;
+
+  box.querySelectorAll('.mitem').forEach((btn) => {
+    btn.onclick = () => {
+      if (btn.classList.contains('gone')) return;
+
+      if (!picked) {
+        picked = btn;
+        btn.classList.add('pick');
+        return;
+      }
+      if (picked === btn) {
+        btn.classList.remove('pick');
+        picked = null;
+        return;
+      }
+      if (picked.dataset.side === btn.dataset.side) {
+        picked.classList.remove('pick');
+        picked = btn;
+        btn.classList.add('pick');
+        return;
+      }
+
+      if (picked.dataset.id === btn.dataset.id) {
+        const a = picked;
+        a.classList.remove('pick');
+        a.classList.add('gone');
+        btn.classList.add('gone');
+        picked = null;
+        remain -= 1;
+        if (remain === 0) {
+          $('feedback').innerHTML = '<span class="sub">全部连上了，正在结算…</span>';
+          setTimeout(async () => {
+            const r = await fetch('/api/quiz/answer', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ token: current.token, mistakes })
+            });
+            $('feedback').innerHTML = '';
+            handleAnswer(await r.json());
+          }, 350);
+        }
+      } else {
+        mistakes += 1;
+        const a = picked;
+        const b = btn;
+        a.classList.remove('pick');
+        a.classList.add('bad');
+        b.classList.add('bad');
+        setTimeout(() => {
+          a.classList.remove('bad');
+          b.classList.remove('bad');
+        }, 420);
+        picked = null;
+      }
+    };
+  });
+}
+
+$('backBtn').onclick = () => {
+  practiceTopic = null;
+  show('home');
+  loadSubjects();
+};
+$('practicePill').onclick = () => {
+  practiceTopic = null;
+  loadNext();
+};
+$('doneBack').onclick = () => {
+  show('home');
+  loadSubjects();
+};
+
+let lastNoticeId = 0;
+let noticeBooted = false;
+
+async function pollNotices() {
+  try {
+    const r = await fetch('/api/notices?since=' + lastNoticeId);
+    const d = await r.json();
+    const list = d.notices || [];
+    if (list.length) {
+      lastNoticeId = Math.max(...list.map((n) => n.id));
+      if (noticeBooted) list.forEach((n) => toast(n.text));
+    }
+  } catch {
+    /* 网络抖动忽略 */
+  }
+  noticeBooted = true;
+}
+
+// ---------------------------------------------------------------- 抄作文
+let essayListCache = null;
+
+const CN_UNIT = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九', '十'];
+const essayTitle = (t) => '《' + String(t || '').replace(/^《|》$/g, '') + '》';
+
+function fmtTime(iso) {
+  if (!iso) return '';
+  const d = new Date(iso);
+  if (isNaN(d)) return '';
+  const p = (n) => String(n).padStart(2, '0');
+  return (d.getMonth() + 1) + '月' + d.getDate() + '日 ' + p(d.getHours()) + ':' + p(d.getMinutes());
+}
+
+async function loadWriting() {
+  try {
+    const r = await fetch('/api/essays');
+    const d = await r.json();
+    essayListCache = d;
+    const slot = $('writingSlot');
+    if (!d.total) { slot.innerHTML = ''; return; }
+    const bits = ['已抄 ' + d.done + ' 篇'];
+    if (d.pending) bits.push('待家长检查 ' + d.pending + ' 篇');
+    bits.push('通过一篇 +' + d.minutes + ' 分钟');
+    slot.innerHTML = `<div class="card" style="border-color:#3a3358">
+      <div class="sub">抄作文</div>
+      <div style="font-size:18px;font-weight:600;margin:4px 0">范文库 ${d.total} 篇</div>
+      <div class="sub">${bits.join(' · ')}</div>
+      <div class="sub" style="margin-top:2px">照着范文抄在作业本上，抄完提交，家长检查后奖励时长。</div>
+      <div style="margin-top:12px"><button class="wbtn" style="margin-top:0" onclick="openEssayList()">进入抄作文</button></div>
+    </div>`;
+  } catch {
+    /* 服务没起来就忽略 */
+  }
+}
+
+function showOnly(id) {
+  ['home', 'quiz', 'done', 'essayListView', 'essayDetailView'].forEach((x) => $(x).classList.toggle('hidden', x !== id));
+}
+
+function backHome() {
+  showOnly('home');
+  loadWriting();
+  window.scrollTo(0, 0);
+}
+
+async function openEssayList() {
+  showOnly('essayListView');
+  window.scrollTo(0, 0);
+  $('essayListBody').innerHTML = '<div class="sub">加载中…</div>';
+  try {
+    const r = await fetch('/api/essays');
+    const d = await r.json();
+    essayListCache = d;
+    renderEssayList(d);
+  } catch {
+    $('essayListBody').innerHTML = '<div class="sub">加载失败，刷新一下试试。</div>';
+  }
+}
+
+function essayStatusLabel(it) {
+  if (it.status === 'done') return '<span class="st done">已抄</span>';
+  if (it.status === 'pending') return '<span class="st pending">待检查</span>';
+  if (it.status === 'rejected') return '<span class="st rejected">退回 · 可重抄</span>';
+  return '<span class="st">未抄</span>';
+}
+
+function renderEssayList(d) {
+  const box = $('essayListBody');
+  if (!d.groups || !d.groups.length) { box.innerHTML = '<div class="sub">范文库是空的。</div>'; return; }
+  box.innerHTML = d.groups.map((g) => {
+    const head = '第' + (CN_UNIT[g.unit] || g.unit) + '单元' + (g.unitTitle ? ' · ' + esc(g.unitTitle) : '');
+    const rows = g.items.map((it) => {
+      const locked = it.status === 'done' || it.status === 'pending';
+      const fb = it.status === 'rejected' && it.feedback ? ` · 家长说：${esc(it.feedback)}` : '';
+      return `<div class="essayRow${locked ? ' locked' : ''}" ${locked ? '' : `onclick="openEssay(${it.id})"`}>
+        <div>
+          <div class="t">${esc(essayTitle(it.title))}</div>
+          <div class="m">共 ${it.chars} 字 · 通过 +40 分钟${fb}</div>
+        </div>
+        ${essayStatusLabel(it)}
+      </div>`;
+    }).join('');
+    return `<div class="unitBox"><div class="unitHead">${head}（${g.items.length} 篇）</div>${rows}</div>`;
+  }).join('');
+}
+
+async function openEssay(id) {
+  showOnly('essayDetailView');
+  window.scrollTo(0, 0);
+  $('essayDetailBody').innerHTML = '<div class="sub">加载中…</div>';
+  try {
+    const r = await fetch('/api/essays/' + id);
+    const d = await r.json();
+    if (d.error) { alert(d.error); openEssayList(); return; }
+    renderEssayDetail(d);
+  } catch {
+    $('essayDetailBody').innerHTML = '<div class="sub">加载失败，返回列表重试。</div>';
+  }
+}
+
+function renderEssayDetail(d) {
+  const e = d.essay;
+  const paras = e.paragraphs || [];
+  const notes = e.notes || [];
+  $('eDetailPill').textContent = '第' + (CN_UNIT[e.unit] || e.unit) + '单元 · 范文';
+  let banner = '';
+  if (d.status === 'pending') banner = '<div class="eBanner wait">已经提交，等家长检查。检查通过后奖励 ' + e.minutes + ' 分钟（记在通过当天）。</div>';
+  if (d.status === 'done') banner = '<div class="eBanner ok">这篇已经抄完并且通过了，不能再抄。</div>';
+  if (d.status === 'rejected') banner = '<div class="eBanner bad">上次提交被退回了' + (d.feedback ? '：' + esc(d.feedback) : '') + '。可以重新抄一遍再提交。</div>';
+
+  const rows = paras.map((p, i) => {
+    const ns = notes[i] || [];
+    const noteHtml = ns.length
+      ? ns.map((n) => `<div class="eNote"><b>${e.review ? '旁批' : '名师点评'}</b>${esc(n)}</div>`).join('')
+      : '<div class="eNote empty"></div>';
+    return `<div class="eRow"><div class="ePara">${esc(p)}</div><div>${noteHtml}</div></div>`;
+  }).join('');
+
+  const review = e.review
+    ? `<div class="eReview"><b>名师点评</b>${esc(e.review)}</div>`
+    : '';
+
+  let action = '';
+  if (d.status === 'todo' || d.status === 'rejected') {
+    action = `<button class="wbtn" onclick="submitEssay(${e.id})">我抄完了</button>`;
+  } else if (d.status === 'pending') {
+    action = '<button class="wbtn" disabled>已提交，等家长检查</button>';
+  } else {
+    action = '<span class="doneTag">✓ 已抄完，家长已检查通过</span>';
+  }
+
+  $('essayDetailBody').innerHTML = `
+    <div class="eTitle">${esc(essayTitle(e.title))}</div>
+    <div class="eMeta">第${CN_UNIT[e.unit] || e.unit}单元${e.unitTitle ? ' · ' + esc(e.unitTitle) : ''} · 共 ${e.chars || paras.join('').length} 字 · 通过 +40 分钟</div>
+    ${banner}
+    <div class="ePaper">${rows}${review}</div>
+    <div class="eBar">
+      <div class="sub">请照着上面抄在作业本上，抄完再点右边按钮。</div>
+      <div>${action}</div>
+    </div>`;
+}
+
+async function submitEssay(id) {
+  if (!confirm('确认已经抄完了吗？提交后这篇会交给家长检查，检查期间不能再提交同一篇。')) return;
+  try {
+    const r = await fetch('/api/essays/' + id + '/submit', { method: 'POST' });
+    const d = await r.json();
+    if (d.error) { alert(d.error); openEssay(id); return; }
+    toast('已提交，等家长检查。通过后奖励 ' + d.minutes + ' 分钟');
+    openEssayList();
+  } catch {
+    alert('提交失败，请重试');
+  }
+}
+
+(async function init() {
+  await loadSubjects();
+  await loadWriting();
+  await pollNotices();
+  setInterval(pollNotices, 15000);
+})();
+
+// ---------------------------------------------------------------- 必须更新遮罩
+// 服务端后台查 GitHub 清单，孩子端只读缓存状态；连不上（请求失败）不锁。
+let updateLocked = false;
+function showUpdateMask(d) {
+  const box = $('upMask');
+  const txt = $('upMaskText');
+  const locked = !!(d && d.hasUpdate);
+  if (locked) {
+    txt.innerHTML =
+      '当前版本 v' + esc(d.current) + '，最新版本 <b>v' + esc(d.latest) + '</b>。<br>' +
+      '请让家长打开 <b>家长端 → 设置 → 版本与更新</b>，点「立即更新」。<br>' +
+      '更新完成后，这个页面会自动恢复，可以继续答题。';
+  }
+  if (locked !== updateLocked) {
+    updateLocked = locked;
+    box.classList.toggle('hidden', !locked);
+    if (locked) {
+      // 锁定时把正在进行的答题状态停掉，更新重启后重新取题
+      try { busy = false; current = null; } catch (e) {}
+    } else {
+      // 刚解锁：更新重启后旧题目的作答凭证已失效，重新取一道题
+      try { if (typeof loadNext === 'function') loadNext(); } catch (e) {}
+    }
+  }
+}
+async function pollUpdate() {
+  try {
+    const r = await fetch('/api/update/status', { cache: 'no-store' });
+    if (!r.ok) return;
+    showUpdateMask(await r.json());
+  } catch (e) {
+    // 服务正在重启或断网：保持现状，不锁
+  }
+}
+async function refreshUpdate() {
+  try {
+    const r = await fetch('/api/update/check', { method: 'POST' });
+    if (r.ok) showUpdateMask(await r.json());
+  } catch (e) {}
+  pollUpdate();
+}
+setInterval(pollUpdate, 15000);
+pollUpdate();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

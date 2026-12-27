@@ -1,0 +1,604 @@
+# StudyGate 更新记录
+
+> 这份文件回答一个问题：**某一版改了什么、为什么改、改在哪里。**
+> 项目功能与文件结构见同目录的 `PROJECT-GUIDE.md`。
+
+## 记录规则（下次改代码时照这个来）
+
+1. 改 `package.json` 的 `version` 和 `releaseDate`（唯一版本源）。
+2. 在本文件**最上面**加一节，四件事写清楚：
+   - **现象**：用户看到什么（原话最好），怎么复现；
+   - **原因**：定位到的具体代码/逻辑；
+   - **改动**：改了哪些文件、哪一段；
+   - **验证**：怎么确认修好了（命令或观察点）。
+3. 如果是"改坏了回滚"，也记一节，注明回到哪个版本。
+
+版本号规则（语义化，够用即可）：
+
+| 变更类型 | 版本位 | 例子 |
+|---|---|---|
+| 修 bug、改文案、调参数 | 第三位 | 1.0.0 → 1.0.1 |
+| 加功能、加页面、加规则 | 第二位 | 1.0.1 → 1.1.0 |
+| 改数据库结构、改安装方式、要重装 | 第一位 | 1.1.0 → 2.0.0 |
+
+版本号会显示在三个地方，出问题时先对一下：
+
+- 家长端「总览 → 监控状态」卡（`程序版本 vX.Y.Z`），以及「设置 → 运行状态」末尾的「程序版本」
+- `http://127.0.0.1:8787/api/version`
+- `data/study-gate.log` 启动行（`版本 vX.Y.Z　管理员权限：…`）
+
+---
+
+## v1.5.0 — 2026-12-28
+
+**主题：家长端题库新增「审题」功能（普通题目浏览/编辑 + 随机审题 + AI 重算答案）。**
+
+### 需求（用户原话整理）
+- "后台题库页面需要增加审题功能，我有时间可以查看每一道题，检查合理性，还有答案正不正确，现在的方案我只能在孩子端那里一题一题去刷。"
+- "两个模式：普通模式按默认顺序查看全部题目和答案，只提供编辑功能；审题模式随机出题，提供已审、存疑、编辑按钮。已审的后续不再出现，存疑的跑一次 AI 重新算答案。"
+- 确认：编辑保存后直接标记为「已审」；存疑题继续留在随机池；AI 答案需手动点采纳；审题默认当前孩子年级，可切换。
+
+### 改动
+- `src/db.js`：新增 `question_review` 表（question_id、status=approved/flagged、AI 建议答案/解析/把握/时间、审题时间）。无记录 = 未审；不动题目表和孩子答题记录，不改 CONTENT_VERSION。
+- `src/ai.js`：新增 `solveQuestion()`（独立重算答案，选择题映射选项字母/原文，附解析、把握度、备注）、`mapChoice()`、`normAns()`、题型中文名表。
+- `src/server.js`：新增家长端接口
+  - `GET /api/parent/questions/list`：筛选（年级/科目/题型/关键词/状态）+ 分页 + 状态计数 + 题型分布
+  - `GET /api/parent/questions/review-stats`：状态计数与题型分布
+  - `GET /api/parent/questions/random`：随机抽未审/存疑题（跳过已审）
+  - `POST /api/parent/questions/:id/review`：标记已审 / 存疑 / 撤回未审
+  - `POST /api/parent/questions/:id/ai-answer`：AI 重算并保存建议（不覆盖原题答案）
+  - `POST /api/parent/questions/:id/ai-adopt`：采纳 AI 答案写回题目，清掉判分缓存，状态回到未审
+  - `PUT /api/parent/questions/:id`：编辑题干/选项/答案/解析/提示，保存后自动标已审；选择题答案支持字母或选项原文
+  - `POST /api/parent/questions/review-reset`：按筛选范围清空审题记录
+- `public/parent.html`：题库页改为双模式布局（题目浏览 / 审题模式）+ 筛选栏 + 进度统计 + 编辑弹窗；引入 `parent-bank.js`。
+- `public/parent-bank.js`：列表分页、展开详情、编辑保存、随机审题卡片、已审/存疑/编辑按钮、AI 结果对比面板、采纳 AI 答案、抽完提示与重置。
+- 文档：README 功能清单与审题说明、PROJECT-GUIDE（文件树与表说明）。
+
+### 验证
+- 临时库 + 模拟 AI 接口测过：列表筛选/分页/计数（8589 题）、随机、已审后跳过、存疑调用 AI（一致/不一致标记）、采纳写回并回未审、编辑保存即已审、撤回未审、按范围重置、无 Key 时降级提示 `no_key`、无效选项答案被拒。
+- 孩子端 `/api/state`、`/api/quiz/next` 正常；`node scripts/check-pages.js` 与 `node --check public/parent-bank.js` 通过。
+
+---
+
+## v1.4.3 — 2026-12-28
+
+**主题：周五/周末/假日默认基础免费改为 120 分钟；修复家长端其他标签页底部串出游戏区卡片的问题。**
+
+### 现象
+- 用户要求：周五、周末和假日的基础免费改为默认 120 分钟，其他不变。
+- 家长端周报、题库、抄作文、设置页面看起来都一样，除总览外每页底部都出现了「添加网站」「监控列表」。
+
+### 原因
+- `src/db.js` 里 policy 表默认值 friday / weekend / holiday 的 base_minutes 都是 60。
+- `public/parent.html` 游戏区 aiBox 后多了一个 `</div>`，提前闭合了外层结构，导致后面的「添加网站」「监控列表」两张卡片掉出了 `#tab-games`，在所有标签页都显示。
+
+### 改动
+- `src/db.js`：新库默认 friday/weekend/holiday 基础免费 120 分钟（可赚取上限、结转上限不变）；老库首次启动时一次性把仍为旧默认 60 的那三档改为 120（家长手动改过的不动，meta 记 `policy_base120`）。
+- `public/parent.html`：删掉多余 `</div>`，游戏区恢复完整闭合。
+- `README.md`：默认时长表补上周五并列全，修正「按周末白给 120 分钟」。
+
+### 验证
+- 正式库升级后 policy：weekday 30 / friday 120 / weekend 120 / holiday 120（上限不变）；新库同样。
+- 标签嵌套检查通过（无未闭合/错位）；`node scripts/check-pages.js` 通过。
+
+---
+
+## v1.4.2 — 2026-12-28
+
+**主题：根目录只留 3 个脚本（安装 / 修复 / 卸载）+ 桌面「答题攒分」快捷方式。**
+
+### 需求（用户原话整理）
+- “除了安装，加固和卸载，其他脚本没有用了吧，感觉可以删了”。
+- “安装的时候，同步在桌面生成一个快捷方式，名字就叫答题攒分，双击即可开始答题”。
+- “还有加固那个，名字改成修复，这样直观一点”。
+
+### 改动
+- 删除根目录 9 个脚本：`2-演练模式.cmd`、`4-公共快捷方式.cmd`、`6-诊断.cmd`、`7-解锁目录.cmd`、`8-查进程.cmd`、`9-查窗口.cmd`、`10-更新记录.cmd`、`start-trial.cmd`、`重置密码.cmd`。对应能力仍保留在 `scripts\` 下（`doctor.ps1`、`reset-password.ps1`、`list-procs.ps1`、`list-windows.ps1`、`public-shortcuts.ps1`），需要时手动跑；家长端扫描/识别已覆盖原先查进程的需求。
+- `5-加固.cmd` 改名为 `2-修复.cmd`（`harden.ps1` 不变，仍是修复用）。
+- `scripts/install.ps1`、`scripts/harden.ps1`：在公共桌面创建 `答题攒分.url`（指向 `http://127.0.0.1:8787/`），所有账户可见；`scripts/uninstall.ps1` 卸载时删除该快捷方式。
+- `src/updater.js`：更新落盘后自动删除上面那批旧 cmd（老机器一键更新也会变干净），返回 `removed` 列表。
+- 家长端游戏页提示文字不再引用 `8-查进程.cmd`；README / 安装与验证指南 / PROJECT-GUIDE 同步。
+
+### 验证
+- `node --check src/updater.js` 通过；PowerShell 解析 install.ps1 / harden.ps1 / uninstall.ps1 0 错误；`node scripts/check-pages.js` 通过。
+
+---
+
+## v1.4.1 — 2026-12-28
+
+**主题：安装一步到位（安装即加固）+ 更新重启兼容加固后的任务名。**
+
+### 现象
+- 用户原话：“为什么要安装，还要加固，就不能运行安装就直接跑完全流程吗”。装完还要再点一次 `5-加固.cmd`，忘了点就没有看门狗。
+
+### 原因
+- `install.ps1` 只建基础任务 `StudyGate`；任务改名、看门狗、桌面助手重建、目录权限恢复都写在 `harden.ps1` 里，要另点一次。
+- `src/updater.js` 的 `hasTask()` / `scheduleRestart()` 写死任务名 `StudyGate`，加固成 `WinUpdateHelper` 后一键更新会报“没能自动重启”。
+
+### 改动
+- `scripts/install.ps1`：合并原加固步骤，直接创建 `WinUpdateHelper` 主任务 + `WinUpdateHelperCheck` 看门狗（每 5 分钟）+ `WinUpdateHelperUI` 桌面助手 + 防火墙 8787 + 目录权限恢复，并清理旧的 `StudyGate` 任务。
+- `scripts/harden.ps1` / `5-加固.cmd`：保留为“修复模式”（看门狗任务丢失、老版本手动升级后用），文案标明安装已包含。
+- `src/updater.js`：新增 `findTask()` 自动探测 `WinUpdateHelper` / `StudyGate`，更新后重启用实际存在的那个名字。
+- 文档：README、安装与验证指南（3.5 改为“安装已包含加固”，3.6 手动升级去掉再点加固）、PROJECT-GUIDE 同步。
+
+### 验证
+- PowerShell 语法解析 `install.ps1` / `harden.ps1` / `unlock.ps1` 均 0 错误；沙箱里 schtasks 被禁，实际安装需在本机双击 `1-安装.cmd` 后看输出“安装完成（安装 + 加固一步到位）”，且 `schtasks /Query /TN WinUpdateHelper`、`/TN WinUpdateHelperCheck` 都存在。
+
+---
+
+## v1.4.0 — 2026-12-28
+
+**主题：家长端更好用（登录/局域网/更新）+ 4、5 年级数学语文题库 + 语文主观题 AI 判分 + 游戏扫描列表与 AI 识别 + GitHub 在线更新。**
+
+### 需求（用户原话整理）
+
+- 家长端登录没法被浏览器保存密码、输入密码不能回车进入；局域网访问时本机 IP 时间一长会变。
+- 题库偏少、题型单一：把《木兰北大 小学阶段所有数学》L4/L5 教材与配套习题书整理进对应年级；语文先用现有资料，把 4、5 年级考点密卷 OCR 整理成字词、默写、课文理解基础题（阅读理解等找到资料再加）；接入 API 后主观题让 AI 判分，判宽一点（答到要点就算对）。
+- 《我的世界》等游戏没被识别；后台扫描结果只塞在一个下拉框里，不方便看；需要 AI 识别可疑进程、列出来点【加入监控】；上报直接做成 GitHub issue 进新版默认监控。
+- 项目完善后再上 GitHub，按「常识补给站-出片台」的更新模式：GitHub 存清单+文件，老电脑按需更新，孩子端发现新版强制弹窗。
+
+### 改动
+
+- **登录**：`src/server.js` 家长 token 从内存 Map 改成 HMAC 签名（`base64url(payload).sig`，secret 存 meta `parent_token_secret`，30 天有效），服务重启/更新重启后不用重新登录；`public/parent.html` 登录区改成真正的 `<form>`，密码框带 `autocomplete`，浏览器可保存密码、回车登录，token 存 localStorage。
+- **局域网访问**：新增 `GET /api/parent/lan`，设置页「局域网访问」卡片列出本机所有网卡地址 + `<主机名>.local` 地址；`src/mdns.js` 就是局域网 mDNS 应答器（UDP 5353），手机/其他电脑用 `主机名.local:8787/parent` 可不依赖 IP；IP 变化改路由器 DHCP 静态绑定，说明写在卡片和 README。
+- **数学题库**：`scripts/extract-mulan-math.py` 从 L4/L5 教材（典型例题）和配套习题书（巩固与练习）的扫描 PDF 抽题、清洗答案与解析、纯算式复算校验；`scripts/clean-mulan-math.js` 清洗残片/串题/尾部讲次 → `src/math-mulan.json`（437 题，4 年级 252、5 年级 185；calc/fill/short）；`scripts/import-mulan-math.js` 追加进 `question` 表（grade 4/5、数学、term 通用，hint 记「第N讲 讲次名」，explanation 存解析），按 年级+题干 去重、不动 `content_version`，已有答题记录不受影响。
+- **语文题库**：4、5 年级上册考点密卷是扫描图片，用 RapidOCR 识别后对照答案页整理成 `src/chinese-mujuan-4.json`、`src/chinese-mujuan-5.json`（共 484 题：多音字、易读错字音、看拼音写词语、近义词、反义词、古诗/课文/日积月累默写、课文理解；选择题导入时打乱选项）；`scripts/import-chinese.js` 追加入库（语文 4/5 年级，term=上册，hint 记「第N单元 · 考点」）。
+- **AI 判分**：`src/ai.js` 走 DeepSeek 兼容接口（默认 `https://api.deepseek.com` / `deepseek-chat`，Key 存 meta 表，不进代码和仓库）；`GET/PUT /api/parent/ai` 配置，设置页新增「AI 判分」卡片。`src/quiz.js` `submitAnswer` 改异步：`type=short` 本地比对不上时先查 `ai_judge` 缓存，再调 AI 宽松判分（system 提示明说意思对/要点对/同义替换/语序不同都算对），结果缓存；没配 Key 或失败返回 `gradedBy:fallback`，不阻塞。
+- **孩子端**：`public/index.html` 主观题改多行输入（Ctrl+Enter 提交）；答对时显示「AI 判分：意思对」；AI 判错显示原因；降级时提示「AI 判分暂时不可用，按参考答案对照，意思对了请家长口头算对」。
+- **游戏识别**：`GET /api/parent/games/scan` 返回完整列表（进程名、窗口标题、路径、命令行、是否有窗口、是否已被现有规则覆盖）；另修 PowerShell 输出编码（`[Console]::OutputEncoding = UTF8`），中文标题不再乱码。`POST /api/parent/games/ai-identify` 把有窗口/有命令行的进程交给 AI 判断 game/launcher/emulator/anticheat，返回建议规则+置信度+理由，前端表格展示，每行【加入监控】【上报】；`POST /api/parent/games/report` 先记 `data/game-reports.jsonl`，再通过 `src/github.js`（优先本机 gh CLI，其次 meta `github_token` 走 REST）在当前仓库建 issue。`public/parent-games.js` 放扫描/AI/上报逻辑，监控列表每行加【上报】。
+- **在线更新**：`src/updater.js` 从 `luyou1256/studygate` 拉清单校验后覆盖（白名单路径、sha256 全校验、备份到 `data/_update_backup/`、多线路 raw→gh-proxy.org→gh-proxy.com→jsDelivr→fastly）；`POST /api/parent/update/check|apply`、`GET /api/update/status`、`POST /api/update/check`；家长端设置页「版本与更新」卡片（检查更新 / 立即更新 / 重启等待）；更新含 `src/` 或 `package.json` 时用分离 PowerShell 调 `schtasks /End` + `/Run` 重启计划任务。孩子端每 15 秒轮询 `/api/update/status`，有新版弹全屏遮罩「需要更新后才能继续」，更新完成自动恢复并重新取题；请求失败不锁。
+- 文档：README、安装与验证指南、docs/PROJECT-GUIDE.md 同步。
+
+### 验证
+
+- 临时端口 8799 + 临时数据目录：登录、`/api/parent/lan`、题库统计（4 年级数学 605、5 年级数学 573；语文 4 年级 690、5 年级 682）、扫描接口中文标题正常、未配 Key 时 `short` 提交返回 `gradedBy: fallback` 并带 `expected`。
+- `node scripts/check-pages.js` 两个页面脚本语法 OK；`src/updater.js` 用本地模拟仓库（`STUDYGATE_UPDATE_BASE` + 副本目录 + `STUDYGATE_NO_RESTART=1`）跑通检查→下载校验→写入→备份→版本变更，`current` 由 1.4.0 变 1.4.1；真实 GitHub 线路与重启在下发版后验证。
+
+### 升级注意
+
+- **v1.3.0 及更早的电脑没有更新模块，需要手动升一次到 v1.4.0**（停任务 → 解压全量包保留 data → 重新安装/加固）。从 v1.4.0 开始后续版本都能在家长端「设置 → 版本与更新」一键更新。
+- 语文主观题 AI 判分需要在家长端设置里填 DeepSeek API Key；不填不影响做题，只是主观题显示参考答案对照。
+- `content_version` 未变，题库是追加导入，原有答题/错题/掌握记录保留。
+
+---
+
+## v1.3.0 — 2026-12-21
+
+**主题：把「今日作文」改成「抄作文」——范文库展示 + 孩子抄在作业本上 + 家长真人检查后奖励 40 分钟。**
+
+### 需求
+
+- 原来的作文入口（按日期轮换题目、两步引导写作、提交正文）整体下线，换成「抄作文」。
+- 范文来源：`C:\baidunetdiskdownload\【5】5年级上册语文\【单元作文】5年级上册语文 范文展示+名师点评+素材积累` 里的 7 个 docx（第 1、2、3、4、5、6、8 单元，缺第 7 单元），共 74 篇佳作。
+- 列表按单元分组，标题后显示状态：未抄 / 待检查 / 已抄（退回可重抄）；待检查、已抄的不能重复点。
+- 详情页左边是标题和正文，右边是与段落对应的旁批框（原文档的点评尽量贴到对应段落），文末附名师点评 / 总评。
+- 孩子抄在作业本上，点「我抄完了」纯提交；家长在「抄作文」页对照范文检查，通过奖励 40 分钟（记在**审核通过当天**，不占答题额度），退回可填原因。
+- 不限提交篇数、不限每天通过篇数；待检查算已抄（锁住该篇）；退回后恢复可重抄。
+
+### 改动
+
+- `src/db.js`：新增 `essay`（范文库）、`essay_copy`（抄写记录：pending / approved / rejected，reward_date 记审核通过当天）；启动时从 `src/essays.json` upsert 范文（不动旧的 `writing` / `writing_topic` 记录）。
+- `src/server.js`：移除旧 `/api/writing/*`、`/api/parent/writing/*`；新增 `GET /api/essays`、`GET /api/essays/:id`、`POST /api/essays/:id/submit`、`GET /api/parent/essay-copies?status=`、`POST /api/parent/essay-copies/:id`（approve 时给当天 `daily.earned_minutes` +40，并发一条 notice）。`/api/parent/home` 的待批数改为统计待检查抄写。
+- `scripts/import-essays.js`：新增范文提取脚本（解析 docx 文本框与普通段落，去重、去水印、拆粘连标题、去圈码、对齐旁批），生成 `src/essays.json`。
+- `src/essays.json`：74 篇范文（每篇含标题、段落、按段对齐的旁批、名师点评，固定 40 分钟）。
+- `public/index.html`：作文卡片改为「抄作文 · 范文库 74 篇」，新增范文列表页与展示页（右侧旁批框、底部「我抄完了」），移除旧引导写作弹窗。
+- `public/parent.html`：作文页改为「抄作文」待检查列表（可展开对照原文、通过 +40 分钟 / 退回）+ 已审核记录表。
+- `package.json`：版本 1.3.0（2026-12-21）。
+- `README.md` / `安装与验证指南.md` / `docs/PROJECT-GUIDE.md`：同步抄作文说明、文件树、验收步骤（验证清单第 13、14 条）。
+
+### 验证
+
+- `node --check src/index.js src/server.js src/db.js`、`node scripts/check-pages.js` 通过。
+- 临时端口 8799 + 临时数据目录自测：
+  - `GET /api/essays` 返回 7 个单元共 74 篇，初始全为 `todo`；
+  - 同一篇重复提交返回「已经交给家长了」；不同篇可连续提交；
+  - 家长通过后 `/api/state` 的 `earnedMinutes` +40、抄写状态变 `done`；重复通过返回「已经处理过了」；
+  - 退回后可重新提交同一篇；`/api/parent/home` 的 `writing.pending` 正确统计待检查数。
+
+### 升级注意
+
+- 改完必须重启服务才生效。
+- 范文重新提取：`node scripts/import-essays.js`（默认读上面的百度网盘目录，也可传目录参数）。
+- 旧 `writing` 表的提交记录保留不动，只是新版不再展示。
+- 部署包：`StudyGate-v1.3.0-deploy.zip`（解压得到 `StudyGate\` 文件夹，**不含 `data\`**，新电脑首次启动自动建库并导入 74 篇范文；`runtime\node.exe` 已带上，目标电脑不用另装 Node）。
+
+---
+
+## v1.2.0 — 2026-11-23
+
+**主题：把另一台电脑的修复合并进来，同时恢复被覆盖掉的 v1.0~v1.1.2 修复。**
+
+### 现象
+
+在这台电脑上用 `1-安装.cmd` 装好后，又拿另一台电脑（原始开发机）改过的文件**整包覆盖**了
+`src/`、`scripts/`、`public/`。覆盖后出现：
+
+1. 开机没开任何软件又弹「时间到了」，而且不止一个框 —— v1.0 修过的通知重放回来了；
+2. 家长端退回旧的 8 个标签页，总览仪表盘没了，「大人豁免」也回来了；
+3. 「关不掉时自动注销」默认变回 0，注销逻辑退回一天一次 + GBK 乱码解析；
+4. 版本的来源 `package.json` 退回 0.1.0，`/api/version` 又变成 404。
+
+另一台电脑带来的两个修复本身是好的，必须保留：
+
+- 重启后闪一个 PowerShell 黑框，几秒才消失；
+- 「今日免管」偶尔不生效。
+
+### 原因
+
+两台电脑各自在**同一份代码的两个分叉**上改：这台电脑的 v1.0～v1.1.2 只存在于本机，
+另一台电脑的副本停在 11-08 之前。整包覆盖 = 用旧文件盖新文件，不会合并。
+
+- `package.json`（0.1.0）、`src/index.js`、`src/server.js`、`src/db.js`、`src/enforcer.js`、
+  `scripts/ui-agent.ps1`、`public/parent.html` 全部回退到覆盖前的状态；
+- `docs/` 和 `data/` 没被覆盖，所以更新记录和数据库还在（数据库里 `event_log` 表、
+  `logout_after_seconds=60` 也是旧的，没有跟着回退）。
+
+另一台电脑的两个修复，原因分别是：
+
+1. **黑框**：计划任务直接调 `powershell.exe`，即使带 `-WindowStyle Hidden`，
+   进程启动瞬间也会先创建控制台窗口。改用 `wscript.exe` 启动 `.vbs`，由它 `Run(..., 0, False)`，
+   窗口自始至终不存在（`ui-agent.vbs` / `watchdog.vbs`）。
+2. **今日免管失效**：`quickDay()` 用 `new Date().toISOString().slice(0,10)` 取日期，
+   那是 **UTC**：北京时间 0:00～8:00 会算成昨天，于是"今天免管"写到了昨天的日历覆盖上。
+   改成 `todayLocal()` 用本地年月日拼。
+
+### 改动
+
+**保留（另一台电脑的修复）**
+
+| 文件 | 内容 |
+|---|---|
+| `scripts/ui-agent.vbs`（新增） | 用 WScript 隐藏启动 `ui-agent.ps1` |
+| `scripts/watchdog.vbs`（新增） | 同上，隐藏启动看门狗 |
+| `scripts/install.ps1`、`scripts/harden.ps1` | 计划任务 `/TR` 改为 `wscript.exe //B "...vbs"` |
+| `public/parent.html` | `todayLocal()`；`quickDay()` 用它取日期 |
+
+**恢复（本机 v1.0～v1.1.2 的修复）**
+
+| 文件 | 恢复内容 |
+|---|---|
+| `src/db.js` | 补建 `event_log` 表；`openDb()` 裁剪 `notice` 200 条 / `event_log` 5000 条 |
+| `src/index.js` | 版本记录 `recordVersion()`；`pruneOldRows()` + 每 6 小时执行；日志轮转先删 `.old`；提示 10 分钟冷却；助手 3 分钟内有心跳不再用 `msg` 弹第二个框；冷启动不再连弹两条；启动 60 秒内不弹"已开始计时"；`applyBlock(hits, rules)` 路径反查 + 规则回查；注销默认 60 秒、5 分钟冷却；启动清理残留断网规则；删除账户豁免 |
+| `src/server.js` | `/api/notices` 支持 `head=1`、返回 `maxId`/`more`、每页 50；`/api/version`；`/api/state` 与 overview 带版本；新增 `/api/parent/home`；overview/export/import/config 移除 `exempt_*`；`logout_after_seconds` 默认 60 |
+| `src/enforcer.js` | `findExeByName()` / `resolveExePath()`（按文件名反查安装路径）；`setFirewallBlock()` 回查规则；`clearStaleFirewallRules()`；`logoffConsole()` 改用 explorer.exe 的 `SessionId` |
+| `scripts/ui-agent.ps1` | `Get-NoticeHead()` 启动对齐到最新 id；`if ($id -le $since) { continue }` 旧消息不弹；互斥量 `Global\` → `Local\`；`IsIconic` 最小化不计时 |
+| `scripts/install.ps1`、`scripts/uninstall.ps1` | 启停前结束在跑的 `ui-agent.ps1` / `watchdog.ps1` |
+| `public/parent.html` | 总览仪表盘（今日大卡 + 监控状态 + 6 张模块卡）；「本机身份」移到设置并改名「孩子信息」；删除「大人豁免」；`.hidden{display:none!important}`；`#identityBadge` 初始隐藏 |
+| `package.json` | 版本回到 1.2.0，补 `releaseDate` |
+
+### 验证
+
+- `node --check` 五个 JS 全过；`check-pages.js` 两个页面脚本 OK；四个 `.ps1` 解析器校验通过。
+- 隔离数据目录（`STUDYGATE_DATA`）临时端口 8799 实测：
+  - `/api/version` → `{"version":"1.2.0","releaseDate":"2026-11-23","label":"v1.2.0 (2026-11-23)"}`；
+  - `/api/parent/home` → `week/bank/writing/quizToday` 四项齐全；
+  - overview 的 `config` 已无 `exempt_*`，`versionLabel` 正确；带旧 `exempt_admins` 字段保存配置返回 `ok`（被忽略，不报错）。
+- 通知重放：先插 3 条历史提示，`Get-NoticeHead` 返回 `3`，从 `head` 之后拉取 **0 条**；
+  从 0 拉取才有 3 条 —— 证明对齐逻辑生效。
+- 无头 Chrome：900px 两列、420px 单列，标签自动换行；登录页只有密码框，无空胶囊、无设置卡片。
+
+### 教训
+
+1. **两台电脑不要各自整包覆盖**。以后只覆盖 `src/`、`public/`、`scripts/` 也照样会踩；
+   正确做法是先在这台电脑上改，再把整包同步过去，或者每次覆盖前先看 `docs/CHANGELOG.md`
+   对一下版本号——这次覆盖进来的是 0.1.0，本机是 1.1.2。
+2. 覆盖后先跑三件事：`node --check`、`node scripts/check-pages.js`、`curl /api/version`。
+   版本号对不上就说明有文件回退了。
+3. 新增文件（`*.vbs`、`docs/`）不会被旧包覆盖掉，但**旧包里的同名文件会盖掉新的**。
+
+## v1.1.2 — 2026-11-08
+
+**主题：家长端未登录时页面上多出「修改家长密码」卡片（v1.1.1 改出来的回归）。**
+
+### 现象
+
+打开家长端登录页，标题下面是密码框，**再往下还挂着一张「修改家长密码」卡和「运行状态」卡**。
+不用登录就能看到（虽然点保存会 401）。上一版没有。
+
+### 原因
+
+v1.1.1 改「锁定与提醒」的说明文案时，`old_string` 只截到了说明的**第一行**，
+于是原来的后半段文字和它的 `</div>` 留在了页面里，变成一个**多余的 `</div>`**：
+
+```html
+  <div class="muted">…新说明…</div>
+    <b>有些游戏带反作弊，进程关不掉</b>…（旧文案残留）
+  </div>          ← 把 <div class="card"> 关了
+</div>            ← 多余的，把 <section id="tab-settings"> 也关了
+<div class="card"><h2>修改家长密码</h2>   ← 从此掉到 #app 里、section 外
+```
+
+`#app` 一关，后面的卡片就跑到 `#app` 外面，`hidden` 管不到它们，所以登录页也显示。
+
+### 改动
+
+- `public/parent.html`
+  - 删掉残留的旧文案和多余的 `</div>`，「修改家长密码」回到 `#tab-settings` 内部。
+  - `.hidden{display:none}` → `display:none!important`：`.pill` 定义在它后面，
+    `display:inline-block` 会把隐藏覆盖掉，导致未登录时标题右边挂着个空胶囊。
+  - `#identityBadge` 初始加 `hidden`，登录后由 `load()` 重写 `className` 时自动显示。
+
+### 验证
+
+- 自写的标签平衡检查（剔除 `<script>` 内容后逐标签配对）：**全部平衡**，无多余闭合、无未闭合。
+- 无头 Chrome 渲染 `parent.html`（未登录态）：页面上只有标题 + 密码登录卡，
+  标题右侧空胶囊已消失。
+- 强制显示 `#app` + `#tab-settings` 后渲染：卡片依次为
+  孩子信息 / 配置导入导出 / 错题复现 / 锁定与提醒 / 修改家长密码 / 运行状态，说明文字完整。
+- `parent.html` 是静态文件，服务每次请求都现读（`Cache-Control: no-store`），
+  **这次不用重启服务，浏览器 Ctrl+F5 就生效**。
+
+### 教训（下次改 HTML 记一条）
+
+用 Edit 替换带 `<div>` 的段落时，`old_string` 必须覆盖到**完整闭合标签**，
+否则会留下孤立的 `</div>`。改完跑一次标签平衡检查最省事。
+
+---
+
+## v1.1.1 — 2026-11-08
+
+**主题：时间用完后游戏关不掉（反作弊保护）、提示每 20 秒重复一次。**
+
+### 现象
+
+把额度调成 0 后启动游戏：
+
+1. `无畏契约` 一启动就被拦下（正常）。
+2. `三角洲行动` 能正常进游戏，反复提示"今天的宽限期已经用过了"，**每 20 秒弹一次**，游戏始终不退。
+3. `study-gate.log` 里每 20 秒一组：
+
+```
+17:34:18 [提示·助手] 今天的宽限期已经用过了，这次直接关闭。做几道题就能换时间。
+17:34:18 [warn] 宽限期今天已用过，直接结束进程
+17:34:18 [error] 无法结束 DeltaForceClient-Win64-Shipping.exe(20284)
+17:34:26 [warn] DeltaForceClient-Win64-Shipping.exe(20284) 结束失败
+```
+
+### 原因（四条，要一起看）
+
+1. **提示没有冷却**：`notice()` 每调用一次就弹一次。而额度用完后
+   `if (!grace.active) { ... notice(...) }` 每轮巡检都会重新进入（`grace.active`
+   在 `enforceNow` 之后被重置为 false），于是 20 秒一次，永远刷同一句话。
+2. **反作弊保护杀不掉**：三角洲挂 ACE，即使服务以 SYSTEM 运行，
+   `taskkill /T` 和 `taskkill /T /F` 都返回"拒绝访问"。不是权限不够，是内核驱动在拦。
+3. **断网也做不了**：`Win32_Process.ExecutablePath` 对这个进程返回空（实测），
+   `applyBlock()` 里 `if (h.path && ...)` 直接跳过，**静默什么都不做**。
+4. **注销兜底实际没生效**：
+   - `logout_after_seconds` 默认 `0`（关闭），这台机器也是 0 → 完全没兜底；
+   - 判断条件是 `logoutDate !== date`，一天只注销一次，孩子注销后重新登录就自由了；
+   - `logoffConsole()` 用 `query session` 解析：该命令输出是 **GBK**，
+     Node 按 utf8 读全是乱码，而且它经常"有输出但 exit code 1"，
+     `execFileSync` 直接抛异常 → 掉进 `shutdown /l` 兜底 →
+     **SYSTEM 跑的服务执行 `shutdown /l` 只会注销 SYSTEM 自己**，却返回 true，日志写"已注销"。
+
+### 改动
+
+- `src/index.js`
+  - `notice(text, level, cooldownMs = 10 分钟)`：同一句话在冷却期内只弹一次（也不写库），
+    `Map` 上限 80 条自动清空。这是"一直重复提示"的直接修复。
+  - 「宽限期已用过」那条改成 30 分钟冷却。
+  - 新增 `stuckPids`：结束失败的 pid 每 5 分钟才记一条日志，不再每轮刷屏。
+  - `applyBlock()`：进程路径为空时**明确记一条**"路径不可见、无法按程序断网，只能靠注销"，
+    不再假装断网成功。
+  - 注销兜底：
+    - `logoutDate !== date`（一天一次）→ `now - lastLogoutAt > 5 分钟`（防死循环，但重新登录仍会被踢）；
+    - 注销前先弹一次"游戏无法关闭，N 秒后将退出登录"（10 分钟冷却），避免像系统崩溃；
+    - 默认值 `0` → `60`。
+- `src/enforcer.js`
+  - `logoffConsole()` 重写：改用 `Get-CimInstance Win32_Process -Filter "Name='explorer.exe'"` 取 `SessionId`
+    （explorer 只在用户会话，session 0 是服务会话），再 `logoff <sid>`；
+    不再依赖 GBK 的 `query session`，不再在失败时误报成功。
+  - **新增 `findExeByName()` / `resolveExePath()`**：反作弊把进程路径藏起来时，
+    按 exe 文件名去 `path:` 规则推出的候选根目录（如 `C:\WeGameApps`）里反查真实路径。
+    实测 `DeltaForceClient-Win64-Shipping.exe` → `C:\WeGameApps\rail_apps\DeltaForce(2001918)\DeltaForce\Binaries\Win64\...`，耗时 23 ms。
+  - `setFirewallBlock()` 加规则后回查一次 `netsh ... show rule`，确认真的建上了才返回 true
+    （原来无条件返回 true，规则没加上日志也写"已阻断"）。
+  - **新增 `clearAllBlocks()`**：启动时清掉上次残留的 `StudyGate-Block::*` 规则。
+    原来这些规则是持久的，服务重启后 `blockedPaths` 是空的，旧规则会一直生效。
+- `src/index.js`
+  - `applyBlock()` 在 `h.path` 为空时调用 `resolveExePath()` 反查；断网成功后日志写真实路径，
+    失败写"断网规则没加上（多半权限不足）"，不再静默跳过。
+  - `enforceNow(hits, sites, rules)` 增加规则表参数，供路径反查用。
+  - 启动时调用 `clearAllBlocks()` 并记日志。
+- `public/parent.html`
+  - 「设置 → 关不掉时自动注销」说明补上：三角洲/无畏契约这类反作弊游戏进程关不掉，
+    只能靠这条；填 0 意味着游戏会一直开着。
+- `package.json`、`src/version.js`：1.1.0 → 1.1.1。
+
+### 验证
+
+- `node --check src/index.js src/server.js src/enforcer.js`、`node scripts/check-pages.js` 全过。
+- `Get-CimInstance Win32_Process -Filter "Name='explorer.exe'"` 实测返回 `SessionId = 1`，解析正确。
+- `findExeByName('DeltaForceClient-Win64-Shipping.exe', ['C:\\WeGameApps'])` 实测 **23 ms** 命中真实路径。
+- **隔离实例跑 45 秒**（`STUDYGATE_DATA` 指向临时目录 + 演练模式 + 造出"额度耗尽且宽限期已用"）：
+  日志里「今天的宽限期已经用过了」只出现 **1 次**，之后 20 秒一轮的巡检完全静默
+  （改之前是每轮一条）。测试用的是独立数据目录，没碰真实库，也没真的拦截。
+- 重启后观察点：
+  - 额度为 0 再开三角洲 → 提示只出现 1 次；先断网（日志写真实 exe 路径），60 秒后自动注销；
+  - `study-gate.log` 不再每 20 秒重复"宽限期已经用过了"。
+
+### 已知限制（不是 bug，是 Windows 的硬边界）
+
+1. 反作弊保护的游戏进程**无法被外部结束**，即使 SYSTEM 也不行（ACE 通过内核回调拦截）。
+   所以"时间到 → 游戏立刻消失"只能靠断网掉线或注销实现。
+2. 断网规则按 exe 路径加，只影响**新建立的连接**；已经连上的对局会先超时才掉线。
+   断网后游戏通常几十秒内掉线，不会瞬间退出。
+3. 断网依赖"按文件名找回安装路径"。如果游戏装在 `path:` 规则没覆盖的目录
+   （比如自定义盘符/目录），反查会失败，就只能靠注销。此时日志会写
+   `... 的路径不可见（反作弊保护），也找不到安装位置`。
+4. 想更快可以调小「关不掉时自动注销」（如 30 秒）；填 0 等于关掉最后一道兜底。
+
+---
+
+## v1.1.0 — 2026-11-08
+
+**主题：家长端改成总览仪表盘；移除「大人豁免」。**
+
+### 改动 1：家长端首页改为总览仪表盘
+
+**原因 / 需求**
+原来进家长端直接落在「今日」，8 个标签平铺，想看"还剩多少、在监控什么、这周用了多久"要来回切页；设置类入口和查看类入口混在一起。
+
+**改动**
+
+- `public/parent.html`
+  - 新增 `#tab-home` 作为首页：
+    - 顶部今日大卡：剩余分钟（大字）、已用比例进度条、基础/已赚/结转/已用四项、快捷「今天免管 / 按假日算 / 按上课日算」
+    - 7 张模块卡：监控状态、时长规则、日历、游戏与网站、周报、题库、作文
+    - 每张卡显示关键数字 + 1~2 个快捷按钮，**点卡片或按钮进入对应详情页**
+    - 手机上自动单列（`@media max-width:620px`），标签栏换行，不出现横向滚动
+  - 原「今日」页拆解：监控开关并入首页「监控状态」卡；「本机身份」移到「设置 → 孩子信息」；今日数字由首页大卡承担
+  - 顶部第一个标签由「今日」改为「总览」
+  - 新增 `renderHome()`（用 overview 渲染）、`loadHomeStats()`（补周报/题库/作文数字）、`goScan()`（跳游戏页并自动扫描进程）
+  - 删除 `renderToday()`、`#todayBox`、`#pauseCard`（`renderPause` 不再改卡片样式）
+
+- `src/server.js`
+  - 新增 `GET /api/parent/home`：一次返回近 7 天用量与日均、题库总数、待巩固错题、作文待批阅数、今日答题统计，避免首页并发打三个接口
+
+### 改动 2：移除「大人豁免」
+
+**原因 / 需求**：用不上，留着反而是个可以绕开限制的口子。
+
+**改动**
+
+- `public/parent.html`：「设置 → 大人豁免」整块删除；`load()` / `saveConfig()` 去掉 `exempt_users` / `exempt_admins`
+- `src/server.js`：`/api/parent/overview`、`/api/parent/export` 不再返回这两个字段；`config` PUT 与 `import` 不再接受（旧客户端发来会被忽略，不报错）
+- `src/index.js`：删除每轮巡检里的豁免判定（原逻辑：命中豁免名单或管理员账户 → `releaseAll()` 并跳过限制）；`diag` 不再有 `exempt` / `exemptReason`
+  - 当前登录账户仍然读取，只用于家长端显示
+- `README.md`：「谁会被限制：账户与豁免」改为「谁会被限制」，说明所有账户都监控，临时用电脑改用「暂停监控」
+- 数据库：`meta` 里若残留 `exempt_users` / `exempt_admins` 不再被读取（本机本来就没有这两个键）
+
+**副作用（有意为之）**
+家长自己用管理员账户登录时**也会被计时和拦截**，需要点首页「暂停监控」。这是移除豁免后的直接结果，不是 bug。
+
+### 验证
+
+- `node --check`（index / server / db / version）与 `scripts/check-pages.js` 通过
+- 临时端口 8799：`/api/parent/home` 返回 `week / bank / writing / quizToday`；`overview` 里已无 `exempt*`；`PUT /api/parent/config` 正常返回 `{ok:true}`
+- 无头 Chrome 实测 900px 与 375px：桌面两列、手机单列，标签换行，`scrollWidth == innerWidth`（无横向溢出）
+
+### 升级注意
+
+- 改了服务端和页面，**必须重启服务**才生效；家长端页面按 `Ctrl+F5` 强刷一次
+- 数据、题库、时长规则都没有变化，不需要迁移
+
+---
+
+## v1.0.0 — 2026-11-08
+
+**主题：修掉"什么都没打开就弹时间到"，并给项目建立版本记录。**
+这是第一个有版本号、有更新记录的版本。此前迭代见文末「v0.x」。
+
+### 问题 1（本次主因）：开机后没开任何软件，却弹出"时间到了"和一张倒计时卡
+
+**现象**
+安装好重启电脑，进入桌面几秒后，先后弹出两张卡片：一张说时间到了（实际还有时间），另一张开始倒计时；当天额度已用完时，会连弹两个"时间到了"。
+
+**原因**（三个缺陷叠加，缺一个都不会复现）
+
+1. `scripts/ui-agent.ps1` 启动时 `$script:since = 0`，向服务要"第 1 条以来的所有提示"。
+2. `src/server.js` 的 `/api/notices` 按 `LIMIT 20` 分页；助手只用 `$script:first` 跳过**第一批**，第二批开始照弹。启动 4～5 秒后就能在 `%LOCALAPPDATA%\StudyGate-agent.log` 看到把前一天的通知 #21、#41 重放一遍。
+3. `notice` 表从来没有清理逻辑，历史越攒越多，重放的内容也越来越多。
+
+**改动**
+
+- `scripts/ui-agent.ps1`
+  - 新增 `Get-NoticeHead()`：启动时先问服务"当前最新一条是几号"，从它之后开始显示；旧版服务没有 `head` 接口时自动翻页兜底。
+  - 轮询里加 `if ($id -le $since) { continue }`，比已读更旧的提示一律不弹。
+  - 单实例锁从 `Global\StudyGateUIAgent` 改成 `Local\`：原写法在家长先登录时会占住全局锁，孩子会话的助手反而起不来、一个弹窗都收不到。
+- `src/server.js`
+  - `/api/notices` 支持 `?head=1`，只返回 `{ maxId }`；正常响应附带 `maxId` / `more`；每页 20 → 50 条。
+- `src/db.js`
+  - `openDb()` 启动时把 `notice` 裁到最近 200 条。
+- `scripts/install.ps1`、`scripts/uninstall.ps1`
+  - 启停服务前先结束正在跑的 `ui-agent.ps1`，避免新旧两个助手并存、各弹一次。
+
+**验证**
+重启后 `%LOCALAPPDATA%\StudyGate-agent.log` 第一行应为
+`助手就绪，只显示 #NN 之后的新提示`（NN 是当时最新一条的编号），其后不再出现 `收到通知 #旧编号`，桌面无弹窗。
+
+### 问题 2：同一件事弹两个框（系统消息 + 助手卡片）
+
+**原因**：助手在线时，`notice()` 仍然会调 `enforcer.notify()` 弹一次系统消息，等于同一句话走了两条通道；另外同一轮巡检里"冷启动没时间"和"超时使用"会各弹一条。
+
+**改动**（`src/index.js`）
+
+- 助手 3 分钟内有心跳时，不再走系统消息通道。
+- 同一轮只弹一条："冷启动没时间"与"超时使用"互斥。
+- 服务启动 60 秒内检测到游戏只写日志、不弹"已开始计时"（开机自启的抖音/WeGame 托盘会触发）。
+
+### 问题 3：窗口最小化到任务栏仍然在计时
+
+**原因**：`Test-RealWindow` 只用 `IsWindowVisible` 判断，最小化窗口仍算"可见"。原来靠"坐标 ≤ 0"的副作用挡住了大部分情况，语义不明确。
+
+**改动**（`scripts/ui-agent.ps1`）：显式加 `IsIconic()` 判断，最小化一律视为"不在用"，不上报窗口标题。
+
+> 注意：**窗口被别的窗口挡住仍然计时**，这是有意设计（后台播放确实在看）。
+
+### 问题 4：日志表其实一直没建成，日志文件没有上限
+
+**原因**：`index.js` 的 `log()` 一直往 `event_log` 插数据，但 `db.js` 从没建过这张表，每次写入抛异常后被 `catch {}` 静默吞掉——所以数据库里查不到任何运行日志。
+
+**改动**
+
+- `src/db.js`：补建 `event_log` 表；`openDb()` 裁剪 `notice`（200 条）与 `event_log`（5000 条）。
+- `src/index.js`：新增 `pruneOldRows()`，每 6 小时执行一次；日志文件轮转前先删旧 `.old`（Windows 上 `rename` 覆盖已存在文件会失败）。
+- `README.md`：补充上述行为说明。
+
+### 本版新增：版本号体系
+
+- `src/version.js`：从 `package.json` 读取 `version` / `releaseDate`，导出 `APP_VERSION`、`versionLabel()`。
+- `package.json`：`version: 1.0.0`，新增 `releaseDate` 字段。
+- `src/index.js`：`recordVersion()` 把版本写进 `meta`（`app_version`、`app_version_at`），版本变化时在日志里记 `版本更新：vX → vY`。
+- `src/server.js`：新增 `/api/version`；`/api/state`、`/api/parent/overview` 附带版本字段。
+- `public/parent.html`：家长端「今日」状态卡显示「程序版本」。
+- 新增 `docs/CHANGELOG.md`（本文件）、`docs/PROJECT-GUIDE.md`、`10-更新记录.cmd`。
+
+### 升级注意
+
+- **必须重启服务才生效**：`node` 进程不会热加载。以管理员双击 `1-安装.cmd`，或直接重启电脑。
+- 本次没有改数据库结构（只补建了一张原本就该存在的表），`data/` 不用备份也能升；但**升级前建议复制一份 `data/gate.db`**。
+- 装过加固的机器，升级前先跑 `7-解锁目录.cmd`，改完再跑 `5-加固.cmd`。
+
+---
+
+## v0.x — 无版本号时期（2026-11-04 ～ 11-07）
+
+这几版没有留版本号和记录，只能按功能演进大致划分。列在这里是为了说明**现在的代码不是一次写完的**，遇到"以前没有这个问题"时，先确认是哪一版引入的。
+
+| 阶段 | 大致内容 |
+|---|---|
+| 0.1 | 逐题制答题换时长、额度计算（基础 + 赚取 + 结转）、孩子端 + 家长端、SQLite 存储 |
+| 0.2 | 题库扩充（数学 / 英语 / 语文 / 判断题 / 语法 / 古诗 / 作文），知识点与前置关系，错题阶梯复习 |
+| 0.3 | 进程扫描 + 结束进程 + 防火墙阻断、演练/强制两种模式、hosts 屏蔽网页版抖音 |
+| 0.4 | 桌面提示助手（卡片 + 语音）、按窗口标题识别模拟器游戏、通知表 `notice` |
+| 0.5 | 家长端周报、题库银行、作文批改页、设置项（宽限时间、免管账户、学期模式） |
+| 0.6 | 服务化安装（计划任务）、防拆（心跳 + 篡改记录）、看门狗、目录加固、诊断脚本 |
+
+> 这一时期的教训写进了 `PROJECT-GUIDE.md` 的「改代码前必须知道的坑」，值得先读一遍再动手。
+
+---
+
+## 模板（下一版直接复制改）
+
+```md
+## v1.0.1 — YYYY-MM-DD
+
+**主题：一句话说清这版干了什么**
+
+### 问题
+现象：
+复现步骤：
+
+### 原因
+（定位到文件/函数/具体逻辑；不确定就写"怀疑"，别写成结论）
+
+### 改动
+- `src/xxx.js`：……
+
+### 验证
+- 命令 / 观察点 / 预期结果
+
+### 升级注意
+- 是否需要重启、是否动数据库、是否需要重新加固
+```
