@@ -1,0 +1,1386 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家长控制台 · StudyGate</title>
+<style>
+  :root {
+    --bg:#0f1115; --card:#171a21; --card2:#1e222b; --line:#2a2f3a;
+    --text:#e6e9ef; --dim:#9aa4b2; --accent:#4f8cff; --green:#38b26a;
+    --amber:#e0a83a; --red:#e05a5a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:15px/1.6 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;padding:16px;max-width:860px;margin:0 auto}
+  h1{font-size:19px;margin:0 0 12px}
+  h2{font-size:15px;margin:0 0 10px;color:var(--dim);font-weight:600}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+  .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+  .row>*{min-width:0}
+  input,select{font:inherit;padding:8px 10px;border-radius:9px;border:1px solid var(--line);
+    background:#10131a;color:var(--text)}
+  input[type=number]{width:90px}
+  input[type=date]{width:160px}
+  button{font:inherit;cursor:pointer;border:0;border-radius:9px;padding:9px 15px;
+    background:var(--accent);color:#fff}
+  button.ghost{background:#232936;color:var(--text)}
+  button.danger{background:#3a1f22;color:#ff9b9b}
+  button:disabled{background:#2c3340;color:#6b7482;cursor:not-allowed}
+  table{width:100%;border-collapse:collapse;font-size:14px;table-layout:fixed}
+  th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);
+    vertical-align:top;line-height:1.55;overflow-wrap:anywhere;word-break:break-word}
+  code{white-space:normal;word-break:break-all;font-size:12.5px}
+  #gameTable th:nth-child(1){width:20%}
+  #gameTable th:nth-child(2){width:30%}
+  #gameTable th:nth-child(3){width:10%}
+  #gameTable th:nth-child(4){width:12%}
+  #gameTable th:nth-child(5){width:28%}
+  th{color:var(--dim);font-weight:500;font-size:13px}
+  .tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+  .tabs button{background:#1b1f28;color:var(--dim);padding:8px 14px}
+  .tabs button.on{background:var(--accent);color:#fff}
+  /* !important 不能少：.pill / .modCard 等定义在后面，会把 display:none 覆盖掉，
+     结果未登录时 #app 里的卡片照样显示（登录页冒出"修改家长密码"就是这个原因） */
+  .hidden{display:none!important}
+  .pill{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;background:#232936;color:var(--dim)}
+  .pill.ok{background:#17301f;color:var(--green)}
+  .pill.hot{background:#2b2418;color:var(--amber)}
+  .muted{color:var(--dim);font-size:13px}
+  .warn{color:var(--amber);font-size:13px}
+  .err{color:var(--red);font-size:13px}
+  #login input{width:200px}
+  /* 日期选择器 */
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.65);display:flex;align-items:center;
+    justify-content:center;padding:16px;z-index:50}
+  .modal.hidden{display:none}
+  .cal{background:#151922;border:1px solid var(--line);border-radius:16px;padding:16px;
+    width:350px;max-width:100%}
+  .calHead{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+  .calHead select{background:#10131a;border:1px solid var(--line);color:var(--text);
+    border-radius:8px;padding:6px 8px;font:inherit}
+  .calHead button{background:#232936;color:var(--text);padding:6px 14px}
+  .calGrid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+  .calGrid .wd{text-align:center;color:var(--dim);font-size:12px;padding:4px 0}
+  .calGrid .day{text-align:center;padding:8px 0;border-radius:8px;font-size:13px;
+    background:transparent;color:var(--text);border:1px solid transparent}
+  .calGrid .day:hover{background:#232936}
+  .calGrid .day.inrange{background:#1d2c47;border-radius:0}
+  .calGrid .day.edge{background:var(--accent);color:#fff;font-weight:600}
+  .calFoot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:8px}
+  /* ---- 总览仪表盘 ---- */
+  .bigNum{font-size:40px;font-weight:700;line-height:1.15;margin:2px 0}
+  .bigNum small{font-size:14px;font-weight:500;color:var(--dim);margin-left:6px}
+  .bar{height:8px;border-radius:99px;background:#232936;overflow:hidden;margin-top:14px}
+  .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#4f8cff,#38b26a);
+    transition:width .35s ease}
+  .bar.low i{background:linear-gradient(90deg,#e0a83a,#e05a5a)}
+  .homeGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  @media (max-width:640px){.homeGrid{grid-template-columns:1fr}}
+  .modCard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;
+    display:flex;flex-direction:column;gap:6px;min-height:136px;cursor:pointer}
+  .modCard:hover{border-color:#3a4252}
+  .modCard h3{font-size:14px;margin:0;color:var(--text);font-weight:600}
+  .modBig{font-size:26px;font-weight:700;line-height:1.2}
+  .modBig small{font-size:12px;font-weight:400;color:var(--dim);margin-left:6px}
+  .modSub{color:var(--dim);font-size:12.5px;flex:1;line-height:1.5}
+  .modCard button{padding:6px 12px;align-self:flex-start}
+</style>
+</head>
+<body>
+
+<h1>家长控制台 <span id="identityBadge" class="pill hidden"></span></h1>
+
+<div id="login" class="card">
+  <h2>请输入家长密码</h2>
+  <form id="loginForm" autocomplete="on" onsubmit="doLogin(event)">
+    <input type="text" name="username" value="parent" autocomplete="username" style="display:none">
+    <div class="row">
+      <input type="password" id="pwd" name="password" placeholder="默认 1234，请尽快修改" autocomplete="current-password" autofocus>
+      <button type="submit">登录</button>
+      <span id="loginMsg" class="err"></span>
+    </div>
+  </form>
+</div>
+
+<div id="app" class="hidden">
+  <div class="tabs">
+    <button data-tab="home" class="on">总览</button>
+    <button data-tab="policy">时长规则</button>
+    <button data-tab="calendar">日历</button>
+    <button data-tab="games">游戏</button>
+    <button data-tab="report">周报</button>
+    <button data-tab="bank">题库</button>
+    <button data-tab="writing">抄作文</button>
+    <button data-tab="settings">设置</button>
+  </div>
+
+  <!-- 总览 -->
+  <section id="tab-home">
+    <div id="tamperBanner" class="hidden" style="background:#3a1f22;border:1px solid #5c2b30;color:#ffb4b4;border-radius:14px;padding:14px 16px;margin-bottom:12px"></div>
+
+    <div class="card">
+      <div class="row" style="justify-content:space-between;align-items:flex-start">
+        <div>
+          <div class="muted">今天还能玩</div>
+          <div class="bigNum" id="homeRemain">—</div>
+          <div class="muted" id="homeRemainSub"></div>
+        </div>
+        <span class="pill" id="homeDayPill">—</span>
+      </div>
+      <div class="bar" id="homeBarWrap"><i id="homeBar" style="width:0"></i></div>
+      <div class="row" style="margin-top:12px">
+        <span class="pill" id="homeBase">基础 —</span>
+        <span class="pill" id="homeEarn">已赚 —</span>
+        <span class="pill" id="homeCarry">结转 —</span>
+        <span class="pill" id="homeUsed">已用 —</span>
+      </div>
+      <div class="row" style="margin-top:12px">
+        <button class="ghost" onclick="quickDay('free')">今天免管</button>
+        <button class="ghost" onclick="quickDay('holiday')">按假日算</button>
+        <button class="ghost" onclick="quickDay('school_day')">按上课日算</button>
+        <span id="quickMsg" class="muted"></span>
+      </div>
+    </div>
+
+    <div class="card" id="pauseCard">
+      <h2>监控状态</h2>
+      <div id="homeStatus" class="muted">加载中…</div>
+      <div id="pauseBody" class="row" style="margin-top:10px"></div>
+    </div>
+
+    <div class="homeGrid" id="homeGrid">
+      <div class="modCard" onclick="showTab('policy')">
+        <h3>时长规则</h3>
+        <div class="modBig" id="homePolicyBig">—</div>
+        <div class="modSub" id="homePolicySub"></div>
+        <button class="ghost">调整规则</button>
+      </div>
+      <div class="modCard" onclick="showTab('calendar')">
+        <h3>日历</h3>
+        <div class="modBig" id="homeCalBig">—</div>
+        <div class="modSub" id="homeCalSub"></div>
+        <button class="ghost">管理日期</button>
+      </div>
+      <div class="modCard" onclick="showTab('games')">
+        <h3>游戏与网站</h3>
+        <div class="modBig" id="homeGameBig">—</div>
+        <div class="modSub" id="homeGameSub"></div>
+        <button class="ghost">管理名单</button>
+      </div>
+      <div class="modCard" onclick="showTab('report')">
+        <h3>周报</h3>
+        <div class="modBig" id="homeWeekBig">—</div>
+        <div class="modSub" id="homeWeekSub"></div>
+        <button class="ghost">查看周报</button>
+      </div>
+      <div class="modCard" onclick="showTab('bank')">
+        <h3>题库</h3>
+        <div class="modBig" id="homeBankBig">—</div>
+        <div class="modSub" id="homeBankSub"></div>
+        <button class="ghost">题库管理</button>
+      </div>
+      <div class="modCard" onclick="showTab('writing')">
+        <h3>抄作文</h3>
+        <div class="modBig" id="homeWritingBig">—</div>
+        <div class="modSub" id="homeWritingSub"></div>
+        <button class="ghost">检查抄写</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时长规则 -->
+  <section id="tab-policy" class="hidden">
+    <div class="card">
+      <h2>每日时长规则（分钟）</h2>
+      <table>
+        <thead><tr><th>日类型</th><th>基础免费</th><th>可赚取上限</th><th>结转上限</th></tr></thead>
+        <tbody id="policyBody"></tbody>
+      </table>
+      <div class="row" style="margin-top:12px">
+        <button onclick="savePolicy()">保存</button>
+        <span id="policyMsg" class="muted"></span>
+      </div>
+      <div class="muted" style="margin-top:10px">
+        基础免费 = 不做任务也能玩的时间；可赚取上限 = 做任务最多还能加多少；结转上限 = 今天没赚满的部分最多留多少到明天。<br>
+        <b>保存后今天立刻生效</b>（已经用掉的时间不会变）。
+      </div>
+    </div>
+  </section>
+
+  <!-- 日历 -->
+  <section id="tab-calendar" class="hidden">
+    <div class="card">
+      <h2>新增日期覆盖</h2>
+      <div class="row">
+        <button class="ghost" onclick="openCal()">📅 点选日期区间</button>
+        <span id="rangeText" class="muted">未选择</span>
+        <select id="calType">
+          <option value="holiday">假日（按假日规则）</option>
+          <option value="school_day">上课日（调休补课用）</option>
+          <option value="friday">周五（按周五规则）</option>
+          <option value="weekend">周末（按周末规则）</option>
+          <option value="free">免管日（完全不限制）</option>
+        </select>
+        <input type="number" id="calBase" placeholder="基准分钟(可空)">
+        <input type="text" id="calNote" placeholder="备注，如 本地州庆" style="width:150px">
+        <button onclick="addCalendar()">添加</button>
+      </div>
+      <div class="muted" style="margin-top:8px">
+        点日期选开始、再点一次选结束；鼠标滚轮可以翻月。假期通常一次设一整段，补课的周六记得选“上课日”。
+      </div>
+    </div>
+    <div class="card">
+      <h2>已设置的日期</h2>
+      <table>
+        <thead><tr><th>起</th><th>止</th><th>类型</th><th>基准</th><th>备注</th><th></th></tr></thead>
+        <tbody id="calBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 游戏 -->
+  <section id="tab-games" class="hidden">
+    <div class="card">
+      <h2>添加游戏</h2>
+      <div class="row">
+        <button class="ghost" onclick="scanProcs()">扫描当前运行的进程</button>
+        <button class="ghost" id="btnAiId" onclick="aiIdentify()">AI 识别可疑进程</button>
+        <input type="text" id="gameLabel" placeholder="显示名称，如 原神" style="width:150px">
+        <input type="text" id="gameExe" placeholder="进程名，如 GenshinImpact.exe" style="width:200px">
+        <label class="muted"><input type="checkbox" id="gameIgnore"> 只忽略、不计时</label>
+        <button onclick="addGame()">添加</button>
+      </div>
+      <div class="muted" style="margin-top:8px">
+        进程名支持 <code>javaw.exe|minecraft</code> 这种写法，用竖线后面的关键字过滤命令行，避免误伤整个 Java。<br>
+        一个应用有多个进程名时用逗号分隔，例如 <code>bilibili.exe,哔哩哔哩.exe</code>。<br>
+        模拟器类只需加模拟器主进程，模拟器一开就计入游戏时间。
+      </div>
+    </div>
+      <div id="scanBox" class="hidden" style="margin-top:12px">
+        <div class="row">
+          <input type="text" id="procFilter" placeholder="筛选：进程名 / 窗口标题 / 路径" oninput="renderProcs()" style="width:280px">
+          <span class="muted" id="procCount"></span>
+        </div>
+        <div style="max-height:360px;overflow:auto;margin-top:8px;border:1px solid var(--line);border-radius:10px">
+          <table>
+            <thead><tr><th>进程</th><th>窗口标题</th><th>路径</th><th>状态</th><th></th></tr></thead>
+            <tbody id="procBody"></tbody>
+          </table>
+        </div>
+        <div class="muted" style="margin-top:6px">「加入监控」按进程名加；模拟器里的手游建议点「填入表单」，把规则改成 <code>title:游戏名</code> 再加。</div>
+      </div>
+      <div id="aiBox" class="hidden" style="margin-top:14px">
+        <h2 style="font-size:15px">AI 识别结果 <span class="muted" id="aiNote" style="font-weight:400;font-size:12px"></span></h2>
+        <div style="overflow:auto;border:1px solid var(--line);border-radius:10px">
+          <table>
+            <thead><tr><th>程序</th><th>建议规则</th><th>类型</th><th>把握</th><th>依据</th><th></th></tr></thead>
+            <tbody id="aiBody"></tbody>
+          </table>
+        </div>
+        <div class="muted" style="margin-top:6px">AI 识别需要先在「设置」里填好 DeepSeek API Key；觉得规则靠谱点「加入监控」，并点「上报」把它提给项目仓库，以后更新就能进默认监控。</div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>添加网站（网页版 / 网页小游戏）</h2>
+      <div class="row">
+        <input type="text" id="siteLabel" placeholder="名称，如 4399小游戏" style="width:170px">
+        <input type="text" id="siteDomains" placeholder="直接粘贴网址，或填域名，逗号分隔" style="width:320px"
+               oninput="previewDomains()">
+        <button onclick="addSite()">添加</button>
+      </div>
+      <div class="muted" id="sitePreview" style="margin-top:6px;color:#7fc7ff"></div>
+      <div class="muted" style="margin-top:8px">
+        <b>最省事的用法</b>：在浏览器打开那个网站，把地址栏整条复制过来粘进去，比如
+        <code>https://www.4399.com/game/123.html</code>，会自动整理成 <code>www.4399.com</code> 和 <code>4399.com</code>。<br>
+        时间一到，这些域名会被 hosts 指到 0.0.0.0，浏览器显示"无法访问此网站"——这是正常的。<br>
+        注意：<b>只屏蔽你填的域名</b>。小游戏平台子域名很多，发现还有能打开的，把那个网址再粘一次就行。
+      </div>
+    </div>
+    <div class="card">
+      <h2>监控列表</h2>
+      <table id="gameTable">
+        <thead><tr><th>名称</th><th>进程</th><th>类型</th><th>状态</th><th></th></tr></thead>
+        <tbody id="gameBody"></tbody>
+      </table>
+      <div class="muted" style="margin-top:10px">
+        「进程」一栏的写法：<br>
+        · <code>douyin.exe</code> —— 按进程名，完全一致<br>
+        · <code>emulator.exe|蛋仔</code> —— 进程名 + 命令行含关键词<br>
+        · <code>title:蛋仔派对</code> —— <b>按窗口标题</b>，模拟器里的手游用这个最稳，退游后标题消失就不再计时<br>
+        · <code>path:Tencent\应用宝</code> —— 按安装路径<br>
+        · <code>both:douyin.exe|抖音</code> —— <b>进程名和窗口标题都要对上</b>，适合「关窗后缩到托盘」的客户端<br>
+        多个规则用英文逗号隔开。不知道进程名，点下面的【扫描进程】或【AI 识别】即可。
+      </div>
+    </div>
+  </section>
+
+  <!-- 周报 -->
+  <section id="tab-report" class="hidden">
+    <div class="card">
+      <h2>最近 7 天</h2>
+      <table>
+        <thead><tr><th>日期</th><th>类型</th><th>基础</th><th>赚取</th><th>结转</th><th>实际使用</th></tr></thead>
+        <tbody id="reportBody"></tbody>
+      </table>
+    </div>
+    <div class="card">
+      <h2>今日各科作答</h2>
+      <table>
+        <thead><tr><th>科目</th><th>作答题数</th><th>答对</th><th>错题复习次数</th><th>获得分钟</th></tr></thead>
+        <tbody id="todayDetail"></tbody>
+      </table>
+      <div class="muted" style="margin-top:8px">
+        单科最多只能赚到总上限的三分之一，所以三个科目要均衡着做。<br>
+        待巩固错题：<b id="wrongPending">0</b> 道（同一题连续答对 3 次才算掌握，之后不再出现）
+      </div>
+    </div>
+    <div class="card">
+      <h2>保护程序中断记录</h2>
+      <table>
+        <thead><tr><th>时间</th><th>说明</th></tr></thead>
+        <tbody id="tamperBody"></tbody>
+      </table>
+      <div class="muted" style="margin-top:8px">
+        正常关机、重启不会记在这里；只有程序被强行结束（任务管理器结束进程、删除计划任务等）才会记。
+        看门狗会在 5 分钟内自动把它拉起来，但这次中断会被记下来。
+      </div>
+    </div>
+  </section>
+
+  <!-- 题库 -->
+  <section id="tab-bank" class="hidden">
+    <div class="card">
+      <h2>题库概况</h2>
+      <table>
+        <thead><tr><th>年级</th><th>科目</th><th>题目数</th><th>其中填空</th></tr></thead>
+        <tbody id="bankBody"></tbody>
+      </table>
+    </div>
+    <div class="card">
+      <h2>批量导入</h2>
+      <div class="row">
+        <label>年级</label>
+        <select id="impGrade" style="width:110px"></select>
+        <label>科目</label>
+        <select id="impSubject" style="width:100px">
+          <option>语文</option>
+          <option>数学</option>
+          <option>英语</option>
+        </select>
+        <button onclick="importQuestions()">开始导入</button>
+        <span id="impMsg" class="muted"></span>
+      </div>
+      <textarea id="impText" spellcheck="false" style="width:100%;height:190px;margin-top:10px;background:#10131a;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px;font:13px/1.7 Consolas,'Microsoft YaHei UI',monospace" placeholder="从 Excel / 表格复制过来直接粘贴，一行一题。&#10;&#10;选择题：题干[TAB]A[TAB]B[TAB]C[TAB]D[TAB]答案&#10;填空题：题干[TAB]答案&#10;&#10;答案写 A/B/C/D 或选项原文都行。"></textarea>
+      <div class="muted" style="margin-top:8px">
+        · 一行一题，列之间用 Tab 分隔（Excel 复制过来就是 Tab）<br>
+        · 选择题 6 列（题干 + A/B/C/D + 答案），填空题 2 列（题干 + 答案）<br>
+        · 题干重复的题会自动跳过，不会重复入库<br>
+        · 导入后立刻生效，孩子端刷新就能做到新题
+      </div>
+    </div>
+  </section>
+
+  <!-- 抄作文 -->
+  <section id="tab-writing" class="hidden">
+    <div class="card">
+      <h2>待检查（孩子已抄完，等真人核对）</h2>
+      <div id="writingList"><div class="muted">加载中…</div></div>
+      <div class="muted" style="margin-top:8px">
+        通过后奖励 40 分钟，记在<b>审核通过当天</b>的额度里，不占答题额度；退回后孩子可以重抄同一篇或换一篇。
+      </div>
+    </div>
+    <div class="card">
+      <h2>已审核</h2>
+      <table>
+        <thead><tr><th>提交</th><th>题目</th><th>结果</th><th>奖励记入</th></tr></thead>
+        <tbody id="writingHistory"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 设置 -->
+  <section id="tab-settings" class="hidden">
+    <div class="card" style="border-color:#33405a">
+      <h2>孩子信息</h2>
+      <div class="row">
+        <input type="text" id="childName" placeholder="如 小明" style="width:130px" maxlength="20">
+        <select id="gradeInput"></select>
+        <label>学期</label>
+        <select id="termMode" style="width:130px">
+          <option value="auto">自动</option>
+          <option value="A">上册</option>
+          <option value="B">下册</option>
+        </select>
+        <button onclick="saveIdentity()">保存</button>
+        <span id="gradeMsg" class="muted"></span>
+      </div>
+      <div class="muted" style="margin-top:8px">
+        这台电脑给谁用、出几年级的题。<b>两台电脑各自设置</b>，互不影响。
+      </div>
+    </div>
+    <div class="card">
+      <h2>配置导入 / 导出</h2>
+      <div class="row">
+        <button class="ghost" onclick="exportConfig()">导出配置</button>
+        <label class="ghost" style="display:inline-block;padding:9px 15px;border-radius:9px;background:#232936;cursor:pointer">
+          导入配置<input type="file" id="importFile" accept="application/json,.json" style="display:none">
+        </label>
+        <span id="ioMsg" class="muted"></span>
+      </div>
+      <div class="muted" style="margin-top:8px">
+        把一台配好的规则（时长、日历、游戏名单、错题间隔）搬到另一台，省得设两遍。<br>
+        <b>导入不会改本机的孩子名字和年级</b>——那是两台电脑各自的身份。
+      </div>
+    </div>
+    <div class="card">
+      <h2>错题复现</h2>
+      <div class="row">
+        <label>复现间隔（天）</label>
+        <input type="text" id="cfgIntervals" placeholder="1,3,30" style="width:120px">
+      </div>
+      <div class="row" style="margin-top:10px">
+        <label>旧题每天最多占</label>
+        <input type="number" id="cfgReviewRatio" min="0" max="100" step="1" style="width:80px"> %（默认 33）
+      </div>
+      <div class="row" style="margin-top:10px">
+        <button onclick="saveConfig()">保存</button>
+        <span id="cfgMsg2" class="muted"></span>
+      </div>
+      <div class="muted" style="margin-top:8px">
+        三个数字依次是：<b>答错后</b>隔几天再考、<b>第 1 次答对后</b>隔几天、<b>第 2 次答对后</b>隔几天。
+        第 3 次答对就记为「已掌握」，之后不再出现。<br>
+        默认 <code>1,3,30</code>：错后 1 天、对了再隔 3 天、再对隔 30 天，最后一次是“隔一个月还记得”的检验。
+        每个间隔会随机浮动 ±10%。<br>
+        上课日每科约 10 题，旧题上限 33% ≈ 3 道；假日约 15 题，上限 ≈ 5 道。
+      </div>
+    </div>
+    <div class="card">
+      <h2>锁定与提醒</h2>
+      <div class="row">
+        <label>时长用完后宽限</label>
+        <input type="number" id="cfgGrace" min="0" max="600" style="width:80px"> 秒
+        <button onclick="saveConfig()">保存</button>
+        <span id="cfgMsg" class="muted"></span>      </div>
+      <div class="row" style="margin-top:10px">
+        <label>关不掉时自动注销</label>
+        <input type="number" id="cfgLogout" min="0" max="3600" style="width:80px"> 秒
+        <span class="muted">（0 = 不启用）</span>
+      </div>
+      <div class="muted" style="margin-top:8px">
+        时间到后会先弹一次提示，宽限结束再关游戏。默认 120 秒。<br>
+        <b>有些游戏带反作弊，进程关不掉</b>：断网之后如果还在跑，等这么久就注销当前用户。
+        注销是系统正常流程，不会被判定为篡改客户端，<b>没有封号风险</b>。
+        但它会丢失未保存的内容，所以默认给 60 秒；填 0 等于放弃这条路——
+        三角洲这类游戏连 SYSTEM 都杀不掉，填 0 就完全没人能拦住。
+      </div>
+    </div>
+    <div class="card">
+      <h2>修改家长密码</h2>
+      <div class="row">
+        <input type="password" id="newPwd" placeholder="新密码，至少 4 位">
+        <button onclick="savePwd()">保存</button>
+        <span id="pwdMsg" class="muted"></span>
+      </div>
+    </div>
+    <div class="card">
+      <h2>局域网访问（手机 / 其他电脑打开家长端）</h2>
+      <div id="lanBox" class="muted">加载中…</div>
+      <div class="muted" style="margin-top:8px">
+        地址每次开机可能变。想一劳永逸：进路由器后台 → <b>DHCP 静态地址分配 / 地址保留</b>，把本机网卡的 MAC 绑定成固定 IP。<br>
+        固定域名（部分手机浏览器不支持）：<code id="lanMdns"></code>
+      </div>
+    </div>
+    <div class="card">
+      <h2>AI 判分（语文填空 / 简答）</h2>
+      <div class="row">
+        <input type="password" id="aiKey" placeholder="DeepSeek API Key（sk-...）" autocomplete="off" style="width:300px">
+        <button onclick="saveAi()">保存</button>
+        <span id="aiMsg" class="muted"></span>
+      </div>
+      <div class="muted" style="margin-top:8px">
+        用于语文主观题宽松判分（填到要点就算对）。Key 只存本机 <code>data</code> 数据库，不会写进代码，也不会随部署包/仓库上传。<br>
+        没填或连不上时：判分自动退回“显示参考答案对照”，不影响做题。
+      </div>
+    </div>
+    <div class="card" style="border-color:#33405a">
+      <h2>版本与更新</h2>
+      <div class="row">
+        <span>当前版本：<b id="upCur">…</b></span>
+        <button class="ghost" id="upCheckBtn" onclick="checkUpdate()">检查更新</button>
+        <button id="upApplyBtn" class="hidden" onclick="applyUpdate()">立即更新</button>
+        <span id="upMsg" class="muted"></span>
+      </div>
+      <div id="upNotes" class="muted" style="margin-top:8px;white-space:pre-wrap"></div>
+      <div class="muted" style="margin-top:8px">
+        更新从 GitHub 仓库 <code>luyou1256/studygate</code> 拉取：只覆盖程序文件，不动 <code>data</code> 里的数据、监控名单和 AI Key。<br>
+        更新只在您点「立即更新」后执行；更新完服务会自动重启，稍等刷新即可。孩子答题页会弹「需要更新」的遮罩，更新完成后自动恢复正常（连不上更新服务器时不会锁住孩子）。
+      </div>
+    </div>
+    <div class="card">
+      <h2>运行状态</h2>
+      <div id="statusBox" class="muted"></div>
+    </div>
+  </section>
+</div>
+
+<div class="modal hidden" id="calModal">
+  <div class="cal">
+    <div class="calHead">
+      <button id="calPrev">‹</button>
+      <div style="display:flex;gap:6px">
+        <select id="calYear"></select>
+        <select id="calMonth"></select>
+      </div>
+      <button id="calNext">›</button>
+    </div>
+    <div class="calGrid" id="calGrid"></div>
+    <div class="calFoot">
+      <span class="muted" id="calSel">未选择</span>
+      <div style="display:flex;gap:8px">
+        <button class="ghost" id="calCancel">取消</button>
+        <button id="calOk">确定</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal hidden" id="setupModal">
+  <div class="cal" style="width:420px">
+    <h2 style="margin-top:0;color:var(--text);font-size:17px">这台电脑是给谁用的？</h2>
+    <div class="muted" style="margin-bottom:14px">
+      两台电脑各自独立。四年级填 4，五年级填 5，填空题会按这个年级出。
+    </div>
+    <div class="row" style="margin-bottom:10px">
+      <label>孩子名字</label>
+      <input type="text" id="setupName" placeholder="如 小明" style="width:170px" maxlength="20">
+    </div>
+    <div class="row" style="margin-bottom:10px">
+      <label>年级</label>
+      <select id="setupGrade" style="width:120px"></select>
+    </div>
+    <div class="row" style="margin-top:16px;justify-content:flex-end">
+      <button onclick="saveSetup()">保存并开始</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+let token = localStorage.getItem('sg_token') || sessionStorage.getItem('sg_token') || '';
+if (token && !localStorage.getItem('sg_token')) {
+  localStorage.setItem('sg_token', token);
+  sessionStorage.removeItem('sg_token');
+}
+let overview = null;
+let homeData = null;
+
+// 年级下拉：一年级 ~ 九年级
+function fillGradeSelect(el) {
+  const cn = ['一', '二', '三', '四', '五', '六', '七', '八', '九'];
+  el.innerHTML = cn.map((c, i) => `<option value="${i + 1}">${c}年级</option>`).join('');
+}
+fillGradeSelect($('gradeInput'));
+fillGradeSelect($('setupGrade'));
+
+// ---------------------------------------------------------------- 日期选择器
+let calView = { y: new Date().getFullYear(), m: new Date().getMonth() };
+let calRange = { start: '', end: '' };
+let pickedRange = { start: '', end: '' };
+
+const pad2 = (n) => String(n).padStart(2, '0');
+const fmtD = (y, m, d) => `${y}-${pad2(m + 1)}-${pad2(d)}`;
+
+function openCal() {
+  const t = new Date();
+  calView = { y: t.getFullYear(), m: t.getMonth() };
+  calRange = { ...pickedRange };
+  $('calModal').classList.remove('hidden');
+  renderCal();
+}
+
+function renderCal() {
+  const ys = $('calYear');
+  const ms = $('calMonth');
+  const y0 = new Date().getFullYear();
+  ys.innerHTML = '';
+  for (let y = y0 - 1; y <= y0 + 5; y++) {
+    ys.innerHTML += `<option value="${y}" ${y === calView.y ? 'selected' : ''}>${y} 年</option>`;
+  }
+  ms.innerHTML = '';
+  for (let m = 0; m < 12; m++) {
+    ms.innerHTML += `<option value="${m}" ${m === calView.m ? 'selected' : ''}>${m + 1} 月</option>`;
+  }
+
+  const startDow = new Date(calView.y, calView.m, 1).getDay();
+  const days = new Date(calView.y, calView.m + 1, 0).getDate();
+
+  let html = ['日', '一', '二', '三', '四', '五', '六'].map((w) => `<div class="wd">${w}</div>`).join('');
+  for (let i = 0; i < startDow; i++) html += '<div></div>';
+  for (let d = 1; d <= days; d++) {
+    const ds = fmtD(calView.y, calView.m, d);
+    const cls = ['day'];
+    if (calRange.start && calRange.end && ds > calRange.start && ds < calRange.end) cls.push('inrange');
+    if (ds === calRange.start || ds === calRange.end) cls.push('edge');
+    html += `<button class="${cls.join(' ')}" data-d="${ds}">${d}</button>`;
+  }
+  $('calGrid').innerHTML = html;
+  $('calGrid')
+    .querySelectorAll('button.day')
+    .forEach((b) => (b.onclick = () => pickDay(b.dataset.d)));
+
+  $('calSel').textContent = calRange.start
+    ? calRange.start === calRange.end
+      ? calRange.start
+      : calRange.start + ' 至 ' + calRange.end
+    : '未选择';
+}
+
+function pickDay(ds) {
+  if (!calRange.start || calRange.end) {
+    calRange = { start: ds, end: ds };
+  } else if (ds < calRange.start) {
+    calRange = { start: ds, end: calRange.start };
+  } else {
+    calRange.end = ds;
+  }
+  renderCal();
+}
+
+function shiftMonth(step) {
+  let m = calView.m + step;
+  let y = calView.y;
+  if (m < 0) { m = 11; y--; }
+  if (m > 11) { m = 0; y++; }
+  calView = { y, m };
+  renderCal();
+}
+
+$('calPrev').onclick = () => shiftMonth(-1);
+$('calNext').onclick = () => shiftMonth(1);
+$('calYear').onchange = (e) => { calView.y = Number(e.target.value); renderCal(); };
+$('calMonth').onchange = (e) => { calView.m = Number(e.target.value); renderCal(); };
+$('calCancel').onclick = () => $('calModal').classList.add('hidden');
+$('calOk').onclick = () => {
+  if (!calRange.start) { alert('先点一天'); return; }
+  pickedRange = { ...calRange };
+  $('rangeText').textContent =
+    pickedRange.start === pickedRange.end ? pickedRange.start : `${pickedRange.start} 至 ${pickedRange.end}`;
+  $('calModal').classList.add('hidden');
+};
+// 滚轮翻月
+$('calGrid').addEventListener(
+  'wheel',
+  (e) => {
+    e.preventDefault();
+    shiftMonth(e.deltaY > 0 ? 1 : -1);
+  },
+  { passive: false }
+);
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+async function api(path, opts = {}) {
+  const r = await fetch(path, {
+    ...opts,
+    headers: { 'Content-Type': 'application/json', 'x-parent-token': token, ...(opts.headers || {}) }
+  });
+  if (r.status === 401) { logout(); throw new Error('登录已过期'); }
+  return r.json();
+}
+
+function logout(){ token=''; localStorage.removeItem('sg_token'); sessionStorage.removeItem('sg_token'); $('login').classList.remove('hidden'); $('app').classList.add('hidden'); }
+
+async function doLogin(event){
+  if (event) event.preventDefault();
+  const password = $('pwd').value;
+  const r = await fetch('/api/parent/login', {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({password})});
+  const d = await r.json();
+  if (!r.ok) { $('loginMsg').textContent = d.error || '登录失败'; return; }
+  token = d.token; localStorage.setItem('sg_token', token); sessionStorage.removeItem('sg_token');
+  $('loginMsg').textContent = ''; $('login').classList.add('hidden'); $('app').classList.remove('hidden');
+  await load();
+}
+
+function showTab(name){
+  document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on', b.dataset.tab===name));
+  for (const s of ['home','policy','calendar','games','report','bank','writing','settings']) {
+    $('tab-'+s).classList.toggle('hidden', s!==name);
+  }
+  if (name==='home') renderHome();
+  if (name==='report') loadReport();
+  if (name==='bank') loadBank();
+  if (name==='writing') loadWritingPage();
+}
+
+async function load(){
+  overview = await api('/api/parent/overview');
+  renderHome(); renderPolicy(); renderCalendar(); renderGames(); renderStatus();
+  $('gradeInput').value = overview.grade;
+  $('termMode').value = (overview.config && overview.config.term_mode) || 'auto';
+  $('childName').value = overview.childName || '';
+  $('identityBadge').textContent = overview.setupDone
+    ? `${overview.childName} · ${overview.grade} 年级`
+    : '未完成首次设置';
+  $('identityBadge').className = 'pill ' + (overview.setupDone ? 'ok' : 'hot');
+  if (!overview.setupDone) {
+    $('setupName').value = overview.childName || '';
+    $('setupGrade').value = overview.grade || 4;
+    $('setupModal').classList.remove('hidden');
+  }
+  renderTamper(overview.recentTamper || []);
+  renderPause();
+  $('cfgGrace').value = overview.config.grace_seconds;
+  $('cfgLogout').value = overview.config.logout_after_seconds || 0;
+  $('cfgIntervals').value = overview.config.spaced_intervals;
+  $('cfgReviewRatio').value = overview.config.review_ratio;
+  // 总览卡上的周报/题库/作文统计单独一个接口，不阻塞上面这些
+  loadHome();
+  loadLan();
+  loadAi();
+  loadUpdate();
+}
+
+async function loadLan(){
+  try {
+    const d = await api('/api/parent/lan');
+    const rows = (d.addrs || []).map((a) =>
+      '<div style="margin:4px 0">' + esc(a.name) + '：<code>' + esc(a.url) + '</code> ' +
+      '<button class="ghost" style="padding:3px 9px;font-size:12px" onclick="copyText(\'' + esc(a.url) + '\')">复制</button></div>'
+    ).join('');
+    $('lanBox').innerHTML = (rows || '<span class="warn">没有找到局域网 IP（检查网线 / Wi-Fi）</span>') +
+      '<div class="muted" style="margin-top:4px">本机家长端：<code>http://127.0.0.1:' + d.port + '/parent</code></div>';
+    $('lanMdns').textContent = d.mdnsUrl || '';
+  } catch (e) {
+    $('lanBox').textContent = '取不到局域网地址';
+  }
+}
+
+function copyText(t){
+  try {
+    navigator.clipboard.writeText(t).then(()=>alert('已复制：' + t), ()=>prompt('复制下面的地址', t));
+  } catch { prompt('复制下面的地址', t); }
+}
+
+async function loadAi(){
+  try {
+    const d = await api('/api/parent/ai');
+    $('aiKey').placeholder = d.configured ? '已配置（' + (d.key_hint || 'sk-***') + '），要改就粘新的' : 'DeepSeek API Key（sk-...）';
+  } catch { /* 忽略 */ }
+}
+
+async function saveAi(){
+  const key = $('aiKey').value.trim();
+  const r = await api('/api/parent/ai', { method: 'PUT', body: JSON.stringify({ api_key: key }) });
+  if (r.error) { $('aiMsg').textContent = r.error; return; }
+  $('aiKey').value = '';
+  $('aiMsg').textContent = r.configured ? '已保存' : '已清除';
+  loadAi();
+}
+
+async function saveSetup(){
+  const name = $('setupName').value.trim();
+  const grade = Number($('setupGrade').value);
+  if (!name) { alert('请填写孩子名字'); return; }
+  const r = await api('/api/parent/identity', {method:'PUT', body: JSON.stringify({child_name:name, grade})});
+  if (r.error) { alert(r.error); return; }
+  $('setupModal').classList.add('hidden');
+  await load();
+}
+
+async function saveIdentity(){
+  const name = $('childName').value.trim();
+  const g = Number($('gradeInput').value);
+  if (!name) { $('gradeMsg').textContent = '名字不能为空'; return; }
+  const r = await api('/api/parent/identity', {method:'PUT', body: JSON.stringify({
+    child_name: name,
+    grade: g,
+    term_mode: $('termMode').value
+  })});
+  $('gradeMsg').textContent = r.error ? r.error : '已保存，孩子端刷新后生效';
+  if (!r.error) await load();
+  setTimeout(()=> $('gradeMsg').textContent='', 2500);
+}
+
+async function exportConfig(){
+  const d = await api('/api/parent/export');
+  const blob = new Blob([JSON.stringify(d, null, 2)], {type:'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `studygate-配置-${new Date().toISOString().slice(0,10)}.json`;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  URL.revokeObjectURL(a.href);
+  $('ioMsg').textContent = '已导出';
+  setTimeout(()=> $('ioMsg').textContent='', 2000);
+}
+
+$('importFile').onchange = async (e) => {
+  const f = e.target.files[0];
+  if (!f) return;
+  let data;
+  try { data = JSON.parse(await f.text()); } catch { alert('文件不是合法的 JSON'); e.target.value=''; return; }
+  if (!confirm('导入会覆盖本机的时长规则、日历和游戏名单，确定？')) { e.target.value=''; return; }
+  const r = await api('/api/parent/import', {method:'POST', body: JSON.stringify(data)});
+  if (r.error) { alert(r.error); e.target.value=''; return; }
+  $('ioMsg').textContent = '已导入';
+  e.target.value = '';
+  await load();
+  setTimeout(()=> $('ioMsg').textContent='', 2500);
+};
+
+async function saveConfig(){
+  const r = await api('/api/parent/config', {method:'PUT', body: JSON.stringify({
+    grace_seconds: Number($('cfgGrace').value),
+    logout_after_seconds: Number($('cfgLogout').value),
+    spaced_intervals: $('cfgIntervals').value.trim(),
+    review_ratio: Number($('cfgReviewRatio').value)
+  })});
+  if (r.error) {
+    $('cfgMsg2').textContent = r.error;
+    setTimeout(()=> $('cfgMsg2').textContent='', 3000);
+    return;
+  }
+  $('cfgMsg').textContent = '已保存';
+  $('cfgMsg2').textContent = '已保存';
+  overview = await api('/api/parent/overview');
+  setTimeout(()=> { $('cfgMsg').textContent=''; $('cfgMsg2').textContent=''; }, 2000);
+}
+
+function calTypeName(t){
+  const types = {holiday:'假日', school_day:'上课日', friday:'周五', weekend:'周末', free:'免管日'};
+  return types[t] || t;
+}
+
+async function loadHome(){
+  try { homeData = await api('/api/parent/home'); } catch { homeData = null; }
+  renderHome();
+}
+
+function renderHome(){
+  if (!overview || !$('homeRemain')) return;
+  const t = overview.today || {};
+  const usedMin = Math.round((t.usedSeconds || 0) / 60);
+  const totalMin = t.unlimited ? null : Math.round((t.totalSeconds || 0) / 60);
+
+  $('homeRemain').innerHTML = t.unlimited
+    ? '不限<small>今天免管</small>'
+    : `${t.remainingMinutes}<small>分钟</small>`;
+  $('homeRemainSub').textContent = t.unlimited
+    ? '免管日不限制、也不计时'
+    : `今天共 ${totalMin} 分钟 · 已用 ${usedMin} 分钟`;
+
+  const pill = $('homeDayPill');
+  pill.textContent = t.dayLabel || '—';
+  pill.className = 'pill ' + (t.unlimited ? 'ok' : t.dayType === 'weekday' ? '' : 'hot');
+
+  const pct = t.unlimited || !t.totalSeconds
+    ? 0
+    : Math.min(100, Math.round((t.usedSeconds / t.totalSeconds) * 100));
+  $('homeBar').style.width = pct + '%';
+  $('homeBarWrap').classList.toggle('low', !t.unlimited && t.remainingSeconds != null && t.remainingSeconds <= 600);
+
+  $('homeBase').textContent = `基础 ${t.baseMinutes} 分`;
+  $('homeEarn').textContent = `已赚 ${t.earnedMinutes} 分`;
+  $('homeCarry').textContent = `结转 ${t.carryInMinutes} 分`;
+  $('homeUsed').textContent = `已用 ${usedMin} 分`;
+
+  // 时长规则
+  const names = {weekday:'上课', friday:'周五', weekend:'周末', holiday:'假日'};
+  const order = ['weekday','friday','weekend','holiday'];
+  const ps = [...(overview.policies || [])].sort(
+    (a,b)=> (order.indexOf(a.day_type)<0?9:order.indexOf(a.day_type)) - (order.indexOf(b.day_type)<0?9:order.indexOf(b.day_type))
+  );
+  const cur = ps.find(p=>p.day_type === t.dayType);
+  $('homePolicyBig').innerHTML = cur
+    ? `${cur.base_minutes}<small>分钟基础 · 最多赚 ${cur.earn_cap}</small>`
+    : '—';
+  $('homePolicySub').textContent =
+    ps.map(p=>`${names[p.day_type]||p.day_type} ${p.base_minutes}+${p.earn_cap}`).join('　') || '还没设置规则';
+
+  // 日历
+  const cal = overview.calendar || [];
+  const today = todayLocal();
+  const upcoming = cal.filter(c=>c.end_date >= today).slice(0,2);
+  $('homeCalBig').innerHTML = esc(t.dayLabel || '—');
+  $('homeCalSub').textContent = upcoming.length
+    ? upcoming.map(c=>`${c.start_date}${c.start_date===c.end_date?'':'~'+c.end_date} ${calTypeName(c.override_type)}`).join('；')
+    : `共 ${cal.length} 条覆盖，近期没有特殊日期`;
+
+  // 游戏与网站
+  const games = overview.games || [];
+  const sites = games.filter(g=>g.kind==='site' && g.enabled).length;
+  const apps = games.filter(g=>g.kind!=='site' && g.kind!=='ignore' && g.kind!=='launcher' && g.kind!=='anticheat' && g.enabled).length;
+  $('homeGameBig').innerHTML = `${sites+apps}<small>项在监控</small>`;
+  $('homeGameSub').textContent = `${apps} 个程序 · ${sites} 个网站`;
+
+  // 周报 / 题库 / 作文（来自 /api/parent/home）
+  const h = homeData || {};
+  const w = h.week || {};
+  $('homeWeekBig').innerHTML = `${w.usedMinutes == null ? '—' : w.usedMinutes}<small>分钟 / 近 ${w.days || 7} 天</small>`;
+  $('homeWeekSub').textContent = `日均 ${w.avgMinutes || 0} 分钟 · 答题赚 ${w.earnedMinutes || 0} 分钟`;
+
+  const b = h.bank || {};
+  $('homeBankBig').innerHTML = `${b.total == null ? '—' : b.total}<small>道题</small>`;
+  $('homeBankSub').textContent = `待复习错题 ${b.wrongPending || 0} 道`;
+
+  const wr = h.writing || {};
+  const q = h.quizToday || {};
+  $('homeWritingBig').innerHTML = `${wr.pending == null ? '—' : wr.pending}<small>篇待查</small>`;
+  $('homeWritingSub').textContent = `今日答题 ${q.attempts || 0} 道，答对 ${q.correct || 0} 道，赚 ${q.granted || 0} 分钟`;
+
+  renderPause();
+}
+
+function renderPolicy(){
+  const names = {weekday:'上课日（周一至周四）', friday:'周五', weekend:'周末', holiday:'假日'};
+  const order = ['weekday','friday','weekend','holiday'];
+  const sorted = [...overview.policies].sort((a,b)=>{
+    const ia = order.indexOf(a.day_type), ib = order.indexOf(b.day_type);
+    return (ia<0?9:ia) - (ib<0?9:ib);
+  });
+  $('policyBody').innerHTML = sorted.map(p=>`
+    <tr data-type="${p.day_type}">
+      <td>${names[p.day_type]||p.day_type}</td>
+      <td><input type="number" data-f="base_minutes" value="${p.base_minutes}"></td>
+      <td><input type="number" data-f="earn_cap" value="${p.earn_cap}"></td>
+      <td><input type="number" data-f="carryover_cap" value="${p.carryover_cap}"></td>
+    </tr>`).join('');
+}
+
+async function savePolicy(){
+  const body = {};
+  document.querySelectorAll('#policyBody tr').forEach(tr=>{
+    const o = {day_type: tr.dataset.type};
+    tr.querySelectorAll('input').forEach(i=> o[i.dataset.f] = Number(i.value));
+    body[tr.dataset.type] = o;
+  });
+  await api('/api/parent/policy', {method:'PUT', body: JSON.stringify(body)});
+  $('policyMsg').textContent = '已保存';
+  overview = await api('/api/parent/overview'); renderHome(); renderPolicy();
+  setTimeout(()=> $('policyMsg').textContent = '', 2000);
+}
+
+function renderCalendar(){
+  const types = {holiday:'假日', school_day:'上课日', friday:'周五', weekend:'周末', free:'免管日'};
+  const rows = overview.calendar.map(c=>`
+    <tr>
+      <td>${c.start_date}</td><td>${c.end_date}</td>
+      <td>${types[c.override_type]||c.override_type}</td>
+      <td>${c.base_minutes==null?'默认':c.base_minutes}</td>
+      <td>${esc(c.note)}</td>
+      <td><button class="danger" onclick="delCalendar(${c.id})">删除</button></td>
+    </tr>`).join('');
+  $('calBody').innerHTML = rows || '<tr><td colspan="6" class="muted">还没有设置</td></tr>';
+}
+
+async function addCalendar(){
+  if (!pickedRange.start) { alert('请先点选日期区间'); return; }
+  const body = {
+    start_date: pickedRange.start,
+    end_date: pickedRange.end,
+    override_type: $('calType').value,
+    base_minutes: $('calBase').value === '' ? null : Number($('calBase').value),
+    note: $('calNote').value
+  };
+  const r = await api('/api/parent/calendar', {method:'POST', body: JSON.stringify(body)});
+  if (r.error) { alert(r.error); return; }
+  $('calNote').value=''; $('calBase').value='';
+  pickedRange = { start:'', end:'' }; $('rangeText').textContent = '未选择';
+  await load();
+}
+
+async function delCalendar(id){
+  if (!confirm('删除这条日期覆盖？')) return;
+  await api('/api/parent/calendar/'+id, {method:'DELETE'});
+  await load();
+}
+
+/** 本地日期（不能用 toISOString，那是 UTC，早上 8 点前会算成昨天） */
+function todayLocal(){
+  const d = new Date();
+  const p = (n) => String(n).padStart(2, '0');
+  return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+}
+
+async function quickDay(type){
+  const s = todayLocal();
+  const names = { holiday: '假日', school_day: '上课日', friday: '周五', weekend: '周末', free: '免管日' };
+  const r = await api('/api/parent/calendar', {method:'POST', body: JSON.stringify({
+    start_date:s, end_date:s, override_type:type, base_minutes:null, note:'快捷设置'
+  })});
+  if (r && r.error) { alert(r.error); return; }
+  await load();
+  const msg = $('quickMsg');
+  if (msg) {
+    msg.textContent = '已设为「' + (names[type] || type) + '」，今天的规则立即生效';
+    setTimeout(()=> { msg.textContent = ''; }, 4000);
+  }
+}
+
+function renderGames(){
+  const kinds = {game:'游戏', emulator:'模拟器', launcher:'启动器', app:'应用', site:'网站', ignore:'不计时', anticheat:'反作弊（不计时）'};
+  $('gameBody').innerHTML = overview.games.map(g=>`
+    <tr>
+      <td>${esc(g.label)}</td>
+      <td><code>${esc(g.exe_name)}</code></td>
+      <td>${kinds[g.kind]||g.kind}</td>
+      <td><span class="pill ${g.enabled?'ok':''}">${g.enabled?'监控中':'已停用'}</span></td>
+      <td>
+        <button class="ghost" onclick="toggleGame(${g.id}, ${g.enabled?0:1})">${g.enabled?'停用':'启用'}</button>
+        ${(g.kind==='ignore'||g.kind==='anticheat')
+          ? `<button class="ghost" onclick="setKind(${g.id},'game')">恢复监控</button>`
+          : `<button class="ghost" onclick="setKind(${g.id},'ignore')">设为不计时</button>`}
+        ${g.kind==='site' ? '' : `<button class="ghost" onclick="reportGame(${g.id})">上报</button>`}
+        <button class="danger" onclick="delGame(${g.id})">删除</button>
+      </td>
+    </tr>`).join('');
+}
+
+async function addGame(){
+  const exe = $('gameExe').value.trim();
+  if (!exe) { alert('请填写进程名'); return; }
+  const r = await api('/api/parent/games', {method:'POST', body: JSON.stringify({
+    label: $('gameLabel').value.trim() || exe,
+    exe_name: exe,
+    exe_path: procPaths.get(exe) || null,
+    kind: $('gameIgnore').checked ? 'ignore' : 'game'
+  })});
+  if (r.error) { alert(r.error); return; }
+  $('gameLabel').value=''; $('gameExe').value=''; $('gameIgnore').checked=false;
+  await load();
+}
+
+/** 把用户输入的网址/域名整理成干净域名列表，并自动补 www 与根域名 */
+function normalizeDomains(raw){
+  const out = new Set();
+  for (const piece of String(raw).split(/[,，;；\s]+/)) {
+    let host = piece.trim().toLowerCase();
+    if (!host) continue;
+    host = host.replace(/^[a-z]+:\/\//, '').replace(/\/.*$/, '').replace(/:\d+$/, '');
+    if (!host.includes('.')) continue;
+    out.add(host);
+    // 只有"主域名"才补 www，避免出现 www.m.xxx.com 这种
+    if (host.startsWith('www.')) {
+      out.add(host.slice(4));
+    } else if (host.split('.').length === 2) {
+      out.add('www.' + host);
+    }
+  }
+  return [...out];
+}
+
+function previewDomains(){
+  const list = normalizeDomains($('siteDomains').value);
+  $('sitePreview').textContent = list.length ? '将屏蔽：' + list.join('、') : '';
+}
+
+async function addSite(){
+  const label = $('siteLabel').value.trim();
+  const domains = normalizeDomains($('siteDomains').value);
+  if (!label || !domains.length) { alert('名称和网址都要填'); return; }
+  const r = await api('/api/parent/games', {method:'POST', body: JSON.stringify({
+    label, exe_name: domains.join(','), exe_path: null, kind: 'site'
+  })});
+  if (r.error) { alert(r.error); return; }
+  $('siteLabel').value = ''; $('siteDomains').value = ''; previewDomains();
+  await load();
+}
+
+/** 一键设为"不计时"（白名单）或恢复监控 */
+async function setKind(id, kind){
+  await api('/api/parent/games/'+id, {method:'PATCH', body: JSON.stringify({kind})});
+  await load();
+}
+
+async function toggleGame(id, enabled){
+  await api('/api/parent/games/'+id, {method:'PATCH', body: JSON.stringify({enabled})});
+  await load();
+}
+
+async function delGame(id){
+  if (!confirm('从监控列表删除？')) return;
+  await api('/api/parent/games/'+id, {method:'DELETE'});
+  await load();
+}
+
+function renderPause() {
+  const raw = overview.pauseUntil || '';
+  const card = $('pauseCard');
+  const body = $('pauseBody');
+
+  if (raw) {
+    card.style.borderColor = '#5a4a1e';
+    card.style.background = '#241f14';
+    let label = '已暂停（手动恢复）';
+    if (raw !== 'manual') {
+      const left = Math.max(0, Math.round((new Date(raw) - Date.now()) / 60000));
+      label = `已暂停，约 ${left} 分钟后自动恢复`;
+    }
+    body.innerHTML = `<span style="color:var(--amber)">${label}</span>
+      <button onclick="resumeMonitor()">立即恢复</button>`;
+  } else {
+    card.style.borderColor = '';
+    card.style.background = '';
+    body.innerHTML = `
+      <select id="pauseMinutes">
+        <option value="30">暂停 30 分钟</option>
+        <option value="60">暂停 1 小时</option>
+        <option value="120" selected>暂停 2 小时</option>
+        <option value="240">暂停 4 小时</option>
+        <option value="0">一直到手动恢复</option>
+      </select>
+      <button onclick="pauseMonitor()">暂停监控</button>
+      <span class="muted">自己用电脑时点这里；孩子用时记得恢复。</span>`;
+  }
+}
+
+async function pauseMonitor() {
+  const minutes = Number($('pauseMinutes').value);
+  await api('/api/parent/pause', { method: 'POST', body: JSON.stringify({ minutes }) });
+  await load();
+}
+
+async function resumeMonitor() {
+  await api('/api/parent/resume', { method: 'POST', body: JSON.stringify({}) });
+  await load();
+}
+
+function renderTamper(list) {
+  const box = $('tamperBanner');
+  if (!list.length) {
+    box.classList.add('hidden');
+    box.innerHTML = '';
+    return;
+  }
+  const t = list[0];
+  const when = new Date(t.at).toLocaleString('zh-CN', { hour12: false });
+  box.classList.remove('hidden');
+  box.innerHTML =
+    `⚠ <b>保护程序被停止过</b>：${when}，${esc(t.detail || '')}。<br>` +
+    `<span style="opacity:.85">最近共记录 ${list.length} 次。如果是孩子结束的，去问问他在做什么。</span>`;
+}
+
+async function loadReport(){
+  const d = await api('/api/parent/report?days=7');
+  const types = {weekday:'上课日', friday:'周五', weekend:'周末', holiday:'假日', free:'免管'};
+  $('reportBody').innerHTML = d.days.map(r=>`
+    <tr><td>${r.date}</td><td>${types[r.dayType]||r.dayType}</td>
+      <td>${r.base}</td><td>${r.earned}</td><td>${r.carryIn}</td><td>${r.usedMinutes} 分</td></tr>`).join('')
+    || '<tr><td colspan="6" class="muted">还没有数据</td></tr>';
+
+  $('todayDetail').innerHTML = (d.todayDetail || []).map(t=>`
+    <tr>
+      <td>${esc(t.subject)}</td>
+      <td>${t.attempts}</td>
+      <td>${t.correct || 0}</td>
+      <td>${t.reviews || 0}</td>
+      <td>${t.granted || 0} 分</td>
+    </tr>`).join('') || '<tr><td colspan="5" class="muted">今天还没有作答记录</td></tr>';
+
+  $('wrongPending').textContent = d.wrongPending == null ? '0' : d.wrongPending;
+
+  const tp = await api('/api/parent/tamper');
+  const events = tp.events || [];
+  $('tamperBody').innerHTML =
+    events
+      .map(
+        (e) =>
+          `<tr><td>${new Date(e.at).toLocaleString('zh-CN', { hour12: false })}</td><td>${esc(e.detail || '')}</td></tr>`
+      )
+      .join('') || '<tr><td colspan="2" class="muted">没有中断记录</td></tr>';
+}
+
+async function savePwd(){
+  const p = $('newPwd').value;
+  const r = await api('/api/parent/password', {method:'PUT', body: JSON.stringify({password:p})});
+  $('pwdMsg').textContent = r.error ? r.error : '已修改';
+  if (!r.error) $('newPwd').value = '';
+}
+
+function loadBank(){
+  api('/api/parent/questions/stats').then((d) => {
+    const rows = d.rows || [];
+    $('bankBody').innerHTML =
+      rows
+        .map(
+          (r) =>
+            `<tr><td>${r.grade} 年级</td><td>${esc(r.subject)}</td><td>${r.n}</td><td>${r.fills || 0}</td></tr>`
+        )
+        .join('') || '<tr><td colspan="4" class="muted">还没有题目</td></tr>';
+  });
+  if (!$('impGrade').options.length) fillGradeSelect($('impGrade'));
+  if (overview) $('impGrade').value = String(overview.grade);
+}
+
+async function importQuestions(){
+  const text = $('impText').value;
+  if (!text.trim()) {
+    $('impMsg').textContent = '先把题目粘贴进来';
+    return;
+  }
+  $('impMsg').textContent = '导入中…';
+  const r = await api('/api/parent/questions/import', {
+    method: 'POST',
+    body: JSON.stringify({
+      grade: Number($('impGrade').value),
+      subject: $('impSubject').value,
+      text
+    })
+  });
+  if (r.error) {
+    $('impMsg').textContent = r.error;
+    return;
+  }
+  let msg = `成功 ${r.imported} 题，重复跳过 ${r.skipped} 题`;
+  if (r.errors && r.errors.length) {
+    msg += `；${r.errors.length} 行有问题：` +
+      r.errors.slice(0, 3).map((e) => `第 ${e.line} 行 ${e.msg}`).join('；');
+  }
+  $('impMsg').textContent = msg;
+  loadBank();
+}
+
+function pTime(iso){
+  if(!iso) return '';
+  const d = new Date(iso); if(isNaN(d)) return '';
+  const p = (n) => String(n).padStart(2,'0');
+  return (d.getMonth()+1)+'月'+d.getDate()+'日 '+p(d.getHours())+':'+p(d.getMinutes());
+}
+const P_CN = ['','一','二','三','四','五','六','七','八','九','十'];
+const pTitle = (t) => '《'+String(t||'').replace(/^《|》$/g,'')+'》';
+
+async function loadWritingPage(){
+  const pending = await api('/api/parent/essay-copies?status=pending');
+  const approved = await api('/api/parent/essay-copies?status=approved');
+  const rejected = await api('/api/parent/essay-copies?status=rejected');
+
+  const list = pending.rows || [];
+  $('writingList').innerHTML = list.length
+    ? list.map((w) => {
+        const paras = (w.paragraphs || []).map((p) => `<p style="margin:0 0 6px;text-indent:2em">${esc(p)}</p>`).join('');
+        return `<div class="card" style="background:#1b1f28">
+          <div class="row" style="justify-content:space-between">
+            <div>
+              <div style="font-size:17px;font-weight:600">${esc(pTitle(w.title))}</div>
+              <div class="muted">第${P_CN[w.unit]||w.unit}单元${w.unitTitle ? ' · '+esc(w.unitTitle) : ''} · 提交于 ${esc(pTime(w.submittedAt))} · 共 ${w.chars||0} 字 · 通过 +40 分钟</div>
+            </div>
+            <div style="flex:none">
+              <button onclick="reviewWriting(${w.copyId},'approve')">通过 +40 分钟</button>
+              <button class="danger" onclick="reviewWriting(${w.copyId},'reject')">退回</button>
+            </div>
+          </div>
+          <details style="margin-top:10px">
+            <summary style="cursor:pointer;color:#7fc7ff;font-size:13px">对照范文原文（点开）</summary>
+            <div style="margin-top:8px;line-height:1.95;font-size:14px;color:#d5dbe6">${paras}</div>
+            ${w.review ? `<div class="muted" style="margin-top:8px;border-top:1px solid var(--line);padding-top:8px">名师点评：${esc(w.review)}</div>` : ''}
+          </details>
+        </div>`;
+      }).join('')
+    : '<div class="muted">没有待检查的抄写</div>';
+
+  const all = [...(approved.rows || []), ...(rejected.rows || [])].sort((a, b) => b.copyId - a.copyId);
+  $('writingHistory').innerHTML =
+    all.map((w) => `<tr>
+      <td>${esc(pTime(w.submittedAt) || w.date)}</td>
+      <td>${esc(pTitle(w.title))}</td>
+      <td>${w.status === 'approved' ? '<span class="pill ok">通过 +' + (w.minutes || 40) + ' 分钟</span>' : '<span class="pill">退回' + (w.feedback ? '：' + esc(w.feedback) : '') + '</span>'}</td>
+      <td>${w.status === 'approved' ? esc(w.rewardDate || '') : '—'}</td>
+    </tr>`).join('') || '<tr><td colspan="4" class="muted">还没有审核记录</td></tr>';
+}
+
+async function reviewWriting(id, action){
+  let feedback = '';
+  if (action === 'reject') {
+    feedback = prompt('哪里没抄好？（孩子会看到这句话，可以留空）');
+    if (feedback === null) return;
+  } else {
+    if (!confirm('确认孩子已经在作业本上抄完了吗？通过后会奖励 40 分钟（记入今天）。')) return;
+  }
+  const r = await api('/api/parent/essay-copies/' + id, { method:'POST', body: JSON.stringify({ action, feedback }) });
+  if (r && r.error) { alert(r.error); }
+  loadWritingPage();
+  loadHome && loadHome();
+}
+
+function renderStatus(){
+  const d = overview.diagnostics || {};
+  const hits = d.hits || [];
+  const ver = overview.versionLabel || ('v' + (overview.version || '?'));
+  const state = d.paused
+    ? '<b style="color:var(--amber)">已暂停</b>'
+    : '<b style="color:var(--green)">运行中</b>';
+
+  // 总览页的紧凑版
+  if ($('homeStatus')) {
+    $('homeStatus').innerHTML = `
+      ${state}　模式：<b>${overview.enforce ? '强制执行' : '演练模式'}</b>　
+      助手：<b style="color:${d.agentOnline ? 'var(--green)' : 'var(--red)'}">${d.agentOnline ? '在线' : '未运行'}</b><br>
+      当前账户：<b>${d.currentUser ? esc(d.currentUser) : '（取不到）'}</b><br>
+      当前命中：${
+        hits.length
+          ? hits.map((h) => `<b>${esc(h.label)}</b>(${esc(h.name)})`).join('、')
+          : '<span class="muted">无</span>'
+      }<br>
+      <span class="muted">程序版本 ${esc(ver)}</span>`;
+  }
+
+  // 设置页的详细版
+  if ($('statusBox')) {
+    $('statusBox').innerHTML = `
+      执行模式：<b>${overview.enforce ? '强制执行' : '演练模式（只记录不拦截）'}</b>　
+      管理员权限：<b>${overview.elevated ? '是' : '否'}</b><br>
+      今日类型：<b>${overview.today ? esc(overview.today.dayLabel) : '?'}</b>　
+      监控状态：${state}　
+      当前登录账户：<b>${d.currentUser ? esc(d.currentUser) : '（取不到）'}</b><br>
+      监控项：<b>${d.monitored == null ? '?' : d.monitored}</b> 个　
+      上次扫描：<b>${
+        d.lastScanAt ? new Date(d.lastScanAt).toLocaleTimeString('zh-CN', { hour12: false }) : '还没扫过'
+      }</b><br>
+      桌面助手：<b style="color:${d.agentOnline ? 'var(--green)' : 'var(--red)'}">${
+        d.agentOnline ? '在线' : '未运行'
+      }</b>　可见窗口：<b>${d.windowCount == null ? '?' : d.windowCount}</b> 个
+      ${
+        d.agentOnline
+          ? ''
+          : '<span class="muted">（助手没运行，靠窗口标题识别游戏/抖音会失效）</span>'
+      }<br>
+      超时未识别：<b style="color:${d.overrunMinutes ? 'var(--red)' : 'var(--green)'}">${d.overrunMinutes ? d.overrunMinutes + ' 分钟' : '无'}</b><br>
+      当前命中：${
+        hits.length
+          ? hits.map((h) => `<b>${esc(h.label)}</b>(${esc(h.name)})`).join('、')
+          : '<span class="muted">无</span>'
+      }<br>
+      <span class="muted">助手看到的窗口（判断依据）：</span><br>
+      ${
+        (d.windows || []).length
+          ? d.windows
+              .map((w) => `<span class="muted">· ${esc(w.name)} — ${esc(w.title)}</span>`)
+              .join('<br>')
+          : '<span class="muted">· 一个都没有</span>'
+      }<br>
+      程序版本：<b>${esc(ver)}</b>`;
+  }
+}
+
+document.querySelectorAll('.tabs button').forEach(b=> b.onclick = ()=> showTab(b.dataset.tab));
+
+(async function(){
+  if (!token) return;
+  try { $('login').classList.add('hidden'); $('app').classList.remove('hidden'); await load(); }
+  catch(e) { logout(); }
+})();
+</script>
+<script src="parent-games.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
