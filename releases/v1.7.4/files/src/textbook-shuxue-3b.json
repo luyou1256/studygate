@@ -1,0 +1,4601 @@
+[
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪种运动是平移？",
+  "options": [
+   "风车转动",
+   "电梯上下",
+   "拧瓶盖",
+   "钟表指针转动"
+  ],
+  "answer": "1",
+  "explanation": "电梯沿直线上下移动，方向不变，是平移。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "生活中的运动现象",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "拉抽屉时，抽屉的运动是（ ）。",
+  "options": [
+   "旋转",
+   "平移",
+   "既平移又旋转",
+   "方向会改变"
+  ],
+  "answer": "1",
+  "explanation": "抽屉沿直线拉出，形状、大小、方向都不变，是平移。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "生活中的运动现象",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "判断一个物体的运动是旋转，主要看它（ ）。",
+  "options": [
+   "是否沿直线移动",
+   "形状是否改变",
+   "是否绕一个点或轴转动",
+   "大小是否改变"
+  ],
+  "answer": "2",
+  "explanation": "旋转是绕一个点或轴转动，位置会变。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "生活中的运动现象",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "物体平移时，它的形状、大小和方向都不变。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "平移只改变位置，形状、大小、方向都不变。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "生活中的运动现象",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "风车转动是平移现象。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "风车绕中心转动，位置会变，是旋转现象。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "生活中的运动现象",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "电梯上下运动是______现象。",
+  "options": null,
+  "answer": "平移",
+  "explanation": "电梯沿直线上下移动，方向不变。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "生活中的运动现象",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "拧瓶盖时，瓶盖的运动是______现象。",
+  "options": null,
+  "answer": "旋转",
+  "explanation": "瓶盖绕中心转动，是旋转现象。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "生活中的运动现象",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：25×4＝______",
+  "options": null,
+  "answer": "100",
+  "explanation": "25×4=100，是常用口算。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "生活中的运动现象",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：120÷3＝______",
+  "options": null,
+  "answer": "40",
+  "explanation": "120÷3=40，口算时想12÷3=4。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "生活中的运动现象",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：356×24＝______",
+  "options": null,
+  "answer": "8544",
+  "explanation": "356×24=356×20+356×4=7120+1424=8544。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "生活中的运动现象",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈把一箱苹果从1楼坐电梯搬到5楼，电梯的运动是平移还是旋转？为什么？",
+  "options": null,
+  "answer": "是平移，因为电梯沿直线上下移动，方向不变。",
+  "explanation": "电梯上下沿直线移动，方向不变，所以是平移。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "生活中的运动现象",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明拧开饮料瓶盖，瓶盖的运动是平移还是旋转？请说明理由。",
+  "options": null,
+  "answer": "是旋转，因为瓶盖绕中心转动，位置会变。",
+  "explanation": "瓶盖绕中心转动，位置改变，是旋转现象。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "生活中的运动现象",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把一张纸对折后剪出一个图案，展开后得到的图形是（　）。",
+  "options": [
+   "轴对称图形",
+   "旋转图形",
+   "平移图形",
+   "没有规律的图形"
+  ],
+  "answer": "0",
+  "explanation": "对折后剪出的图形两边能完全重合，是轴对称图形。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "剪纸",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把纸对折一次后剪出图案，展开后这个图形有（　）条对称轴。",
+  "options": [
+   "1条",
+   "2条",
+   "3条",
+   "4条"
+  ],
+  "answer": "0",
+  "explanation": "对折一次剪出的图形，折痕所在直线是它唯一的对称轴。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "剪纸",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "剪纸时，折痕所在的直线就是剪出图形的（　）。",
+  "options": [
+   "对称轴",
+   "边线",
+   "对角线",
+   "中线"
+  ],
+  "answer": "0",
+  "explanation": "折痕所在直线就是对称轴，展开后两边沿它完全重合。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "剪纸",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "对折后剪出的图案，展开后两边形状、大小完全相同。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "沿折痕展开后两边完全重合，形状和大小都相同。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "剪纸",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "剪纸时可以先随便下剪刀，剪完再看图形是否对称。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "剪之前要想好折痕位置再下剪刀，才能剪出对称图形。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "剪纸",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：36÷4＝______",
+  "options": null,
+  "answer": "9",
+  "explanation": "36÷4=9，用乘法口诀四九三十六计算。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "剪纸",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：128×3＝______",
+  "options": null,
+  "answer": "384",
+  "explanation": "128×3=384，竖式从个位算起，满十进一。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "剪纸",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把一张纸对折一次后剪出一个图形，展开后这个图形有______条对称轴。",
+  "options": null,
+  "answer": "1|一",
+  "explanation": "对折一次剪出的图形，折痕所在直线是它的一条对称轴。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "剪纸",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "剪纸时，折痕所在的直线就是剪出图形的______。",
+  "options": null,
+  "answer": "对称轴",
+  "explanation": "折痕所在直线就是对称轴，展开后两边沿它重合。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "剪纸",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红把一张纸对折后剪出一只蝴蝶，展开后蝴蝶两边完全重合。这只蝴蝶有几条对称轴？为什么？",
+  "options": null,
+  "answer": "有1条对称轴。因为纸只对折了一次，折痕所在的直线就是对称轴，展开后两边能完全重合。",
+  "explanation": "对折一次剪出的图形有一条对称轴，即折痕所在直线。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "剪纸",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用一张纸对折后剪出一个小树图案，展开后两边形状、大小完全相同。他剪之前应该先想好什么？",
+  "options": null,
+  "answer": "先想好折痕的位置，再下剪刀，这样展开后两边才能完全重合。",
+  "explanation": "剪之前要想好折痕位置再下剪刀，才能剪出对称图形。",
+  "unit": "一 生活中的运动现象",
+  "lesson": "剪纸",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "口算 80÷2 时，可以先想（　　）。",
+  "options": [
+   "8个十除以2得4个十，就是40",
+   "8除以2得4，再在4后面添1个0，得40",
+   "80除以2等于4",
+   "8个百除以2得4个百，就是400"
+  ],
+  "answer": "0",
+  "explanation": "80是8个十，8个十除以2得4个十，即40。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "1.口算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面算式中，商的末尾有2个0的是（　　）。",
+  "options": [
+   "600÷3",
+   "300÷5",
+   "800÷4",
+   "400÷2"
+  ],
+  "answer": "1",
+  "explanation": "300÷5=60，商的末尾只有1个0；其余商末尾各有2个0。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "1.口算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "估算 398÷4 时，把398看成400，结果大约是（　　）。",
+  "options": [
+   "10",
+   "100",
+   "1000",
+   "40"
+  ],
+  "answer": "1",
+  "explanation": "398接近400，400÷4=100。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "1.口算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "0除以任何不是0的数都得0。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是0的除法规律，除数不能是0。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "1.口算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "被除数末尾有2个0，商的末尾也一定有2个0。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "如300÷5=60，被除数末尾2个0，商末尾只有1个0。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "1.口算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：600÷3＝______",
+  "options": null,
+  "answer": "200",
+  "explanation": "6个百除以3得2个百，即200。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "1.口算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：240÷4＝______",
+  "options": null,
+  "answer": "60",
+  "explanation": "240可拆成200和40，200÷4=50，40÷4=10，合起来是60。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "1.口算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：360÷6＝______",
+  "options": null,
+  "answer": "60",
+  "explanation": "36个十除以6得6个十，即60。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "1.口算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算 480÷6 时，可以先算48÷6＝8，再在8后面添______个0。",
+  "options": null,
+  "answer": "1",
+  "explanation": "480是48个十，48个十除以6得8个十，添1个0。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "1.口算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "估算：把 597 看成600，597÷3≈______",
+  "options": null,
+  "answer": "200",
+  "explanation": "597接近600，600÷3=200。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "1.口算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校买来 240 本图书，平均分给 4 个班，每个班分到多少本？",
+  "options": null,
+  "answer": "240÷4=60（本），答：每个班分到60本。",
+  "explanation": "把240拆成200和40分别除以4，再相加得60。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "1.口算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了 3 箱苹果，每箱 80 个，一共有多少个苹果？如果平均分给 4 个小朋友，每人分到多少个？",
+  "options": null,
+  "answer": "80×3=240（个），240÷4=60（个），答：一共有240个苹果，每人分到60个。",
+  "explanation": "先求总数80×3=240，再平均分240÷4=60。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "1.口算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 408÷4 时，商的十位上应该写（ ）。",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "4"
+  ],
+  "answer": "0",
+  "explanation": "被除数中间有0，除后不够商1要写0占位。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "2.笔算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 624÷6，正确的商是（ ）。",
+  "options": [
+   "14",
+   "104",
+   "140",
+   "1004"
+  ],
+  "answer": "1",
+  "explanation": "百位6÷6商1，十位2不够商1写0，个位24÷6商4。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "2.笔算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "验算 517÷5＝103……2，下面算式正确的是（ ）。",
+  "options": [
+   "103×5＋2＝517",
+   "103×5＝517",
+   "103×5－2＝517",
+   "517÷103＝5"
+  ],
+  "answer": "0",
+  "explanation": "验算用商×除数＋余数＝被除数。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "2.笔算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "在有余数的除法中，余数可以和除数相等。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "余数必须比除数小，不能等于除数。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "2.笔算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "笔算除法时，要从被除数的最高位除起。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "从最高位除起，除到哪一位商写哪一位。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "2.笔算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：84÷4＝______",
+  "options": null,
+  "answer": "21",
+  "explanation": "80÷4＝20，4÷4＝1，20＋1＝21。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "2.笔算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：609÷3＝______",
+  "options": null,
+  "answer": "203",
+  "explanation": "百位6÷3商2，十位0÷3商0，个位9÷3商3。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "2.笔算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：728÷7＝______",
+  "options": null,
+  "answer": "104",
+  "explanation": "百位7÷7商1，十位2不够商1写0，个位28÷7商4。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "2.笔算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在有余数的除法中，余数一定比除数______。",
+  "options": null,
+  "answer": "小",
+  "explanation": "余数必须比除数小，余数不能等于除数。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "2.笔算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "验算：商×除数＋______＝被除数。",
+  "options": null,
+  "answer": "余数",
+  "explanation": "验算时把余数加回去等于被除数。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "2.笔算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校买来 624 本图书，平均分给 6 个班，每班分得多少本？",
+  "options": null,
+  "answer": "624÷6=104（本），答：每班分得104本。",
+  "explanation": "用除法求每份数，624÷6＝104。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "2.笔算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "王老师买了 5 盒彩笔，一共用了 415 元，每盒彩笔多少元？",
+  "options": null,
+  "answer": "415÷5=83（元），答：每盒彩笔83元。",
+  "explanation": "总价÷数量＝单价，415÷5＝83。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "2.笔算除法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 728÷6，商是几位数？",
+  "options": [
+   "一位数",
+   "两位数",
+   "三位数",
+   "四位数"
+  ],
+  "answer": "2",
+  "explanation": "被除数百位7大于除数6，商是三位数。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 604÷6，商的中间应该写什么？",
+  "options": [
+   "不写0",
+   "写0",
+   "写1",
+   "写6"
+  ],
+  "answer": "1",
+  "explanation": "十位0除以6不够商1，要商0占位。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 480÷40，可以怎样想？",
+  "options": [
+   "48÷4=12",
+   "48÷40=12",
+   "480÷4=12",
+   "48÷4=120"
+  ],
+  "answer": "0",
+  "explanation": "被除数和除数末尾都去掉一个0，商不变。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "在有余数的除法中，余数一定比除数小。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "余数必须小于除数，这是有余数除法的规定。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 306÷3 时，商的中间可以不写0。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "十位0除以3商0，必须写0占位，不能漏写。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：840÷4＝______",
+  "options": null,
+  "answer": "210",
+  "explanation": "84÷4=21，再在末尾添一个0得210。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：725÷5＝______",
+  "options": null,
+  "answer": "145",
+  "explanation": "725÷5，商是145，验算145×5=725。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "□÷7＝8……□，余数最大是______。",
+  "options": null,
+  "answer": "6",
+  "explanation": "余数要比除数7小，最大是6。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "估算：398÷4≈______。",
+  "options": null,
+  "answer": "100",
+  "explanation": "把398看成400，400÷4=100。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有 238 个苹果，每 8 个装一盒，最多能装几盒？还剩几个？",
+  "options": null,
+  "answer": "238÷8=29（盒）……6（个），答：最多能装29盒，还剩6个。",
+  "explanation": "用除法求盒数，余数就是剩下的个数。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校买来 312 本练习本，平均分给 6 个班，每班分得多少本？",
+  "options": null,
+  "answer": "312÷6=52（本），答：每班分得52本。",
+  "explanation": "把312平均分成6份，用除法计算。",
+  "unit": "二 除数是一位数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面图形中，边是直的线段，并且是封闭图形的是（ ）。",
+  "options": [
+   "圆",
+   "三角形",
+   "一条弯曲的线",
+   "没有封口的五边形"
+  ],
+  "answer": "1",
+  "explanation": "三角形的边是直的线段，且首尾相连封闭。",
+  "unit": "三 长方形和正方形",
+  "lesson": "多边形",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个图形有6条边，按顺序数不重不漏，它是（ ）。",
+  "options": [
+   "五边形",
+   "六边形",
+   "七边形",
+   "四边形"
+  ],
+  "answer": "1",
+  "explanation": "有几条边就是几边形，6条边是六边形。",
+  "unit": "三 长方形和正方形",
+  "lesson": "多边形",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把两个三角形拼成一个四边形，数这个新图形的外轮廓边数时，应该（ ）。",
+  "options": [
+   "把里面拼合的边也数上",
+   "只数外轮廓的边，不数内部线",
+   "只数两个三角形原来的边",
+   "数顶点个数就是边数"
+  ],
+  "answer": "1",
+  "explanation": "拼图后数外轮廓边数，不看内部拼合的线。",
+  "unit": "三 长方形和正方形",
+  "lesson": "多边形",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "一个封闭图形有5个顶点，它一定有5条边。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "封闭图形边数等于角数，角在顶点处，所以边数等于顶点数。",
+  "unit": "三 长方形和正方形",
+  "lesson": "多边形",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "数多边形的边时，可以从任意一条边开始，但必须按顺序数，不能重复也不能漏掉。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "按顺序数边才能做到不重不漏。",
+  "unit": "三 长方形和正方形",
+  "lesson": "多边形",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：7×8＝______",
+  "options": null,
+  "answer": "56",
+  "explanation": "七八五十六，直接口算得56。",
+  "unit": "三 长方形和正方形",
+  "lesson": "多边形",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：63÷9＝______",
+  "options": null,
+  "answer": "7",
+  "explanation": "六九五十四，63÷9=7。",
+  "unit": "三 长方形和正方形",
+  "lesson": "多边形",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个图形有8条边，它是______边形。",
+  "options": null,
+  "answer": "八|8",
+  "explanation": "有几条边就是几边形，8条边是八边形。",
+  "unit": "三 长方形和正方形",
+  "lesson": "多边形",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个五边形有5条边，它有______个角。",
+  "options": null,
+  "answer": "5|五",
+  "explanation": "封闭图形边数等于角数，五边形有5个角。",
+  "unit": "三 长方形和正方形",
+  "lesson": "多边形",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用一根绳子围成一个六边形，每条边都是直的，每条边长3厘米。这个六边形的周长是多少厘米？",
+  "options": null,
+  "answer": "3×6=18（厘米），答：这个六边形的周长是18厘米。",
+  "explanation": "六边形有6条边，每条3厘米，周长是6个3相加。",
+  "unit": "三 长方形和正方形",
+  "lesson": "多边形",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "教室里的黑板面是一个长方形，老师用彩带沿黑板四周贴一圈，黑板长4米、宽2米。彩带一共长多少米？",
+  "options": null,
+  "answer": "(4+2)×2=12（米），答：彩带一共长12米。",
+  "explanation": "长方形周长等于长加宽的和乘2。",
+  "unit": "三 长方形和正方形",
+  "lesson": "多边形",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面关于图形周长的说法，正确的是（　）。",
+  "options": [
+   "周长是图形内部的大小",
+   "周长是封闭图形一周的长度",
+   "周长就是图形所有边的长度之和，不管图形是否封闭",
+   "周长是图形边线的长度，可以从中间穿过去量"
+  ],
+  "answer": "1",
+  "explanation": "周长指封闭图形一周的长度，必须沿边线绕一圈。",
+  "unit": "三 长方形和正方形",
+  "lesson": "周长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个长方形的长是8厘米，宽是5厘米，它的周长是（　）厘米。",
+  "options": [
+   "13",
+   "26",
+   "40",
+   "21"
+  ],
+  "answer": "1",
+  "explanation": "长方形周长=(长+宽)×2=(8+5)×2=26（厘米）。",
+  "unit": "三 长方形和正方形",
+  "lesson": "周长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个正方形的边长是6分米，它的周长是（　）分米。",
+  "options": [
+   "12",
+   "24",
+   "36",
+   "18"
+  ],
+  "answer": "1",
+  "explanation": "正方形周长=边长×4=6×4=24（分米）。",
+  "unit": "三 长方形和正方形",
+  "lesson": "周长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求一个图形的周长时，要沿着图形的边线绕一圈，不能从图形内部走。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "周长是沿边线一周的长度，不能走内部。",
+  "unit": "三 长方形和正方形",
+  "lesson": "周长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "长方形的长是7米，宽是3米，它的周长是7+3=10（米）。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "长方形周长=(长+宽)×2，应为(7+3)×2=20（米）。",
+  "unit": "三 长方形和正方形",
+  "lesson": "周长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：一个正方形的边长是9厘米，它的周长是______厘米。",
+  "options": null,
+  "answer": "36",
+  "explanation": "正方形周长=边长×4=9×4=36（厘米）。",
+  "unit": "三 长方形和正方形",
+  "lesson": "周长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：一个长方形的长是12分米，宽是8分米，它的周长是______分米。",
+  "options": null,
+  "answer": "40",
+  "explanation": "长方形周长=(12+8)×2=40（分米）。",
+  "unit": "三 长方形和正方形",
+  "lesson": "周长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：356×4＝______。",
+  "options": null,
+  "answer": "1424",
+  "explanation": "356×4=1424，竖式计算时注意进位。",
+  "unit": "三 长方形和正方形",
+  "lesson": "周长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个正方形的边长是5厘米，它的周长是______厘米；如果边长扩大到原来的2倍，周长是______厘米。",
+  "options": null,
+  "answer": "20|40",
+  "explanation": "5×4=20（厘米）；边长10厘米时周长10×4=40（厘米）。",
+  "unit": "三 长方形和正方形",
+  "lesson": "周长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个长方形的长是2米，宽是30厘米，它的周长是______厘米。",
+  "options": null,
+  "answer": "460",
+  "explanation": "先统一单位：2米=200厘米，(200+30)×2=460（厘米）。",
+  "unit": "三 长方形和正方形",
+  "lesson": "周长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一块长方形菜地，长18米，宽12米。要在菜地四周围一圈篱笆，篱笆长多少米？",
+  "options": null,
+  "answer": "(18+12)×2=60（米），答：篱笆长60米。",
+  "explanation": "求长方形周长，用(长+宽)×2计算。",
+  "unit": "三 长方形和正方形",
+  "lesson": "周长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "用一根铁丝正好围成一个边长是9厘米的正方形。如果把这根铁丝改围成一个长是10厘米的长方形，这个长方形的宽是多少厘米？",
+  "options": null,
+  "answer": "9×4=36（厘米），36÷2=18（厘米），18-10=8（厘米），答：宽是8厘米。",
+  "explanation": "先求铁丝总长即正方形周长，再按长方形周长求宽。",
+  "unit": "三 长方形和正方形",
+  "lesson": "周长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把两个边长3厘米的正方形拼成一个长方形，拼成的长方形的周长是多少厘米？",
+  "options": [
+   "24厘米",
+   "18厘米",
+   "12厘米",
+   "21厘米"
+  ],
+  "answer": "1",
+  "explanation": "拼在一起的两条边不算周长，周长减少2条边，3×6=18厘米。",
+  "unit": "三 长方形和正方形",
+  "lesson": "拼图游戏",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用两个完全一样的长方形拼成一个大长方形，与原来两个长方形的周长之和相比，拼成后图形的周长（ ）。",
+  "options": [
+   "一定变大",
+   "一定不变",
+   "一定变小",
+   "可能变大也可能变小"
+  ],
+  "answer": "2",
+  "explanation": "拼在一起的两条边不再算周长，所以周长一定比原来两个周长之和小。",
+  "unit": "三 长方形和正方形",
+  "lesson": "拼图游戏",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面说法正确的是（ ）。",
+  "options": [
+   "拼图后面积变小，周长不变",
+   "拼图后面积不变，周长可能变化",
+   "拼图后面积和周长都不变",
+   "拼图后面积变大，周长变小"
+  ],
+  "answer": "1",
+  "explanation": "拼图前后面积不变，但拼在一起的两条边不算周长，周长会变。",
+  "unit": "三 长方形和正方形",
+  "lesson": "拼图游戏",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "两个正方形拼成一个长方形后，周长比原来两个正方形周长的和减少了2条边的长度。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "拼在一起的两条边不再算周长，正好减少2条边。",
+  "unit": "三 长方形和正方形",
+  "lesson": "拼图游戏",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "把两个长方形拼成一个大长方形，拼成后图形的周长一定比原来两个长方形的周长之和小。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "若沿短边拼，周长可能变大，不一定变小。",
+  "unit": "三 长方形和正方形",
+  "lesson": "拼图游戏",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：边长4厘米的正方形，周长是______厘米。",
+  "options": null,
+  "answer": "16",
+  "explanation": "正方形周长=边长×4，4×4=16厘米。",
+  "unit": "三 长方形和正方形",
+  "lesson": "拼图游戏",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：长6厘米、宽3厘米的长方形，周长是______厘米。",
+  "options": null,
+  "answer": "18",
+  "explanation": "长方形周长=(6+3)×2=18厘米。",
+  "unit": "三 长方形和正方形",
+  "lesson": "拼图游戏",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：125×4＝______",
+  "options": null,
+  "answer": "500",
+  "explanation": "125×4=500，竖式各位对齐计算。",
+  "unit": "三 长方形和正方形",
+  "lesson": "拼图游戏",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "两个边长5厘米的正方形拼成一个长方形，拼成后周长是______厘米。",
+  "options": null,
+  "answer": "30",
+  "explanation": "拼后减少2条边，5×6=30厘米。",
+  "unit": "三 长方形和正方形",
+  "lesson": "拼图游戏",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把两个长8厘米、宽4厘米的长方形拼成一个大长方形，拼成后周长最少是______厘米。",
+  "options": null,
+  "answer": "32",
+  "explanation": "沿长边拼，长8厘米、宽8厘米，周长8×4=32厘米。",
+  "unit": "三 长方形和正方形",
+  "lesson": "拼图游戏",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用两个边长6厘米的正方形拼成一个长方形，拼成后长方形的周长是多少厘米？",
+  "options": null,
+  "answer": "6×6=36（厘米），答：拼成后长方形的周长是36厘米。",
+  "explanation": "拼后减少2条边，共6条边，6×6=36厘米。",
+  "unit": "三 长方形和正方形",
+  "lesson": "拼图游戏",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一块长方形菜地长10米、宽6米，把它分成两个一样的小长方形，每个小长方形的周长是多少米？",
+  "options": null,
+  "answer": "(10+6)×2=32（米），32÷2=16（米），答：每个小长方形周长16米。",
+  "explanation": "沿长边分成两个长6米、宽5米的长方形，周长(6+5)×2=22米？需按竖分计算。",
+  "unit": "三 长方形和正方形",
+  "lesson": "拼图游戏",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用两个边长3厘米的正方形拼成一个长方形，拼成的长方形的周长是（　）厘米。",
+  "options": [
+   "24",
+   "18",
+   "12",
+   "15"
+  ],
+  "answer": "1",
+  "explanation": "拼成的长方形长6厘米、宽3厘米，周长（6+3）×2=18（厘米）。",
+  "unit": "三 长方形和正方形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "正方形的周长=边长×4。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "正方形四条边相等，周长等于边长乘4。",
+  "unit": "三 长方形和正方形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "一个长方形的长是6米，宽是4分米，它的周长是20米。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "单位不同要先换算：4分米=0.4米，周长（6+0.4）×2=12.8（米）。",
+  "unit": "三 长方形和正方形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：25×4＝______",
+  "options": null,
+  "answer": "100",
+  "explanation": "25×4=100，是常用口算。",
+  "unit": "三 长方形和正方形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：36÷4＝______",
+  "options": null,
+  "answer": "9",
+  "explanation": "36÷4=9，用乘法口诀计算。",
+  "unit": "三 长方形和正方形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个正方形的边长是7厘米，它的周长是______厘米。",
+  "options": null,
+  "answer": "28",
+  "explanation": "正方形周长=边长×4=7×4=28（厘米）。",
+  "unit": "三 长方形和正方形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个长方形的周长是30厘米，长是9厘米，宽是______厘米。",
+  "options": null,
+  "answer": "6",
+  "explanation": "长+宽=30÷2=15（厘米），宽=15-9=6（厘米）。",
+  "unit": "三 长方形和正方形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一块长方形菜地，长12米，宽8米。在菜地四周围上篱笆，篱笆长多少米？",
+  "options": null,
+  "answer": "（12+8）×2=40（米），答：篱笆长40米。",
+  "explanation": "求篱笆长就是求长方形周长。",
+  "unit": "三 长方形和正方形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一根铁丝正好围成一个边长5厘米的正方形。如果改围成一个长6厘米的长方形，这个长方形的宽是多少厘米？",
+  "options": null,
+  "answer": "5×4=20（厘米），20÷2=10（厘米），10-6=4（厘米），答：宽是4厘米。",
+  "explanation": "铁丝长度不变，先求正方形周长再求长方形宽。",
+  "unit": "三 长方形和正方形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "比较下面两个图形的面积，最合适的方法是（　　）。",
+  "options": [
+   "用直尺量一量边线有多长",
+   "用眼睛随便看一看",
+   "把两个图形重叠在一起比",
+   "数一数图形有几个角"
+  ],
+  "answer": "2",
+  "explanation": "重叠后看谁多出一部分，能比较面积大小。",
+  "unit": "四 图形的面积",
+  "lesson": "面积和面积单位",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用面积单位测量桌面面积时，正确的铺法是（　　）。",
+  "options": [
+   "铺满桌面，可以重叠一些",
+   "铺满桌面，不重叠也不留空",
+   "只铺桌面的一条边",
+   "铺满桌面，中间留几个空"
+  ],
+  "answer": "1",
+  "explanation": "测量面积要铺满且不重叠、不留空。",
+  "unit": "四 图形的面积",
+  "lesson": "面积和面积单位",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "边长是1厘米的正方形，面积是1平方厘米。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "边长1厘米的正方形面积就是1平方厘米。",
+  "unit": "四 图形的面积",
+  "lesson": "面积和面积单位",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "一个图形的周长越长，它的面积就一定越大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "周长和面积不同，周长长面积不一定大。",
+  "unit": "四 图形的面积",
+  "lesson": "面积和面积单位",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "常用的面积单位有平方厘米、平方分米和______。",
+  "options": null,
+  "answer": "平方米",
+  "explanation": "面积单位有平方厘米、平方分米、平方米。",
+  "unit": "四 图形的面积",
+  "lesson": "面积和面积单位",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1平方厘米约等于______的大小。",
+  "options": null,
+  "answer": "指甲盖",
+  "explanation": "1平方厘米约指甲盖大小。",
+  "unit": "四 图形的面积",
+  "lesson": "面积和面积单位",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：36÷6＝______。",
+  "options": null,
+  "answer": "6",
+  "explanation": "36÷6=6，用乘法口诀计算。",
+  "unit": "四 图形的面积",
+  "lesson": "面积和面积单位",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "教室地面长8米，宽6米。用边长1米的正方形地砖铺满地面，一共需要多少块地砖？",
+  "options": null,
+  "answer": "8×6=48（平方米），48÷1=48（块），答：一共需要48块地砖。",
+  "explanation": "先求地面面积，再除以每块地砖面积。",
+  "unit": "四 图形的面积",
+  "lesson": "面积和面积单位",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一块长方形手帕长3分米，宽2分米。它的面积是多少平方分米？",
+  "options": null,
+  "answer": "3×2=6（平方分米），答：它的面积是6平方分米。",
+  "explanation": "长方形面积=长×宽，3×2=6平方分米。",
+  "unit": "四 图形的面积",
+  "lesson": "面积和面积单位",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个长方形的长是8厘米，宽是5厘米，它的面积是多少平方厘米？",
+  "options": [
+   "26",
+   "40",
+   "13",
+   "80"
+  ],
+  "answer": "1",
+  "explanation": "长方形面积＝长×宽，8×5＝40（平方厘米）。",
+  "unit": "四 图形的面积",
+  "lesson": "长方形和正方形的面积",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一块正方形手帕的边长是6分米，它的面积是多少平方分米？",
+  "options": [
+   "24",
+   "12",
+   "36",
+   "18"
+  ],
+  "answer": "2",
+  "explanation": "正方形面积＝边长×边长，6×6＝36（平方分米）。",
+  "unit": "四 图形的面积",
+  "lesson": "长方形和正方形的面积",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个长方形的面积是48平方厘米，宽是6厘米，它的长是多少厘米？",
+  "options": [
+   "8",
+   "42",
+   "288",
+   "12"
+  ],
+  "answer": "0",
+  "explanation": "已知面积求长，用面积÷宽，48÷6＝8（厘米）。",
+  "unit": "四 图形的面积",
+  "lesson": "长方形和正方形的面积",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "长方形的面积可以用“长×宽”计算，也可以用“（长＋宽）×2”计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "（长＋宽）×2是周长公式，不是面积公式。",
+  "unit": "四 图形的面积",
+  "lesson": "长方形和正方形的面积",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "周长相等的两个长方形，面积可能不相等。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "周长相等时，长和宽可以不同，面积也可能不同。",
+  "unit": "四 图形的面积",
+  "lesson": "长方形和正方形的面积",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：9×7＝______",
+  "options": null,
+  "answer": "63",
+  "explanation": "九九乘法口诀，七九六十三。",
+  "unit": "四 图形的面积",
+  "lesson": "长方形和正方形的面积",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：8×8＝______",
+  "options": null,
+  "answer": "64",
+  "explanation": "正方形面积＝边长×边长，8×8＝64。",
+  "unit": "四 图形的面积",
+  "lesson": "长方形和正方形的面积",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个长方形的长是12米，宽是7米，它的面积是______平方米。",
+  "options": null,
+  "answer": "84",
+  "explanation": "长方形面积＝长×宽，12×7＝84（平方米）。",
+  "unit": "四 图形的面积",
+  "lesson": "长方形和正方形的面积",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个正方形的边长是5厘米，它的面积是______平方厘米。",
+  "options": null,
+  "answer": "25",
+  "explanation": "正方形面积＝边长×边长，5×5＝25（平方厘米）。",
+  "unit": "四 图形的面积",
+  "lesson": "长方形和正方形的面积",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "教室的地面是一个长方形，长9米，宽6米。要给地面铺上地砖，地面的面积是多少平方米？",
+  "options": null,
+  "answer": "9×6＝54（平方米），答：地面的面积是54平方米。",
+  "explanation": "长方形面积＝长×宽，9×6＝54（平方米）。",
+  "unit": "四 图形的面积",
+  "lesson": "长方形和正方形的面积",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一块正方形菜地的边长是8米，这块菜地的面积是多少平方米？如果每平方米收白菜3千克，一共可以收白菜多少千克？",
+  "options": null,
+  "answer": "8×8＝64（平方米），64×3＝192（千克），答：面积是64平方米，一共收192千克。",
+  "explanation": "先求正方形面积8×8＝64，再乘每平方米产量。",
+  "unit": "四 图形的面积",
+  "lesson": "长方形和正方形的面积",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "1平方米等于多少平方分米？",
+  "options": [
+   "10平方分米",
+   "100平方分米",
+   "1000平方分米",
+   "10000平方分米"
+  ],
+  "answer": "1",
+  "explanation": "1平方米＝100平方分米，相邻面积单位进率是100。",
+  "unit": "四 图形的面积",
+  "lesson": "面积单位间的进率",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把300平方厘米化成平方分米，结果是（　）。",
+  "options": [
+   "3平方分米",
+   "30平方分米",
+   "3000平方分米",
+   "300平方分米"
+  ],
+  "answer": "0",
+  "explanation": "小单位化大单位除以进率100，300÷100＝3。",
+  "unit": "四 图形的面积",
+  "lesson": "面积单位间的进率",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面比较面积大小，正确的是（　）。",
+  "options": [
+   "1平方米＞100平方分米",
+   "1平方米＝100平方分米",
+   "1平方米＜100平方分米",
+   "1平方分米＝100平方米"
+  ],
+  "answer": "1",
+  "explanation": "先统一单位，1平方米＝100平方分米，所以相等。",
+  "unit": "四 图形的面积",
+  "lesson": "面积单位间的进率",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "相邻两个面积单位之间的进率是100。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "平方米、平方分米、平方厘米相邻单位进率都是100。",
+  "unit": "四 图形的面积",
+  "lesson": "面积单位间的进率",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "5平方米＝50平方分米。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "大单位化小单位乘100，5平方米＝500平方分米。",
+  "unit": "四 图形的面积",
+  "lesson": "面积单位间的进率",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：4平方分米＝______平方厘米",
+  "options": null,
+  "answer": "400",
+  "explanation": "1平方分米＝100平方厘米，4×100＝400。",
+  "unit": "四 图形的面积",
+  "lesson": "面积单位间的进率",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：700平方分米＝______平方米",
+  "options": null,
+  "answer": "7",
+  "explanation": "小单位化大单位除以100，700÷100＝7。",
+  "unit": "四 图形的面积",
+  "lesson": "面积单位间的进率",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "9平方米＝______平方分米",
+  "options": null,
+  "answer": "900",
+  "explanation": "1平方米＝100平方分米，9×100＝900。",
+  "unit": "四 图形的面积",
+  "lesson": "面积单位间的进率",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个面积单位换算：2平方米＝______平方厘米",
+  "options": null,
+  "answer": "20000",
+  "explanation": "1平方米＝10000平方厘米，2×10000＝20000。",
+  "unit": "四 图形的面积",
+  "lesson": "面积单位间的进率",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "教室地面长9米、宽6米，铺边长1米的正方形地砖，每块地砖面积是1平方米。教室地面面积是多少平方米？合多少平方分米？",
+  "options": null,
+  "answer": "9×6＝54（平方米），54×100＝5400（平方分米）。答：教室地面面积是54平方米，合5400平方分米。",
+  "explanation": "先求长方形面积，再用1平方米＝100平方分米换算。",
+  "unit": "四 图形的面积",
+  "lesson": "面积单位间的进率",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一块长方形桌布长80厘米、宽50厘米，它的面积是多少平方厘米？合多少平方分米？",
+  "options": null,
+  "answer": "80×50＝4000（平方厘米），4000÷100＝40（平方分米）。答：面积是4000平方厘米，合40平方分米。",
+  "explanation": "先算面积，再用小单位化大单位除以100换算。",
+  "unit": "四 图形的面积",
+  "lesson": "面积单位间的进率",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个长方形长8厘米，宽5厘米，它的面积是（　　）。",
+  "options": [
+   "40平方厘米",
+   "26平方厘米",
+   "40厘米",
+   "26厘米"
+  ],
+  "answer": "0",
+  "explanation": "长方形面积=长×宽=8×5=40（平方厘米）。",
+  "unit": "四 图形的面积",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "1平方米等于（　　）平方分米。",
+  "options": [
+   "10",
+   "100",
+   "1000",
+   "10000"
+  ],
+  "answer": "1",
+  "explanation": "相邻面积单位进率是100，1平方米=100平方分米。",
+  "unit": "四 图形的面积",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "正方形的面积=边长×边长。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "正方形四条边相等，面积公式是边长×边长。",
+  "unit": "四 图形的面积",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "边长4厘米的正方形，周长和面积相等。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "周长16厘米，面积16平方厘米，数值相同但意义和单位不同。",
+  "unit": "四 图形的面积",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：6×7＝______",
+  "options": null,
+  "answer": "42",
+  "explanation": "六七四十二。",
+  "unit": "四 图形的面积",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：9×8＝______",
+  "options": null,
+  "answer": "72",
+  "explanation": "八九七十二。",
+  "unit": "四 图形的面积",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "3平方米＝______平方分米",
+  "options": null,
+  "answer": "300",
+  "explanation": "1平方米=100平方分米，3×100=300。",
+  "unit": "四 图形的面积",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个长方形长9米，宽4米，它的面积是______平方米。",
+  "options": null,
+  "answer": "36",
+  "explanation": "长方形面积=长×宽=9×4=36（平方米）。",
+  "unit": "四 图形的面积",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一块长方形菜地长12米，宽6米。这块菜地的面积是多少平方米？",
+  "options": null,
+  "answer": "12×6=72（平方米），答：这块菜地的面积是72平方米。",
+  "explanation": "长方形面积=长×宽。",
+  "unit": "四 图形的面积",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一张正方形桌布的边长是8分米，它的面积是多少平方分米？",
+  "options": null,
+  "answer": "8×8=64（平方分米），答：它的面积是64平方分米。",
+  "explanation": "正方形面积=边长×边长。",
+  "unit": "四 图形的面积",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "要了解全班同学最喜欢的水果，调查前首先要确定的是（　）。",
+  "options": [
+   "调查的问题和对象",
+   "调查用的笔的颜色",
+   "调查表用多大的纸",
+   "调查时谁先发言"
+  ],
+  "answer": "0",
+  "explanation": "调查前要先确定调查的问题和对象。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "数据的收集与整理",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用画“正”字的方法记录数据，一个完整的“正”字表示（　）个。",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "10"
+  ],
+  "answer": "1",
+  "explanation": "一个“正”字有5笔，表示5个。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "数据的收集与整理",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "统计表中“合计”一栏的数据，应该等于（　）。",
+  "options": [
+   "各项数据中最大的数",
+   "各项数据相加的和",
+   "各项数据的个数",
+   "各项数据中最后一个数"
+  ],
+  "answer": "1",
+  "explanation": "合计等于各项数据相加的和。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "数据的收集与整理",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "数“正”字记录的数据时，不完整的笔画也要数进去。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "不完整的笔画也要数，不能漏掉。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "数据的收集与整理",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "记录数据时，如果觉得某个数据太少，可以按自己的想法改大一些。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "数据要如实记录，不能凭感觉填写。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "数据的收集与整理",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：25＋38＝______",
+  "options": null,
+  "answer": "63",
+  "explanation": "25＋38＝63。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "数据的收集与整理",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：96－47＝______",
+  "options": null,
+  "answer": "49",
+  "explanation": "96－47＝49。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "数据的收集与整理",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "统计表中，喜欢跳绳的有12人，喜欢踢毽的有8人，合计是______人。",
+  "options": null,
+  "answer": "20",
+  "explanation": "合计等于各项数据相加：12＋8＝20。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "数据的收集与整理",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "调查前要先确定调查的______和对象。",
+  "options": null,
+  "answer": "问题",
+  "explanation": "调查前要先确定调查的问题和对象。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "数据的收集与整理",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "三（1）班调查同学最喜欢的课外活动，用画“正”字记录：看书有3个完整的“正”字，画画有1个完整的“正”字和2笔。喜欢看书和画画的各有多少人？",
+  "options": null,
+  "answer": "看书：5×3=15（人）；画画：5＋2=7（人）。答：喜欢看书的有15人，喜欢画画的有7人。",
+  "explanation": "一个“正”字表示5个，不完整的笔画也要数。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "数据的收集与整理",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "调查三（2）班同学最喜欢的水果，结果是：苹果18人，香蕉12人，橘子9人。请算出合计人数，并写出统计表中的合计。",
+  "options": null,
+  "answer": "18＋12＋9=39（人）。答：合计是39人。",
+  "explanation": "合计等于各项数据相加，别算错。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "数据的收集与整理",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "整理数据时，下面哪种方法不能用来记录数据？",
+  "options": [
+   "画正字",
+   "打√",
+   "画圈",
+   "用乘法算总数"
+  ],
+  "answer": "3",
+  "explanation": "画正字、打√、画圈都能记录数据，乘法是计算不是记录。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "统计表中喜欢苹果的有12人，喜欢香蕉的有8人，喜欢苹果的比喜欢香蕉的多多少人？",
+  "options": [
+   "20人",
+   "4人",
+   "12人",
+   "8人"
+  ],
+  "answer": "1",
+  "explanation": "求相差多少用减法：12-8=4（人）。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把全班同学按“性别”分类和按“喜欢的水果”分类，得到的结果会怎样？",
+  "options": [
+   "一定相同",
+   "可能不一样",
+   "一定不一样",
+   "无法统计"
+  ],
+  "answer": "1",
+  "explanation": "按不同标准分类，结果可能不一样。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "统计表中人数最多的项目，就是统计图里最高的那一项。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "统计表与统计图的数据要对应一致。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求两个数相差多少，可以用加法计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "求相差多少要用减法，不能用加法。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：36＋27＝______",
+  "options": null,
+  "answer": "63",
+  "explanation": "36＋27＝63。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：80－45＝______",
+  "options": null,
+  "answer": "35",
+  "explanation": "80－45＝35。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "统计表中喜欢足球的有15人，喜欢篮球的有9人，喜欢足球的比喜欢篮球的多______人。",
+  "options": null,
+  "answer": "6",
+  "explanation": "15－9＝6（人）。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "统计表中三项人数分别是12人、8人、5人，一共______人。",
+  "options": null,
+  "answer": "25",
+  "explanation": "12＋8＋5＝25（人）。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "三（1）班调查喜欢的水果：苹果18人，香蕉12人，橘子6人。喜欢苹果的比喜欢橘子的多多少人？喜欢这三种水果的一共多少人？",
+  "options": null,
+  "answer": "18－6＝12（人），18＋12＋6＝36（人）。答：喜欢苹果的比喜欢橘子的多12人，一共36人。",
+  "explanation": "求相差用减法，求一共用加法。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角统计：故事书25本，科技书18本，连环画9本。科技书和连环画一共多少本？故事书比科技书多多少本？",
+  "options": null,
+  "answer": "18＋9＝27（本），25－18＝7（本）。答：科技书和连环画一共27本，故事书比科技书多7本。",
+  "explanation": "求一共用加法，求相差用减法。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面年份中，是闰年的是（ ）。",
+  "options": [
+   "1900年",
+   "2010年",
+   "2024年",
+   "2100年"
+  ],
+  "answer": "2",
+  "explanation": "2024是4的倍数且不是整百年，所以是闰年。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "平年和闰年相比，全年天数相差（ ）。",
+  "options": [
+   "1天",
+   "2天",
+   "3天",
+   "0天"
+  ],
+  "answer": "0",
+  "explanation": "平年365天，闰年366天，相差1天。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "公历年份是4的倍数，这一年就一定是闰年。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "整百年必须是400的倍数才是闰年，如1900年不是闰年。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "一年有4个季度，每个季度都有3个月。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "一年12个月平均分成4个季度，每季度3个月。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "平年全年有______天，闰年全年有______天。",
+  "options": null,
+  "answer": "365|366",
+  "explanation": "平年365天，闰年366天。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一年有______个大月，______个小月。",
+  "options": null,
+  "answer": "7|5",
+  "explanation": "大月有1、3、5、7、8、10、12月共7个，小月有4、6、9、11月共5个。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "2026年是______年，这一年的2月有______天。",
+  "options": null,
+  "answer": "平|28",
+  "explanation": "2026不是4的倍数，是平年，2月有28天。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "第一季度有______个月，第二季度有______个月。",
+  "options": null,
+  "answer": "3|3",
+  "explanation": "每个季度都有3个月。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "2024年全年有多少天？这一年有多少个星期零几天？",
+  "options": null,
+  "answer": "2024年是闰年，全年366天。366÷7=52（个）……2（天），答：全年366天，有52个星期零2天。",
+  "explanation": "2024是闰年，366÷7=52余2。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明2025年1月1日开始每天练字，到2025年2月28日结束，一共练了多少天？",
+  "options": null,
+  "answer": "2025年是平年，1月有31天，31+28=59（天），答：一共练了59天。",
+  "explanation": "平年1月31天，2月28天，共59天。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明上午8时开始上课，上午11时30分下课。他上午在校一共多长时间？",
+  "options": [
+   "3小时30分",
+   "3小时",
+   "4小时30分",
+   "2小时30分"
+  ],
+  "answer": "0",
+  "explanation": "经过时间＝结束时刻－开始时刻，11时30分－8时＝3小时30分。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "作息时间表中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下午3时用24时计时法表示是（　）。",
+  "options": [
+   "3时",
+   "13时",
+   "15时",
+   "下午15时"
+  ],
+  "answer": "2",
+  "explanation": "下午时刻换算成24时计时法要加12，3＋12＝15时。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "作息时间表中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "从上午9时20分到上午10时5分，经过了多长时间？",
+  "options": [
+   "45分",
+   "1小时15分",
+   "55分",
+   "1小时45分"
+  ],
+  "answer": "0",
+  "explanation": "分钟不够减向时借1，10时5分－9时20分＝45分。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "作息时间表中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "上午8时到下午3时，经过了7小时。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "下午3时是15时，15－8＝7，经过7小时。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "作息时间表中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算经过时间时，如果分钟不够减，要向时借1当60分再减。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "1时＝60分，分钟不够减时向时借1当60分。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "作息时间表中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：下午4时＝______时（用24时计时法表示）",
+  "options": null,
+  "answer": "16",
+  "explanation": "下午时刻加12，4＋12＝16时。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "作息时间表中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：从上午7时到上午11时，经过了______小时。",
+  "options": null,
+  "answer": "4",
+  "explanation": "经过时间＝结束时刻－开始时刻，11－7＝4小时。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "作息时间表中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：25×36＝______",
+  "options": null,
+  "answer": "900",
+  "explanation": "25×36＝900，竖式计算时注意进位。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "作息时间表中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "脱式计算：120－48÷6＝______",
+  "options": null,
+  "answer": "112",
+  "explanation": "先算除法48÷6＝8，再算120－8＝112。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "作息时间表中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一天有______小时，下午2时用24时计时法表示是______时。",
+  "options": null,
+  "answer": "24|14",
+  "explanation": "一天24小时，下午2时加12得14时。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "作息时间表中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红的作息时间表上写着：上午8时开始上课，上午11时30分下课。她上午在校多长时间？",
+  "options": null,
+  "answer": "11时30分－8时＝3小时30分，答：她上午在校3小时30分。",
+  "explanation": "用结束时刻减开始时刻求经过时间。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "作息时间表中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小华下午2时30分开始练琴，练了1小时20分。他练完琴是下午几时几分？",
+  "options": null,
+  "answer": "2时30分＋1小时20分＝3时50分，答：他练完琴是下午3时50分。",
+  "explanation": "结束时刻＝开始时刻＋经过时间。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "作息时间表中的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪一年是闰年？",
+  "options": [
+   "2021年",
+   "2022年",
+   "2023年",
+   "2024年"
+  ],
+  "answer": "3",
+  "explanation": "2024÷4=506，没有余数，所以2024年是闰年。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历设计师",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "设计2025年的年历，2月应该写多少天？",
+  "options": [
+   "28天",
+   "29天",
+   "30天",
+   "31天"
+  ],
+  "answer": "0",
+  "explanation": "2025÷4有余数，是平年，2月有28天。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历设计师",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪个月是大月？",
+  "options": [
+   "4月",
+   "6月",
+   "9月",
+   "11月"
+  ],
+  "answer": "0",
+  "explanation": "大月有31天，4月是31天，其他都是小月。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历设计师",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "闰年的2月有29天。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "闰年2月有29天，平年2月有28天。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历设计师",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "年历上星期几可以跳着排，只要日期对就行。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "星期几必须连续排列，不能跳错。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历设计师",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：31－28＝______",
+  "options": null,
+  "answer": "3",
+  "explanation": "31减28等于3。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历设计师",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：7×4＝______",
+  "options": null,
+  "answer": "28",
+  "explanation": "7乘4等于28。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历设计师",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "2024年是闰年，这一年的2月有______天。",
+  "options": null,
+  "answer": "29",
+  "explanation": "闰年2月有29天。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历设计师",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一年中有______个大月。",
+  "options": null,
+  "answer": "7",
+  "explanation": "大月有1、3、5、7、8、10、12月，共7个。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历设计师",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明设计2025年的年历，他查到2025年1月1日是星期三。请你帮他算出2025年1月31日是星期几？",
+  "options": null,
+  "answer": "31－1=30（天），30÷7=4（周）……2（天），星期三往后数2天是星期五。答：1月31日是星期五。",
+  "explanation": "从1月1日到1月31日经过30天，30÷7余2，星期三后推2天是星期五。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历设计师",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小华设计2024年的年历，他需要知道2024年2月有多少天。请你帮他判断2024年是平年还是闰年，并说出2月的天数。",
+  "options": null,
+  "answer": "2024÷4=506，没有余数，所以2024年是闰年，2月有29天。答：2024年是闰年，2月有29天。",
+  "explanation": "公历年份是4的倍数一般是闰年，2024是4的倍数。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "年历设计师",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小丽要讲“我们班同学最喜欢的水果”，讲之前她最应该先做什么？",
+  "options": [
+   "先想好要说的结论",
+   "先收集并整理好数据",
+   "先请同学鼓掌",
+   "先画一幅水果图"
+  ],
+  "answer": "1",
+  "explanation": "讲之前要先收集、整理好数据。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪种说法把数据表示的意思说清楚了？",
+  "options": [
+   "喜欢苹果的人最多",
+   "喜欢苹果的有12人，是全班最多的",
+   "苹果很好吃",
+   "我觉得喜欢苹果的人多"
+  ],
+  "answer": "1",
+  "explanation": "说数据要说清数量和单位。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明说“我们班喜欢跳绳的人最多”，可他没有收集数据。这个结论的问题是？",
+  "options": [
+   "结论没有数据支持，是乱猜的",
+   "跳绳比别的运动好玩",
+   "数据太多不好整理",
+   "同学没有认真听"
+  ],
+  "answer": "0",
+  "explanation": "结论要有数据支持，不能乱猜。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "用统计表或统计图展示收集到的数据，比只口头说更清楚。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "统计表或统计图能更清楚地展示数据。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "听别人讲数据时，只要自己不说话，就不用认真听，也不用提问。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "听别人讲时要认真，能提出疑问。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：36÷6＝______",
+  "options": null,
+  "answer": "6",
+  "explanation": "36÷6=6，是表内除法。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "三（1）班有男生18人，女生17人，全班一共有______人。",
+  "options": null,
+  "answer": "35",
+  "explanation": "18+17=35，单位是“人”。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "小华连续记录了5天每天读书的时间，一共读了______天。",
+  "options": null,
+  "answer": "5",
+  "explanation": "记录5天，数据表示5天，要说清单位。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "三（2）班调查同学最喜欢的课外活动，结果如下：跳绳12人，踢球9人，画画15人。请根据数据说出一个结论，并写清算式。",
+  "options": null,
+  "answer": "12+9+15=36（人），答：最喜欢画画的人最多，有15人。",
+  "explanation": "先算总数，再比较数据得出结论。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小军记录了4天每天看书的本数：3本、5本、4本、4本。这4天一共看了多少本书？平均每天看多少本？",
+  "options": null,
+  "answer": "3+5+4+4=16（本），16÷4=4（本），答：一共16本，平均每天4本。",
+  "explanation": "先求总数，再平均分，说清单位“本”。",
+  "unit": "五 数据的收集与整理",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一年中有几个大月？",
+  "options": [
+   "5个",
+   "6个",
+   "7个",
+   "8个"
+  ],
+  "answer": "2",
+  "explanation": "大月有1、3、5、7、8、10、12月，共7个。",
+  "unit": "综合与实践",
+  "lesson": "年、月、日的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "平年全年有多少天？",
+  "options": [
+   "365天",
+   "366天",
+   "364天",
+   "360天"
+  ],
+  "answer": "0",
+  "explanation": "平年2月28天，全年365天。",
+  "unit": "综合与实践",
+  "lesson": "年、月、日的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "一年有4个季度，每个季度有3个月。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "一年12个月，平均分成4个季度，每季度3个月。",
+  "unit": "综合与实践",
+  "lesson": "年、月、日的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "1时=100分。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "1时=60分，不是100分。",
+  "unit": "综合与实践",
+  "lesson": "年、月、日的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1日=______时。",
+  "options": null,
+  "answer": "24",
+  "explanation": "1日就是24小时。",
+  "unit": "综合与实践",
+  "lesson": "年、月、日的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "闰年全年有______天。",
+  "options": null,
+  "answer": "366",
+  "explanation": "闰年2月29天，全年366天。",
+  "unit": "综合与实践",
+  "lesson": "年、月、日的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：125×8＝______。",
+  "options": null,
+  "answer": "1000",
+  "explanation": "125×8=1000，口算或竖式可得。",
+  "unit": "综合与实践",
+  "lesson": "年、月、日的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "脱式计算：36×5＋40＝______。",
+  "options": null,
+  "answer": "220",
+  "explanation": "先算36×5=180，再加40得220。",
+  "unit": "综合与实践",
+  "lesson": "年、月、日的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一年中有______个小月。",
+  "options": null,
+  "answer": "4",
+  "explanation": "小月有4、6、9、11月，共4个。",
+  "unit": "综合与实践",
+  "lesson": "年、月、日的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明每天睡9小时，他一周（7天）一共睡多少小时？",
+  "options": null,
+  "answer": "9×7=63（小时），答：一周一共睡63小时。",
+  "explanation": "每天9小时，7天共63小时。",
+  "unit": "综合与实践",
+  "lesson": "年、月、日的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一场电影从14时30分开始，放映1小时40分，结束时是几时几分？",
+  "options": null,
+  "answer": "14时30分+1小时40分=16时10分，答：结束时是16时10分。",
+  "explanation": "30分+40分=70分=1小时10分，14时+1小时+1小时10分=16时10分。",
+  "unit": "综合与实践",
+  "lesson": "年、月、日的秘密",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面小数点的写法正确的是（ ）。",
+  "options": [
+   "0、5",
+   "0.5",
+   "0，5",
+   "0。5"
+  ],
+  "answer": "1",
+  "explanation": "小数点写在个位右下角，用圆点表示。",
+  "unit": "六 小数的初步认识",
+  "lesson": "认识小数",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "0.8的正确读法是（ ）。",
+  "options": [
+   "零点八",
+   "零点八十",
+   "八点零",
+   "零点零八"
+  ],
+  "answer": "0",
+  "explanation": "小数部分依次读数字，0.8读作零点八。",
+  "unit": "六 小数的初步认识",
+  "lesson": "认识小数",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "1分米用米作单位是（ ）。",
+  "options": [
+   "0.1米",
+   "0.01米",
+   "1.0米",
+   "10米"
+  ],
+  "answer": "0",
+  "explanation": "1米=10分米，1分米=0.1米。",
+  "unit": "六 小数的初步认识",
+  "lesson": "认识小数",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "3.6读作三点六。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "整数部分按整数读，小数部分依次读数字。",
+  "unit": "六 小数的初步认识",
+  "lesson": "认识小数",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "0.5读作零点五十。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "小数部分依次读数字，0.5读作零点五。",
+  "unit": "六 小数的初步认识",
+  "lesson": "认识小数",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：0.4＋0.5＝______",
+  "options": null,
+  "answer": "0.9",
+  "explanation": "4个0.1加5个0.1是9个0.1，即0.9。",
+  "unit": "六 小数的初步认识",
+  "lesson": "认识小数",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：1.2－0.7＝______",
+  "options": null,
+  "answer": "0.5",
+  "explanation": "1.2减0.7，12个0.1减7个0.1是5个0.1。",
+  "unit": "六 小数的初步认识",
+  "lesson": "认识小数",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：3.5＋2.8＝______",
+  "options": null,
+  "answer": "6.3",
+  "explanation": "小数点对齐，5＋8=13，进1，3＋2＋1=6，得6.3。",
+  "unit": "六 小数的初步认识",
+  "lesson": "认识小数",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "十分之七写成小数是______。",
+  "options": null,
+  "answer": "0.7",
+  "explanation": "十分之几写成一位小数，十分之七是0.7。",
+  "unit": "六 小数的初步认识",
+  "lesson": "认识小数",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "8角＝______元。",
+  "options": null,
+  "answer": "0.8",
+  "explanation": "1角=0.1元，8角是8个0.1元，即0.8元。",
+  "unit": "六 小数的初步认识",
+  "lesson": "认识小数",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明买一支铅笔用了0.6元，买一块橡皮用了0.8元。一共用了多少元？",
+  "options": null,
+  "answer": "0.6＋0.8=1.4（元），答：一共用了1.4元。",
+  "explanation": "把两个小数相加，小数点对齐，得1.4元。",
+  "unit": "六 小数的初步认识",
+  "lesson": "认识小数",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一根绳子长2.5米，剪去1.3米，还剩多少米？",
+  "options": null,
+  "answer": "2.5－1.3=1.2（米），答：还剩1.2米。",
+  "explanation": "小数减法，小数点对齐，2.5减1.3得1.2。",
+  "unit": "六 小数的初步认识",
+  "lesson": "认识小数",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各数中，最大的是（　）。",
+  "options": [
+   "0.9",
+   "0.85",
+   "0.99",
+   "0.8"
+  ],
+  "answer": "2",
+  "explanation": "先比整数部分，都是0；再比十分位，9最大，所以0.99最大。",
+  "unit": "六 小数的初步认识",
+  "lesson": "小数的大小比较",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "比较0.6和0.60，下面说法正确的是（　）。",
+  "options": [
+   "0.6大",
+   "0.60大",
+   "一样大",
+   "无法比较"
+  ],
+  "answer": "2",
+  "explanation": "0.6和0.60大小相等，只是意义不同。",
+  "unit": "六 小数的初步认识",
+  "lesson": "小数的大小比较",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明说：“3.5比3.45大，因为3.5的位数少。”他的说法（　）。",
+  "options": [
+   "正确，位数少的小数大",
+   "错误，应先比整数部分，再比十分位",
+   "错误，因为3.45的位数多所以大",
+   "正确，因为5比45大"
+  ],
+  "answer": "1",
+  "explanation": "比较小数要从整数部分开始，整数部分相同再比十分位。",
+  "unit": "六 小数的初步认识",
+  "lesson": "小数的大小比较",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "小数位数多的小数一定比小数位数少的小数大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "如0.9>0.85，位数多不一定大。",
+  "unit": "六 小数的初步认识",
+  "lesson": "小数的大小比较",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "0.5和0.50的大小相等，但表示的意义不同。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "0.5表示5个0.1，0.50表示50个0.01，大小相等意义不同。",
+  "unit": "六 小数的初步认识",
+  "lesson": "小数的大小比较",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：0.7＋0.2＝______",
+  "options": null,
+  "answer": "0.9",
+  "explanation": "7个0.1加2个0.1是9个0.1，即0.9。",
+  "unit": "六 小数的初步认识",
+  "lesson": "小数的大小比较",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：1.5－0.5＝______",
+  "options": null,
+  "answer": "1|1.0",
+  "explanation": "1.5减0.5，整数部分剩1，小数部分为0。",
+  "unit": "六 小数的初步认识",
+  "lesson": "小数的大小比较",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：3.6＋2.45＝______",
+  "options": null,
+  "answer": "6.05",
+  "explanation": "小数点对齐相加，3.60＋2.45＝6.05。",
+  "unit": "六 小数的初步认识",
+  "lesson": "小数的大小比较",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在○里填“＞”“＜”或“＝”：0.8○0.79，应填______",
+  "options": null,
+  "answer": ">",
+  "explanation": "整数部分都是0，十分位8＞7，所以0.8＞0.79。",
+  "unit": "六 小数的初步认识",
+  "lesson": "小数的大小比较",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把0.6、0.56、0.65、0.6按从大到小排列，最大的数是______",
+  "options": null,
+  "answer": "0.65",
+  "explanation": "十分位都是6，比百分位，5最大的是0.65。",
+  "unit": "六 小数的初步认识",
+  "lesson": "小数的大小比较",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "文具店中，铅笔每支0.8元，橡皮每块0.75元。哪种文具贵？贵多少元？",
+  "options": null,
+  "answer": "0.8＞0.75，铅笔贵；0.8－0.75＝0.05（元），答：铅笔贵，贵0.05元。",
+  "explanation": "先比较大小，再用减法求相差的钱数。",
+  "unit": "六 小数的初步认识",
+  "lesson": "小数的大小比较",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红跳远成绩是2.3米，小刚是2.35米。谁跳得远？远多少米？",
+  "options": null,
+  "answer": "2.35＞2.3，小刚跳得远；2.35－2.3＝0.05（米），答：小刚远0.05米。",
+  "explanation": "整数部分相同比十分位，再相减求差。",
+  "unit": "六 小数的初步认识",
+  "lesson": "小数的大小比较",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算3.6+2.5时，列竖式正确的是（ ）。",
+  "options": [
+   "3.6和2.5的末位对齐",
+   "3.6和2.5的小数点对齐",
+   "3.6和2.5的最高位对齐",
+   "3.6和2.5任意对齐都可以"
+  ],
+  "answer": "1",
+  "explanation": "列竖式时小数点要对齐，也就是相同数位对齐。",
+  "unit": "六 小数的初步认识",
+  "lesson": "简单的小数加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算5-1.8时，下面写法正确的是（ ）。",
+  "options": [
+   "5.0-1.8",
+   "5-1.8",
+   "5.00-1.80",
+   "5-1.80"
+  ],
+  "answer": "0",
+  "explanation": "整数减小数时，整数要写成带小数点的形式再对齐计算。",
+  "unit": "六 小数的初步认识",
+  "lesson": "简单的小数加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "估算4.9+3.1的结果，最接近的整数是（ ）。",
+  "options": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "answer": "1",
+  "explanation": "把4.9看成5，3.1看成3，5+3=8。",
+  "unit": "六 小数的初步认识",
+  "lesson": "简单的小数加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算小数加法时，得数末尾有0，一般要把0去掉，如0.50写成0.5。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "得数末尾有0一般要化简。",
+  "unit": "六 小数的初步认识",
+  "lesson": "简单的小数加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算6.3-2.8时，个位不够减，要从整数部分退一当十。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "小数减法退位是在相同数位间进行，不是从整数部分退一。",
+  "unit": "六 小数的初步认识",
+  "lesson": "简单的小数加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：0.7+0.5＝______",
+  "options": null,
+  "answer": "1.2",
+  "explanation": "0.7加0.5满十进一，得1.2。",
+  "unit": "六 小数的初步认识",
+  "lesson": "简单的小数加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：3.4-1.6＝______",
+  "options": null,
+  "answer": "1.8",
+  "explanation": "3.4减1.6，十分位不够减退一当十，得1.8。",
+  "unit": "六 小数的初步认识",
+  "lesson": "简单的小数加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：12.5+7.8＝______",
+  "options": null,
+  "answer": "20.3",
+  "explanation": "小数点对齐，十分位5+8=13满十进一，得20.3。",
+  "unit": "六 小数的初步认识",
+  "lesson": "简单的小数加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "计算2.60+3.40，得数化简后是______。",
+  "options": null,
+  "answer": "6",
+  "explanation": "2.60+3.40=6.00，末尾有0要化简成6。",
+  "unit": "六 小数的初步认识",
+  "lesson": "简单的小数加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把3.8看成接近的整数是______，把2.1看成接近的整数是______。",
+  "options": null,
+  "answer": "4|2",
+  "explanation": "估算时把小数看成接近的整数。",
+  "unit": "六 小数的初步认识",
+  "lesson": "简单的小数加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明买一本笔记本用了4.5元，买一支笔用了2.8元。他一共花了多少元？",
+  "options": null,
+  "answer": "4.5+2.8=7.3（元），答：一共花了7.3元。",
+  "explanation": "求一共花多少元，用小数加法计算。",
+  "unit": "六 小数的初步认识",
+  "lesson": "简单的小数加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈带了10元，买水果用了6.4元，还剩多少元？",
+  "options": null,
+  "answer": "10-6.4=3.6（元），答：还剩3.6元。",
+  "explanation": "整数减小数，10写成10.0再计算。",
+  "unit": "六 小数的初步认识",
+  "lesson": "简单的小数加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各数中，读作“零点八”的是（　）。",
+  "options": [
+   "0.8",
+   "8.0",
+   "0.08",
+   "8"
+  ],
+  "answer": "0",
+  "explanation": "0.8读作零点八，整数部分是0，小数部分是8。",
+  "unit": "六 小数的初步认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "比较0.6和0.58的大小，正确的是（　）。",
+  "options": [
+   "0.6＞0.58",
+   "0.6＜0.58",
+   "0.6＝0.58",
+   "无法比较"
+  ],
+  "answer": "0",
+  "explanation": "先看整数部分都是0，再看十分位6＞5，所以0.6＞0.58。",
+  "unit": "六 小数的初步认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算3.5＋2.4时，竖式中“5”和“4”要对齐，这是因为（　）。",
+  "options": [
+   "相同数位要对齐",
+   "小数点要对齐",
+   "数字大的对齐",
+   "个位对齐就行"
+  ],
+  "answer": "0",
+  "explanation": "小数加减法要把小数点对齐，也就是相同数位对齐。",
+  "unit": "六 小数的初步认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "0.3表示十分之三，0.03表示百分之三。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "一位小数表示十分之几，两位小数表示百分之几。",
+  "unit": "六 小数的初步认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算小数加减法时，只要把末位对齐就可以。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "小数加减法必须把小数点对齐，不能只把末位对齐。",
+  "unit": "六 小数的初步认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：4.6＋3.8＝______",
+  "options": null,
+  "answer": "8.4",
+  "explanation": "小数点对齐相加，6＋8＝14进1，得8.4。",
+  "unit": "六 小数的初步认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "3元5角＝______元",
+  "options": null,
+  "answer": "3.5",
+  "explanation": "1元＝10角，5角是0.5元，合起来是3.5元。",
+  "unit": "六 小数的初步认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "2米4分米＝______米",
+  "options": null,
+  "answer": "2.4",
+  "explanation": "1米＝10分米，4分米是0.4米，合起来是2.4米。",
+  "unit": "六 小数的初步认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明买一支钢笔用了8.5元，买一个笔记本用了4.5元。他一共花了多少元？",
+  "options": null,
+  "answer": "8.5＋4.5＝13（元），答：他一共花了13元。",
+  "explanation": "求一共花多少元，用加法，小数点对齐计算。",
+  "unit": "六 小数的初步认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一根绳子长5.6米，剪去2.8米后，还剩多少米？",
+  "options": null,
+  "answer": "5.6－2.8＝2.8（米），答：还剩2.8米。",
+  "explanation": "求还剩多少米，用减法，小数点对齐计算。",
+  "unit": "六 小数的初步认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各数中，最接近500的是（　）。",
+  "options": [
+   "498",
+   "503",
+   "512",
+   "489"
+  ],
+  "answer": "0",
+  "explanation": "498与500相差2，差最小，所以最接近。",
+  "unit": "七 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个正方形的边长是6厘米，它的面积是（　）。",
+  "options": [
+   "24平方厘米",
+   "36平方厘米",
+   "12平方厘米",
+   "36厘米"
+  ],
+  "answer": "1",
+  "explanation": "正方形面积=边长×边长，6×6=36平方厘米。",
+  "unit": "七 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面算式中，商是两位数的是（　）。",
+  "options": [
+   "420÷6",
+   "306÷3",
+   "156÷4",
+   "728÷7"
+  ],
+  "answer": "2",
+  "explanation": "156÷4商是39，是两位数；其余商是三位数。",
+  "unit": "七 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "边长是4厘米的正方形，它的周长和面积相等。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "周长是长度，面积是大小，单位不同不能比较。",
+  "unit": "七 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：480÷6＝______",
+  "options": null,
+  "answer": "80",
+  "explanation": "48个十除以6得8个十，即80。",
+  "unit": "七 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按规律填数：2，4，8，16，______，64。",
+  "options": null,
+  "answer": "32",
+  "explanation": "后一个数是前一个数的2倍，16×2=32。",
+  "unit": "七 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校买来3箱图书，每箱有24本，平均分给6个班。每个班分得多少本？",
+  "options": null,
+  "answer": "24×3=72（本），72÷6=12（本），答：每个班分得12本。",
+  "explanation": "先求总本数，再平均分，两步计算解决。",
+  "unit": "七 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一块长方形菜地长18米，宽12米。它的面积是多少平方米？",
+  "options": null,
+  "answer": "18×12=216（平方米），答：它的面积是216平方米。",
+  "explanation": "长方形面积=长×宽，18×12=216。",
+  "unit": "七 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 408÷4，正确的商是（ ）。",
+  "options": [
+   "12",
+   "102",
+   "1002",
+   "120"
+  ],
+  "answer": "1",
+  "explanation": "408÷4=102，商中间有0不能漏写。",
+  "unit": "七 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 630÷6，正确的商是（ ）。",
+  "options": [
+   "105",
+   "15",
+   "1005",
+   "150"
+  ],
+  "answer": "0",
+  "explanation": "630÷6=105，商末尾有0不能漏写。",
+  "unit": "七 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面除法算式中，余数可能是5的是（ ）。",
+  "options": [
+   "□÷4",
+   "□÷5",
+   "□÷6",
+   "□÷7"
+  ],
+  "answer": "2",
+  "explanation": "余数必须比除数小，5小于6，所以除数可以是6。",
+  "unit": "七 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "验算有余数的除法，可以用商乘除数再加余数，看结果是否等于被除数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "有余数除法的验算方法是商×除数+余数=被除数。",
+  "unit": "七 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "在有余数的除法中，余数可以等于除数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "余数必须比除数小，不能等于除数。",
+  "unit": "七 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：300×4＝______",
+  "options": null,
+  "answer": "1200",
+  "explanation": "3个百乘4得12个百，即1200。",
+  "unit": "七 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：50×6＝______",
+  "options": null,
+  "answer": "300",
+  "explanation": "5个十乘6得30个十，即300。",
+  "unit": "七 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：856÷4＝______",
+  "options": null,
+  "answer": "214",
+  "explanation": "856÷4=214，商中间和末尾都要写对。",
+  "unit": "七 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "脱式计算：120－36÷6＝______",
+  "options": null,
+  "answer": "114",
+  "explanation": "先算除法36÷6=6，再算120－6=114。",
+  "unit": "七 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "估算：398×5≈______",
+  "options": null,
+  "answer": "2000",
+  "explanation": "把398看成400，400×5=2000。",
+  "unit": "七 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校买来 3 箱图书，每箱 120 本，平均分给 4 个班，每个班分到多少本？",
+  "options": null,
+  "answer": "120×3=360（本），360÷4=90（本），答：每个班分到90本。",
+  "explanation": "先求总本数，再平均分，注意整十数口算。",
+  "unit": "七 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "王老师带了 200 元买跳绳，每根跳绳 6 元，最多可以买多少根？还剩多少元？",
+  "options": null,
+  "answer": "200÷6=33（根）……2（元），答：最多可以买33根，还剩2元。",
+  "explanation": "用有余数除法解决问题，余数要比除数小。",
+  "unit": "七 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一支钢笔8元，买5支这样的钢笔一共要多少元？下面列式正确的是（　　）。",
+  "options": [
+   "8÷5",
+   "8×5",
+   "8+5",
+   "5÷8"
+  ],
+  "answer": "1",
+  "explanation": "单价×数量=总价，8×5=40（元）。",
+  "unit": "七 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明骑自行车每小时行12千米，行了3小时，一共行了多少千米？列式正确的是（　　）。",
+  "options": [
+   "12÷3",
+   "12×3",
+   "12+3",
+   "3÷12"
+  ],
+  "answer": "1",
+  "explanation": "速度×时间=路程，12×3=36（千米）。",
+  "unit": "七 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一辆汽车4小时行了240千米，平均每小时行多少千米？列式正确的是（　　）。",
+  "options": [
+   "240×4",
+   "240÷4",
+   "240+4",
+   "4÷240"
+  ],
+  "answer": "1",
+  "explanation": "路程÷时间=速度，240÷4=60（千米）。",
+  "unit": "七 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "已知总价和单价，求数量，用总价÷单价计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "总价÷单价=数量，表述正确。",
+  "unit": "七 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求一个数的几倍是多少，应该用除法计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "求一个数的几倍用乘法，不是除法。",
+  "unit": "七 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：360÷6＝______",
+  "options": null,
+  "answer": "60",
+  "explanation": "360÷6=60，口算即可。",
+  "unit": "七 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "每盒有12支铅笔，5盒一共有______支铅笔。",
+  "options": null,
+  "answer": "60",
+  "explanation": "12×5=60（支），求几个几用乘法。",
+  "unit": "七 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把48个苹果平均分给6个小朋友，每人分得______个。",
+  "options": null,
+  "answer": "8",
+  "explanation": "48÷6=8（个），已知总数和份数求每份用除法。",
+  "unit": "七 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了3千克苹果，每千克6元，付给售货员50元，应找回多少元？",
+  "options": null,
+  "answer": "6×3=18（元），50-18=32（元），答：应找回32元。",
+  "explanation": "先求总价6×3=18元，再用50元减去总价。",
+  "unit": "七 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一辆客车每小时行80千米，从甲地到乙地行了4小时。返回时每小时行100千米，返回需要多少小时？",
+  "options": null,
+  "answer": "80×4=320（千米），320÷100=3.2（小时），答：返回需要3.2小时。",
+  "explanation": "先求路程80×4=320千米，再用路程÷速度求时间。",
+  "unit": "七 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个长方形的长是8厘米，宽是5厘米，它的周长是多少厘米？",
+  "options": [
+   "13厘米",
+   "26厘米",
+   "40厘米",
+   "18厘米"
+  ],
+  "answer": "1",
+  "explanation": "长方形周长=（长+宽）×2，即（8+5）×2=26厘米。",
+  "unit": "七 复习与关联",
+  "lesson": "图形的认识与测量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "边长是6分米的正方形，它的面积是多少平方分米？",
+  "options": [
+   "24平方分米",
+   "36平方分米",
+   "12平方分米",
+   "36分米"
+  ],
+  "answer": "1",
+  "explanation": "正方形面积=边长×边长，即6×6=36平方分米。",
+  "unit": "七 复习与关联",
+  "lesson": "图形的认识与测量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面说法正确的是哪一项？",
+  "options": [
+   "周长用面积单位，面积用长度单位",
+   "1平方米=10平方分米",
+   "1平方分米=100平方厘米",
+   "长方形的面积=（长+宽）×2"
+  ],
+  "answer": "2",
+  "explanation": "1平方分米=100平方厘米，其余说法均错误。",
+  "unit": "七 复习与关联",
+  "lesson": "图形的认识与测量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "长方形的周长等于长加宽的和乘2。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "长方形周长=（长+宽）×2，表述正确。",
+  "unit": "七 复习与关联",
+  "lesson": "图形的认识与测量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：7×8＝______",
+  "options": null,
+  "answer": "56",
+  "explanation": "七八五十六，乘法口诀。",
+  "unit": "七 复习与关联",
+  "lesson": "图形的认识与测量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：60÷3＝______",
+  "options": null,
+  "answer": "20",
+  "explanation": "6个十除以3得2个十，即20。",
+  "unit": "七 复习与关联",
+  "lesson": "图形的认识与测量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个正方形的边长是9厘米，它的周长是______厘米。",
+  "options": null,
+  "answer": "36",
+  "explanation": "正方形周长=边长×4，9×4=36厘米。",
+  "unit": "七 复习与关联",
+  "lesson": "图形的认识与测量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一块长方形菜地，长12米，宽8米。这块菜地的面积是多少平方米？",
+  "options": null,
+  "answer": "12×8=96（平方米），答：这块菜地的面积是96平方米。",
+  "explanation": "长方形面积=长×宽，12×8=96平方米。",
+  "unit": "七 复习与关联",
+  "lesson": "图形的认识与测量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一块正方形手帕的边长是25厘米，在它的四周缝上花边，花边至少长多少厘米？",
+  "options": null,
+  "answer": "25×4=100（厘米），答：花边至少长100厘米。",
+  "explanation": "正方形周长=边长×4，25×4=100厘米。",
+  "unit": "七 复习与关联",
+  "lesson": "图形的认识与测量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用画“正”字的方法记录数据，一个“正”字表示5，画了3个“正”字和2画，表示的数据是多少？",
+  "options": [
+   "15",
+   "17",
+   "12",
+   "10"
+  ],
+  "answer": "1",
+  "explanation": "3个正字是15，再加2画，共17。",
+  "unit": "七 复习与关联",
+  "lesson": "数据的收集、整理与表达",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "条形统计图中纵轴一格表示2人，某项目直条高4格，表示多少人？",
+  "options": [
+   "4人",
+   "6人",
+   "8人",
+   "2人"
+  ],
+  "answer": "2",
+  "explanation": "一格表示2人，4格就是4×2=8人。",
+  "unit": "七 复习与关联",
+  "lesson": "数据的收集、整理与表达",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "统计表合计为30，各部分数据是12、9、8，合计与各部分相加的结果相比怎样？",
+  "options": [
+   "合计多1",
+   "合计少1",
+   "正好相等",
+   "无法比较"
+  ],
+  "answer": "0",
+  "explanation": "12+9+8=29，合计30比29多1。",
+  "unit": "七 复习与关联",
+  "lesson": "数据的收集、整理与表达",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "读条形统计图时，要先看纵轴每格表示多少。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "先看纵轴每格表示的数量，才能正确读数。",
+  "unit": "七 复习与关联",
+  "lesson": "数据的收集、整理与表达",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "统计表中的合计一定等于各部分数据相加的结果，不用检查。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "合计应与各部分相加结果一致，需要检查。",
+  "unit": "七 复习与关联",
+  "lesson": "数据的收集、整理与表达",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用画“正”字记录数据，画了4个“正”字和3画，表示______。",
+  "options": null,
+  "answer": "23",
+  "explanation": "4个正字是20，再加3画，共23。",
+  "unit": "七 复习与关联",
+  "lesson": "数据的收集、整理与表达",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "条形统计图纵轴一格表示5个单位，直条高6格，表示______个单位。",
+  "options": null,
+  "answer": "30",
+  "explanation": "6×5=30。",
+  "unit": "七 复习与关联",
+  "lesson": "数据的收集、整理与表达",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "三（1）班调查喜欢的水果，苹果12人，香蕉9人，橘子8人。喜欢这三种水果的一共多少人？",
+  "options": null,
+  "answer": "12+9+8=29（人），答：一共29人。",
+  "explanation": "把三部分人数相加求合计。",
+  "unit": "七 复习与关联",
+  "lesson": "数据的收集、整理与表达",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "条形统计图纵轴一格表示4本，故事书直条高5格，科技书直条高3格。故事书比科技书多多少本？",
+  "options": null,
+  "answer": "5-3=2（格），2×4=8（本），答：多8本。",
+  "explanation": "先求格数差，再乘每格表示的本数。",
+  "unit": "七 复习与关联",
+  "lesson": "数据的收集、整理与表达",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各题中，进率是60的是（　）。",
+  "options": [
+   "1时=60分",
+   "1分=100秒",
+   "1千克=1000克",
+   "1米=100厘米"
+  ],
+  "answer": "0",
+  "explanation": "时间单位中1时=60分，1分=60秒，进率是60。",
+  "unit": "七 复习与关联",
+  "lesson": "常见的量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "3吨500千克等于（　）千克。",
+  "options": [
+   "3500",
+   "3050",
+   "350",
+   "3005"
+  ],
+  "answer": "0",
+  "explanation": "3吨=3000千克，3000+500=3500千克。",
+  "unit": "七 复习与关联",
+  "lesson": "常见的量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明上午8时20分开始读书，9时5分结束，他读了（　）。",
+  "options": [
+   "45分",
+   "1时25分",
+   "35分",
+   "1时45分"
+  ],
+  "answer": "0",
+  "explanation": "9时5分-8时20分=45分。",
+  "unit": "七 复习与关联",
+  "lesson": "常见的量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "1千米=1000米，1米=100厘米，所以1千米=100000厘米。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "1千米=1000米，1000×100=100000厘米，表述正确。",
+  "unit": "七 复习与关联",
+  "lesson": "常见的量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算经过时间时，可以用开始时刻减结束时刻。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "计算经过时间要用结束时刻减开始时刻。",
+  "unit": "七 复习与关联",
+  "lesson": "常见的量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：2时=______分。",
+  "options": null,
+  "answer": "120",
+  "explanation": "1时=60分，2×60=120分。",
+  "unit": "七 复习与关联",
+  "lesson": "常见的量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：4000克=______千克。",
+  "options": null,
+  "answer": "4",
+  "explanation": "1千克=1000克，4000÷1000=4千克。",
+  "unit": "七 复习与关联",
+  "lesson": "常见的量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "3元5角=______角。",
+  "options": null,
+  "answer": "35",
+  "explanation": "1元=10角，3元=30角，30+5=35角。",
+  "unit": "七 复习与关联",
+  "lesson": "常见的量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1米=______分米=100厘米。",
+  "options": null,
+  "answer": "10",
+  "explanation": "1米=10分米，1分米=10厘米。",
+  "unit": "七 复习与关联",
+  "lesson": "常见的量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小华从家到学校要走15分钟。他要在8时10分到校，最晚几时几分从家出发？",
+  "options": null,
+  "answer": "8时10分-15分=7时55分，答：最晚7时55分从家出发。",
+  "explanation": "用结束时刻减经过时间求开始时刻。",
+  "unit": "七 复习与关联",
+  "lesson": "常见的量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一袋大米重25千克，4袋大米重多少千克？合多少吨？",
+  "options": null,
+  "answer": "25×4=100（千克），100千克=0.1吨，答：重100千克，合0.1吨。",
+  "explanation": "先求总千克数，再按1吨=1000千克换算。",
+  "unit": "七 复习与关联",
+  "lesson": "常见的量",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明有24张邮票，小红的邮票张数是小明的3倍。两人一共有多少张邮票？先求中间量，下面列式正确的是（　）。",
+  "options": [
+   "24×3=72（张）",
+   "24+3=27（张）",
+   "24×3=72（张），24+72=96（张）",
+   "24÷3=8（张），24+8=32（张）"
+  ],
+  "answer": "2",
+  "explanation": "先求小红的张数24×3=72，再求总数24+72=96。",
+  "unit": "七 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "估算：每箱苹果重48千克，5箱苹果大约重（　）千克。",
+  "options": [
+   "200",
+   "250",
+   "300",
+   "240"
+  ],
+  "answer": "1",
+  "explanation": "48接近50，50×5=250，估算结果约250千克。",
+  "unit": "七 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面解决问题的说法中，正确的是（　）。",
+  "options": [
+   "算出结果后不用写答语",
+   "估算的结果一定比实际结果大",
+   "画线段图可以帮助分析数量关系",
+   "单位写错也没关系，只要数对就行"
+  ],
+  "answer": "2",
+  "explanation": "画线段图能直观表示数量关系，帮助分析。",
+  "unit": "七 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "解决问题后要写答语，并检查单位是否正确。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "答语和单位是解决问题不可缺少的部分。",
+  "unit": "七 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "估算的结果一定和实际结果完全相同。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "估算结果是近似值，与实际结果可能不同。",
+  "unit": "七 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "3吨＝______千克",
+  "options": null,
+  "answer": "3000",
+  "explanation": "1吨=1000千克，3吨=3000千克。",
+  "unit": "七 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校买来3箱图书，每箱有45本，平均分给5个班。每个班分得多少本？",
+  "options": null,
+  "answer": "45×3=135（本），135÷5=27（本），答：每个班分得27本。",
+  "explanation": "先求总本数，再平均分，注意写答语和单位。",
+  "unit": "七 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈带200元去买东西，买了一件128元的上衣，剩下的钱买每双9元的袜子，最多能买几双？",
+  "options": null,
+  "answer": "200－128=72（元），72÷9=8（双），答：最多能买8双。",
+  "explanation": "先求剩下的钱，再求能买几双，余数不够一双。",
+  "unit": "七 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ }
+]

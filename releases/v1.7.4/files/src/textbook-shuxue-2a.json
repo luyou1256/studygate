@@ -1,0 +1,6457 @@
+[
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把下面的图形按颜色分，可以分成几类？红三角形、蓝三角形、红圆形、蓝圆形",
+  "options": [
+   "1类",
+   "2类",
+   "3类",
+   "4类"
+  ],
+  "answer": "1",
+  "explanation": "按颜色分只有红、蓝两类。",
+  "unit": "一、分类与整理",
+  "lesson": "按给定标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把红三角形、蓝三角形、红圆形、蓝圆形按形状分，结果是：",
+  "options": [
+   "红的一类，蓝的一类",
+   "三角形一类，圆形一类",
+   "红三角形一类，其他一类",
+   "每个图形各一类"
+  ],
+  "answer": "1",
+  "explanation": "按形状分，三角形和圆形各一类。",
+  "unit": "一、分类与整理",
+  "lesson": "按给定标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "分类时，下面哪种做法是对的？",
+  "options": [
+   "先按颜色分，再按形状分",
+   "分到一半改成按形状分",
+   "按颜色分时，红色的全放一起",
+   "把没分完的放在一边不管"
+  ],
+  "answer": "2",
+  "explanation": "分类标准要一次说清，同一类要全归在一起。",
+  "unit": "一、分类与整理",
+  "lesson": "按给定标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "把同一堆纽扣按颜色分和按形状分，分出的结果可能不一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "标准不同，分类结果可能不同。",
+  "unit": "一、分类与整理",
+  "lesson": "按给定标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "分类时，可以先按颜色分，分到一半再改成按形状分。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "分类标准要一次说清，不能中途换。",
+  "unit": "一、分类与整理",
+  "lesson": "按给定标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把红苹果、绿苹果、红梨、绿梨按颜色分，可以分成______类。",
+  "options": null,
+  "answer": "2",
+  "explanation": "按颜色分只有红、绿两类。",
+  "unit": "一、分类与整理",
+  "lesson": "按给定标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把红苹果、绿苹果、红梨、绿梨按形状分，可以分成______类。",
+  "options": null,
+  "answer": "2",
+  "explanation": "按形状分只有苹果、梨两类。",
+  "unit": "一、分类与整理",
+  "lesson": "按给定标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "分完类后，要检查有没有漏掉或______。",
+  "options": null,
+  "answer": "重复",
+  "explanation": "分完要检查有没有漏掉或重复。",
+  "unit": "一、分类与整理",
+  "lesson": "按给定标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "我是按______分的：把红气球放一起，蓝气球放一起。",
+  "options": null,
+  "answer": "颜色",
+  "explanation": "红、蓝是颜色，所以按颜色分。",
+  "unit": "一、分类与整理",
+  "lesson": "按给定标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：3+4=______，8-5=______。",
+  "options": null,
+  "answer": "7|3",
+  "explanation": "3+4=7，8-5=3。",
+  "unit": "一、分类与整理",
+  "lesson": "按给定标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "桌上有5个红圆片、3个蓝圆片。按颜色分，红色比蓝色多几个？",
+  "options": null,
+  "answer": "5-3=2（个），答：红色比蓝色多2个。",
+  "explanation": "用红色个数减蓝色个数。",
+  "unit": "一、分类与整理",
+  "lesson": "按给定标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "把8个苹果按大小分成两类，大的有3个，小的有几个？",
+  "options": null,
+  "answer": "8-3=5（个），答：小的有5个。",
+  "explanation": "总数减去大的个数就是小的个数。",
+  "unit": "一、分类与整理",
+  "lesson": "按给定标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把下面的物品分类：苹果、香蕉、铅笔、尺子。按“是不是水果”分，可以分成哪两类？",
+  "options": [
+   "水果和文具",
+   "水果和蔬菜",
+   "文具和玩具",
+   "能吃的和不能吃的"
+  ],
+  "answer": "0",
+  "explanation": "按是不是水果分，苹果、香蕉是水果，铅笔、尺子是文具。",
+  "unit": "一、分类与整理",
+  "lesson": "自选标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把红气球、蓝气球、红帽子、蓝帽子分类。下面哪种分法是对的？",
+  "options": [
+   "按颜色分：红色一类，蓝色一类",
+   "按形状分：气球一类，帽子一类",
+   "按大小分：大的和小的",
+   "按颜色分：红色和帽子一类"
+  ],
+  "answer": "0",
+  "explanation": "按颜色分，红色物品一类，蓝色物品一类，每件只进一类。",
+  "unit": "一、分类与整理",
+  "lesson": "自选标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "同一堆物品，按不同标准分类，分出的类会怎样？",
+  "options": [
+   "一定相同",
+   "可能不同",
+   "一定不同",
+   "不能分类"
+  ],
+  "answer": "1",
+  "explanation": "标准不同，分出的类可能不同，也可能相同。",
+  "unit": "一、分类与整理",
+  "lesson": "自选标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "分类时，每件物品只能放进一个类里。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "分类时每件物品只能进一类，不能重复。",
+  "unit": "一、分类与整理",
+  "lesson": "自选标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "自己定分类标准时，可以只分成一类。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "自定标准要能分出两类以上，只分一类不算分类。",
+  "unit": "一、分类与整理",
+  "lesson": "自选标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：8＋7＝______",
+  "options": null,
+  "answer": "15",
+  "explanation": "8加7等于15。",
+  "unit": "一、分类与整理",
+  "lesson": "自选标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：13－6＝______",
+  "options": null,
+  "answer": "7",
+  "explanation": "13减6等于7。",
+  "unit": "一、分类与整理",
+  "lesson": "自选标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：35＋27＝______",
+  "options": null,
+  "answer": "62",
+  "explanation": "35加27，个位5＋7＝12，向十位进1，结果是62。",
+  "unit": "一、分类与整理",
+  "lesson": "自选标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把“苹果、梨、铅笔、橡皮”按“是不是水果”分，水果有______个。",
+  "options": null,
+  "answer": "2",
+  "explanation": "苹果和梨是水果，共2个。",
+  "unit": "一、分类与整理",
+  "lesson": "自选标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把“红笔、蓝笔、红本子、蓝本子”按颜色分，红色有______个。",
+  "options": null,
+  "answer": "2",
+  "explanation": "红笔和红本子是红色，共2个。",
+  "unit": "一、分类与整理",
+  "lesson": "自选标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "桌上有6个苹果、4个梨、3支铅笔。请按“水果”和“文具”分类，水果一共有多少个？",
+  "options": null,
+  "answer": "6＋4＝10（个），答：水果一共有10个。",
+  "explanation": "苹果和梨都是水果，6＋4＝10个。",
+  "unit": "一、分类与整理",
+  "lesson": "自选标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有8个红气球、5个蓝气球、2个红帽子。请按颜色分类，红色物品一共有多少个？",
+  "options": null,
+  "answer": "8＋2＝10（个），答：红色物品一共有10个。",
+  "explanation": "红气球和红帽子是红色，8＋2＝10个。",
+  "unit": "一、分类与整理",
+  "lesson": "自选标准分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把8个水果先按“是不是苹果”分，再在每一类里按“颜色”分。第二层分类应该在哪里进行？",
+  "options": [
+   "在全部8个水果里重新分",
+   "先在第一层的“苹果”里分，再在“不是苹果”里分",
+   "只在苹果里分，另一类不用分",
+   "把两层标准合在一起一次分完"
+  ],
+  "answer": "1",
+  "explanation": "逐层分类要在第一层分出的每一类里分别进行第二层分类。",
+  "unit": "一、分类与整理",
+  "lesson": "逐层分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪种做法是逐层分类？",
+  "options": [
+   "先按形状分，再把每类按颜色分",
+   "先按颜色分，再按形状分，最后合在一起看",
+   "只按形状分一次就结束",
+   "先按颜色分，再随便挑几个按形状分"
+  ],
+  "answer": "0",
+  "explanation": "逐层分类要先按一个标准分，再在每类里按另一个标准分。",
+  "unit": "一、分类与整理",
+  "lesson": "逐层分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把12个图形先按形状分成三角形和圆形，再在每类里按大小分。一共分了几层？",
+  "options": [
+   "1层",
+   "2层",
+   "3层",
+   "4层"
+  ],
+  "answer": "1",
+  "explanation": "先按形状分是第一层，再按大小分是第二层，共2层。",
+  "unit": "一、分类与整理",
+  "lesson": "逐层分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "逐层分类时，可以跳过第一层，直接按第二层的标准分。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "逐层分类要一层一层来，不能跳层。",
+  "unit": "一、分类与整理",
+  "lesson": "逐层分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "逐层分类时，每一层都要说清楚是按什么标准分的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "每层都要说清分类标准，才能知道是怎么分的。",
+  "unit": "一、分类与整理",
+  "lesson": "逐层分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "先按颜色分，再在每类里按形状分，一共分了______层。",
+  "options": null,
+  "answer": "2",
+  "explanation": "先按颜色分是第一层，再按形状分是第二层。",
+  "unit": "一、分类与整理",
+  "lesson": "逐层分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把6个红球和4个蓝球先按颜色分，再按大小分。第一层分出的两类是红球和______。",
+  "options": null,
+  "answer": "蓝球",
+  "explanation": "第一层按颜色分，分成红球和蓝球两类。",
+  "unit": "一、分类与整理",
+  "lesson": "逐层分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：3×4＝______",
+  "options": null,
+  "answer": "12",
+  "explanation": "三四十二，3×4=12。",
+  "unit": "一、分类与整理",
+  "lesson": "逐层分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：20÷5＝______",
+  "options": null,
+  "answer": "4",
+  "explanation": "四五二十，20÷5=4。",
+  "unit": "一、分类与整理",
+  "lesson": "逐层分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：36＋27＝______",
+  "options": null,
+  "answer": "63",
+  "explanation": "个位6+7=13，向十位进1，十位3+2+1=6，得63。",
+  "unit": "一、分类与整理",
+  "lesson": "逐层分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有8支铅笔，先按颜色分成红色和蓝色两类，再在每类里按长短分。请说一说第二层分类要在哪里进行。",
+  "options": null,
+  "answer": "先在红铅笔里按长短分，再在蓝铅笔里按长短分。答：第二层要在第一层的每一类里进行。",
+  "explanation": "第二层分类要在第一层分出的每一类里分别进行。",
+  "unit": "一、分类与整理",
+  "lesson": "逐层分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "书架上有6本故事书和4本科技书，先按种类分，再在每类里按大小分。第一层分成了哪两类？每类各有多少本？",
+  "options": null,
+  "answer": "第一层分成故事书和科技书两类，故事书6本，科技书4本。答：故事书6本，科技书4本。",
+  "explanation": "第一层按种类分，分成故事书和科技书两类。",
+  "unit": "一、分类与整理",
+  "lesson": "逐层分类",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪个算式可以用乘法表示？",
+  "options": [
+   "3+3+3+3",
+   "2+3+4",
+   "5+5+6",
+   "1+2+3"
+  ],
+  "answer": "0",
+  "explanation": "3+3+3+3是4个相同加数3相加，可以用乘法表示。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例1",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "4个2相加，写成乘法算式是（　）。",
+  "options": [
+   "4+2",
+   "4×2",
+   "2+2+2+2+2",
+   "4×4"
+  ],
+  "answer": "1",
+  "explanation": "4个2相加，相同加数2作乘数，个数4也作乘数，写成4×2。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例1",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面说法正确的是（　）。",
+  "options": [
+   "5×3表示5个3相加",
+   "5×3表示3个5相加",
+   "5×3表示5和3相加",
+   "5×3表示5个3相乘"
+  ],
+  "answer": "0",
+  "explanation": "5×3可以表示5个3相加，也可以表示3个5相加，但不能表示相加或相乘。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例1",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "3+3+3+3+3可以写成3×5。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "5个3相加，用乘法写成3×5，正确。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例1",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "2+2+3可以用2×3表示。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "加数不完全相同，不能用乘法表示。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例1",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：4×3＝______",
+  "options": null,
+  "answer": "12",
+  "explanation": "4×3表示3个4相加，4+4+4=12。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例1",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：2×5＝______",
+  "options": null,
+  "answer": "10",
+  "explanation": "2×5表示5个2相加，2+2+2+2+2=10。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例1",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "6+6+6+6＝______×______",
+  "options": null,
+  "answer": "6×4|4×6",
+  "explanation": "4个6相加，写成乘法是6×4或4×6。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例1",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：23×3＝______",
+  "options": null,
+  "answer": "69",
+  "explanation": "23×3表示3个23相加，23+23+23=69。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例1",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "5×2＝______，2×5＝______，两个算式的结果______。",
+  "options": null,
+  "answer": "10|10|相同",
+  "explanation": "两个乘数交换位置，积不变，结果相同。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例1",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盘有3个苹果，4盘一共有多少个苹果？",
+  "options": null,
+  "answer": "3×4=12（个），答：一共有12个苹果。",
+  "explanation": "4个3相加，用乘法3×4计算。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例1",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盒有5支彩笔，2盒一共有多少支彩笔？",
+  "options": null,
+  "answer": "5×2=10（支），答：一共有10支彩笔。",
+  "explanation": "2个5相加，用乘法5×2计算。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例1",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "算式 3×4 读作（　）。",
+  "options": [
+   "3加4",
+   "3乘4",
+   "3和4",
+   "4乘3"
+  ],
+  "answer": "1",
+  "explanation": "乘法算式按顺序读作“几乘几”，3×4读作3乘4。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例2",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "在算式 5×2＝10 中，5 和 2 都叫做（　）。",
+  "options": [
+   "积",
+   "加数",
+   "乘数",
+   "得数"
+  ],
+  "answer": "2",
+  "explanation": "乘法算式中相乘的两个数叫乘数，结果是积。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例2",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "每盘有 4 个苹果，有 3 盘。求一共有几个苹果，下面列式正确的是（　）。",
+  "options": [
+   "4＋3",
+   "4×3",
+   "3＋3＋3",
+   "4＋4＋4＋4"
+  ],
+  "answer": "1",
+  "explanation": "3个4相加，写成乘法算式是4×3。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例2",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "2×6 表示 2 个 6 相加，也可以表示 6 个 2 相加。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "乘法算式表示几个几相加，2×6可看成2个6或6个2。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例2",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "加法算式 3＋3＋3＋4 可以改写成乘法算式 3×4。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "相同加数是3，但4不是3，不能直接改写成3×4。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例2",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：4×3＝______",
+  "options": null,
+  "answer": "12",
+  "explanation": "三四十二，4×3＝12。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例2",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：2×5＝______",
+  "options": null,
+  "answer": "10",
+  "explanation": "二五一十，2×5＝10。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例2",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "5＋5＋5＝______×______，相同加数是______，有______个。",
+  "options": null,
+  "answer": "5|3|5|3",
+  "explanation": "3个5相加，相同加数是5，个数是3。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例2",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "6×2＝______，读作：______。",
+  "options": null,
+  "answer": "12|6乘2",
+  "explanation": "6×2＝12，读作6乘2。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例2",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盒有 4 支彩笔，买了 3 盒。一共买了多少支彩笔？",
+  "options": null,
+  "answer": "4×3＝12（支），答：一共买了12支彩笔。",
+  "explanation": "3个4相加，用乘法4×3计算。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例2",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小朋友排队，每排 5 人，排了 2 排。一共有多少人？",
+  "options": null,
+  "answer": "5×2＝10（人），答：一共有10人。",
+  "explanation": "2个5相加，用乘法5×2计算。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘法的初步认识 例2",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "口诀“三五十五”表示（　）。",
+  "options": [
+   "3个5相加",
+   "5个3相加",
+   "3和5相加",
+   "3个5相乘"
+  ],
+  "answer": "0",
+  "explanation": "“三五十五”表示3个5相加，得15。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "5的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪句口诀只能写出一道乘法算式？",
+  "options": [
+   "二五一十",
+   "三五十五",
+   "四五二十",
+   "五五二十五"
+  ],
+  "answer": "3",
+  "explanation": "五五二十五的两个因数相同，只能写5×5=25一道。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "5的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "5×4的积的个位是（　）。",
+  "options": [
+   "0",
+   "5",
+   "4",
+   "2"
+  ],
+  "answer": "0",
+  "explanation": "四五二十，积是20，个位是0。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "5的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "一句5的乘法口诀都能写出两道乘法算式。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "五五二十五只能写一道乘法算式。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "5的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "5的乘法口诀中，积的个位是0或5。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "5的乘法口诀积的个位都是0或5。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "5的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：5×3＝______",
+  "options": null,
+  "answer": "15",
+  "explanation": "三五十五，5×3=15。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "5的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：5×6＝______",
+  "options": null,
+  "answer": "30",
+  "explanation": "五六三十，5×6=30。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "5的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：5×7＝______",
+  "options": null,
+  "answer": "35",
+  "explanation": "五七三十五，5×7=35。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "5的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口诀“四五二十”表示______个5相加。",
+  "options": null,
+  "answer": "4",
+  "explanation": "“四五二十”表示4个5相加。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "5的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "5×5＝______，这句口诀是______。",
+  "options": null,
+  "answer": "25|五五二十五",
+  "explanation": "五五二十五，5×5=25。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "5的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每只手有5根手指，4只手一共有多少根手指？",
+  "options": null,
+  "answer": "5×4=20（根），答：一共有20根手指。",
+  "explanation": "求4个5是多少，用乘法5×4=20。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "5的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一盒彩笔5支，买6盒一共有多少支彩笔？",
+  "options": null,
+  "answer": "5×6=30（支），答：一共有30支彩笔。",
+  "explanation": "求6个5是多少，用乘法5×6=30。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "5的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "口诀“二三得六”表示的是（　）。",
+  "options": [
+   "2个3相加",
+   "2个3相乘",
+   "3个2相乘",
+   "2和3相加"
+  ],
+  "answer": "0",
+  "explanation": "“二三得六”表示2个3相加，得6。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "2、3、4的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "“三四十二”的下一句口诀是（　）。",
+  "options": [
+   "三五十五",
+   "四四十六",
+   "二四得八",
+   "三三得九"
+  ],
+  "answer": "0",
+  "explanation": "3的口诀依次是三四十二、三五十五，积相差3。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "2、3、4的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "二二得四只能写出一道乘法算式：2×2=4。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "两个因数相同，只能写一道乘法算式。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "2、3、4的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "口诀“三四十二”可以写出3×4=12和4×3=12两道算式。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "一句口诀一般能写两道乘法算式。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "2、3、4的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "3×4＝______",
+  "options": null,
+  "answer": "12",
+  "explanation": "用口诀“三四十二”直接求积。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "2、3、4的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "2×4＝______",
+  "options": null,
+  "answer": "8",
+  "explanation": "用口诀“二四得八”直接求积。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "2、3、4的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "4×4＝______",
+  "options": null,
+  "answer": "16",
+  "explanation": "用口诀“四四十六”直接求积。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "2、3、4的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：24×3＝______",
+  "options": null,
+  "answer": "72",
+  "explanation": "个位4×3=12写2进1，十位2×3=6加1得7。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "2、3、4的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按口诀规律填数：三四十二，三五______。",
+  "options": null,
+  "answer": "十五|15",
+  "explanation": "相邻两句3的口诀积相差3，12+3=15。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "2、3、4的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盒有4个鸡蛋，3盒一共有多少个鸡蛋？",
+  "options": null,
+  "answer": "4×3=12（个），答：一共有12个鸡蛋。",
+  "explanation": "求3个4是多少，用口诀“三四十二”。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "2、3、4的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每辆小汽车有4个轮子，2辆小汽车一共有多少个轮子？",
+  "options": null,
+  "answer": "4×2=8（个），答：一共有8个轮子。",
+  "explanation": "求2个4是多少，用口诀“二四得八”。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "2、3、4的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 3×4+2，先算什么？",
+  "options": [
+   "先算4+2",
+   "先算3×4",
+   "先算3+2",
+   "从左往右依次算"
+  ],
+  "answer": "1",
+  "explanation": "乘加算式要先算乘法，再算加法。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘加、乘减",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "每盘有5个苹果，有3盘，又拿来2个，一共多少个？列式正确的是",
+  "options": [
+   "5+3+2",
+   "5×3+2",
+   "5×3-2",
+   "5+3×2"
+  ],
+  "answer": "1",
+  "explanation": "先求3盘苹果的个数，再加上2个。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘加、乘减",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 6×3-4 时，下面哪种算法对？",
+  "options": [
+   "先算6-4，再乘3",
+   "先算3-4，再乘6",
+   "先算6×3，再减4",
+   "先算6+3，再减4"
+  ],
+  "answer": "2",
+  "explanation": "乘减算式要先算乘法，再算减法。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘加、乘减",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 2×5+3 时，要先算 2×5。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "乘加算式先算乘法，再算加法。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘加、乘减",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 4×3-2 时，要先算 3-2。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "乘减算式要先算乘法，不能先算减法。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘加、乘减",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：2×3+4＝______",
+  "options": null,
+  "answer": "10",
+  "explanation": "先算2×3=6，再算6+4=10。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘加、乘减",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：5×4-6＝______",
+  "options": null,
+  "answer": "14",
+  "explanation": "先算5×4=20，再算20-6=14。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘加、乘减",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "脱式计算：3×6+5＝______",
+  "options": null,
+  "answer": "23",
+  "explanation": "先算3×6=18，再算18+5=23。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘加、乘减",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "每盒有4支笔，3盒共______支。",
+  "options": null,
+  "answer": "12",
+  "explanation": "求3个4是多少，用4×3=12。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘加、乘减",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "4个6再加3，结果是______。",
+  "options": null,
+  "answer": "27",
+  "explanation": "先算4×6=24，再加3得27。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘加、乘减",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每排有6人，有3排，又来了4人，一共有多少人？",
+  "options": null,
+  "answer": "6×3+4=22（人），答：一共有22人。",
+  "explanation": "先算3排的人数，再加上又来的4人。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘加、乘减",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每袋有5个糖，买了4袋，吃掉3个，还剩多少个？",
+  "options": null,
+  "answer": "5×4-3=17（个），答：还剩17个。",
+  "explanation": "先算4袋糖的总数，再减去吃掉的3个。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "乘加、乘减",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "“三六十八”表示（ ）。",
+  "options": [
+   "3个6相加",
+   "6个3相加",
+   "3和6相加",
+   "3个6相乘"
+  ],
+  "answer": "0",
+  "explanation": "口诀“三六十八”表示3个6相加，得18。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "6的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "6的乘法口诀中，相邻两句口诀的积相差（ ）。",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "12"
+  ],
+  "answer": "2",
+  "explanation": "每多一个6，积就增加6，所以相邻两句相差6。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "6的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "6的乘法口诀一共有6句。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "6的乘法口诀从一六得六到六六三十六，共6句。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "6的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "口诀“四六二十四”只能写出一道乘法算式。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "四六二十四可以写4×6=24和6×4=24两道算式。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "6的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：6×4＝______",
+  "options": null,
+  "answer": "24",
+  "explanation": "用口诀“四六二十四”，得24。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "6的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：6×6＝______",
+  "options": null,
+  "answer": "36",
+  "explanation": "用口诀“六六三十六”，得36。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "6的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：6×5＝______",
+  "options": null,
+  "answer": "30",
+  "explanation": "用口诀“五六三十”，得30。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "6的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按规律填数：6，12，18，______，30。",
+  "options": null,
+  "answer": "24",
+  "explanation": "每次加6，18加6得24。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "6的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口诀“二六十二”可以写两道乘法算式：2×6＝12和______。",
+  "options": null,
+  "answer": "6×2=12|6×2＝12",
+  "explanation": "交换两个乘数的位置，算式是6×2=12。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "6的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盒有6个鸡蛋，4盒一共有多少个鸡蛋？",
+  "options": null,
+  "answer": "6×4=24（个），答：4盒一共有24个鸡蛋。",
+  "explanation": "求4个6是多少，用乘法6×4=24。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "6的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小朋友做游戏，每组6人，5组一共有多少人？",
+  "options": null,
+  "answer": "6×5=30（人），答：5组一共有30人。",
+  "explanation": "求5个6是多少，用乘法6×5=30。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "6的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明买了3盒铅笔，每盒5支。求一共有多少支铅笔，应该用什么方法？",
+  "options": [
+   "加法，5+5+5",
+   "乘法，3×5",
+   "加法，3+5",
+   "减法，5-3"
+  ],
+  "answer": "1",
+  "explanation": "每盒支数相同，求3个5的和用乘法。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "选择一种运算解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小红有4朵红花，小兰有3朵红花。两人一共有多少朵花？",
+  "options": [
+   "4×3=12（朵）",
+   "4+3=7（朵）",
+   "4×3+3=15（朵）",
+   "4+3+4=11（朵）"
+  ],
+  "answer": "1",
+  "explanation": "加数不同，求总数用加法。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "选择一种运算解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪个问题可以用乘法解决？",
+  "options": [
+   "妈妈买了2个苹果和3个梨，一共几个水果",
+   "每排坐6人，坐4排，一共多少人",
+   "小明有8元，用去3元，还剩多少元",
+   "树上有9只鸟，飞走4只，还剩几只"
+  ],
+  "answer": "1",
+  "explanation": "每排人数相同，求4个6的和用乘法。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "选择一种运算解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求几个相同加数的和，可以用乘法计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "相同加数求和可以用乘法简便计算。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "选择一种运算解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求一共有多少，一定用乘法计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "加数不同时求总数要用加法。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "选择一种运算解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：4×5=______",
+  "options": null,
+  "answer": "20",
+  "explanation": "四五二十，4个5相加是20。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "选择一种运算解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：6×3=______",
+  "options": null,
+  "answer": "18",
+  "explanation": "三六十八，3个6相加是18。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "选择一种运算解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "每盘放5个苹果，放了4盘，一共______个苹果。",
+  "options": null,
+  "answer": "20",
+  "explanation": "求4个5的和，用5×4=20。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "选择一种运算解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "有3只小猫，每只吃2条鱼；还有1只小狗吃1条鱼。一共吃了______条鱼。",
+  "options": null,
+  "answer": "7",
+  "explanation": "3个2用乘法得6，再加1得7。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "选择一种运算解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盒有6个鸡蛋，妈妈买了3盒。一共有多少个鸡蛋？请写算式、单位和答语。",
+  "options": null,
+  "answer": "6×3=18（个），答：一共有18个鸡蛋。",
+  "explanation": "每盒个数相同，求3个6的和用乘法。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "选择一种运算解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有5支铅笔，小红有4支铅笔。两人一共有多少支铅笔？请写算式、单位和答语。",
+  "options": null,
+  "answer": "5+4=9（支），答：两人一共有9支铅笔。",
+  "explanation": "两人支数不同，求总数用加法。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "选择一种运算解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "每本练习本3元，买4本一共多少钱？",
+  "options": [
+   "3+4=7（元）",
+   "4-3=1（元）",
+   "3×4=12（元）",
+   "3+3+3+3+3=15（元）"
+  ],
+  "answer": "2",
+  "explanation": "求4个3元是多少，用乘法3×4=12元。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "用乘法解决购物问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "每支铅笔2元，买5支，付了10元，应找回多少钱？",
+  "options": [
+   "10-2=8（元）",
+   "2×5=10（元）",
+   "10-2×5=0（元）",
+   "5-2=3（元）"
+  ],
+  "answer": "2",
+  "explanation": "先算5支铅笔总价2×5=10元，再算找回10-10=0元。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "用乘法解决购物问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "每块橡皮4元，买3块，下面哪个算式正确？",
+  "options": [
+   "4+3",
+   "4×3",
+   "4-3",
+   "3×3"
+  ],
+  "answer": "1",
+  "explanation": "求3个4元是多少，用乘法4×3。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "用乘法解决购物问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "每盒牛奶5元，买2盒，一共10元。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "5×2=10（元），计算正确。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "用乘法解决购物问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "每支笔3元，买4支，付了20元，应找回20-3=17（元）。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "应先算4支笔总价3×4=12元，再算找回20-12=8元。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "用乘法解决购物问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：6×3=______",
+  "options": null,
+  "answer": "18",
+  "explanation": "6×3表示3个6相加，等于18。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "用乘法解决购物问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：4×5=______",
+  "options": null,
+  "answer": "20",
+  "explanation": "4×5表示5个4相加，等于20。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "用乘法解决购物问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：23×3=______",
+  "options": null,
+  "answer": "69",
+  "explanation": "23×3，个位3×3=9，十位2×3=6，得69。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "用乘法解决购物问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "每块蛋糕5元，买4块，一共______元。",
+  "options": null,
+  "answer": "20",
+  "explanation": "5×4=20（元）。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "用乘法解决购物问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "每瓶水2元，买6瓶，付了20元，应找回______元。",
+  "options": null,
+  "answer": "8",
+  "explanation": "先算6瓶水总价2×6=12元，再算找回20-12=8元。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "用乘法解决购物问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每本笔记本4元，买3本，一共要付多少钱？",
+  "options": null,
+  "answer": "4×3=12（元），答：一共要付12元。",
+  "explanation": "求3个4元是多少，用乘法计算。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "用乘法解决购物问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每支钢笔6元，买2支，付了20元，应找回多少钱？",
+  "options": null,
+  "answer": "6×2=12（元），20-12=8（元），答：应找回8元。",
+  "explanation": "先算2支钢笔总价，再用付的钱减去总价。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "用乘法解决购物问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 4×3+2，先算什么？",
+  "options": [
+   "4×3",
+   "3+2",
+   "4+2",
+   "4×3+2"
+  ],
+  "answer": "0",
+  "explanation": "乘加算式要先算乘法，再算加法。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "每盘有5个苹果，3盘一共有多少个？用哪种方法最合适？",
+  "options": [
+   "5+3",
+   "5×3",
+   "5-3",
+   "3+3+3"
+  ],
+  "answer": "1",
+  "explanation": "求3个5是多少，用乘法5×3最合适。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "一句乘法口诀一定能写出两道乘法算式。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "两个因数相同的口诀只能写出一道算式。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 6×2-3 时，要先算 6×2。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "乘减算式要先算乘法，再算减法。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "脱式计算：2×6+4＝______",
+  "options": null,
+  "answer": "16",
+  "explanation": "先算2×6=12，再算12+4=16。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "根据口诀“四五二十”，写出另一道乘法算式：5×4＝20，______",
+  "options": null,
+  "answer": "4×5=20",
+  "explanation": "一句口诀可写两道算式，交换因数位置。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "4+4+4+4 改写成乘法算式是______",
+  "options": null,
+  "answer": "4×4",
+  "explanation": "4个4相加，可以写成4×4。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盒有6支彩笔，买4盒，一共有多少支彩笔？",
+  "options": null,
+  "answer": "6×4=24（支），答：一共有24支彩笔。",
+  "explanation": "求4个6是多少，用乘法计算并写单位答语。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有3张5元纸币，他买一本12元的书，钱够吗？",
+  "options": null,
+  "answer": "3×5=15（元），15元＞12元，答：钱够。",
+  "explanation": "先算3个5是多少，再与12元比较。",
+  "unit": "二、1~6的表内乘法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把12个苹果平均分给3个小朋友，每个小朋友分几个？",
+  "options": [
+   "3个",
+   "4个",
+   "6个",
+   "9个"
+  ],
+  "answer": "1",
+  "explanation": "平均分每份同样多，12÷3=4，每份4个。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——包含",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把10根小棒每2根一份分，可以分成几份？",
+  "options": [
+   "2份",
+   "4份",
+   "5份",
+   "8份"
+  ],
+  "answer": "2",
+  "explanation": "每2根一份，10里面有几个2，就分成5份。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——包含",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪种分法是平均分？",
+  "options": [
+   "把8个桃子分成3个和5个",
+   "把8个桃子分成4个和4个",
+   "把8个桃子分成2个、3个和3个",
+   "把8个桃子分成1个、2个和5个"
+  ],
+  "answer": "1",
+  "explanation": "每份同样多才叫平均分，4个和4个同样多。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——包含",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "把6个梨分成2份，每份3个，这是平均分。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "每份都是3个，同样多，是平均分。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——包含",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "把9朵花每3朵一份分，可以分成4份。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "9里面有几个3，9÷3=3，只能分成3份。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——包含",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "8÷2＝______",
+  "options": null,
+  "answer": "4",
+  "explanation": "把8每2个一份分，可以分成4份。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——包含",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "12÷3＝______",
+  "options": null,
+  "answer": "4",
+  "explanation": "12里面有几个3，12÷3=4。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——包含",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：15÷5＝______",
+  "options": null,
+  "answer": "3",
+  "explanation": "15里面有几个5，15÷5=3。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——包含",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把10个鸡蛋每5个装一盒，可以装______盒。",
+  "options": null,
+  "answer": "2",
+  "explanation": "10里面有几个5，10÷5=2，装2盒。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——包含",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把6个小朋友每2人一组，可以分成______组。",
+  "options": null,
+  "answer": "3",
+  "explanation": "6里面有几个2，6÷2=3，分成3组。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——包含",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有12个气球，每3个扎成一束，可以扎成几束？",
+  "options": null,
+  "answer": "12÷3=4（束），答：可以扎成4束。",
+  "explanation": "每3个一份，看12里面有几个3，用除法计算。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——包含",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有18个橘子，平均分给6个小朋友，每个小朋友分几个？",
+  "options": null,
+  "answer": "18÷6=3（个），答：每个小朋友分3个。",
+  "explanation": "平均分给6人，每份同样多，用18÷6计算。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——包含",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把12个苹果平均分成3份，每份有几个？",
+  "options": [
+   "3个",
+   "4个",
+   "6个",
+   "9个"
+  ],
+  "answer": "1",
+  "explanation": "12÷3=4，平均分成3份，每份4个。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——等分",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把18颗糖平均分成6份，每份几颗？",
+  "options": [
+   "2颗",
+   "3颗",
+   "4颗",
+   "6颗"
+  ],
+  "answer": "1",
+  "explanation": "18÷6=3，每份3颗。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——等分",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "把8个橘子平均分成4份，每份2个。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "8÷4=2，每份分得同样多，是平均分。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——等分",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "把10本书平均分成2份，每份5本；如果平均分成5份，每份还是5本。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "总数不变，份数越多每份越少，10÷5=2本。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——等分",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：15÷3＝______",
+  "options": null,
+  "answer": "5",
+  "explanation": "15÷3=5，想3×5=15。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——等分",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：24÷6＝______",
+  "options": null,
+  "answer": "4",
+  "explanation": "24÷6=4，想6×4=24。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——等分",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把20个气球平均分成4份，每份______个。",
+  "options": null,
+  "answer": "5",
+  "explanation": "20÷4=5，每份5个。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——等分",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把16个梨平均分成______份，每份4个。",
+  "options": null,
+  "answer": "4",
+  "explanation": "16÷4=4，所以平均分成4份。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——等分",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：36÷6＝______",
+  "options": null,
+  "answer": "6",
+  "explanation": "36÷6=6，想6×6=36。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——等分",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有18个乒乓球，平均分给3个小朋友，每个小朋友分几个？",
+  "options": null,
+  "answer": "18÷3=6（个），答：每个小朋友分6个。",
+  "explanation": "把18平均分成3份，用除法计算。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——等分",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈把12块糖平均分给4个孩子，每个孩子分几块？",
+  "options": null,
+  "answer": "12÷4=3（块），答：每个孩子分3块。",
+  "explanation": "把12平均分成4份，每份3块。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "平均分——等分",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把12个苹果，每3个放一盘，可以放几盘？用除法计算，算式是（　）。",
+  "options": [
+   "12÷3=4",
+   "12÷4=3",
+   "3×4=12",
+   "12-3=9"
+  ],
+  "answer": "0",
+  "explanation": "每3个一份，求份数用除法，12÷3=4。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（包含）及算式读法",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "算式“18÷6=3”读作（　）。",
+  "options": [
+   "18除6等于3",
+   "18除以6等于3",
+   "6除以18等于3",
+   "18乘6等于3"
+  ],
+  "answer": "1",
+  "explanation": "“÷”读作除以，从左往右读。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（包含）及算式读法",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把20个桃子平均分给4只小猴，每只小猴分几个？算式是（　）。",
+  "options": [
+   "20÷4=5",
+   "20÷5=4",
+   "4×5=20",
+   "20-4=16"
+  ],
+  "answer": "0",
+  "explanation": "总数20，份数4，求每份数用20÷4=5。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（包含）及算式读法",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "“8÷2=4”读作“8除以2等于4”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "除法算式从左往右读，读法正确。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（包含）及算式读法",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "把15个气球每5个扎一束，求扎几束，可以用15÷3=5计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "每5个一份，应用15÷5=3求份数。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（包含）及算式读法",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：24÷6=______",
+  "options": null,
+  "answer": "4",
+  "explanation": "6×4=24，所以24÷6=4。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（包含）及算式读法",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：30÷5=______",
+  "options": null,
+  "answer": "6",
+  "explanation": "5×6=30，所以30÷5=6。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（包含）及算式读法",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：42÷7=______",
+  "options": null,
+  "answer": "6",
+  "explanation": "7×6=42，所以42÷7=6。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（包含）及算式读法",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在“36÷4=9”中，被除数是______。",
+  "options": null,
+  "answer": "36",
+  "explanation": "除号前面的数是被除数。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（包含）及算式读法",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把18个梨，每2个装一袋，可以装______袋。",
+  "options": null,
+  "answer": "9",
+  "explanation": "每2个一份，18÷2=9（袋）。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（包含）及算式读法",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有16朵花，每4朵插一瓶，可以插几瓶？",
+  "options": null,
+  "answer": "16÷4=4（瓶），答：可以插4瓶。",
+  "explanation": "每4朵一份，用除法求份数。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（包含）及算式读法",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "老师把12支铅笔平均分给3个小朋友，每人分几支？",
+  "options": null,
+  "answer": "12÷3=4（支），答：每人分4支。",
+  "explanation": "平均分求每份数，用总数除以份数。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（包含）及算式读法",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "12÷3=4中，被除数是（　）。",
+  "options": [
+   "12",
+   "3",
+   "4",
+   "9"
+  ],
+  "answer": "0",
+  "explanation": "被除数是总数，在除号前面。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（均分）及算式各部分名称",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把8个苹果平均分成2份，每份4个。除数是（　）。",
+  "options": [
+   "8",
+   "2",
+   "4",
+   "6"
+  ],
+  "answer": "1",
+  "explanation": "平均分成2份，除数是2。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（均分）及算式各部分名称",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "算式6÷2=3，读作（　）。",
+  "options": [
+   "6除2等于3",
+   "6除以2等于3",
+   "2除以6等于3",
+   "6减2等于3"
+  ],
+  "answer": "1",
+  "explanation": "“÷”读作除以，读作6除以2等于3。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（均分）及算式各部分名称",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "在10÷5=2中，商是2，表示每份分得2个。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "商表示每份分得的个数。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（均分）及算式各部分名称",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "把9个桃子平均分成3份，除数是9。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "平均分成3份，除数是3，不是9。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（均分）及算式各部分名称",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：15÷3=______",
+  "options": null,
+  "answer": "5",
+  "explanation": "三五十五，15÷3=5。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（均分）及算式各部分名称",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：24÷4=______",
+  "options": null,
+  "answer": "6",
+  "explanation": "四六二十四，24÷4=6。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（均分）及算式各部分名称",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在算式20÷5=4中，被除数是______。",
+  "options": null,
+  "answer": "20",
+  "explanation": "被除数是总数，在除号前面。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（均分）及算式各部分名称",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把12个梨平均分成4份，每份分得______个。",
+  "options": null,
+  "answer": "3",
+  "explanation": "12÷4=3，每份3个。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（均分）及算式各部分名称",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有18个气球，平均分给6个小朋友，每个小朋友分得几个？",
+  "options": null,
+  "answer": "18÷6=3（个），答：每个小朋友分得3个。",
+  "explanation": "平均分求每份数，用除法计算。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（均分）及算式各部分名称",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "把15本书平均放在3个书架上，每个书架放几本？",
+  "options": null,
+  "answer": "15÷3=5（本），答：每个书架放5本。",
+  "explanation": "平均分成3份，用总数除以份数。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法（均分）及算式各部分名称",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 12÷3，想哪句口诀？",
+  "options": [
+   "三四十二",
+   "三三得九",
+   "二六十二",
+   "四四十六"
+  ],
+  "answer": "0",
+  "explanation": "除数是3，就想3的乘法口诀，三四十二。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（1）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用口诀“二五一十”可以写出的除法算式是（ ）。",
+  "options": [
+   "10÷2=5",
+   "10÷5=2",
+   "5÷2=2",
+   "2÷5=1"
+  ],
+  "answer": "0",
+  "explanation": "二五一十，可以写10÷2=5和10÷5=2。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（1）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 24÷4 时，想（ ）得二十四。",
+  "options": [
+   "四六",
+   "三八",
+   "四五",
+   "二六"
+  ],
+  "answer": "0",
+  "explanation": "除数是4，想4的乘法口诀，四六二十四。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（1）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 18÷3 时，要想“三六十八”这句口诀。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "除数是3，想3的乘法口诀，三六十八。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（1）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "一句乘法口诀只能写出一道除法算式。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "一句口诀通常可以写出两道除法算式。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（1）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：15÷3＝______",
+  "options": null,
+  "answer": "5",
+  "explanation": "想三五十五，所以15÷3=5。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（1）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：20÷4＝______",
+  "options": null,
+  "answer": "5",
+  "explanation": "想四五二十，所以20÷4=5。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（1）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：24÷6＝______",
+  "options": null,
+  "answer": "4",
+  "explanation": "想四六二十四，所以24÷6=4。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（1）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "根据口诀“三六十八”，写出两道除法算式：18÷3＝______，18÷6＝______",
+  "options": null,
+  "answer": "6|3",
+  "explanation": "三六十八，18÷3=6，18÷6=3。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（1）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在空格里填数：______÷5＝4",
+  "options": null,
+  "answer": "20",
+  "explanation": "商和除数相乘等于被除数，4×5=20。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（1）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有18个苹果，平均分给3个小朋友，每个小朋友分几个？",
+  "options": null,
+  "answer": "18÷3=6（个），答：每个小朋友分6个。",
+  "explanation": "平均分用除法，想三六十八。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（1）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "24支铅笔，每6支装一盒，可以装几盒？",
+  "options": null,
+  "answer": "24÷6=4（盒），答：可以装4盒。",
+  "explanation": "每6支装一盒，用除法，想四六二十四。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（1）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 24÷4，想哪句口诀？",
+  "options": [
+   "四六二十四",
+   "四四十六",
+   "三四十二",
+   "五五二十五"
+  ],
+  "answer": "0",
+  "explanation": "4和6相乘得24，用四六二十四。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（2）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 30÷5，商是几？",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "4"
+  ],
+  "answer": "1",
+  "explanation": "想五六三十，所以30÷5=6。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（2）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 18÷3，想乘算除时，想的是（ ）。",
+  "options": [
+   "3×5=15",
+   "3×6=18",
+   "3×7=21",
+   "3×4=12"
+  ],
+  "answer": "1",
+  "explanation": "想3乘几得18，3×6=18。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（2）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 20÷4，想四五二十，商是5。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "4×5=20，所以20÷4=5。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（2）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 12÷2，想二六十二，商是6，检验时用2×6=12。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "2×6=12，商6正确。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（2）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：36÷6＝______",
+  "options": null,
+  "answer": "6",
+  "explanation": "想六六三十六，所以商是6。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（2）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：25÷5＝______",
+  "options": null,
+  "answer": "5",
+  "explanation": "想五五二十五，所以商是5。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（2）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：42÷6＝______",
+  "options": null,
+  "answer": "7",
+  "explanation": "想六七四十二，42÷6=7。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（2）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "计算 28÷4，想口诀______。",
+  "options": null,
+  "answer": "四七二十八",
+  "explanation": "4×7=28，用四七二十八求商。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（2）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "24÷4＝6，检验时用乘法：4×______＝24。",
+  "options": null,
+  "answer": "6",
+  "explanation": "用商乘除数检验，4×6=24。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（2）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有 30 个苹果，平均分给 5 个小朋友，每人分几个？",
+  "options": null,
+  "answer": "30÷5=6（个），答：每人分6个。",
+  "explanation": "想五六三十，30÷5=6。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（2）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盒装 4 个鸡蛋，24 个鸡蛋能装几盒？",
+  "options": null,
+  "answer": "24÷4=6（盒），答：能装6盒。",
+  "explanation": "想四六二十四，24÷4=6。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "用2～6的乘法口诀求商（2）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把12个苹果平均分给3个小朋友，每人分几个？下面算式正确的是（　）。",
+  "options": [
+   "12÷3=4（个）",
+   "12÷4=3（个）",
+   "12-3=9（个）",
+   "3×4=12（个）"
+  ],
+  "answer": "0",
+  "explanation": "求每份几个，用总数÷份数，12÷3=4（个）。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法的基本应用",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "有18朵花，每6朵扎一束，能扎几束？下面算式正确的是（　）。",
+  "options": [
+   "18÷3=6（束）",
+   "18÷6=3（束）",
+   "18-6=12（束）",
+   "6×3=18（束）"
+  ],
+  "answer": "1",
+  "explanation": "求能分几份，用总数÷每份数，18÷6=3（束）。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法的基本应用",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "24个桃子，平均放在4个盘子里，每盘放几个？下面列式正确的是（　）。",
+  "options": [
+   "24÷6=4（个）",
+   "24÷4=6（个）",
+   "4×6=24（个）",
+   "24-4=20（个）"
+  ],
+  "answer": "1",
+  "explanation": "平均放在4个盘子里，用24÷4=6（个）。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法的基本应用",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "把20个气球平均分给5个小朋友，求每人分几个，用20÷5计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "求每份几个，用总数÷份数，20÷5正确。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法的基本应用",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "有15个本子，每5个装一袋，求能装几袋，应该用15÷3计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "每5个装一袋，应用15÷5=3（袋），不是15÷3。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法的基本应用",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：12÷3＝______",
+  "options": null,
+  "answer": "4",
+  "explanation": "三四十二，12÷3=4。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法的基本应用",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：30÷6＝______",
+  "options": null,
+  "answer": "5",
+  "explanation": "五六三十，30÷6=5。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法的基本应用",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "18个梨，平均分给6人，每人分______个。",
+  "options": null,
+  "answer": "3",
+  "explanation": "求每份几个，18÷6=3（个）。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法的基本应用",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "20个扣子，每4个钉一件衣服，能钉______件。",
+  "options": null,
+  "answer": "5",
+  "explanation": "求能分几份，20÷4=5（件）。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法的基本应用",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了24个鸡蛋，平均放在4个盒子里，每个盒子放几个？",
+  "options": null,
+  "answer": "24÷4=6（个），答：每个盒子放6个。",
+  "explanation": "求每份几个，用总数÷份数。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法的基本应用",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有16个小朋友做游戏，每4人一组，可以分成几组？",
+  "options": null,
+  "answer": "16÷4=4（组），答：可以分成4组。",
+  "explanation": "求能分几份，用总数÷每份数。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "除法的基本应用",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 24÷6，想哪句口诀？",
+  "options": [
+   "四六二十四",
+   "六六三十六",
+   "三八二十四",
+   "四七二十八"
+  ],
+  "answer": "0",
+  "explanation": "除数是6，想“四六二十四”，商是4。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把 12 个苹果平均分给 3 人，每人分几个？下面列式正确的是（ ）。",
+  "options": [
+   "12÷3=4（个）",
+   "12÷4=3（个）",
+   "3×4=12（个）",
+   "12-3=9（个）"
+  ],
+  "answer": "0",
+  "explanation": "平均分给3人，求每份数，用总数除以份数。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "在算式 18÷3=6 中，18 叫做（ ）。",
+  "options": [
+   "被除数",
+   "除数",
+   "商",
+   "积"
+  ],
+  "answer": "0",
+  "explanation": "除法算式中，被除的数叫被除数。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "把 10 个桃子分成 2 份，每份一定是 5 个。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "没有说“平均分”，每份不一定是5个。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "用乘法可以检验除法算得对不对，如 20÷4=5，可以用 4×5=20 检验。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "商乘除数等于被除数，说明除法算对了。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：45÷5＝______",
+  "options": null,
+  "answer": "9",
+  "explanation": "想口诀“五九四十五”，商是9。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：42÷7＝______",
+  "options": null,
+  "answer": "6",
+  "explanation": "想口诀“六七四十二”，商是6。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在算式 30÷5＝6 中，5 是______。",
+  "options": null,
+  "answer": "除数",
+  "explanation": "除法算式中，用来除的数叫除数。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把 16 个气球平均分成 4 份，每份______个。",
+  "options": null,
+  "answer": "4",
+  "explanation": "16÷4=4，每份4个。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有 24 个本子，平均分给 6 个小组，每个小组分几个？",
+  "options": null,
+  "answer": "24÷6=4（个），答：每个小组分4个。",
+  "explanation": "求每份数，用总数除以份数。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盒装 5 个鸡蛋，35 个鸡蛋可以装几盒？",
+  "options": null,
+  "answer": "35÷5=7（盒），答：可以装7盒。",
+  "explanation": "求份数，用总数除以每份数。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "介绍校园时，下面哪种说法顺序最清楚？",
+  "options": [
+   "先到操场，再到教学楼，最后到图书馆",
+   "图书馆、操场、教学楼",
+   "教学楼和操场还有图书馆",
+   "操场最后，先图书馆，再教学楼"
+  ],
+  "answer": "0",
+  "explanation": "用“先……再……最后……”说路线，顺序才清楚。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "校园小导游",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明站在校门口，教学楼在正前方，图书馆在教学楼右边。下面说法正确的是？",
+  "options": [
+   "教学楼在小明后面",
+   "图书馆在教学楼左边",
+   "教学楼在小明正前方",
+   "图书馆在小明正前方"
+  ],
+  "answer": "2",
+  "explanation": "教学楼在正前方，图书馆在教学楼右边。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "校园小导游",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "介绍校园时，怎样说才让人听得清楚？",
+  "options": [
+   "声音小小的，句子短一点",
+   "声音响亮，语句完整",
+   "只说地点名字，不说方向",
+   "想到哪说到哪，不用顺序"
+  ],
+  "answer": "1",
+  "explanation": "介绍时要声音响亮、语句完整，按顺序说。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "校园小导游",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "介绍校园路线时，可以用“先……再……最后……”把顺序说清楚。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“先……再……最后……”能清楚表示先后顺序。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "校园小导游",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "介绍校园时，只要说出地点名称，不用说它在哪个方向。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "还要说清地点名称和所在方向。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "校园小导游",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：12÷3＝______",
+  "options": null,
+  "answer": "4",
+  "explanation": "三四十二，12÷3＝4。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "校园小导游",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：30÷5＝______",
+  "options": null,
+  "answer": "6",
+  "explanation": "五六三十，30÷5＝6。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "校园小导游",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：24÷4＝______",
+  "options": null,
+  "answer": "6",
+  "explanation": "四六二十四，24÷4＝6。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "校园小导游",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按规律填数：18÷3＝6，24÷3＝8，30÷3＝______",
+  "options": null,
+  "answer": "10",
+  "explanation": "被除数每次多6，商每次多2，所以是10。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "校园小导游",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "校园小导游带6组同学参观，每组4人。一共有多少人？",
+  "options": null,
+  "answer": "6×4=24（人），答：一共有24人。",
+  "explanation": "求6个4是多少，用乘法计算。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "校园小导游",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有20名同学去参观，每5人一组，可以分成几组？",
+  "options": null,
+  "answer": "20÷5=4（组），答：可以分成4组。",
+  "explanation": "把20平均分成5人一组，用除法计算。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "校园小导游",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "早晨，小明面向太阳站着，他的前面是哪个方向？",
+  "options": [
+   "东",
+   "南",
+   "西",
+   "北"
+  ],
+  "answer": "0",
+  "explanation": "早晨太阳从东方升起，面向太阳前面就是东。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "认识东、南、西、北",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小红面向东站着，她的左手边是哪个方向？",
+  "options": [
+   "东",
+   "南",
+   "西",
+   "北"
+  ],
+  "answer": "3",
+  "explanation": "面向东时，左北右南，所以左手边是北。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "认识东、南、西、北",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "地图上通常按什么方向画？",
+  "options": [
+   "上南下北，左东右西",
+   "上北下南，左西右东",
+   "上东下西，左北右南",
+   "上西下东，左南右北"
+  ],
+  "answer": "1",
+  "explanation": "地图上通常上北下南、左西右东。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "认识东、南、西、北",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "东、南、西、北按顺时针方向排列。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "东→南→西→北正好按顺时针排列。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "认识东、南、西、北",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "面向东时，后面是南。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "面向东时后面是西，不是南。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "认识东、南、西、北",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：20÷4＝______",
+  "options": null,
+  "answer": "5",
+  "explanation": "四五二十，20÷4=5。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "认识东、南、西、北",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "早晨面向太阳，前面是______。",
+  "options": null,
+  "answer": "东",
+  "explanation": "早晨太阳从东方升起，前面是东。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "认识东、南、西、北",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "面向西时，后面是______。",
+  "options": null,
+  "answer": "东",
+  "explanation": "东和西相对，面向西时后面是东。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "认识东、南、西、北",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "早晨，小华面向太阳站着。他的后面是什么方向？左面是什么方向？",
+  "options": null,
+  "answer": "后面是西，左面是北。因为早晨面向东，后面是西，左北右南。",
+  "explanation": "面向东时，后面是西，左面是北。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "认识东、南、西、北",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "教室的黑板在同学们的东面，窗户在黑板的南面。窗户在同学们的什么方向？",
+  "options": null,
+  "answer": "窗户在同学们的东南方向。因为黑板在东面，窗户在黑板的南面，合起来是东南。",
+  "explanation": "东和南合起来是东南方向。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "认识东、南、西、北",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明从学校出发，先向东走到书店，再向北走到公园。下面说法正确的是（　）。",
+  "options": [
+   "学校在书店的西面",
+   "公园在书店的南面",
+   "书店在学校的东面",
+   "公园在学校的西面"
+  ],
+  "answer": "2",
+  "explanation": "从学校向东走到书店，所以书店在学校的东面。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "设计导游路线",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "描述路线时，下面说法最清楚的是（　）。",
+  "options": [
+   "从家到学校",
+   "从家先向南走到超市，再向东走到学校",
+   "从家走到学校，经过超市",
+   "家、超市、学校"
+  ],
+  "answer": "1",
+  "explanation": "说清从哪到哪、怎么走、经过哪里，路线才清楚。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "设计导游路线",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "设计导游路线时，下面做法正确的是（　）。",
+  "options": [
+   "把想去的地方都写上，不管顺序",
+   "路线可以来回走重复的路",
+   "先定起点，再按顺序说清经过的地点",
+   "只写终点，不用写起点"
+  ],
+  "answer": "2",
+  "explanation": "设计路线要先定起点，再按顺序说清经过的地点。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "设计导游路线",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "路线图要标出方向和地点，这样别人才能看懂。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "路线图要标出方向和地点，路线才看得懂。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "设计导游路线",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "设计路线时，为了多经过几个地方，可以走重复的路。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "设计路线要合理，不走重复路。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "设计导游路线",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：24÷4＝______",
+  "options": null,
+  "answer": "6",
+  "explanation": "24÷4＝6，四六二十四。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "设计导游路线",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "从家出发，先向______走到超市，再向北走到学校。（填方向词）",
+  "options": null,
+  "answer": "东|东面|东边",
+  "explanation": "方向词要说清往哪走，如向东走。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "设计导游路线",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按顺序说路线：从学校出发，经过书店，最后到公园。顺序是学校→______→公园。",
+  "options": null,
+  "answer": "书店",
+  "explanation": "按顺序说清经过的地点，中间是书店。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "设计导游路线",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红从家出发，先向东走到超市，再向北走到公园。她从家到公园怎么走？请说清楚。",
+  "options": null,
+  "answer": "从家先向东走到超市，再向北走到公园。答：先向东到超市，再向北到公园。",
+  "explanation": "说清起点、方向和经过地点，路线才清楚。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "设计导游路线",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "导游要从学校出发，经过书店和公园，最后回到学校，每个地方只走一次。请设计一条合理的路线并说清楚。",
+  "options": null,
+  "answer": "从学校先向东走到书店，再向北走到公园，最后向南走回学校。答：学校→书店→公园→学校，不走重复路。",
+  "explanation": "路线要合理，按顺序说清地点，不走重复路。",
+  "unit": "三、1～6的表内除法",
+  "lesson": "设计导游路线",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用尺子量铅笔，铅笔左端对准0刻度，右端对着刻度6，铅笔长多少厘米？",
+  "options": [
+   "6厘米",
+   "5厘米",
+   "7厘米",
+   "0厘米"
+  ],
+  "answer": "0",
+  "explanation": "左端对准0刻度，右端对着几就是几厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "认识厘米及用厘米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "量物体时，物体左端对准刻度3，右端对着刻度8，物体长多少厘米？",
+  "options": [
+   "8厘米",
+   "3厘米",
+   "5厘米",
+   "11厘米"
+  ],
+  "answer": "2",
+  "explanation": "用大数减小数：8-3=5（厘米）。",
+  "unit": "四、厘米和米",
+  "lesson": "认识厘米及用厘米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用断尺量小棒，小棒左端对准刻度2，右端对着刻度9，小棒长多少厘米？",
+  "options": [
+   "9厘米",
+   "7厘米",
+   "2厘米",
+   "11厘米"
+  ],
+  "answer": "1",
+  "explanation": "断尺量物用大数减小数：9-2=7（厘米）。",
+  "unit": "四、厘米和米",
+  "lesson": "认识厘米及用厘米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "1厘米大约和食指的宽差不多。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "1厘米约是食指宽，可以用来比划。",
+  "unit": "四、厘米和米",
+  "lesson": "认识厘米及用厘米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "读数时眼睛斜着看刻度，读出的数也一定准确。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "读数时视线要正对刻度，不能斜看。",
+  "unit": "四、厘米和米",
+  "lesson": "认识厘米及用厘米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：8-3=______",
+  "options": null,
+  "answer": "5",
+  "explanation": "8减3等于5。",
+  "unit": "四、厘米和米",
+  "lesson": "认识厘米及用厘米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：12-7=______",
+  "options": null,
+  "answer": "5",
+  "explanation": "12减7等于5。",
+  "unit": "四、厘米和米",
+  "lesson": "认识厘米及用厘米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：36+27=______",
+  "options": null,
+  "answer": "63",
+  "explanation": "个位6+7=13，向十位进1，结果是63。",
+  "unit": "四、厘米和米",
+  "lesson": "认识厘米及用厘米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "物体左端对准刻度4，右端对着刻度10，长______厘米。",
+  "options": null,
+  "answer": "6",
+  "explanation": "大数减小数：10-4=6（厘米）。",
+  "unit": "四、厘米和米",
+  "lesson": "认识厘米及用厘米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "尺子上从刻度2到刻度9，一共长______厘米。",
+  "options": null,
+  "answer": "7",
+  "explanation": "9-2=7（厘米）。",
+  "unit": "四、厘米和米",
+  "lesson": "认识厘米及用厘米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用尺子量橡皮，橡皮左端对准0刻度，右端对着刻度4。橡皮长多少厘米？",
+  "options": null,
+  "answer": "4-0=4（厘米），答：橡皮长4厘米。",
+  "explanation": "左端对准0刻度，右端对着4就是4厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "认识厘米及用厘米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红用断尺量彩带，彩带左端对准刻度3，右端对着刻度9。彩带长多少厘米？",
+  "options": null,
+  "answer": "9-3=6（厘米），答：彩带长6厘米。",
+  "explanation": "断尺量物用大数减小数求长度。",
+  "unit": "四、厘米和米",
+  "lesson": "认识厘米及用厘米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "1米等于多少厘米？",
+  "options": [
+   "10厘米",
+   "100厘米",
+   "1000厘米",
+   "50厘米"
+  ],
+  "answer": "1",
+  "explanation": "1米=100厘米，是米和厘米的换算关系。",
+  "unit": "四、厘米和米",
+  "lesson": "认识米及用米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "量教室的长度，用哪个单位合适？",
+  "options": [
+   "厘米",
+   "米",
+   "分米",
+   "毫米"
+  ],
+  "answer": "1",
+  "explanation": "教室较长，量较长物体用米作单位。",
+  "unit": "四、厘米和米",
+  "lesson": "认识米及用米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用米尺量物体的长度时，应该怎样放？",
+  "options": [
+   "0刻度对准物体一端",
+   "1刻度对准物体一端",
+   "米尺随便放",
+   "0刻度对准物体中间"
+  ],
+  "answer": "0",
+  "explanation": "用米尺量时0刻度要对准物体的一端。",
+  "unit": "四、厘米和米",
+  "lesson": "认识米及用米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "两臂展开大约长1米。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "两臂展开的长度大约是1米。",
+  "unit": "四、厘米和米",
+  "lesson": "认识米及用米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "3米5厘米可以写成35厘米。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "3米5厘米应写成3米零5厘米，不是35厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "认识米及用米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1米=______厘米",
+  "options": null,
+  "answer": "100",
+  "explanation": "1米等于100厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "认识米及用米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "2米=______厘米",
+  "options": null,
+  "answer": "200",
+  "explanation": "1米=100厘米，2米就是200厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "认识米及用米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "300厘米=______米",
+  "options": null,
+  "answer": "3",
+  "explanation": "100厘米=1米，300厘米是3米。",
+  "unit": "四、厘米和米",
+  "lesson": "认识米及用米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "5米零8厘米=______厘米",
+  "options": null,
+  "answer": "508",
+  "explanation": "5米是500厘米，再加8厘米是508厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "认识米及用米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：48+35=______",
+  "options": null,
+  "answer": "83",
+  "explanation": "48加35，个位8+5=13进1，十位4+3+1=8，得83。",
+  "unit": "四、厘米和米",
+  "lesson": "认识米及用米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一根绳子长2米，剪去80厘米，还剩多少厘米？",
+  "options": null,
+  "answer": "2米=200厘米，200-80=120（厘米），答：还剩120厘米。",
+  "explanation": "先把2米换成200厘米，再减去80厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "认识米及用米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "黑板长3米，教室长比黑板长2米，教室长多少米？",
+  "options": null,
+  "answer": "3+2=5（米），答：教室长5米。",
+  "explanation": "求比3米多2米是多少，用加法计算。",
+  "unit": "四、厘米和米",
+  "lesson": "认识米及用米量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "两点之间可以画（　）条线段。",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "无数"
+  ],
+  "answer": "0",
+  "explanation": "两点之间只能画一条线段。",
+  "unit": "四、厘米和米",
+  "lesson": "认识线段",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "画一条长4厘米的线段，要从0刻度画到（　）。",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "1"
+  ],
+  "answer": "0",
+  "explanation": "从0刻度画到4刻度，长4厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "认识线段",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "线段是直的，可以量出长度。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "线段是直的，能量出长度。",
+  "unit": "四、厘米和米",
+  "lesson": "认识线段",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "弯曲的线也是线段。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "弯曲的线不是线段。",
+  "unit": "四、厘米和米",
+  "lesson": "认识线段",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一条线段有______个端点。",
+  "options": null,
+  "answer": "2|两",
+  "explanation": "线段有两个端点。",
+  "unit": "四、厘米和米",
+  "lesson": "认识线段",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "两点之间只能画______条线段。",
+  "options": null,
+  "answer": "1|一",
+  "explanation": "两点之间只能画一条线段。",
+  "unit": "四、厘米和米",
+  "lesson": "认识线段",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用尺子画线段，从0刻度画到6刻度，这条线段长______厘米。",
+  "options": null,
+  "answer": "6|六",
+  "explanation": "从0到6，长6厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "认识线段",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：3×4＝______。",
+  "options": null,
+  "answer": "12",
+  "explanation": "三四十二。",
+  "unit": "四、厘米和米",
+  "lesson": "认识线段",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：5×6＝______。",
+  "options": null,
+  "answer": "30",
+  "explanation": "五六三十。",
+  "unit": "四、厘米和米",
+  "lesson": "认识线段",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用尺子画了一条线段，从0刻度画到8刻度。这条线段长多少厘米？",
+  "options": null,
+  "answer": "8厘米。答：这条线段长8厘米。",
+  "explanation": "从0刻度到8刻度，长8厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "认识线段",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一条线段长5厘米，另一条线段长3厘米，两条线段一共长多少厘米？",
+  "options": null,
+  "answer": "5+3=8（厘米），答：一共长8厘米。",
+  "explanation": "把两条线段长度相加。",
+  "unit": "四、厘米和米",
+  "lesson": "认识线段",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一支铅笔大约长18（　）。",
+  "options": [
+   "米",
+   "厘米",
+   "分米",
+   "千米"
+  ],
+  "answer": "1",
+  "explanation": "铅笔比较短，用厘米作单位合适。",
+  "unit": "四、厘米和米",
+  "lesson": "用估量解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明的一步大约长50（　）。",
+  "options": [
+   "米",
+   "厘米",
+   "分米",
+   "千米"
+  ],
+  "answer": "1",
+  "explanation": "一步的长度比1米短，用厘米作单位合适。",
+  "unit": "四、厘米和米",
+  "lesson": "用估量解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "估一估，教室的门高大约是（　）。",
+  "options": [
+   "2厘米",
+   "2米",
+   "20米",
+   "20厘米"
+  ],
+  "answer": "1",
+  "explanation": "门比人高一些，大约2米。",
+  "unit": "四、厘米和米",
+  "lesson": "用估量解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "估计的结果要写“大约”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "估计不是准确测量，结果要写“大约”。",
+  "unit": "四、厘米和米",
+  "lesson": "用估量解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "估计一张课桌的长大约是60米。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "课桌长大约60厘米，不是60米。",
+  "unit": "四、厘米和米",
+  "lesson": "用估量解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1米＝______厘米。",
+  "options": null,
+  "answer": "100",
+  "explanation": "1米等于100厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "用估量解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "3米＝______厘米。",
+  "options": null,
+  "answer": "300",
+  "explanation": "1米是100厘米，3米是300厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "用估量解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：45＋27＝______。",
+  "options": null,
+  "answer": "72",
+  "explanation": "45加27，个位5＋7＝12，十位4＋2＋1＝7，得72。",
+  "unit": "四、厘米和米",
+  "lesson": "用估量解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "估一估：数学书的长大约是26______。",
+  "options": null,
+  "answer": "厘米",
+  "explanation": "数学书的长比1米短得多，用厘米作单位。",
+  "unit": "四、厘米和米",
+  "lesson": "用估量解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "爸爸的身高大约是1______75厘米。",
+  "options": null,
+  "answer": "米",
+  "explanation": "身高1米多，用米和厘米作单位。",
+  "unit": "四、厘米和米",
+  "lesson": "用估量解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红估一估自己的步长大约是50厘米。她走10步大约走多少厘米？合多少米？",
+  "options": null,
+  "answer": "50×10=500（厘米），500厘米=5米。答：大约走500厘米，合5米。",
+  "explanation": "每步50厘米，10步就是500厘米，即5米。",
+  "unit": "四、厘米和米",
+  "lesson": "用估量解决问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "1米和1厘米相比，下面说法正确的是（　）。",
+  "options": [
+   "1米比1厘米长99厘米",
+   "1米比1厘米长100厘米",
+   "1米和1厘米一样长",
+   "1米比1厘米短"
+  ],
+  "answer": "0",
+  "explanation": "1米=100厘米，100-1=99（厘米）。",
+  "unit": "四、厘米和米",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面三根绳子中，最长的是（　）。",
+  "options": [
+   "80厘米",
+   "1米",
+   "95厘米",
+   "1米10厘米"
+  ],
+  "answer": "3",
+  "explanation": "统一成厘米：100、110，1米10厘米最长。",
+  "unit": "四、厘米和米",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "线段是直的，有两个端点。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "线段是直的，并且有两个端点。",
+  "unit": "四、厘米和米",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "量物体时，尺子的0刻度可以不和物体的一端对齐。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "量物体时0刻度要对准起点。",
+  "unit": "四、厘米和米",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "200厘米＝______米",
+  "options": null,
+  "answer": "2",
+  "explanation": "100厘米=1米，200厘米=2米。",
+  "unit": "四、厘米和米",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：45＋38＝______",
+  "options": null,
+  "answer": "83",
+  "explanation": "45+38=83，个位满十向十位进1。",
+  "unit": "四、厘米和米",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一根绳子长1米，剪去30厘米，还剩______厘米。",
+  "options": null,
+  "answer": "70",
+  "explanation": "1米=100厘米，100-30=70（厘米）。",
+  "unit": "四、厘米和米",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "画一条5厘米长的线段，要先标出______个端点。",
+  "options": null,
+  "answer": "2|两",
+  "explanation": "线段有两个端点，画时要标出来。",
+  "unit": "四、厘米和米",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用1米长的绳子量桌子，量了2次正好量完。桌子长多少厘米？",
+  "options": null,
+  "answer": "1米=100厘米，100+100=200（厘米），答：桌子长200厘米。",
+  "explanation": "1米=100厘米，量2次就是200厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红身高1米20厘米，小刚身高115厘米。谁高？高多少厘米？",
+  "options": null,
+  "answer": "1米20厘米=120厘米，120-115=5（厘米），答：小红高，高5厘米。",
+  "explanation": "先统一单位再比较，120厘米比115厘米多5厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "整理和复习",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一拃是指（　　）。",
+  "options": [
+   "张开拇指到中指的距离",
+   "两臂平伸的长度",
+   "两脚间走出的距离",
+   "一只脚的长度"
+  ],
+  "answer": "0",
+  "explanation": "一拃是张开拇指到中指的距离。",
+  "unit": "四、厘米和米",
+  "lesson": "身体上的尺子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明的一拃比小红的一拃长，这说明（　　）。",
+  "options": [
+   "小明的手比小红大",
+   "一拃的长度因人而异",
+   "小红量错了",
+   "一拃的长度都一样"
+  ],
+  "answer": "1",
+  "explanation": "身体尺的长短因人而异。",
+  "unit": "四、厘米和米",
+  "lesson": "身体上的尺子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用身体尺估测前，要先（　　）。",
+  "options": [
+   "量出自己的身体尺",
+   "请别人帮忙量",
+   "估计一个数",
+   "不用量直接估"
+  ],
+  "answer": "0",
+  "explanation": "用身体尺估测要先量出自己的。",
+  "unit": "四、厘米和米",
+  "lesson": "身体上的尺子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "一庹是两臂平伸的长度。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "一庹就是两臂平伸的长度。",
+  "unit": "四、厘米和米",
+  "lesson": "身体上的尺子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "每个人的一步都一样长。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "身体尺长短因人而异，一步不一定一样长。",
+  "unit": "四、厘米和米",
+  "lesson": "身体上的尺子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一拃是张开拇指到______的距离。",
+  "options": null,
+  "answer": "中指",
+  "explanation": "一拃是张开拇指到中指的距离。",
+  "unit": "四、厘米和米",
+  "lesson": "身体上的尺子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "两臂平伸的长度叫一______。",
+  "options": null,
+  "answer": "庹",
+  "explanation": "两臂平伸的长度是一庹。",
+  "unit": "四、厘米和米",
+  "lesson": "身体上的尺子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一步是两脚间走出的______。",
+  "options": null,
+  "answer": "距离",
+  "explanation": "一步是两脚间走出的距离。",
+  "unit": "四、厘米和米",
+  "lesson": "身体上的尺子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：64－28＝______",
+  "options": null,
+  "answer": "36",
+  "explanation": "64减28等于36。",
+  "unit": "四、厘米和米",
+  "lesson": "身体上的尺子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红量出自己的一拃长12厘米，她用一拃量课桌长，正好量了5拃。课桌长多少厘米？",
+  "options": null,
+  "answer": "12×5=60（厘米），答：课桌长60厘米。",
+  "explanation": "用一拃长乘拃数，12×5=60厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "身体上的尺子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小刚量出自己的身高是1米20厘米，他的一庹比身高短10厘米。他的一庹长多少厘米？",
+  "options": null,
+  "answer": "1米20厘米=120厘米，120－10=110（厘米），答：一庹长110厘米。",
+  "explanation": "先换算成厘米，再减去10厘米。",
+  "unit": "四、厘米和米",
+  "lesson": "身体上的尺子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "量一拃的长度，应该从拇指尖量到（　）。",
+  "options": [
+   "中指尖",
+   "食指尖",
+   "小指尖",
+   "手腕"
+  ],
+  "answer": "0",
+  "explanation": "一拃是拇指尖到中指尖的距离。",
+  "unit": "四、厘米和米",
+  "lesson": "测量一些身体上的长度",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "量身高时，尺子应该（　）。",
+  "options": [
+   "斜着放",
+   "拉直贴紧",
+   "松松地放",
+   "随便放"
+  ],
+  "answer": "1",
+  "explanation": "测量时尺子要拉直贴紧，结果才准。",
+  "unit": "四、厘米和米",
+  "lesson": "测量一些身体上的长度",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明量步长，记录成“5”，这样写（　）。",
+  "options": [
+   "对，数字清楚",
+   "对，不用写单位",
+   "不对，要写清单位",
+   "不对，应该写5米"
+  ],
+  "answer": "2",
+  "explanation": "记录结果要写清数字和单位。",
+  "unit": "四、厘米和米",
+  "lesson": "测量一些身体上的长度",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "量一庹时，两臂要平伸，量两指尖之间的距离。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "一庹是两臂平伸时两指尖的距离。",
+  "unit": "四、厘米和米",
+  "lesson": "测量一些身体上的长度",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "量身高时，从脚底量到头顶，尺子可以斜着放。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "尺子要拉直贴紧，不能斜着放。",
+  "unit": "四、厘米和米",
+  "lesson": "测量一些身体上的长度",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "量一拃，从拇指尖到______。",
+  "options": null,
+  "answer": "中指尖",
+  "explanation": "一拃是拇指尖到中指尖的长度。",
+  "unit": "四、厘米和米",
+  "lesson": "测量一些身体上的长度",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "量步长，从脚尖到______。",
+  "options": null,
+  "answer": "脚尖",
+  "explanation": "步长是脚尖到脚尖的距离。",
+  "unit": "四、厘米和米",
+  "lesson": "测量一些身体上的长度",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "量身高，从脚底到______。",
+  "options": null,
+  "answer": "头顶",
+  "explanation": "身高是从脚底到头顶的长度。",
+  "unit": "四、厘米和米",
+  "lesson": "测量一些身体上的长度",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红量一拃长12厘米，量课桌长正好5拃。课桌长多少厘米？",
+  "options": null,
+  "answer": "12×5=60（厘米），答：课桌长60厘米。",
+  "explanation": "5个12厘米相加，用乘法计算。",
+  "unit": "四、厘米和米",
+  "lesson": "测量一些身体上的长度",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明量步长是50厘米，他走4步，一共走多少厘米？",
+  "options": null,
+  "answer": "50×4=200（厘米），答：一共走200厘米。",
+  "explanation": "4个50厘米相加，用乘法计算。",
+  "unit": "四、厘米和米",
+  "lesson": "测量一些身体上的长度",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用一拃量课桌的长，要先做什么？",
+  "options": [
+   "先量一拃有多长",
+   "直接量课桌",
+   "先数一数有几拃",
+   "先量课桌的宽"
+  ],
+  "answer": "0",
+  "explanation": "用一拃量物体前，要先知道一拃的长度。",
+  "unit": "四、厘米和米",
+  "lesson": "寻找、测量、运用身体尺",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用步测教室的长，应该怎么做？",
+  "options": [
+   "数一数走了几步",
+   "用尺子量步长",
+   "先量教室的宽",
+   "用一拃量"
+  ],
+  "answer": "0",
+  "explanation": "步测教室长要数步数。",
+  "unit": "四、厘米和米",
+  "lesson": "寻找、测量、运用身体尺",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "估测的结果为什么要写“大约”？",
+  "options": [
+   "因为估测不是精确测量",
+   "因为估测很准确",
+   "因为老师要求写",
+   "因为尺子不准"
+  ],
+  "answer": "0",
+  "explanation": "估测结果不是精确值，所以写“大约”。",
+  "unit": "四、厘米和米",
+  "lesson": "寻找、测量、运用身体尺",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "用身体尺估测后，要用尺子量一量验证。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "估测后要用尺子验证。",
+  "unit": "四、厘米和米",
+  "lesson": "寻找、测量、运用身体尺",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "不同人的一拃长度是一样的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "不同人的身体尺长度不同。",
+  "unit": "四、厘米和米",
+  "lesson": "寻找、测量、运用身体尺",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "5×6＝______",
+  "options": null,
+  "answer": "30",
+  "explanation": "5乘6等于30。",
+  "unit": "四、厘米和米",
+  "lesson": "寻找、测量、运用身体尺",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "量教室的长，用______尺比较合适。",
+  "options": null,
+  "answer": "步",
+  "explanation": "教室较长，用步尺合适。",
+  "unit": "四、厘米和米",
+  "lesson": "寻找、测量、运用身体尺",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明的一拃长12厘米，他用一拃量课桌长，量了5拃。课桌长大约多少厘米？",
+  "options": null,
+  "answer": "12×5=60（厘米），答：课桌长大约60厘米。",
+  "explanation": "一拃长乘拃数得大约长度。",
+  "unit": "四、厘米和米",
+  "lesson": "寻找、测量、运用身体尺",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红走一步大约40厘米，她沿教室的长走了10步。教室的长大约多少厘米？",
+  "options": null,
+  "answer": "40×10=400（厘米），答：教室的长大约400厘米。",
+  "explanation": "步长乘步数得大约长度。",
+  "unit": "四、厘米和米",
+  "lesson": "寻找、测量、运用身体尺",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "关于7的乘法口诀，下面说法正确的是（ ）。",
+  "options": [
+   "7的乘法口诀一共有6句",
+   "一七得七，积不满十要写“得”",
+   "七七四十九，积不满十",
+   "每句口诀只能写一道乘法算式"
+  ],
+  "answer": "1",
+  "explanation": "7的口诀共7句，积不满十才写“得”，一句口诀可写两道乘法算式。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "7的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算7×8时，想的口诀是（ ）。",
+  "options": [
+   "七八五十六",
+   "七八五十四",
+   "八七五十六",
+   "七八四十八"
+  ],
+  "answer": "0",
+  "explanation": "7×8用口诀“七八五十六”计算。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "7的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面口诀中，积是42的是（ ）。",
+  "options": [
+   "六七四十二",
+   "七六四十二",
+   "六六三十六",
+   "七七四十九"
+  ],
+  "answer": "0",
+  "explanation": "六七四十二，6×7=42。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "7的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "7的乘法口诀中，相邻两句的积相差7。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "7的口诀相邻两句积依次多7。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "7的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "口诀“一七得七”中的“得”字可以去掉，写成“一七七”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "积不满十时口诀要写“得”，不能去掉。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "7的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：7×6＝______",
+  "options": null,
+  "answer": "42",
+  "explanation": "用口诀“六七四十二”计算。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "7的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：7×9＝______",
+  "options": null,
+  "answer": "63",
+  "explanation": "用口诀“七九六十三”计算。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "7的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：7×8＝______",
+  "options": null,
+  "answer": "56",
+  "explanation": "用口诀“七八五十六”计算。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "7的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口诀“四七二十八”可以写两道乘法算式：4×7＝28和______。",
+  "options": null,
+  "answer": "7×4=28|7×4＝28",
+  "explanation": "一句口诀可写两道乘法算式。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "7的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按规律填数：7、14、21、______、35。",
+  "options": null,
+  "answer": "28",
+  "explanation": "相邻两数相差7，21+7=28。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "7的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盒有7支彩笔，5盒一共有多少支彩笔？",
+  "options": null,
+  "answer": "7×5=35（支），答：一共有35支彩笔。",
+  "explanation": "求5个7是多少，用乘法计算。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "7的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有42个苹果，每7个装一盘，可以装几盘？",
+  "options": null,
+  "answer": "42÷7=6（盘），答：可以装6盘。",
+  "explanation": "把42按每7个一份平均分，用除法计算。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "7的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "8的乘法口诀一共有几句？",
+  "options": [
+   "7句",
+   "8句",
+   "9句",
+   "6句"
+  ],
+  "answer": "1",
+  "explanation": "8的乘法口诀从一八得八到八八六十四，共8句。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "8的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算8×5和5×8，可以用哪一句口诀？",
+  "options": [
+   "五八四十",
+   "八五得四十",
+   "五八得四十",
+   "八八六十四"
+  ],
+  "answer": "0",
+  "explanation": "8×5和5×8都用口诀“五八四十”。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "8的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "八八六十四，下面哪个写法正确？",
+  "options": [
+   "8×8=64",
+   "8×8=46",
+   "8+8=64",
+   "8×8=68"
+  ],
+  "answer": "0",
+  "explanation": "八八六十四表示8×8=64，积是64。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "8的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "8的乘法口诀中，只有“一八得八”带“得”字。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "一八得八积不满十，要读“得”，其余口诀不带“得”。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "8的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "相邻两句8的乘法口诀，积相差6。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "相邻两句口诀的积相差8，不是6。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "8的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：8×3＝______",
+  "options": null,
+  "answer": "24",
+  "explanation": "三八二十四，8×3=24。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "8的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：8×7＝______",
+  "options": null,
+  "answer": "56",
+  "explanation": "七八五十六，8×7=56。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "8的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：8×6＝______",
+  "options": null,
+  "answer": "48",
+  "explanation": "六八四十八，8×6=48。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "8的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "8×4＝32，8×5＝______",
+  "options": null,
+  "answer": "40",
+  "explanation": "相邻两句口诀积相差8，32+8=40。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "8的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口诀“______八四十八”中应填几？",
+  "options": null,
+  "answer": "六",
+  "explanation": "六八四十八，所以填“六”。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "8的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盒有8支彩笔，5盒一共有多少支彩笔？",
+  "options": null,
+  "answer": "8×5=40（支），答：一共有40支彩笔。",
+  "explanation": "用口诀五八四十求积。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "8的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明每天读8页书，7天一共读多少页？",
+  "options": null,
+  "answer": "8×7=56（页），答：7天一共读56页。",
+  "explanation": "用口诀七八五十六求积。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "8的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪一句是9的乘法口诀？",
+  "options": [
+   "六九五十四",
+   "七九六十三",
+   "八九七十二",
+   "五九四十五"
+  ],
+  "answer": "0",
+  "explanation": "六九五十四是9的乘法口诀，其余不是。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "9的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "9的乘法口诀一共有几句？",
+  "options": [
+   "7句",
+   "8句",
+   "9句",
+   "10句"
+  ],
+  "answer": "2",
+  "explanation": "9的乘法口诀从一九得九到九九八十一，共9句。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "9的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算9×6，想哪句口诀？",
+  "options": [
+   "六九五十四",
+   "五九四十五",
+   "七九六十三",
+   "六八四十八"
+  ],
+  "answer": "0",
+  "explanation": "9×6用口诀六九五十四计算。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "9的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "9的乘法口诀中，只有“一九得九”带“得”字。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "一九得九积是一位数，其余积是两位数，不带“得”。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "9的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "相邻两句9的乘法口诀，积相差8。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "相邻两句口诀的积相差9，不是8。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "9的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：9×4＝______",
+  "options": null,
+  "answer": "36",
+  "explanation": "四九三十六，所以9×4＝36。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "9的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：63÷9＝______",
+  "options": null,
+  "answer": "7",
+  "explanation": "七九六十三，所以63÷9＝7。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "9的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：9×8＝______",
+  "options": null,
+  "answer": "72",
+  "explanation": "八九七十二，竖式计算结果是72。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "9的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "9的乘法口诀中，积的十位与个位上的数相加，和是______。",
+  "options": null,
+  "answer": "9",
+  "explanation": "如18、27、36等，十位与个位和都是9。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "9的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按规律填数：9，18，27，36，______，54。",
+  "options": null,
+  "answer": "45",
+  "explanation": "相邻两数相差9，36＋9＝45。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "9的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盒有9个鸡蛋，5盒一共有多少个鸡蛋？",
+  "options": null,
+  "answer": "9×5=45（个），答：一共有45个鸡蛋。",
+  "explanation": "求5个9是多少，用乘法计算。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "9的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有72本书，平均分给9个小组，每个小组分到多少本？",
+  "options": null,
+  "answer": "72÷9=8（本），答：每个小组分到8本。",
+  "explanation": "把72平均分成9份，用除法计算。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "9的乘法口诀",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 56÷7 时，应该想哪句乘法口诀？",
+  "options": [
+   "七八五十六",
+   "七七四十九",
+   "六八四十八",
+   "七八五十四"
+  ],
+  "answer": "0",
+  "explanation": "56÷7 想 7 乘几得 56，用口诀七八五十六。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用7、8的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪道算式的商是 7？",
+  "options": [
+   "56÷8",
+   "49÷7",
+   "48÷8",
+   "42÷7"
+  ],
+  "answer": "1",
+  "explanation": "49÷7 想七乘七得四十九，商是 7。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用7、8的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "根据口诀“六八四十八”，可以写出下面哪组除法算式？",
+  "options": [
+   "48÷6=8 和 48÷8=6",
+   "48÷6=8 和 48÷6=8",
+   "48÷8=6 和 48÷8=6",
+   "48÷6=7 和 48÷8=7"
+  ],
+  "answer": "0",
+  "explanation": "一句口诀可写两道除法算式：48÷6=8 和 48÷8=6。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用7、8的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 56÷7 和 56÷8 时，都用口诀“七八五十六”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "56÷7 想七八五十六，56÷8 也想七八五十六。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用7、8的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "被除数相同，除数不同，商一定相同。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "如 56÷7=8，56÷8=7，被除数相同除数不同商不同。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用7、8的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：42÷7＝______",
+  "options": null,
+  "answer": "6",
+  "explanation": "想六七四十二，所以 42÷7=6。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用7、8的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：64÷8＝______",
+  "options": null,
+  "answer": "8",
+  "explanation": "想八八六十四，所以 64÷8=8。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用7、8的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：35÷7＝______",
+  "options": null,
+  "answer": "5",
+  "explanation": "想五七三十五，所以 35÷7=5。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用7、8的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：72÷8＝______",
+  "options": null,
+  "answer": "9",
+  "explanation": "想八九七十二，所以 72÷8=9。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用7、8的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "根据口诀“七八五十六”，写出两道除法算式：56÷7＝______，56÷8＝______",
+  "options": null,
+  "answer": "8|7",
+  "explanation": "七八五十六，56÷7=8，56÷8=7。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用7、8的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有 56 个苹果，平均分给 7 个小朋友，每个小朋友分几个？",
+  "options": null,
+  "answer": "56÷7=8（个），答：每个小朋友分 8 个。",
+  "explanation": "用 56÷7，想七八五十六，商是 8。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用7、8的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有 48 朵花，每 8 朵扎成一束，可以扎几束？",
+  "options": null,
+  "answer": "48÷8=6（束），答：可以扎 6 束。",
+  "explanation": "用 48÷8，想六八四十八，商是 6。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用7、8的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 45÷9 时，想哪句口诀？",
+  "options": [
+   "五九四十五",
+   "六九五十四",
+   "四九三十六",
+   "九九八十一"
+  ],
+  "answer": "0",
+  "explanation": "因为 5×9=45，所以想五九四十五。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用9的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪道题的商是 8？",
+  "options": [
+   "72÷9",
+   "63÷9",
+   "81÷9",
+   "54÷9"
+  ],
+  "answer": "0",
+  "explanation": "八九七十二，所以 72÷9=8。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用9的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用口诀“六九五十四”可以写出的除法算式是？",
+  "options": [
+   "54÷9=6",
+   "54÷6=9",
+   "45÷9=5",
+   "63÷9=7"
+  ],
+  "answer": "0",
+  "explanation": "六九五十四，除数是9时商是6。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用9的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 36÷9 时，想“四九三十六”，商是 4。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "四九三十六，所以 36÷9=4。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用9的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "一句九的乘法口诀只能写出一道除法算式。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "一句口诀通常可以写出两道除法算式。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用9的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：27÷9＝______",
+  "options": null,
+  "answer": "3",
+  "explanation": "三九二十七，所以商是3。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用9的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：72÷9＝______",
+  "options": null,
+  "answer": "8",
+  "explanation": "八九七十二，所以商是8。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用9的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：63÷9＝______",
+  "options": null,
+  "answer": "7",
+  "explanation": "七九六十三，所以商是7。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用9的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "根据口诀“五九四十五”，写出两道除法算式：45÷9＝______，45÷5＝______",
+  "options": null,
+  "answer": "5|9",
+  "explanation": "五九四十五，45÷9=5，45÷5=9。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用9的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "验算 54÷9＝6，用乘法算式：6×9＝______",
+  "options": null,
+  "answer": "54",
+  "explanation": "商乘除数等于被除数，6×9=54。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用9的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有 81 个苹果，平均分给 9 个小朋友，每个小朋友分几个？",
+  "options": null,
+  "answer": "81÷9=9（个），答：每个小朋友分9个。",
+  "explanation": "九九八十一，81÷9=9。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用9的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "老师买来 63 支铅笔，平均分给 9 个小组，每个小组分几支？",
+  "options": null,
+  "answer": "63÷9=7（支），答：每个小组分7支。",
+  "explanation": "七九六十三，63÷9=7。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "用9的乘法口诀求商",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明有3盒铅笔，每盒6支。他送给同学5支，还剩多少支？先算什么？",
+  "options": [
+   "3×6=18（支）",
+   "18-5=13（支）",
+   "3+6=9（支）",
+   "6-5=1（支）"
+  ],
+  "answer": "0",
+  "explanation": "第一问要先求一共有多少支，用3×6。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "解决连续两问的问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "每盘放4个苹果，有5盘。吃掉8个后还剩多少个？正确算式是？",
+  "options": [
+   "4×5-8",
+   "4×5+8",
+   "4+5-8",
+   "8-4×5"
+  ],
+  "answer": "0",
+  "explanation": "先求总数4×5，再减去吃掉的8个。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "解决连续两问的问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "有24个气球，平均分给6个小朋友，每人分几个？如果每人再吹2个，一共吹几个？第二问要用到哪个结果？",
+  "options": [
+   "24÷6=4（个）",
+   "24-6=18（个）",
+   "6+2=8（个）",
+   "24÷2=12（个）"
+  ],
+  "answer": "0",
+  "explanation": "第二问要用第一问每人分4个的结果。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "解决连续两问的问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "解决连续两问的问题时，第一问的答案可以作为第二问的条件。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "第一问的结果就是第二问要用的条件。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "解决连续两问的问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "连续两问的题，只要算出第一问，第二问可以不用写答。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "两问都要写答，答语要完整。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "解决连续两问的问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：7×8＝______",
+  "options": null,
+  "answer": "56",
+  "explanation": "七八五十六。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "解决连续两问的问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：45÷5＝______",
+  "options": null,
+  "answer": "9",
+  "explanation": "五九四十五，45÷5=9。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "解决连续两问的问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "每盒有8块糖，4盒一共有______块。",
+  "options": null,
+  "answer": "32",
+  "explanation": "4个8相加，8×4=32。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "解决连续两问的问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "有36本书，平均分给9个班，每班______本。",
+  "options": null,
+  "answer": "4",
+  "explanation": "四九三十六，36÷9=4。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "解决连续两问的问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每排种6棵树，种了4排。后来又种了7棵，一共种了多少棵？",
+  "options": null,
+  "answer": "6×4=24（棵），24+7=31（棵），答：一共种了31棵。",
+  "explanation": "先求4排的棵数，再加后来种的7棵。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "解决连续两问的问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有5盒乒乓球，每盒9个。借给同学12个，还剩多少个？",
+  "options": null,
+  "answer": "5×9=45（个），45-12=33（个），答：还剩33个。",
+  "explanation": "先求总数45个，再减去借出的12个。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "解决连续两问的问题",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪句口诀的积要加“得”字？",
+  "options": [
+   "三七二十一",
+   "四八三十二",
+   "二七十四",
+   "三三得九"
+  ],
+  "answer": "3",
+  "explanation": "积不满十的口诀要加“得”字，三三得九。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内乘法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "“七八五十六”这句口诀可以写出几道乘法算式？",
+  "options": [
+   "1道",
+   "2道",
+   "3道",
+   "4道"
+  ],
+  "answer": "1",
+  "explanation": "一句口诀能写两道乘法算式：7×8=56和8×7=56。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内乘法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "求“5个9相加的和”，下面哪个算式正确？",
+  "options": [
+   "5+9",
+   "9-5",
+   "5×9",
+   "9÷5"
+  ],
+  "answer": "2",
+  "explanation": "求几个相同加数的和用乘法，5个9相加写成5×9。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内乘法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "“六八四十八”这句口诀可以写出6×8=48和8×6=48两道算式。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "一句口诀能写两道乘法算式，说法正确。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内乘法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "“七九六十三”中，7和9都叫作积。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "7和9是乘数，63才是积。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内乘法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：7×8＝______",
+  "options": null,
+  "answer": "56",
+  "explanation": "七八五十六。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内乘法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：9×6＝______",
+  "options": null,
+  "answer": "54",
+  "explanation": "六九五十四。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内乘法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：48×7＝______",
+  "options": null,
+  "answer": "336",
+  "explanation": "48×7，先算8×7=56，再算40×7=280，合起来336。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内乘法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在乘法算式 8×9＝72 中，8和9叫作______。",
+  "options": null,
+  "answer": "乘数",
+  "explanation": "乘法算式中相乘的两个数叫乘数。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内乘法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按顺序填口诀：七九六十三，八九______。",
+  "options": null,
+  "answer": "七十二",
+  "explanation": "八九七十二，按顺序背口诀。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内乘法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盒有8块糖，7盒一共有多少块糖？",
+  "options": null,
+  "answer": "8×7=56（块），答：一共有56块糖。",
+  "explanation": "求7个8的和用乘法，七八五十六。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内乘法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每排种9棵树，6排一共种多少棵树？",
+  "options": null,
+  "answer": "9×6=54（棵），答：一共种54棵树。",
+  "explanation": "求6个9的和用乘法，六九五十四。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内乘法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 24÷6 时，想哪句乘法口诀？",
+  "options": [
+   "四六二十四",
+   "六六三十六",
+   "三四十二",
+   "三八二十四"
+  ],
+  "answer": "0",
+  "explanation": "想几乘6得24，用口诀四六二十四。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内除法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "根据口诀“七八五十六”，可以写出的除法算式是（ ）。",
+  "options": [
+   "56÷7=8",
+   "56÷8=7",
+   "7×8=56",
+   "56÷6=9"
+  ],
+  "answer": "0",
+  "explanation": "口诀七八五十六可写56÷7=8和56÷8=7。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内除法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把 18 个苹果平均分给 3 个小朋友，每人分几个？列式正确的是（ ）。",
+  "options": [
+   "18÷3=6",
+   "18÷6=3",
+   "18-3=15",
+   "3×6=18"
+  ],
+  "answer": "0",
+  "explanation": "平均分用除法，18÷3=6，每人分6个。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内除法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 36÷4 时，可以想“四九三十六”，所以商是 9。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "想4乘几得36，四九三十六，商是9。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内除法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：56÷8＝______",
+  "options": null,
+  "answer": "7",
+  "explanation": "想七八五十六，56÷8=7。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内除法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把 27 个桃子平均分成 9 份，每份是______个。",
+  "options": null,
+  "answer": "3",
+  "explanation": "平均分用除法，27÷9=3，每份3个。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内除法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用商乘除数验算：45÷5＝9，验算 9×5＝______。",
+  "options": null,
+  "answer": "45",
+  "explanation": "商乘除数等于被除数，9×5=45。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内除法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有 32 个气球，平均分给 4 个小组，每个小组分几个？",
+  "options": null,
+  "answer": "32÷4=8（个），答：每个小组分8个。",
+  "explanation": "平均分用除法，32÷4=8。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内除法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了 6 盒鸡蛋，每盒 8 个，一共多少个？如果平均分给 4 人，每人几个？",
+  "options": null,
+  "answer": "6×8=48（个），48÷4=12（个），答：一共48个，每人12个。",
+  "explanation": "先求总数，再平均分用除法。",
+  "unit": "五、7～9的表内乘、除法",
+  "lesson": "整理和复习（表内除法）",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算35＋27时，个位5＋7＝12，应该怎样写？",
+  "options": [
+   "个位写2，向十位进1",
+   "个位写12，十位不变",
+   "个位写2，不向十位进",
+   "个位写1，向十位进2"
+  ],
+  "answer": "0",
+  "explanation": "个位满十要向十位进1，个位写2。",
+  "unit": "六、复习与关联",
+  "lesson": "数与运算",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算52－28时，个位2减8不够减，应该怎么办？",
+  "options": [
+   "从十位退1，个位算12－8",
+   "个位算8－2",
+   "向十位借2，个位算12－8",
+   "把52看成50再减"
+  ],
+  "answer": "0",
+  "explanation": "个位不够减，从十位退1当10，12－8＝4。",
+  "unit": "六、复习与关联",
+  "lesson": "数与运算",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算6＋3×4时，先算什么？",
+  "options": [
+   "先算6＋3",
+   "先算3×4",
+   "从左往右先算6＋3",
+   "先算6×4"
+  ],
+  "answer": "1",
+  "explanation": "乘加要先算乘法，再算加法。",
+  "unit": "六、复习与关联",
+  "lesson": "数与运算",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算100以内加减法时，相同数位要对齐。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "相同数位对齐才能正确相加减。",
+  "unit": "六、复习与关联",
+  "lesson": "数与运算",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算20－8＋5时，要先算8＋5。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "加减混合按从左到右，先算20－8。",
+  "unit": "六、复习与关联",
+  "lesson": "数与运算",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：46＋38＝______",
+  "options": null,
+  "answer": "84",
+  "explanation": "个位6＋8＝14，向十位进1，得84。",
+  "unit": "六、复习与关联",
+  "lesson": "数与运算",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：73－29＝______",
+  "options": null,
+  "answer": "44",
+  "explanation": "个位3减9不够，退1当10，得44。",
+  "unit": "六、复习与关联",
+  "lesson": "数与运算",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：58＋26＝______",
+  "options": null,
+  "answer": "84",
+  "explanation": "个位8＋6＝14进1，十位5＋2＋1＝8。",
+  "unit": "六、复习与关联",
+  "lesson": "数与运算",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "脱式计算：45－18＋27＝______",
+  "options": null,
+  "answer": "54",
+  "explanation": "先算45－18＝27，再算27＋27＝54。",
+  "unit": "六、复习与关联",
+  "lesson": "数与运算",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "计算：7×5－9＝______",
+  "options": null,
+  "answer": "26",
+  "explanation": "先算乘法7×5＝35，再算35－9＝26。",
+  "unit": "六、复习与关联",
+  "lesson": "数与运算",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了3袋苹果，每袋6个，又买了8个梨。一共买了多少个水果？",
+  "options": null,
+  "answer": "3×6＝18（个），18＋8＝26（个），答：一共26个水果。",
+  "explanation": "先算苹果3×6，再加梨的个数。",
+  "unit": "六、复习与关联",
+  "lesson": "数与运算",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角有50本书，借走18本，又还回9本。现在有多少本？",
+  "options": null,
+  "answer": "50－18＝32（本），32＋9＝41（本），答：现在有41本。",
+  "explanation": "按从左到右先减后加。",
+  "unit": "六、复习与关联",
+  "lesson": "数与运算",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明有8支铅笔，小红比小明多3支。小红有几支铅笔？",
+  "options": [
+   "5支",
+   "8支",
+   "11支",
+   "24支"
+  ],
+  "answer": "2",
+  "explanation": "求比一个数多几，用加法：8+3=11（支）。",
+  "unit": "六、复习与关联",
+  "lesson": "数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小丽有12本书，小刚有7本书。小丽比小刚多几本？",
+  "options": [
+   "5本",
+   "19本",
+   "7本",
+   "12本"
+  ],
+  "answer": "0",
+  "explanation": "求两个数相差多少，用大数减小数：12-7=5（本）。",
+  "unit": "六、复习与关联",
+  "lesson": "数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求比一个数少几，用减法计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "求比一个数少几，用这个数减去少的数。",
+  "unit": "六、复习与关联",
+  "lesson": "数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求一个数的几倍是多少，用加法计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "求一个数的几倍是多少，应该用乘法计算。",
+  "unit": "六、复习与关联",
+  "lesson": "数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：15－8＝______",
+  "options": null,
+  "answer": "7",
+  "explanation": "15减8，得7。",
+  "unit": "六、复习与关联",
+  "lesson": "数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：27＋36＝______",
+  "options": null,
+  "answer": "63",
+  "explanation": "个位7+6=13，向十位进1，十位2+3+1=6，得63。",
+  "unit": "六、复习与关联",
+  "lesson": "数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "8的3倍是______。",
+  "options": null,
+  "answer": "24",
+  "explanation": "求8的3倍是多少，用乘法：8×3=24。",
+  "unit": "六、复习与关联",
+  "lesson": "数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "比9多5的数是______。",
+  "options": null,
+  "answer": "14",
+  "explanation": "求比9多5，用加法：9+5=14。",
+  "unit": "六、复习与关联",
+  "lesson": "数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了5袋苹果，每袋6个。一共有多少个苹果？",
+  "options": null,
+  "answer": "6×5=30（个），答：一共有30个苹果。",
+  "explanation": "求5个6相加，用乘法计算。",
+  "unit": "六、复习与关联",
+  "lesson": "数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小华有9张邮票，小明的邮票比小华少4张。小明有多少张邮票？",
+  "options": null,
+  "answer": "9－4=5（张），答：小明有5张邮票。",
+  "explanation": "求比9少4，用减法计算。",
+  "unit": "六、复习与关联",
+  "lesson": "数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用直尺量铅笔，铅笔左端对着刻度0，右端对着刻度8，铅笔长多少？",
+  "options": [
+   "8厘米",
+   "7厘米",
+   "9厘米",
+   "80厘米"
+  ],
+  "answer": "0",
+  "explanation": "从0刻度开始量，右端对着几就是几厘米。",
+  "unit": "六、复习与关联",
+  "lesson": "图形的位置和与测量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明站在桌子前面看桌子上的杯子，小红站在桌子后面看。她们看到的杯子形状（　）。",
+  "options": [
+   "一定相同",
+   "可能不同",
+   "一定不同",
+   "和位置无关"
+  ],
+  "answer": "1",
+  "explanation": "从不同位置看物体，看到的形状可能不同。",
+  "unit": "六、复习与关联",
+  "lesson": "图形的位置和与测量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "量物体长度时，物体的一端要对准直尺的0刻度。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "从0刻度开始量，读数才准确。",
+  "unit": "六、复习与关联",
+  "lesson": "图形的位置和与测量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "1米等于10厘米。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "1米等于100厘米，不是10厘米。",
+  "unit": "六、复习与关联",
+  "lesson": "图形的位置和与测量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：56＋38＝______。",
+  "options": null,
+  "answer": "94",
+  "explanation": "个位6+8=14，向十位进1，得94。",
+  "unit": "六、复习与关联",
+  "lesson": "图形的位置和与测量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：100－47＝______。",
+  "options": null,
+  "answer": "53",
+  "explanation": "100减47，个位不够减，得53。",
+  "unit": "六、复习与关联",
+  "lesson": "图形的位置和与测量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一根绳子长2米，剪去60厘米，还剩多少厘米？",
+  "options": null,
+  "answer": "2米=200厘米，200－60=140（厘米），答：还剩140厘米。",
+  "explanation": "先把2米换成200厘米，再减去60厘米。",
+  "unit": "六、复习与关联",
+  "lesson": "图形的位置和与测量",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "教室黑板长3米，讲台长1米。黑板比讲台长多少厘米？",
+  "options": null,
+  "answer": "3米=300厘米，1米=100厘米，300－100=200（厘米），答：长200厘米。",
+  "explanation": "先统一成厘米，再相减求差。",
+  "unit": "六、复习与关联",
+  "lesson": "图形的位置和与测量",
+  "term": "A"
+ }
+]

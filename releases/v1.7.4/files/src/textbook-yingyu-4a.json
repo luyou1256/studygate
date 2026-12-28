@@ -1,0 +1,3169 @@
+[
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：",
+  "options": [
+   "My family are big.",
+   "My family is big.",
+   "My family big.",
+   "My family am big."
+  ],
+  "answer": "1",
+  "explanation": "family作整体时谓语用单数is。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part A How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "在口语中，我们通常用哪个词称呼“爸爸”？",
+  "options": [
+   "father",
+   "dad",
+   "grandpa",
+   "uncle"
+  ],
+  "answer": "1",
+  "explanation": "dad是口语中对爸爸的称呼，father更正式。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part A How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "“grandmother”可以缩写为：",
+  "options": [
+   "grandma",
+   "grandpa",
+   "mother",
+   "mum"
+  ],
+  "answer": "0",
+  "explanation": "grandmother可缩写为grandma，grandpa是爷爷。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part A How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问对方家里有多少人，应该说：",
+  "options": [
+   "How many people are there in your family?",
+   "How many people is there in your family?",
+   "How much people are there in your family?",
+   "How many family are there in your family?"
+  ],
+  "answer": "0",
+  "explanation": "问家庭人数用How many people are there in your family?",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part A How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This is my mother.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "介绍家人用This is my...，this is不缩写。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part A How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This's my father.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "this is不能缩写为this's。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part A How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：爷爷 ______",
+  "options": null,
+  "answer": "grandpa|grandfather",
+  "explanation": "grandfather可缩写为grandpa。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part A How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My family ______ (be) big.",
+  "options": null,
+  "answer": "is",
+  "explanation": "family作整体时谓语用单数is。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part A How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：这是我的表妹。This is my ______.",
+  "options": null,
+  "answer": "cousin",
+  "explanation": "cousin不分男女，表示堂/表兄弟姐妹。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part A How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：姑姑 ______",
+  "options": null,
+  "answer": "aunt",
+  "explanation": "aunt指父母的姐妹，即姑姑或姨妈。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part A How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is, This, my, grandpa (.)",
+  "options": null,
+  "answer": "This is my grandpa.",
+  "explanation": "介绍家人用This is my...，grandpa是爷爷。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part A How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我家有四口人。",
+  "options": null,
+  "answer": "There are four people in my family.",
+  "explanation": "问家庭人数用How many people are there in your family? 回答用There are...",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part A How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：I can help my mum ______ dinner.",
+  "options": [
+   "cook",
+   "cooks",
+   "cooking",
+   "to cook"
+  ],
+  "answer": "0",
+  "explanation": "help 后接动词原形，help my mum cook 是固定搭配。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part B How can we help our family?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：What can you do at home? — I can ______ the floor.",
+  "options": [
+   "sweep",
+   "sweeps",
+   "sweeping",
+   "to sweep"
+  ],
+  "answer": "0",
+  "explanation": "can 后接动词原形，sweep the floor 表示扫地。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part B How can we help our family?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：He ______ his mum at home.",
+  "options": [
+   "help",
+   "helps",
+   "helping",
+   "to help"
+  ],
+  "answer": "1",
+  "explanation": "主语 He 是第三人称单数，动词 help 要加 s。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part B How can we help our family?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：I can't ______ the dishes now.",
+  "options": [
+   "wash",
+   "washes",
+   "washing",
+   "to wash"
+  ],
+  "answer": "0",
+  "explanation": "can't 后接动词原形，wash the dishes 表示洗碗。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part B How can we help our family?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I can help my dad clean the room.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "help 后接动词原形，clean the room 是家务短语。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part B How can we help our family?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She can sweeps the floor.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "can 后接动词原形，不能用 sweeps。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part B How can we help our family?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：扫地 ______ the floor",
+  "options": null,
+  "answer": "sweep",
+  "explanation": "sweep the floor 是“扫地”的固定短语。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part B How can we help our family?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He ______ (help) his mum wash the dishes.",
+  "options": null,
+  "answer": "helps",
+  "explanation": "主语 He 是第三人称单数，动词 help 加 s。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part B How can we help our family?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I can ______ the dishes. (洗碗)",
+  "options": null,
+  "answer": "wash|do",
+  "explanation": "wash the dishes 和 do the dishes 都表示洗碗。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part B How can we help our family?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：打扫房间 clean the ______",
+  "options": null,
+  "answer": "room",
+  "explanation": "clean the room 是“打扫房间”的固定短语。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part B How can we help our family?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 What can you do at home? 请用一句话回答你会洗碗。",
+  "options": null,
+  "answer": "I can wash the dishes. / I can do the dishes.",
+  "explanation": "问句用 What can you do at home?，答句用 I can + 动词原形。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part B How can we help our family?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：can, you, what, at, do, home (?)",
+  "options": null,
+  "answer": "What can you do at home?",
+  "explanation": "特殊疑问句 What can you do at home? 询问在家能做什么。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part B How can we help our family?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "海报上介绍家人时，哪个句子是正确的？",
+  "options": [
+   "This is my mother. She is tall.",
+   "This is my mother. He is tall.",
+   "This is my mother. She tall.",
+   "This is my mother. Her is tall."
+  ],
+  "answer": "0",
+  "explanation": "介绍妈妈用She is tall，She与mother对应。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part C Project: Make a poster of a happy family — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想说“她喜欢读书”，应选哪一句？",
+  "options": [
+   "She like reading books.",
+   "She likes read books.",
+   "She likes reading books.",
+   "She like read books."
+  ],
+  "answer": "2",
+  "explanation": "like后接动词-ing，主语She用likes。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part C Project: Make a poster of a happy family — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "海报标题“My Happy Family”中，首字母大写正确的是哪一项？",
+  "options": [
+   "my happy family",
+   "My happy family",
+   "my Happy Family",
+   "My Happy Family"
+  ],
+  "answer": "3",
+  "explanation": "标题中实词首字母大写，My和Happy大写。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part C Project: Make a poster of a happy family — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "描述爸爸“又高又强壮”，最合适的句子是：",
+  "options": [
+   "He is tall and strong.",
+   "He is short and thin.",
+   "She is tall and strong.",
+   "He tall and strong."
+  ],
+  "answer": "0",
+  "explanation": "爸爸用He，tall和strong描述外貌。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part C Project: Make a poster of a happy family — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This is my father. She is strong.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "father是男性，应用He is strong。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part C Project: Make a poster of a happy family — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This is my sister. She likes singing.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "sister用She，like后接singing，句子正确。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part C Project: Make a poster of a happy family — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：高的 t______",
+  "options": null,
+  "answer": "tall",
+  "explanation": "tall表示“高的”，描述外貌。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part C Project: Make a poster of a happy family — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She ______ (like) reading books.",
+  "options": null,
+  "answer": "likes",
+  "explanation": "主语She是第三人称单数，like加s。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part C Project: Make a poster of a happy family — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：这是我的哥哥。This is my ______.",
+  "options": null,
+  "answer": "brother",
+  "explanation": "brother表示“哥哥”，This is my brother。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part C Project: Make a poster of a happy family — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：He is my father. ______ is strong.",
+  "options": null,
+  "answer": "He",
+  "explanation": "father是男性，用He作主语。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part C Project: Make a poster of a happy family — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / This / my / mother / .",
+  "options": null,
+  "answer": "This is my mother.",
+  "explanation": "按This is my mother顺序组句，句末加句号。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part C Project: Make a poster of a happy family — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "看图写话：海报上介绍姐姐，她喜欢画画。请写一句英文。",
+  "options": null,
+  "answer": "This is my sister. She likes drawing.",
+  "explanation": "用This is my...和She likes+动词-ing介绍姐姐。",
+  "unit": "Unit 1 Helping at home",
+  "lesson": "Part C Project: Make a poster of a happy family — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出拼写正确的单词。",
+  "options": [
+   "frend",
+   "friend",
+   "freind",
+   "frien"
+  ],
+  "answer": "1",
+  "explanation": "friend 中 ie 发 /e/ 音，不能写成 frend。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part A Who are your friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Who are your friends? —______",
+  "options": [
+   "He is my friend.",
+   "She is my friend.",
+   "They are my friends.",
+   "This is my friend."
+  ],
+  "answer": "2",
+  "explanation": "问朋友是谁用 Who are your friends?，答 They are...",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part A Who are your friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "介绍一位男孩朋友，应该说：",
+  "options": [
+   "This is my friend, Tom.",
+   "This are my friend, Tom.",
+   "This is my friends, Tom.",
+   "These is my friend, Tom."
+  ],
+  "answer": "0",
+  "explanation": "介绍朋友用 This is my friend, ...，单数用 is。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part A Who are your friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "He is my ______.",
+  "options": [
+   "friends",
+   "friend",
+   "a friends",
+   "frend"
+  ],
+  "answer": "1",
+  "explanation": "He is my friend. 单数用 friend，不加 s。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part A Who are your friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She is my friend.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "介绍女孩朋友用 She is my friend.，正确。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part A Who are your friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This is my friends, Amy.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "介绍一位朋友用 This is my friend，单复数要一致。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part A Who are your friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I have two ______ (friend).",
+  "options": null,
+  "answer": "friends",
+  "explanation": "two 后接复数，friend 的复数是 friends。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part A Who are your friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：朋友 fr______nd",
+  "options": null,
+  "answer": "ie",
+  "explanation": "friend 中 ie 发 /e/ 音，别写成 frend。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part A Who are your friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：______ are your friends?",
+  "options": null,
+  "answer": "Who",
+  "explanation": "问朋友是谁用 Who are your friends?",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part A Who are your friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She ______ (be) my friend.",
+  "options": null,
+  "answer": "is",
+  "explanation": "She 后接 is，She is my friend.",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part A Who are your friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：别人问 Who are your friends? 请用 They are... 回答。",
+  "options": null,
+  "answer": "They are Tom and Amy.",
+  "explanation": "问朋友是谁，答 They are... 列出朋友名字。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part A Who are your friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：这是我的朋友，李雷。",
+  "options": null,
+  "answer": "This is my friend, Li Lei.",
+  "explanation": "介绍朋友用 This is my friend, ... 句型。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part A Who are your friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I ______ a good friend. She is kind.",
+  "options": [
+   "choose",
+   "chose",
+   "chooses",
+   "choosing"
+  ],
+  "answer": "0",
+  "explanation": "主语是I，一般现在时用动词原形choose。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part B How do we choose our friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "We choose friends ______ they are kind.",
+  "options": [
+   "so",
+   "because",
+   "but",
+   "and"
+  ],
+  "answer": "1",
+  "explanation": "because表示原因，回答为什么选择朋友。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part B How do we choose our friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My friend is ______. He often helps me.",
+  "options": [
+   "help",
+   "helpful",
+   "helps",
+   "helping"
+  ],
+  "answer": "1",
+  "explanation": "描述朋友性格用形容词helpful。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part B How do we choose our friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I share my book ______ my friend.",
+  "options": [
+   "to",
+   "for",
+   "with",
+   "at"
+  ],
+  "answer": "2",
+  "explanation": "share with后接人，表示和某人分享。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part B How do we choose our friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "We choose friends because they are kind. 这句话意思是：我们选择朋友是因为他们友善。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "because表示原因，句子翻译正确。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part B How do we choose our friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "My friend is kind. 这句话中kind的意思是“严厉的”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "kind意为友善的，不是严厉的。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part B How do we choose our friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全单词：选择 ch______se",
+  "options": null,
+  "answer": "oo",
+  "explanation": "choose中oo发/uː/音。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part B How do we choose our friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My friend ______ (be) kind.",
+  "options": null,
+  "answer": "is",
+  "explanation": "主语My friend是第三人称单数，be动词用is。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part B How do we choose our friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全句子：我们互相帮助。We help ______ ______.",
+  "options": null,
+  "answer": "each other",
+  "explanation": "each other意为互相，不能漏掉each。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part B How do we choose our friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She ______ (share) her toys with me.",
+  "options": null,
+  "answer": "shares",
+  "explanation": "主语She是第三人称单数，share加s。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part B How do we choose our friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：friends, we, because, choose, kind, they, are (.)",
+  "options": null,
+  "answer": "We choose friends because they are kind.",
+  "explanation": "because引导原因状语从句，语序正确。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part B How do we choose our friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我的朋友很友善，她经常帮助我。",
+  "options": null,
+  "answer": "My friend is kind. She often helps me.",
+  "explanation": "描述性格用is kind，帮助用helps。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part B How do we choose our friends?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "制作朋友小书时，封面需要有什么？",
+  "options": [
+   "名字和图片",
+   "只有名字",
+   "只有图片",
+   "名字和图片都不要"
+  ],
+  "answer": "0",
+  "explanation": "封面要有名字和图片，这是制作朋友小书的要求。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part C Project: Make a book about your friend — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "介绍朋友时，下面哪句开头正确？",
+  "options": [
+   "It is my friend.",
+   "He is my friend.",
+   "He are my friend.",
+   "They is my friend."
+  ],
+  "answer": "1",
+  "explanation": "介绍朋友用 He/She is... 开头，不能用 It。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part C Project: Make a book about your friend — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I like ______ books. 选出正确的一项。",
+  "options": [
+   "read",
+   "reads",
+   "to read",
+   "reading to"
+  ],
+  "answer": "2",
+  "explanation": "like 后接动词可用 like to do 或 like doing。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part C Project: Make a book about your friend — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "朋友小书的标题，下面哪个写法正确？",
+  "options": [
+   "my friend",
+   "My friend",
+   "My Friend",
+   "my Friend"
+  ],
+  "answer": "2",
+  "explanation": "标题首字母要大写，如 My Friend。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part C Project: Make a book about your friend — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She is kind and she likes to help me.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "用 She is... 介绍朋友，and 连接并列内容，句子正确。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part C Project: Make a book about your friend — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It is my friend. He is kind.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "介绍朋友不能用 It，应用 He/She is...",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part C Project: Make a book about your friend — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：朋友 ______",
+  "options": null,
+  "answer": "friend",
+  "explanation": "friend 意为朋友，注意拼写。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part C Project: Make a book about your friend — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She likes ______ (read) books.",
+  "options": null,
+  "answer": "reading|to read",
+  "explanation": "like 后接动词用 like doing 或 like to do。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part C Project: Make a book about your friend — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用 and 或逗号填空：He is tall ______ kind.",
+  "options": null,
+  "answer": "and",
+  "explanation": "and 连接并列内容，不能用逗号代替。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part C Project: Make a book about your friend — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：My Friend 中 F 要 ______（大写/小写）。",
+  "options": null,
+  "answer": "大写|大写字母",
+  "explanation": "小书标题首字母要大写。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part C Project: Make a book about your friend — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用 He is... 开头介绍你的朋友（至少一句）。",
+  "options": null,
+  "answer": "He is my friend. He is kind and tall.",
+  "explanation": "介绍朋友用 He/She is... 开头，并用 and 连接并列内容。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part C Project: Make a book about your friend — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：她喜欢读书。",
+  "options": null,
+  "answer": "She likes reading books.",
+  "explanation": "like 后接动词用 like doing，主语 She 用 likes。",
+  "unit": "Unit 2 My friends",
+  "lesson": "Part C Project: Make a book about your friend — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“社区”对应的英文单词。",
+  "options": [
+   "community",
+   "company",
+   "computer",
+   "classroom"
+  ],
+  "answer": "0",
+  "explanation": "community 意为社区，注意拼写。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part A What can we see in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "There ______ a library in my community.",
+  "options": [
+   "is",
+   "are",
+   "am",
+   "be"
+  ],
+  "answer": "0",
+  "explanation": "there is 后接单数名词 library。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part A What can we see in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What can you see in the community? —I can see ______.",
+  "options": [
+   "a hospital",
+   "two hospital",
+   "hospital",
+   "some hospital"
+  ],
+  "answer": "0",
+  "explanation": "hospital 是可数名词单数，前面要加 a。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part A What can we see in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "There are two ______ in the community.",
+  "options": [
+   "park",
+   "parks",
+   "a park",
+   "the park"
+  ],
+  "answer": "1",
+  "explanation": "two 后接可数名词复数 parks。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part A What can we see in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There are two parks in the community.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "复数场所前用 are，two parks 正确。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part A What can we see in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There is two libraries in the community.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "two libraries 是复数，应用 There are。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part A What can we see in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：社区 c______",
+  "options": null,
+  "answer": "ommunity",
+  "explanation": "community 意为社区，注意拼写。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part A What can we see in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There ______ (be) a park near my home.",
+  "options": null,
+  "answer": "is",
+  "explanation": "a park 是单数，there is 后接单数。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part A What can we see in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There ______ (be) two hospitals in the community.",
+  "options": null,
+  "answer": "are",
+  "explanation": "two hospitals 是复数，用 there are。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part A What can we see in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I can see a ______ (图书馆) in the community.",
+  "options": null,
+  "answer": "library",
+  "explanation": "library 意为图书馆，注意拼写。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part A What can we see in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：别人问 What can you see in the community? 请用 I can see... 回答，写出一个场所。",
+  "options": null,
+  "answer": "I can see a park in the community.",
+  "explanation": "问句用 What can you see? 回答用 I can see...",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part A What can we see in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / a / there / hospital / the / in / community",
+  "options": null,
+  "answer": "There is a hospital in the community.",
+  "explanation": "there is 后接单数，in the community 中 the 不能漏。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part A What can we see in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "People often ______ in the park.",
+  "options": [
+   "take a walk",
+   "takes a walk",
+   "taking a walk",
+   "take walk"
+  ],
+  "answer": "0",
+  "explanation": "people是复数，谓语用原形take a walk。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part B What do people do in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My mother ______ in the library.",
+  "options": [
+   "work",
+   "works",
+   "working",
+   "to work"
+  ],
+  "answer": "1",
+  "explanation": "第三人称单数动词要加s，用works。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part B What do people do in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的介词搭配。",
+  "options": [
+   "in the park",
+   "at the library",
+   "at the park",
+   "in the park and at the library"
+  ],
+  "answer": "2",
+  "explanation": "本课固定搭配为at the park、in the library。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part B What do people do in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：People often go shopping in the community.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "people是复数，often后用动词原形，表述正确。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part B What do people do in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：What does people do in the community?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "people是复数，应用What do people do?",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part B What do people do in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He ______ (help) people in the community.",
+  "options": null,
+  "answer": "helps",
+  "explanation": "第三人称单数动词加s，help变为helps。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part B What do people do in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：People often ______ ______ (散步) in the park.",
+  "options": null,
+  "answer": "take a walk",
+  "explanation": "散步的固定搭配是take a walk。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part B What do people do in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用正确的介词填空：People read books ______ the library.",
+  "options": null,
+  "answer": "in",
+  "explanation": "在图书馆里用介词in。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part B What do people do in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用正确的介词填空：People take a walk ______ the park.",
+  "options": null,
+  "answer": "at",
+  "explanation": "在公园用介词at。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part B What do people do in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：people / do / what / do / ?",
+  "options": null,
+  "answer": "What do people do?",
+  "explanation": "特殊疑问句What do people do?询问人们做什么。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part B What do people do in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据中文翻译句子：人们经常在社区里购物。",
+  "options": null,
+  "answer": "People often go shopping in the community.",
+  "explanation": "People often...表示经常做的事，go shopping为固定搭配。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part B What do people do in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的单词补全句子：I want to ______ a dream community model.",
+  "options": [
+   "make",
+   "makes",
+   "making",
+   "made"
+  ],
+  "answer": "0",
+  "explanation": "want to 后接动词原形，make a model 是固定搭配。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part C Project: Make a dream community mode — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的单词补全句子：There ______ be a park and a library in my dream community.",
+  "options": [
+   "is",
+   "are",
+   "will",
+   "was"
+  ],
+  "answer": "2",
+  "explanation": "There will be 表示将来有，will 后接动词原形。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part C Project: Make a dream community mode — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想表达“我想住在一个梦想社区”，应该说：",
+  "options": [
+   "I want live in a dream community.",
+   "I want to live in a dream community.",
+   "I want living in a dream community.",
+   "I want to lives in a dream community."
+  ],
+  "answer": "1",
+  "explanation": "I want to 后接动词原形 live。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part C Project: Make a dream community mode — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "阅读时，要了解社区里有什么场所，应该重点找哪类关键词？",
+  "options": [
+   "人物名字",
+   "场所名称",
+   "活动动词",
+   "颜色单词"
+  ],
+  "answer": "1",
+  "explanation": "抓关键词时，场所名称能帮助我们了解社区里有什么。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part C Project: Make a dream community mode — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I want to make a model of my dream community.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "want to 后接动词原形 make，make a model 搭配正确。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part C Project: Make a dream community mode — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There will is a big park in my dream community.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "will 后应接动词原形 be，不能用 is。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part C Project: Make a dream community mode — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：梦想社区 ______ community",
+  "options": null,
+  "answer": "dream",
+  "explanation": "dream community 意为梦想社区，注意 dream 的拼写。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part C Project: Make a dream community mode — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I want to ______ (make) a model.",
+  "options": null,
+  "answer": "make",
+  "explanation": "want to 后接动词原形，所以填 make。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part C Project: Make a dream community mode — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：There will ______ a library. (将会有)",
+  "options": null,
+  "answer": "be",
+  "explanation": "There will be 表示将来有，will 后接原形 be。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part C Project: Make a dream community mode — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：模型 ______",
+  "options": null,
+  "answer": "model",
+  "explanation": "model 指模型，make a model 要会搭配。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part C Project: Make a dream community mode — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：want / I / a / to / make / model / dream / community / my / of",
+  "options": null,
+  "answer": "I want to make a model of my dream community.",
+  "explanation": "I want to 后接动词原形，make a model of... 表示制作……的模型。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part C Project: Make a dream community mode — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我的梦想社区里将有一个公园和一个图书馆。",
+  "options": null,
+  "answer": "There will be a park and a library in my dream community.",
+  "explanation": "There will be 表示将来有，用 and 连接两个场所。",
+  "unit": "Unit 3 Places we live in",
+  "lesson": "Part C Project: Make a dream community mode — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的句子。",
+  "options": [
+   "What is he do?",
+   "What does he do?",
+   "What do he do?",
+   "What does he does?"
+  ],
+  "answer": "1",
+  "explanation": "问职业用 What does he do?，助动词用 does。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part A What jobs are important in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What does she do? —She is ______ nurse.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "/"
+  ],
+  "answer": "0",
+  "explanation": "回答职业要加 a，nurse 以辅音音素开头。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part A What jobs are important in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的职业名词复数。",
+  "options": [
+   "police officer",
+   "police officers",
+   "polices officer",
+   "police officeres"
+  ],
+  "answer": "1",
+  "explanation": "police officer 的复数是 police officers。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part A What jobs are important in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Tom 的爸爸在医院工作，他是一名医生。选出正确的句子。",
+  "options": [
+   "He is doctor.",
+   "He is a doctor.",
+   "He are a doctor.",
+   "He is an doctor."
+  ],
+  "answer": "1",
+  "explanation": "He is a doctor. 中 a 不能漏掉。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part A What jobs are important in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She is a nurse.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "回答职业加 a，nurse 前用 a，句子正确。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part A What jobs are important in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：My father is a police man.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "固定搭配是 police officer，不说 police man。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part A What jobs are important in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There are two ______ (doctor) in the hospital.",
+  "options": null,
+  "answer": "doctors",
+  "explanation": "two 后接可数名词复数，doctor 变 doctors。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part A What jobs are important in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My mother is a ______ (nurse).",
+  "options": null,
+  "answer": "nurse",
+  "explanation": "a 后接单数名词 nurse。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part A What jobs are important in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：—What does he do? —He is ______ doctor.",
+  "options": null,
+  "answer": "a",
+  "explanation": "回答职业要加 a，doctor 前用 a。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part A What jobs are important in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：有人问 What does your father do? 请用英语回答。",
+  "options": null,
+  "answer": "He is a doctor.|He is a police officer.|He is a nurse.",
+  "explanation": "回答职业用 He is a + 职业名词。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part A What jobs are important in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：community, important, are, jobs, in, the",
+  "options": null,
+  "answer": "Jobs are important in the community.",
+  "explanation": "主语 Jobs 后接 are important，in the community 表地点。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part A What jobs are important in a community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问同学怎样帮助社区，应该问：",
+  "options": [
+   "What can you help the community?",
+   "How can you help the community?",
+   "How are you help the community?",
+   "Where can you help the community?"
+  ],
+  "answer": "1",
+  "explanation": "问帮助方式用 How can you help...? 不用 What。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part B How can young people help their community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Can you help the young people? —Yes, I can ______ them.",
+  "options": [
+   "help",
+   "to help",
+   "helps",
+   "helping"
+  ],
+  "answer": "0",
+  "explanation": "help 后接人用 help sb.，不加 to。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part B How can young people help their community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "We can ______ the park.",
+  "options": [
+   "clean",
+   "clean up",
+   "cleans up",
+   "cleaning up"
+  ],
+  "answer": "1",
+  "explanation": "clean up 是固定短语，can 后用原形，up 不能丢。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part B How can young people help their community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I can clean up the classroom.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "can 后接动词原形，clean up 短语完整，句子正确。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part B How can young people help their community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I am help my community.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "回答用 I can...，不用 I am...，am 不能接动词原形。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part B How can young people help their community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I can ______ (help) my community.",
+  "options": null,
+  "answer": "help",
+  "explanation": "can 后接动词原形，help 不变形。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part B How can young people help their community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：We can clean ______ the park.（打扫）",
+  "options": null,
+  "answer": "up",
+  "explanation": "clean up 是固定短语，up 不能丢。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part B How can young people help their community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：______ people can help the community.（年轻的）",
+  "options": null,
+  "answer": "Young|young",
+  "explanation": "young people 指年轻人，复数不加 s。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part B How can young people help their community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Can you ______ (help) the old people?",
+  "options": null,
+  "answer": "help",
+  "explanation": "can 后接动词原形，help 不变形。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part B How can young people help their community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 How can you help your community? 请用 I can... 回答一句。",
+  "options": null,
+  "answer": "I can clean up the park.",
+  "explanation": "回答用 I can... 加动词原形，clean up 短语完整。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part B How can young people help their community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：can / young / help / people / the / community",
+  "options": null,
+  "answer": "Young people can help the community.",
+  "explanation": "young people 复数不加 s，can 后接动词原形 help。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part B How can young people help their community?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "海报的标题应该怎样写？",
+  "options": [
+   "make a poster",
+   "Make a poster",
+   "MAKE A POSTER",
+   "make A Poster"
+  ],
+  "answer": "1",
+  "explanation": "海报标题首字母要大写，其余字母一般小写。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part C Project: Make a poster of your school helpers — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "school helpers 指的是什么？",
+  "options": [
+   "学校里的学生",
+   "学校里的工作人员",
+   "学校里的书本",
+   "学校里的教室"
+  ],
+  "answer": "1",
+  "explanation": "school helpers 指学校里的工作人员。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part C Project: Make a poster of your school helpers — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "介绍一位女老师，应该说：",
+  "options": [
+   "This is Mr Li. He is a teacher.",
+   "This is Miss Li. She is a teacher.",
+   "This is Miss Li. He is a teacher.",
+   "This is Mr Li. She is a teacher."
+  ],
+  "answer": "1",
+  "explanation": "介绍女性用 She is a...，Miss 后接女性。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part C Project: Make a poster of your school helpers — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "阅读时，想找到“谁”，应该找哪个关键词？",
+  "options": [
+   "who",
+   "what",
+   "where",
+   "how"
+  ],
+  "answer": "0",
+  "explanation": "who 是表示“谁”的关键词。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part C Project: Make a poster of your school helpers — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This is Mr Wang. He is a school helper.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "Mr 后接男性，He is a... 用法正确。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part C Project: Make a poster of your school helpers — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She is a helper. He helps at school.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "She 与 He 指代不一致，应统一。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part C Project: Make a poster of your school helpers — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：海报 ______",
+  "options": null,
+  "answer": "poster",
+  "explanation": "poster 意为“海报”。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part C Project: Make a poster of your school helpers — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：help → ______（表示人）",
+  "options": null,
+  "answer": "helper",
+  "explanation": "help 加 -er 构成 helper，表示人。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part C Project: Make a poster of your school helpers — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：This is Miss Li. ______ is a teacher.",
+  "options": null,
+  "answer": "She",
+  "explanation": "Miss Li 是女性，用 She 指代。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part C Project: Make a poster of your school helpers — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：______ is Mr Zhang. He is a school helper.",
+  "options": null,
+  "answer": "This",
+  "explanation": "介绍人物用 This is... 句型。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part C Project: Make a poster of your school helpers — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / This / Mr Li / . / a / helper",
+  "options": null,
+  "answer": "This is Mr Li. He is a helper.",
+  "explanation": "介绍人物用 This is... He is a... 句型。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part C Project: Make a poster of your school helpers — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据情景回答：你想介绍一位女清洁工，请用 This is... She is a... 写一句话。",
+  "options": null,
+  "answer": "This is Miss Wang. She is a cleaner.",
+  "explanation": "介绍女性用 She is a...，cleaner 指清洁工。",
+  "unit": "Unit 4 Helping in the community",
+  "lesson": "Part C Project: Make a poster of your school helpers — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读单词 weather，th 的发音是：",
+  "options": [
+   "/θ/",
+   "/ð/",
+   "/t/",
+   "/s/"
+  ],
+  "answer": "1",
+  "explanation": "weather 中 th 发 /ð/，读作 /ˈweðə(r)/。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part A How can the weather be different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What's the weather like? —______",
+  "options": [
+   "I'm sunny.",
+   "It's sunny.",
+   "It sunny.",
+   "They're sunny."
+  ],
+  "answer": "1",
+  "explanation": "问天气的答语用 It's sunny.，不能用 I'm sunny.。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part A How can the weather be different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's ______ today. I can go swimming.",
+  "options": [
+   "cold",
+   "cool",
+   "hot",
+   "snowy"
+  ],
+  "answer": "2",
+  "explanation": "能去游泳说明天气 hot，hot 与 cold 是反义词。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part A How can the weather be different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ the weather? —It's cloudy.",
+  "options": [
+   "What's",
+   "How's",
+   "Where's",
+   "Who's"
+  ],
+  "answer": "1",
+  "explanation": "How's the weather? 是问天气的常用句型。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part A How can the weather be different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It's windy today.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "It's 后接天气形容词 windy，句子正确。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part A How can the weather be different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I'm rainy today.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "答天气要用 It's rainy.，不能用 I'm rainy.。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part A How can the weather be different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：晴朗的 sun______",
+  "options": null,
+  "answer": "ny",
+  "explanation": "sunny 由名词 sun 加 y 变成。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part A How can the weather be different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：It's ______ (rain) today.",
+  "options": null,
+  "answer": "rainy",
+  "explanation": "rain 加 y 变成天气形容词 rainy。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part A How can the weather be different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：It's ______ today. 今天有风。",
+  "options": null,
+  "answer": "windy",
+  "explanation": "wind 加 y 变成 windy，表示有风的。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part A How can the weather be different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "hot 的反义词是 ______",
+  "options": null,
+  "answer": "cold",
+  "explanation": "hot 与 cold 是反义词，要会配对。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part A How can the weather be different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：weather / What's / like / the / ?",
+  "options": null,
+  "answer": "What's the weather like?",
+  "explanation": "问天气用 What's the weather like? 句型。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part A How can the weather be different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：别人问 How's the weather? 今天多云，请回答。",
+  "options": null,
+  "answer": "It's cloudy.",
+  "explanation": "答天气用 It's cloudy.，cloud 加 y 变成 cloudy。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part A How can the weather be different?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's rainy today. ______ an umbrella.",
+  "options": [
+   "Take",
+   "Taking",
+   "Takes",
+   "To take"
+  ],
+  "answer": "0",
+  "explanation": "祈使句用动词原形开头，Take an umbrella.",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part B What do we do in different weather?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's cold. Please ______ a coat.",
+  "options": [
+   "wear",
+   "wears",
+   "wearing",
+   "to wear"
+  ],
+  "answer": "0",
+  "explanation": "Please后接动词原形，wear a coat.",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part B What do we do in different weather?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What do we do in windy weather? —______",
+  "options": [
+   "Let's go outside.",
+   "Let's staying at home.",
+   "We go to outside.",
+   "Let's goes outside."
+  ],
+  "answer": "0",
+  "explanation": "Let's后接动词原形，go outside。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part B What do we do in different weather?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's rainy. We ______ at home.",
+  "options": [
+   "stay",
+   "stays",
+   "staying",
+   "to stay"
+  ],
+  "answer": "0",
+  "explanation": "We后接动词原形stay，stay at home。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part B What do we do in different weather?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It's rainy. Take a umbrella.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "umbrella以元音音素开头，用an umbrella。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part B What do we do in different weather?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It's windy. Let's play outside.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "有风天可以出去玩，Let's后接动词原形。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part B What do we do in different weather?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：It's ______ (wind) today.",
+  "options": null,
+  "answer": "windy",
+  "explanation": "wind加y变形容词windy。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part B What do we do in different weather?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Look! It's ______ (cloud) now.",
+  "options": null,
+  "answer": "cloudy",
+  "explanation": "cloud加y变形容词cloudy。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part B What do we do in different weather?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：It's rainy. ______ an umbrella.（带把伞）",
+  "options": null,
+  "answer": "Take",
+  "explanation": "祈使句用动词原形Take，umbrella前用an。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part B What do we do in different weather?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：It's cold. ______ a hat.（戴顶帽子）",
+  "options": null,
+  "answer": "Wear",
+  "explanation": "wear后接衣物，别漏冠词a。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part B What do we do in different weather?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：It's rainy today. What do we do? 请用We...回答。",
+  "options": null,
+  "answer": "We stay at home.",
+  "explanation": "雨天应待在家里，We后接动词原形。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part B What do we do in different weather?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：outside / Let's / go / .",
+  "options": null,
+  "answer": "Let's go outside.",
+  "explanation": "Let's后接动词原形go，句末加句号。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part B What do we do in different weather?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's ______ today. Take an umbrella.",
+  "options": [
+   "rainy",
+   "snowy",
+   "windy",
+   "sunny"
+  ],
+  "answer": "0",
+  "explanation": "rainy表示下雨，与take an umbrella相符。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part C Project: Make a bad weather reminder — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "______ careful! It's windy.",
+  "options": [
+   "Be",
+   "Are",
+   "Is",
+   "Do"
+  ],
+  "answer": "0",
+  "explanation": "提醒语Be careful!中Be用原形。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part C Project: Make a bad weather reminder — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Don't ______ in the rain.",
+  "options": [
+   "to run",
+   "running",
+   "run",
+   "runs"
+  ],
+  "answer": "2",
+  "explanation": "Don't后接动词原形，不能加to或-ing。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part C Project: Make a bad weather reminder — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's snowy. We can ______.",
+  "options": [
+   "make a snowman",
+   "take an umbrella",
+   "go swimming",
+   "fly a kite"
+  ],
+  "answer": "0",
+  "explanation": "snowy天气适合make a snowman。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part C Project: Make a bad weather reminder — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "It's rainy. We can take an umbrella.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "rainy天气建议take an umbrella，表述正确。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part C Project: Make a bad weather reminder — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "Be carefully! It's windy.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "Be careful!中careful是形容词，不用carefully。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part C Project: Make a bad weather reminder — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "It's ______ (下雨的) today. Take an umbrella.",
+  "options": null,
+  "answer": "rainy",
+  "explanation": "rainy表示下雨的，符合语境。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part C Project: Make a bad weather reminder — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "Don't ______ (跑) in the rain.",
+  "options": null,
+  "answer": "run",
+  "explanation": "Don't后接动词原形run。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part C Project: Make a bad weather reminder — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "Be ______ (小心的)! It's snowy.",
+  "options": null,
+  "answer": "careful",
+  "explanation": "Be careful!中careful是形容词。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part C Project: Make a bad weather reminder — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "It's windy. We can ______ (放) a kite.",
+  "options": null,
+  "answer": "fly",
+  "explanation": "fly a kite表示放风筝。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part C Project: Make a bad weather reminder — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据中文提示写提醒语：下雨了，带把伞。",
+  "options": null,
+  "answer": "It's rainy. Take an umbrella.",
+  "explanation": "提醒卡要写清天气和建议。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part C Project: Make a bad weather reminder — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：careful / Be / ! / windy / It's",
+  "options": null,
+  "answer": "Be careful! It's windy.",
+  "explanation": "Be careful!是提醒语，后接天气描述。",
+  "unit": "Unit 5 The weather and us",
+  "lesson": "Part C Project: Make a bad weather reminder — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What do you wear in winter? —______",
+  "options": [
+   "I wear coat.",
+   "I wear a coat.",
+   "I wear coats.",
+   "I wear the coat."
+  ],
+  "answer": "1",
+  "explanation": "winter穿单数coat，需加a。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part A What do we wear in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's cold. ______ your coat.",
+  "options": [
+   "Wear",
+   "Put on",
+   "In",
+   "On"
+  ],
+  "answer": "1",
+  "explanation": "表示“穿上”的动作，用Put on。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part A What do we wear in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What do you wear in autumn? —I wear ______.",
+  "options": [
+   "a sweater",
+   "sweater",
+   "sweaters",
+   "the sweater"
+  ],
+  "answer": "0",
+  "explanation": "autumn穿单数sweater，需加a。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part A What do we wear in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I wear shorts in summer.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "shorts常为复数，wear后直接接复数，句子正确。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part A What do we wear in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：My trousers is new.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "trousers常为复数，谓语应用are。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part A What do we wear in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全单词：sweater（毛衣）中的第一个字母是______。",
+  "options": null,
+  "answer": "s",
+  "explanation": "sweater拼写以s开头。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part A What do we wear in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I wear a ______ (T-shirt) in summer.",
+  "options": null,
+  "answer": "T-shirt|t-shirt",
+  "explanation": "T-shirt为单数，前面有a，用原形。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part A What do we wear in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文完成句子：在春天，我穿毛衣。In ______, I wear a sweater.",
+  "options": null,
+  "answer": "spring",
+  "explanation": "在春天用in spring。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part A What do we wear in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My shorts ______ (be) blue.",
+  "options": null,
+  "answer": "are",
+  "explanation": "shorts为复数，谓语用are。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part A What do we wear in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：如果你在冬天，别人问“What do you wear in winter?”，你会怎么回答？",
+  "options": null,
+  "answer": "I wear a coat. / I wear a sweater.",
+  "explanation": "回答What do you wear in...?用I wear...。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part A What do we wear in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：wear, I, a, in, T-shirt, summer (.)",
+  "options": null,
+  "answer": "I wear a T-shirt in summer.",
+  "explanation": "wear后接a T-shirt，季节用in summer。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part A What do we wear in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What do you do in summer? —______",
+  "options": [
+   "I go swim.",
+   "I go swimming.",
+   "I swimming.",
+   "I go to swim."
+  ],
+  "answer": "1",
+  "explanation": "go后接动词-ing，go swimming表示去游泳。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part B What do we do in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "We often ______ in winter.",
+  "options": [
+   "go skate",
+   "go skating",
+   "go to skate",
+   "skating"
+  ],
+  "answer": "1",
+  "explanation": "go后接动词-ing，go skating表示去滑冰。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part B What do we do in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I like ______ kites in spring.",
+  "options": [
+   "fly",
+   "flies",
+   "flying",
+   "to fly"
+  ],
+  "answer": "2",
+  "explanation": "like后接动词-ing形式，like flying kites。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part B What do we do in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What do you do ______ autumn? —We make a snowman.",
+  "options": [
+   "on",
+   "at",
+   "in",
+   "to"
+  ],
+  "answer": "2",
+  "explanation": "季节活动前用介词in，如in autumn。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part B What do we do in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I often go swimming in summer.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "often放动词前，go swimming搭配正确。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part B What do we do in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We like make a snowman in winter.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "like后应接动词-ing，应为like making a snowman。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part B What do we do in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I like ______ (swim) in summer.",
+  "options": null,
+  "answer": "swimming",
+  "explanation": "like后接动词-ing形式，swim双写m加ing。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part B What do we do in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：We ______ kites in spring.（放风筝）",
+  "options": null,
+  "answer": "fly",
+  "explanation": "fly kites是固定搭配，表示放风筝。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part B What do we do in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She often ______ (go) skating in winter.",
+  "options": null,
+  "answer": "goes",
+  "explanation": "主语She是第三人称单数，go变为goes。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part B What do we do in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I ______ make a snowman in winter.（喜欢）",
+  "options": null,
+  "answer": "like",
+  "explanation": "like后接动词-ing，like making a snowman。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part B What do we do in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你“What do you do in summer?”，请用英语回答。",
+  "options": null,
+  "answer": "I often go swimming in summer.",
+  "explanation": "用I+动词原形回答，often放动词前。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part B What do we do in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：often, we, in, fly, kites, spring (.)",
+  "options": null,
+  "answer": "We often fly kites in spring.",
+  "explanation": "often放动词前，季节前用in，fly kites为固定搭配。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part B What do we do in different seasons?",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "看图选词：travel card 上要写地点、季节、衣物和______。",
+  "options": [
+   "活动",
+   "颜色",
+   "天气",
+   "时间"
+  ],
+  "answer": "0",
+  "explanation": "travel card 包含地点、季节、衣物和活动。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part C Project: Make a travel card — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读 travel card 时，要抓的关键词是 who、where 和______。",
+  "options": [
+   "what",
+   "when",
+   "why",
+   "how"
+  ],
+  "answer": "1",
+  "explanation": "阅读时抓关键词 who、where、when。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part C Project: Make a travel card — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "想表达“我打算去滑冰”，应说：I'm going to______。",
+  "options": [
+   "skate",
+   "skating",
+   "skates",
+   "skated"
+  ],
+  "answer": "0",
+  "explanation": "I'm going to 后接动词原形。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part C Project: Make a travel card — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "介绍自己的 travel card，开头应说：______",
+  "options": [
+   "This is my travel card.",
+   "These is my travel card.",
+   "This are my travel card.",
+   "This is me travel card."
+  ],
+  "answer": "0",
+  "explanation": "介绍用 This is my travel card. 开头。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part C Project: Make a travel card — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：In winter, I'm going to wear a T-shirt and shorts.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "冬季衣物应与季节对应，T-shirt 和 shorts 是夏季衣物。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part C Project: Make a travel card — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This is my travel card. I'm going to go to Sanya in summer.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "句子开头正确，I'm going to 后接动词原形 go。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part C Project: Make a travel card — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：季节 s______n",
+  "options": null,
+  "answer": "seaso",
+  "explanation": "season 意为“季节”，注意字母拼写。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part C Project: Make a travel card — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I'm going to ______ (wear) a coat in winter.",
+  "options": null,
+  "answer": "wear",
+  "explanation": "I'm going to 后接动词原形 wear。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part C Project: Make a travel card — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：这是我的旅行卡。This is my ______ card.",
+  "options": null,
+  "answer": "travel",
+  "explanation": "travel card 意为“旅行卡”。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part C Project: Make a travel card — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子，注意首字母和标点：______ is my travel card.",
+  "options": null,
+  "answer": "This",
+  "explanation": "句子首字母要大写，介绍用 This is my travel card.",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part C Project: Make a travel card — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：going / I'm / to / swim / in / summer",
+  "options": null,
+  "answer": "I'm going to swim in summer.",
+  "explanation": "I'm going to 后接动词原形，句末加标点。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part C Project: Make a travel card — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据提示写句子：你打算秋天去北京，穿夹克。用 I'm going to... 写一句。",
+  "options": null,
+  "answer": "I'm going to go to Beijing in autumn. I'm going to wear a jacket.",
+  "explanation": "用 I'm going to 表计划，季节与衣物对应正确。",
+  "unit": "Unit 6 Changing for the seasons",
+  "lesson": "Part C Project: Make a travel card — Reading time",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问别人是否需要帮忙，应该说：",
+  "options": [
+   "Can I help you?",
+   "What's this?",
+   "There are two books.",
+   "Thank you."
+  ],
+  "answer": "0",
+  "explanation": "Can I help you? 是询问是否需要帮助的礼貌用语。",
+  "unit": "Revision Let's help!",
+  "lesson": "Revision Let's help! 复习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What are these? —______",
+  "options": [
+   "It's a pencil.",
+   "They're pencils.",
+   "This is a pencil.",
+   "That is a pencil."
+  ],
+  "answer": "1",
+  "explanation": "these 是复数，回答要用 They're 加复数名词。",
+  "unit": "Revision Let's help!",
+  "lesson": "Revision Let's help! 复习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "There ______ two apples on the desk.",
+  "options": [
+   "is",
+   "are",
+   "am",
+   "be"
+  ],
+  "answer": "1",
+  "explanation": "two apples 是复数，There are 后接复数名词。",
+  "unit": "Revision Let's help!",
+  "lesson": "Revision Let's help! 复习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "别人对你说 Thank you.，你应该回答：",
+  "options": [
+   "Please.",
+   "You're welcome.",
+   "Can I help you?",
+   "What's this?"
+  ],
+  "answer": "1",
+  "explanation": "You're welcome. 是对 Thank you. 的礼貌回答。",
+  "unit": "Revision Let's help!",
+  "lesson": "Revision Let's help! 复习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：What's these?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "these 是复数，应问 What are these?，不能用 What's。",
+  "unit": "Revision Let's help!",
+  "lesson": "Revision Let's help! 复习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There is a book on the desk.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "a book 是单数，There is 后接单数名词，句子正确。",
+  "unit": "Revision Let's help!",
+  "lesson": "Revision Let's help! 复习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：What are ______ (this)?",
+  "options": null,
+  "answer": "these",
+  "explanation": "are 后接复数，this 的复数是 these。",
+  "unit": "Revision Let's help!",
+  "lesson": "Revision Let's help! 复习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：盒子 box 的复数形式是 ______。",
+  "options": null,
+  "answer": "boxes",
+  "explanation": "以 x 结尾的名词变复数加 es，box 变 boxes。",
+  "unit": "Revision Let's help!",
+  "lesson": "Revision Let's help! 复习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：铅笔 pencil 的复数形式是 ______。",
+  "options": null,
+  "answer": "pencils",
+  "explanation": "一般名词变复数直接加 s，pencil 变 pencils。",
+  "unit": "Revision Let's help!",
+  "lesson": "Revision Let's help! 复习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：There ______ three books on the desk.",
+  "options": null,
+  "answer": "are",
+  "explanation": "three books 是复数，There are 后接复数名词。",
+  "unit": "Revision Let's help!",
+  "lesson": "Revision Let's help! 复习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想帮助别人，用英语问一句。",
+  "options": null,
+  "answer": "Can I help you?",
+  "explanation": "Can I help you? 是询问是否需要帮助的核心句型。",
+  "unit": "Revision Let's help!",
+  "lesson": "Revision Let's help! 复习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：these, what, are (?)",
+  "options": null,
+  "answer": "What are these?",
+  "explanation": "these 是复数，疑问句用 What are these?",
+  "unit": "Revision Let's help!",
+  "lesson": "Revision Let's help! 复习",
+  "term": "A"
+ }
+]

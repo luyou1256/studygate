@@ -1,0 +1,6958 @@
+[
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "我们的国旗是（ ）。",
+  "options": [
+   "五星红旗",
+   "天安门",
+   "北京城",
+   "红领巾"
+  ],
+  "answer": "0",
+  "explanation": "五星红旗是我国的国旗。",
+  "unit": "准备",
+  "lesson": "我上学了（我是中国人、我爱我们的祖国、我是小学生、我爱学语文）",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "我国的全称是（ ）。",
+  "options": [
+   "中国",
+   "中华人民共和国",
+   "北京",
+   "中华"
+  ],
+  "answer": "1",
+  "explanation": "我国的全称是中华人民共和国。",
+  "unit": "准备",
+  "lesson": "我上学了（我是中国人、我爱我们的祖国、我是小学生、我爱学语文）",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "我国的首都（shǒu dū）是（ ）。",
+  "options": [
+   "上海",
+   "广州",
+   "北京",
+   "天津"
+  ],
+  "answer": "2",
+  "explanation": "北京是中华人民共和国的首都。",
+  "unit": "准备",
+  "lesson": "我上学了（我是中国人、我爱我们的祖国、我是小学生、我爱学语文）",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "语文课上，我们要学（ ）。",
+  "options": [
+   "画画",
+   "唱歌",
+   "做操",
+   "识字、写字、读书、说话"
+  ],
+  "answer": "3",
+  "explanation": "语文课要学识字、写字、读书、说话。",
+  "unit": "准备",
+  "lesson": "我上学了（我是中国人、我爱我们的祖国、我是小学生、我爱学语文）",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "我是中国人，我爱我们的祖国。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是本课要记住的话。",
+  "unit": "准备",
+  "lesson": "我上学了（我是中国人、我爱我们的祖国、我是小学生、我爱学语文）",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "升国旗的时候，可以走来走去。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "升国旗时要立正站好。",
+  "unit": "准备",
+  "lesson": "我上学了（我是中国人、我爱我们的祖国、我是小学生、我爱学语文）",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：zhōng guó（______）",
+  "options": null,
+  "answer": "中国",
+  "explanation": "“中国”的拼音是zhōng guó。",
+  "unit": "准备",
+  "lesson": "我上学了（我是中国人、我爱我们的祖国、我是小学生、我爱学语文）",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：běi jīng（______）",
+  "options": null,
+  "answer": "北京",
+  "explanation": "“北京”的拼音是běi jīng。",
+  "unit": "准备",
+  "lesson": "我上学了（我是中国人、我爱我们的祖国、我是小学生、我爱学语文）",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "我是（______）人。",
+  "options": null,
+  "answer": "中国",
+  "explanation": "本课要求会说“我是中国人”。",
+  "unit": "准备",
+  "lesson": "我上学了（我是中国人、我爱我们的祖国、我是小学生、我爱学语文）",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "天安门在（______）。",
+  "options": null,
+  "answer": "北京",
+  "explanation": "天安门在北京。",
+  "unit": "准备",
+  "lesson": "我上学了（我是中国人、我爱我们的祖国、我是小学生、我爱学语文）",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "早上来到学校，看到老师，你会说什么？",
+  "options": null,
+  "answer": "我会说：“老师，早上好！”见到同学也要问好。",
+  "explanation": "小学生要会向老师同学问好。",
+  "unit": "准备",
+  "lesson": "我上学了（我是中国人、我爱我们的祖国、我是小学生、我爱学语文）",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "升国旗的时候，我们应该怎么做？",
+  "options": null,
+  "answer": "我们要立正站好，看着国旗，不说话，不乱动。",
+  "explanation": "升国旗时要立正，这是对国旗的尊敬。",
+  "unit": "准备",
+  "lesson": "我上学了（我是中国人、我爱我们的祖国、我是小学生、我爱学语文）",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“天”字的读音是（　　）",
+  "options": [
+   "tiān",
+   "tān",
+   "tián",
+   "diān"
+  ],
+  "answer": "0",
+  "explanation": "“天”读tiān，第一声。",
+  "unit": "第一单元·识字",
+  "lesson": "1 天地人",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“地”字左边是什么？",
+  "options": [
+   "土",
+   "也",
+   "扌",
+   "木"
+  ],
+  "answer": "0",
+  "explanation": "“地”是左右结构，左边是“土”。",
+  "unit": "第一单元·识字",
+  "lesson": "1 天地人",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“人”字一共有几笔？",
+  "options": [
+   "一笔",
+   "两笔",
+   "三笔",
+   "四笔"
+  ],
+  "answer": "1",
+  "explanation": "“人”字两笔，撇和捺。",
+  "unit": "第一单元·识字",
+  "lesson": "1 天地人",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个字是“人”？",
+  "options": [
+   "入",
+   "八",
+   "人",
+   "大"
+  ],
+  "answer": "2",
+  "explanation": "“人”字撇和捺分开写，是“人”。",
+  "unit": "第一单元·识字",
+  "lesson": "1 天地人",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“天”字上面一横短，下面一横长。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“天”字上横短，下横长。",
+  "unit": "第一单元·识字",
+  "lesson": "1 天地人",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“地”字左边是“也”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“地”左边是“土”，不是“也”。",
+  "unit": "第一单元·识字",
+  "lesson": "1 天地人",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：tiān（______）",
+  "options": null,
+  "answer": "天",
+  "explanation": "tiān对应汉字“天”。",
+  "unit": "第一单元·识字",
+  "lesson": "1 天地人",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：dì（______）",
+  "options": null,
+  "answer": "地",
+  "explanation": "dì对应汉字“地”。",
+  "unit": "第一单元·识字",
+  "lesson": "1 天地人",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：rén（______）",
+  "options": null,
+  "answer": "人",
+  "explanation": "rén对应汉字“人”。",
+  "unit": "第一单元·识字",
+  "lesson": "1 天地人",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按顺序填空：天、______、人。",
+  "options": null,
+  "answer": "地",
+  "explanation": "“天地人”的顺序是天地人。",
+  "unit": "第一单元·识字",
+  "lesson": "1 天地人",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "请按顺序读出“天、地、人”三个字，并说说“地”字左边是什么。",
+  "options": null,
+  "answer": "天、地、人。“地”字左边是“土”。",
+  "explanation": "考查按顺序读字和“地”的字形。",
+  "unit": "第一单元·识字",
+  "lesson": "1 天地人",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "“人”字要怎么写？请说一说。",
+  "options": null,
+  "answer": "“人”字两笔，先写撇，再写捺，撇和捺要分开写。",
+  "explanation": "考查“人”字的笔画和写法。",
+  "unit": "第一单元·识字",
+  "lesson": "1 天地人",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“金木水火土”中，“水”的读音是（　　）",
+  "options": [
+   "shuǐ",
+   "shǔi",
+   "shuí",
+   "shuì"
+  ],
+  "answer": "0",
+  "explanation": "“水”读shuǐ，第三声，声调标在i上。",
+  "unit": "第一单元·识字",
+  "lesson": "2 金木水火土",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个字是“土”？",
+  "options": [
+   "士",
+   "土",
+   "王",
+   "干"
+  ],
+  "answer": "1",
+  "explanation": "“土”上横短下横长，中间一竖；其他字字形不同。",
+  "unit": "第一单元·识字",
+  "lesson": "2 金木水火土",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“火”字的笔顺，先写的是（　　）",
+  "options": [
+   "撇",
+   "点",
+   "横",
+   "竖"
+  ],
+  "answer": "1",
+  "explanation": "“火”先写点，再写撇，然后写撇、捺。",
+  "unit": "第一单元·识字",
+  "lesson": "2 金木水火土",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“金、木、水、火、土”一共有几个不同的字？",
+  "options": [
+   "3个",
+   "4个",
+   "5个",
+   "6个"
+  ],
+  "answer": "2",
+  "explanation": "这五个字各不相同，共5个不同的字。",
+  "unit": "第一单元·识字",
+  "lesson": "2 金木水火土",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“水”字中间的竖钩要写正，左右笔画要对称。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“水”字中间是竖钩，左右笔画对称。",
+  "unit": "第一单元·识字",
+  "lesson": "2 金木水火土",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“土”字上面一横长，下面一横短。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“土”字上横短，下横长，竖要写正。",
+  "unit": "第一单元·识字",
+  "lesson": "2 金木水火土",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：shuǐ（______）",
+  "options": null,
+  "answer": "水",
+  "explanation": "“水”读shuǐ，中间竖钩，左右对称。",
+  "unit": "第一单元·识字",
+  "lesson": "2 金木水火土",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：huǒ（______）",
+  "options": null,
+  "answer": "火",
+  "explanation": "“火”读huǒ，先写点撇，再写撇捺。",
+  "unit": "第一单元·识字",
+  "lesson": "2 金木水火土",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：tǔ（______）",
+  "options": null,
+  "answer": "土",
+  "explanation": "“土”读tǔ，上横短下横长。",
+  "unit": "第一单元·识字",
+  "lesson": "2 金木水火土",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按顺序填空：金、木、______、火、土。",
+  "options": null,
+  "answer": "水",
+  "explanation": "“金木水火土”的顺序是金、木、水、火、土。",
+  "unit": "第一单元·识字",
+  "lesson": "2 金木水火土",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "按顺序写出“金木水火土”这五个字。",
+  "options": null,
+  "answer": "金、木、水、火、土。",
+  "explanation": "按课文顺序依次读出并写出这五个字。",
+  "unit": "第一单元·识字",
+  "lesson": "2 金木水火土",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "说一说“土”字怎么写才好看。",
+  "options": null,
+  "answer": "上横短，下横长，中间一竖要写正。",
+  "explanation": "“土”字上横短下横长，竖要写正才好看。",
+  "unit": "第一单元·识字",
+  "lesson": "2 金木水火土",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“目”字里面有几横？",
+  "options": [
+   "一横",
+   "两横",
+   "三横",
+   "没有横"
+  ],
+  "answer": "1",
+  "explanation": "“目”字里面是两横，不是一横。",
+  "unit": "第一单元·识字",
+  "lesson": "3 口耳目手足",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“手”字的第一笔是什么？",
+  "options": [
+   "横",
+   "竖",
+   "撇",
+   "点"
+  ],
+  "answer": "2",
+  "explanation": "“手”字第一笔是撇，不是横。",
+  "unit": "第一单元·识字",
+  "lesson": "3 口耳目手足",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“口、耳、目、手、足”这些字都和什么有关？",
+  "options": [
+   "天气",
+   "身体部位",
+   "动物",
+   "颜色"
+  ],
+  "answer": "1",
+  "explanation": "这五个字都是表示身体部位的字。",
+  "unit": "第一单元·识字",
+  "lesson": "3 口耳目手足",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "按顺序读，下面哪一组是正确的？",
+  "options": [
+   "口、目、耳、手、足",
+   "耳、口、目、手、足",
+   "口、耳、目、手、足",
+   "口、耳、手、目、足"
+  ],
+  "answer": "2",
+  "explanation": "按顺序读是“口、耳、目、手、足”。",
+  "unit": "第一单元·识字",
+  "lesson": "3 口耳目手足",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“目”字里面是一横。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“目”字里面是两横，不是一横。",
+  "unit": "第一单元·识字",
+  "lesson": "3 口耳目手足",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“足”字上面是“口”，下面是“止”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“足”字上面是“口”，下面是“止”。",
+  "unit": "第一单元·识字",
+  "lesson": "3 口耳目手足",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：kǒu（______）",
+  "options": null,
+  "answer": "口",
+  "explanation": "“口”读kǒu，表示嘴巴。",
+  "unit": "第一单元·识字",
+  "lesson": "3 口耳目手足",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：ěr（______）",
+  "options": null,
+  "answer": "耳",
+  "explanation": "“耳”读ěr，表示耳朵。",
+  "unit": "第一单元·识字",
+  "lesson": "3 口耳目手足",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“足”字上面是“______”，下面是“止”。",
+  "options": null,
+  "answer": "口",
+  "explanation": "“足”字上面是“口”，下面是“止”。",
+  "unit": "第一单元·识字",
+  "lesson": "3 口耳目手足",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“手”字的第一笔是______。",
+  "options": null,
+  "answer": "撇",
+  "explanation": "“手”字第一笔是撇，不是横。",
+  "unit": "第一单元·识字",
+  "lesson": "3 口耳目手足",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "“口、耳、目、手、足”都是什么字？请说一说。",
+  "options": null,
+  "answer": "它们都是表示身体部位的字。“口”是嘴巴，“耳”是耳朵，“目”是眼睛，“手”和“足”也是身体部位。",
+  "explanation": "这五个字都和身体部位有关。",
+  "unit": "第一单元·识字",
+  "lesson": "3 口耳目手足",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "请按顺序写出“口、耳、目、手、足”五个字。",
+  "options": null,
+  "answer": "口、耳、目、手、足。",
+  "explanation": "按顺序读和写是“口、耳、目、手、足”。",
+  "unit": "第一单元·识字",
+  "lesson": "3 口耳目手足",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“日”字中间有几横？",
+  "options": [
+   "一横",
+   "两横",
+   "三横",
+   "没有横"
+  ],
+  "answer": "0",
+  "explanation": "“日”字中间只有一横，不要写成“目”。",
+  "unit": "第一单元·识字",
+  "lesson": "4 日月山川",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个字是“月”？",
+  "options": [
+   "目",
+   "日",
+   "月",
+   "川"
+  ],
+  "answer": "2",
+  "explanation": "“月”字里面是两横，字形像弯弯的月亮。",
+  "unit": "第一单元·识字",
+  "lesson": "4 日月山川",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“山”字中间的一竖和两边的一竖比，是怎样的？",
+  "options": [
+   "中间竖低，两边竖高",
+   "三竖一样高",
+   "中间竖高，两边竖低",
+   "只有中间一竖"
+  ],
+  "answer": "2",
+  "explanation": "“山”字中间竖高，两边竖低。",
+  "unit": "第一单元·识字",
+  "lesson": "4 日月山川",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“川”字一共有几笔？",
+  "options": [
+   "两笔",
+   "三笔",
+   "四笔",
+   "五笔"
+  ],
+  "answer": "1",
+  "explanation": "“川”字三笔都是竖，不要连写。",
+  "unit": "第一单元·识字",
+  "lesson": "4 日月山川",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“日”字中间是一横，不是两横。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“日”字中间只有一横，说法正确。",
+  "unit": "第一单元·识字",
+  "lesson": "4 日月山川",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“月”字里面是一横。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“月”字里面是两横，不是一横。",
+  "unit": "第一单元·识字",
+  "lesson": "4 日月山川",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：rì（______）",
+  "options": null,
+  "answer": "日",
+  "explanation": "“日”读rì，中间一横。",
+  "unit": "第一单元·识字",
+  "lesson": "4 日月山川",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：yuè（______）",
+  "options": null,
+  "answer": "月",
+  "explanation": "“月”读yuè，里面两横。",
+  "unit": "第一单元·识字",
+  "lesson": "4 日月山川",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：shān（______）",
+  "options": null,
+  "answer": "山",
+  "explanation": "“山”读shān，中间竖高。",
+  "unit": "第一单元·识字",
+  "lesson": "4 日月山川",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：chuān（______）",
+  "options": null,
+  "answer": "川",
+  "explanation": "“川”读chuān，三笔都是竖。",
+  "unit": "第一单元·识字",
+  "lesson": "4 日月山川",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "“日月山川”这四个字中，哪两个字和天上的东西有关？",
+  "options": null,
+  "answer": "“日”和“月”和天上的东西有关，日指太阳，月指月亮。",
+  "explanation": "“日”是太阳，“月”是月亮，都在天上。",
+  "unit": "第一单元·识字",
+  "lesson": "4 日月山川",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "写“川”字时要注意什么？",
+  "options": null,
+  "answer": "“川”字三笔都是竖，要分开写，不要连写。",
+  "explanation": "“川”字三笔都是竖，不能连写。",
+  "unit": "第一单元·识字",
+  "lesson": "4 日月山川",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个字的读音是“shǒu”？",
+  "options": [
+   "手",
+   "足",
+   "口",
+   "目"
+  ],
+  "answer": "0",
+  "explanation": "“手”读shǒu，是身体部位字。",
+  "unit": "第一单元·识字",
+  "lesson": "语文园地一",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“口、耳、目、手、足”中，哪个字和“看”有关？",
+  "options": [
+   "口",
+   "耳",
+   "目",
+   "手"
+  ],
+  "answer": "2",
+  "explanation": "“目”是眼睛，和“看”有关。",
+  "unit": "第一单元·识字",
+  "lesson": "语文园地一",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个字和“山、川”不同类？",
+  "options": [
+   "日",
+   "月",
+   "山",
+   "川"
+  ],
+  "answer": "2",
+  "explanation": "“山、川”是山水类，“日、月”是天体类。",
+  "unit": "第一单元·识字",
+  "lesson": "语文园地一",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“天、地、人”按顺序读，正确的一项是？",
+  "options": [
+   "地、天、人",
+   "人、天、地",
+   "天、地、人",
+   "天、人、地"
+  ],
+  "answer": "2",
+  "explanation": "本单元按“天、地、人”的顺序认读。",
+  "unit": "第一单元·识字",
+  "lesson": "语文园地一",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“日”和“目”都读rì。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“日”读rì，“目”读mù，读音不同。",
+  "unit": "第一单元·识字",
+  "lesson": "语文园地一",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "写字时，先写横，再写竖。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "笔顺规则有“先横后竖”。",
+  "unit": "第一单元·识字",
+  "lesson": "语文园地一",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“口、耳、目、手、足”中，表示“脚”的字是______。",
+  "options": null,
+  "answer": "足",
+  "explanation": "“足”对应身体部位“脚”。",
+  "unit": "第一单元·识字",
+  "lesson": "语文园地一",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读书时，眼睛离书本要多远？",
+  "options": null,
+  "answer": "眼离书本一尺远。",
+  "explanation": "正确读书姿势要求眼离书本一尺远。",
+  "unit": "第一单元·识字",
+  "lesson": "语文园地一",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "请按顺序写出“天、地、人”三个字。",
+  "options": null,
+  "answer": "天、地、人。",
+  "explanation": "本单元要求能按顺序读出“天、地、人”。",
+  "unit": "第一单元·识字",
+  "lesson": "语文园地一",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "读书的时候，我们应该怎样做？",
+  "options": [
+   "趴在桌子上读",
+   "坐姿端正，书本放平",
+   "躺着看书",
+   "把书撕开看"
+  ],
+  "answer": "1",
+  "explanation": "读书时坐姿要端正，书本要放平。",
+  "unit": "第一单元·识字",
+  "lesson": "快乐读书吧：读书真快乐",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "看书的时候，应该怎样翻书？",
+  "options": [
+   "一页一页轻轻翻",
+   "一下子翻很多页",
+   "用手撕开看",
+   "把书页折起来"
+  ],
+  "answer": "0",
+  "explanation": "看书要一页一页轻轻翻，不撕书。",
+  "unit": "第一单元·识字",
+  "lesson": "快乐读书吧：读书真快乐",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪种做法是爱护书本？",
+  "options": [
+   "在书上乱涂乱画",
+   "把书角折起来",
+   "轻轻翻书，不乱画",
+   "把书扔在地上"
+  ],
+  "answer": "2",
+  "explanation": "爱护书本就要轻轻翻书，不乱涂乱画。",
+  "unit": "第一单元·识字",
+  "lesson": "快乐读书吧：读书真快乐",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "读书真快乐！我们应该怎样做？",
+  "options": [
+   "每天读一点书",
+   "只在考试前读书",
+   "从来不读书",
+   "读书时大声吵闹"
+  ],
+  "answer": "0",
+  "explanation": "每天读书，才能养成读书的好习惯。",
+  "unit": "第一单元·识字",
+  "lesson": "快乐读书吧：读书真快乐",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "读书是一件快乐的事，我们要愿意读书。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "读书能让我们学到知识，是一件快乐的事。",
+  "unit": "第一单元·识字",
+  "lesson": "快乐读书吧：读书真快乐",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "看书的时候，可以在书上乱涂乱画。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "看书要爱护书本，不能在书上乱涂乱画。",
+  "unit": "第一单元·识字",
+  "lesson": "快乐读书吧：读书真快乐",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读书时，书本要放______。",
+  "options": null,
+  "answer": "平",
+  "explanation": "读书时坐姿端正，书本放平。",
+  "unit": "第一单元·识字",
+  "lesson": "快乐读书吧：读书真快乐",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "看书要一页一页______，不撕书。",
+  "options": null,
+  "answer": "翻",
+  "explanation": "看书要一页一页翻，不能撕书。",
+  "unit": "第一单元·识字",
+  "lesson": "快乐读书吧：读书真快乐",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "我们要______书本，不乱涂乱画。",
+  "options": null,
+  "answer": "爱护",
+  "explanation": "爱护书本是好习惯。",
+  "unit": "第一单元·识字",
+  "lesson": "快乐读书吧：读书真快乐",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "每天______，养成读书好习惯。",
+  "options": null,
+  "answer": "读书",
+  "explanation": "每天读书，才能养成读书好习惯。",
+  "unit": "第一单元·识字",
+  "lesson": "快乐读书吧：读书真快乐",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "你喜欢的一本书或一个故事是什么？请写一写。",
+  "options": null,
+  "answer": "我喜欢《小蝌蚪找妈妈》这个故事，因为小蝌蚪很可爱，故事很有趣。",
+  "explanation": "能说出自己喜欢的一本书或一个故事即可。",
+  "unit": "第一单元·识字",
+  "lesson": "快乐读书吧：读书真快乐",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读书的时候，我们应该怎样爱护书本？请写一写。",
+  "options": null,
+  "answer": "读书时轻轻翻书，不撕书，不乱涂乱画，书本放平，看完放回原处。",
+  "explanation": "爱护书本要做到不撕、不画、放平。",
+  "unit": "第一单元·识字",
+  "lesson": "快乐读书吧：读书真快乐",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "读一读，哪个是单韵母 ɑ 的正确读音？",
+  "options": [
+   "啊",
+   "哦",
+   "鹅",
+   "衣"
+  ],
+  "answer": "0",
+  "explanation": "ɑ 读“啊”，口形不变。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "1 ɑ o e",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "写单韵母 ɑ 时，先写什么？",
+  "options": [
+   "先写竖右弯",
+   "先写左半圆",
+   "先写横",
+   "先写圆圈"
+  ],
+  "answer": "1",
+  "explanation": "ɑ 先写左半圆，再写竖右弯。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "1 ɑ o e",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "单韵母 o 从哪个位置起笔？",
+  "options": [
+   "右上",
+   "左下",
+   "左上",
+   "右下"
+  ],
+  "answer": "2",
+  "explanation": "o 从左上起笔，一笔写圆。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "1 ɑ o e",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "单韵母 e 占哪个格？",
+  "options": [
+   "上格",
+   "中格",
+   "下格",
+   "中格和下格"
+  ],
+  "answer": "1",
+  "explanation": "e 写在四线三格的中格。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "1 ɑ o e",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "单韵母 o 要一笔写成圆圈，写得圆圆的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "o 从左上起笔，一笔写圆。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "1 ɑ o e",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "单韵母 ɑ 的第三声，声音是一直往上升的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "第三声要先降后升。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "1 ɑ o e",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读一读，填一填：单韵母 ɑ 的四个声调是 ā、á、ǎ、______。",
+  "options": null,
+  "answer": "à",
+  "explanation": "ɑ 的第四声是 à。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "1 ɑ o e",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "写一写：单韵母 e 先写______，再写左半圆。",
+  "options": null,
+  "answer": "横",
+  "explanation": "e 一笔写成，先写横再写左半圆。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "1 ɑ o e",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "数一数：声调符号一共有______个。",
+  "options": null,
+  "answer": "四|4",
+  "explanation": "声调符号有四个。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "1 ɑ o e",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，填声调：妈妈（mā ma）的“妈”是第一声，写作______。",
+  "options": null,
+  "answer": "mā",
+  "explanation": "第一声的声调符号是“ˉ”。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "1 ɑ o e",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "说一说：读单韵母 ɑ、o、e 时，口形要注意什么？",
+  "options": null,
+  "answer": "读ɑ、o、e时，口形要保持不变，读准每个音。",
+  "explanation": "三个单韵母要读准，口形不能变。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "1 ɑ o e",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "写一写：单韵母 ɑ 是怎样一笔写成的？",
+  "options": null,
+  "answer": "先写左半圆，再写竖右弯，一笔写成。",
+  "explanation": "ɑ 的笔顺是先左半圆后竖右弯。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "1 ɑ o e",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "读一读，i 的正确读音是（　）。",
+  "options": [
+   "衣",
+   "乌",
+   "鱼",
+   "啊"
+  ],
+  "answer": "0",
+  "explanation": "i 读“衣”，口形不变。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "2 i u ü",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "写 i 时，点应该写在哪里？（　）",
+  "options": [
+   "中格",
+   "上格",
+   "下格",
+   "中格和下格"
+  ],
+  "answer": "1",
+  "explanation": "i 的点写在上格，不能漏点。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "2 i u ü",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个是 ü 去掉两点后与 j 相拼的写法？（　）",
+  "options": [
+   "jü",
+   "jv",
+   "ju",
+   "jüe"
+  ],
+  "answer": "2",
+  "explanation": "ü 与 j 相拼时两点要省去，写成 ju。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "2 i u ü",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "给 i 标第一声，正确的写法是（　）。",
+  "options": [
+   "ī",
+   "i",
+   "ì",
+   "ǐ"
+  ],
+  "answer": "0",
+  "explanation": "i 标调要去掉上面的点，写成 ī。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "2 i u ü",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "u 占中格，两笔写成。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "u 先竖右弯再写竖，占中格。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "2 i u ü",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "ü 与 q 相拼时，两点不能省去。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "ü 与 q 相拼时两点要省去。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "2 i u ü",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写韵母：yī（______）",
+  "options": null,
+  "answer": "i",
+  "explanation": "“衣”的韵母是 i。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "2 i u ü",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写韵母：wū（______）",
+  "options": null,
+  "answer": "u",
+  "explanation": "“乌”的韵母是 u。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "2 i u ü",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写韵母：yú（______）",
+  "options": null,
+  "answer": "ü",
+  "explanation": "“鱼”的韵母是 ü。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "2 i u ü",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "给 i 标第四声，写成______。",
+  "options": null,
+  "answer": "ì",
+  "explanation": "i 标调去点，第四声写成 ì。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "2 i u ü",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "写 u 时要注意什么？请说一说。",
+  "options": null,
+  "answer": "u 两笔写成，先写竖右弯，再写竖，占中格。",
+  "explanation": "考查 u 的笔顺和占格。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "2 i u ü",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "ü 与 j、q、x 相拼时，两点要怎样？请举例说一说。",
+  "options": null,
+  "answer": "两点要省去，如 jū、qū、xū。",
+  "explanation": "考查 ü 与 j、q、x 相拼的规则。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "2 i u ü",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个声母读的时候要轻短？",
+  "options": [
+   "b",
+   "p",
+   "m",
+   "f"
+  ],
+  "answer": "0",
+  "explanation": "b是声母，发音要轻短。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "3 b p m f",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“p”的半圆在竖的哪一边？",
+  "options": [
+   "右下",
+   "右上",
+   "左下",
+   "左上"
+  ],
+  "answer": "1",
+  "explanation": "p的半圆在竖的右上方。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "3 b p m f",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个声母占上、中、下三格？",
+  "options": [
+   "b",
+   "p",
+   "m",
+   "f"
+  ],
+  "answer": "1",
+  "explanation": "p的竖伸到下格，占三格。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "3 b p m f",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“m”由几笔写成？",
+  "options": [
+   "一笔",
+   "两笔",
+   "三笔",
+   "四笔"
+  ],
+  "answer": "2",
+  "explanation": "m三笔写成，两个门洞要匀称。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "3 b p m f",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“b”先写竖，再写右下半圆。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "b的笔顺是先竖后右下半圆。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "3 b p m f",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“f”先写横，再写弯竖。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "f应先写弯竖，再写横。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "3 b p m f",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写声母：bà（______）",
+  "options": null,
+  "answer": "b",
+  "explanation": "“爸”的声母是b。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "3 b p m f",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写声母：pá（______）",
+  "options": null,
+  "answer": "p",
+  "explanation": "“爬”的声母是p。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "3 b p m f",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写声母：mā（______）",
+  "options": null,
+  "answer": "m",
+  "explanation": "“妈”的声母是m。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "3 b p m f",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写声母：fā（______）",
+  "options": null,
+  "answer": "f",
+  "explanation": "“发”的声母是f。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "3 b p m f",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "b和p长得很像，怎样分清它们？",
+  "options": null,
+  "answer": "b的半圆在右下，p的半圆在右上，看半圆位置就能分清。",
+  "explanation": "b和p的半圆位置不同。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "3 b p m f",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "写“m”时要注意什么？",
+  "options": null,
+  "answer": "m三笔写成，两个门洞要写得一样大，才匀称。",
+  "explanation": "m的两个门洞要匀称。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "3 b p m f",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个声母读的时候要轻短，像小马跑的声音？",
+  "options": [
+   "d",
+   "t",
+   "n",
+   "l"
+  ],
+  "answer": "0",
+  "explanation": "d 是声母，发音轻短，像小马跑的声音。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "4 d t n l",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "写声母 d 时，先写什么？",
+  "options": [
+   "先写竖",
+   "先写左下半圆",
+   "先写横",
+   "先写右下半圆"
+  ],
+  "answer": "1",
+  "explanation": "d 先写左下半圆，再写竖。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "4 d t n l",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个声母的半圆在左边？",
+  "options": [
+   "b",
+   "d",
+   "p",
+   "q"
+  ],
+  "answer": "0",
+  "explanation": "b 的半圆在左，d 的半圆在右。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "4 d t n l",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "声母 n 有几个门洞？",
+  "options": [
+   "一个",
+   "两个",
+   "三个",
+   "没有"
+  ],
+  "answer": "0",
+  "explanation": "n 只有一个门洞，占中格。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "4 d t n l",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "声母 t 先写竖右弯，再写横。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "t 的笔顺是先写竖右弯，再写横。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "4 d t n l",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "声母 l 要写两笔，占中格。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "l 一笔写成，竖要写直，占上中格。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "4 d t n l",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写声母：dà mǐ 的 dà 声母是______。",
+  "options": null,
+  "answer": "d",
+  "explanation": "“大”的声母是 d，发音轻短。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "4 d t n l",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写声母：tǔ dì 的 tǔ 声母是______。",
+  "options": null,
+  "answer": "t",
+  "explanation": "“土”的声母是 t，先写竖右弯再写横。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "4 d t n l",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写声母：nǎ lǐ 的 nǎ 声母是______。",
+  "options": null,
+  "answer": "n",
+  "explanation": "“哪”的声母是 n，一个门洞。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "4 d t n l",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写声母：lǜ sè 的 lǜ 声母是______。",
+  "options": null,
+  "answer": "l",
+  "explanation": "“绿”的声母是 l，一笔写成。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "4 d t n l",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "b 和 d 长得很像，你有什么好办法分清它们？",
+  "options": null,
+  "answer": "b 的半圆在左边，d 的半圆在右边；可以记“左下半圆 d，右下半圆 b”。",
+  "explanation": "b 和 d 字形相近，要分清半圆在左还是右。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "4 d t n l",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "写声母 l 时要注意什么？",
+  "options": null,
+  "answer": "l 一笔写成，竖要写直，占上中格。",
+  "explanation": "l 的写法是一笔写成，竖要写直，占上中格。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "4 d t n l",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪一组单韵母的顺序是正确的？",
+  "options": [
+   "ɑ o e i u ü",
+   "ɑ e o i u ü",
+   "ɑ o e u i ü",
+   "o ɑ e i u ü"
+  ],
+  "answer": "0",
+  "explanation": "六个单韵母按顺序是ɑ o e i u ü。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "语文园地二",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪一组声母的顺序是正确的？",
+  "options": [
+   "b p m f d t n l",
+   "b p f m d t n l",
+   "b m p f d t n l",
+   "b p m f t d n l"
+  ],
+  "answer": "0",
+  "explanation": "八个声母按顺序是b p m f d t n l。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "语文园地二",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“b—ɑ”相拼，读成一个音节，应该是下面哪一个？",
+  "options": [
+   "bɑ",
+   "b—ɑ",
+   "ɑb",
+   "b"
+  ],
+  "answer": "0",
+  "explanation": "声母和韵母相拼要读成一个音节bɑ。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "语文园地二",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "给“mɑ”标上第二声，下面哪一项标调位置正确？",
+  "options": [
+   "má",
+   "mā",
+   "mǎ",
+   "mà"
+  ],
+  "answer": "0",
+  "explanation": "声调标在韵母ɑ上，第二声是má。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "语文园地二",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“d—i”相拼，读成一个音节，是“di”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "声母和韵母相拼要读成一个音节di。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "语文园地二",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "给“lu”标上第三声，应该标成“lǔ”，声调标在声母l上。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "声调要标在韵母u上，应标成lǔ。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "语文园地二",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按顺序背单韵母：ɑ o e ______ u ü。",
+  "options": null,
+  "answer": "i",
+  "explanation": "六个单韵母的顺序是ɑ o e i u ü。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "语文园地二",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按顺序背声母：b p m f ______ t n l。",
+  "options": null,
+  "answer": "d",
+  "explanation": "八个声母的顺序是b p m f d t n l。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "语文园地二",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：n—ɑ→______。",
+  "options": null,
+  "answer": "nɑ",
+  "explanation": "声母n和韵母ɑ相拼，读成一个音节nɑ。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "语文园地二",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：l—ü→______。",
+  "options": null,
+  "answer": "lü",
+  "explanation": "声母l和韵母ü相拼，读成一个音节lü。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "语文园地二",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "请按顺序写出六个单韵母。",
+  "options": null,
+  "answer": "ɑ o e i u ü",
+  "explanation": "六个单韵母要按顺序背写。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "语文园地二",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "请按顺序写出八个声母。",
+  "options": null,
+  "answer": "b p m f d t n l",
+  "explanation": "八个声母要按顺序背写。",
+  "unit": "第二单元·汉语拼音",
+  "lesson": "语文园地二",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个是声母 g 的读音？",
+  "options": [
+   "g（轻短）",
+   "k（轻短）",
+   "h（轻短）",
+   "n（轻短）"
+  ],
+  "answer": "0",
+  "explanation": "g 是声母，读得轻短。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "5 g k h",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“g”的样子像下面哪个数字？",
+  "options": [
+   "6",
+   "9",
+   "8",
+   "0"
+  ],
+  "answer": "1",
+  "explanation": "g 像 9 下弯。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "5 g k h",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个音节拼写正确？",
+  "options": [
+   "gī",
+   "kü",
+   "hā",
+   "gü"
+  ],
+  "answer": "2",
+  "explanation": "g、k、h 不能与 i、ü 相拼，hā 正确。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "5 g k h",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "三拼音节 g-u-ā 中，中间的 u 要读得怎样？",
+  "options": [
+   "很重",
+   "很轻",
+   "很长",
+   "很响"
+  ],
+  "answer": "1",
+  "explanation": "三拼音节中间 u 要读轻。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "5 g k h",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "g、k、h 都是声母，读得轻短。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "g、k、h 是声母，读得轻短。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "5 g k h",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "h 是一竖加左弯，和 n 写法一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "h 是一竖加右弯，别写成 n。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "5 g k h",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写声母：g 像数字 ______ 下弯。",
+  "options": null,
+  "answer": "9",
+  "explanation": "g 像 9 下弯。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "5 g k h",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：g-u-ā 拼成 ______。",
+  "options": null,
+  "answer": "guā",
+  "explanation": "三拼音节 g-u-ā 拼成 guā。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "5 g k h",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：k 和 ā 相拼是 ______。",
+  "options": null,
+  "answer": "kā",
+  "explanation": "k 与单韵母 ā 相拼，声调标在 ā 上。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "5 g k h",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：h 和 uā 相拼是 ______。",
+  "options": null,
+  "answer": "huā",
+  "explanation": "h 与 uā 相拼成 huā，声调标在 ā 上。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "5 g k h",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "请用“g、k、h”各说一个音节，并说说声调标在哪里。",
+  "options": null,
+  "answer": "gā、kē、hū；声调都标在单韵母上。",
+  "explanation": "g、k、h 与单韵母相拼，声调标在韵母上。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "5 g k h",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "为什么不能说“gī”“kü”这样的音节？",
+  "options": null,
+  "answer": "因为 g、k、h 不能与 i、ü 相拼，所以没有 gī、kü。",
+  "explanation": "g、k、h 不能与 i、ü 相拼。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "5 g k h",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪一个音节是正确的？",
+  "options": [
+   "jü",
+   "ju",
+   "jū",
+   "jǖ"
+  ],
+  "answer": "1",
+  "explanation": "j与ü相拼，ü上两点要去掉，写成ju。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "6 j q x",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“q”和“ü”相拼，应该写成：",
+  "options": [
+   "qü",
+   "qu",
+   "qū",
+   "qǖ"
+  ],
+  "answer": "1",
+  "explanation": "q与ü相拼，ü上两点去掉，写成qu。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "6 j q x",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“x”和“ü”相拼，正确的写法是：",
+  "options": [
+   "xü",
+   "xu",
+   "xū",
+   "xǖ"
+  ],
+  "answer": "1",
+  "explanation": "x与ü相拼，ü上两点去掉，写成xu。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "6 j q x",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个声母占中下格？",
+  "options": [
+   "j",
+   "q",
+   "x",
+   "i"
+  ],
+  "answer": "1",
+  "explanation": "q占中下格，j占上中下三格，x占中格。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "6 j q x",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "j、q、x 都不能与 u 直接相拼。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "j、q、x不能与u直接相拼，只能与ü相拼。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "6 j q x",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "j和ü相拼，写成jü。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "j与ü相拼，ü上两点要去掉，写成ju。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "6 j q x",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写声母：jī（______）",
+  "options": null,
+  "answer": "j",
+  "explanation": "jī的声母是j，竖要向左弯。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "6 j q x",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写声母：qī（______）",
+  "options": null,
+  "answer": "q",
+  "explanation": "qī的声母是q，占中下格。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "6 j q x",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写声母：xī（______）",
+  "options": null,
+  "answer": "x",
+  "explanation": "xī的声母是x，像两个斜叉。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "6 j q x",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "拼一拼，写音节：j—ü→______",
+  "options": null,
+  "answer": "ju",
+  "explanation": "j与ü相拼，ü上两点去掉，写成ju。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "6 j q x",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "j、q、x 与 ü 相拼时，ü 上两点要去掉。请写出 j—ü 拼成的音节。",
+  "options": null,
+  "answer": "j—ü拼成ju，ü上两点去掉，写成ju，不写jü。",
+  "explanation": "j与ü相拼，ü上两点要去掉，写成ju。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "6 j q x",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "说一说 j、q、x 分别占拼音格的哪几格。",
+  "options": null,
+  "answer": "j占上中下三格，q占中下格，x占中格。",
+  "explanation": "j占上中下三格，q占中下格，x占中格。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "6 j q x",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "z、c、s 都是什么音？",
+  "options": [
+   "平舌音",
+   "翘舌音",
+   "鼻音",
+   "边音"
+  ],
+  "answer": "0",
+  "explanation": "z、c、s 发音时舌尖平放，是平舌音。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "7 z c s",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "z 的样子像数字几？",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "8"
+  ],
+  "answer": "1",
+  "explanation": "z 的形状像数字 2。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "7 z c s",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个是整体认读音节？",
+  "options": [
+   "za",
+   "zi",
+   "zu",
+   "ze"
+  ],
+  "answer": "1",
+  "explanation": "zi 是整体认读音节，不用拼读。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "7 z c s",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个字的声母是平舌音？",
+  "options": [
+   "知",
+   "吃",
+   "四",
+   "日"
+  ],
+  "answer": "2",
+  "explanation": "“四”的声母是 s，是平舌音。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "7 z c s",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "z、c、s 都写在中格，要写满中格。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "z、c、s 占中格，书写时写满中格。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "7 z c s",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "zi、ci、si 要一个一个拼读出来。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "zi、ci、si 是整体认读音节，不拼读。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "7 z c s",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：z—i → ______",
+  "options": null,
+  "answer": "zi",
+  "explanation": "z 和 i 相拼成整体认读音节 zi。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "7 z c s",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：c—i → ______",
+  "options": null,
+  "answer": "ci",
+  "explanation": "c 和 i 相拼成整体认读音节 ci。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "7 z c s",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：s—i → ______",
+  "options": null,
+  "answer": "si",
+  "explanation": "s 和 i 相拼成整体认读音节 si。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "7 z c s",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "z、c、s 是平舌音，舌尖要______放。",
+  "options": null,
+  "answer": "平",
+  "explanation": "平舌音发音时舌尖平放。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "7 z c s",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "请写出三个声母是平舌音的音节。",
+  "options": null,
+  "answer": "z、c、s 都可以，如 za、ce、su。",
+  "explanation": "z、c、s 是平舌音声母，可组成音节。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "7 z c s",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "zi、ci、si 为什么不用拼读？",
+  "options": null,
+  "answer": "因为它们是整体认读音节，要整体记住，直接读出来。",
+  "explanation": "整体认读音节不拼读，直接认读。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "7 z c s",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个是翘舌音声母？",
+  "options": [
+   "z",
+   "c",
+   "zh",
+   "s"
+  ],
+  "answer": "2",
+  "explanation": "zh 是翘舌音声母，舌尖要翘起来。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "8 zh ch sh r",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“吃”的声母是哪个？",
+  "options": [
+   "c",
+   "ch",
+   "sh",
+   "zh"
+  ],
+  "answer": "1",
+  "explanation": "“吃”读 chī，声母是翘舌音 ch。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "8 zh ch sh r",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“日”的正确读音是哪个？",
+  "options": [
+   "rì",
+   "lì",
+   "shì",
+   "zhì"
+  ],
+  "answer": "0",
+  "explanation": "“日”读 rì，是整体认读音节 ri。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "8 zh ch sh r",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "zh、ch、sh 都是由两个字母组成的声母。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "zh、ch、sh 都是两个字母组成的翘舌音声母。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "8 zh ch sh r",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "整体认读音节 zhi 要先拼 z 和 i，再读出来。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "整体认读音节要直接读，不拼读。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "8 zh ch sh r",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写声母：zh ch sh ______（r）",
+  "options": null,
+  "answer": "r",
+  "explanation": "r 是翘舌音声母，像小树苗，占中格。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "8 zh ch sh r",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：chī（______）",
+  "options": null,
+  "answer": "chi",
+  "explanation": "“吃”的音节是整体认读音节 chi。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "8 zh ch sh r",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：rì（______）",
+  "options": null,
+  "answer": "ri",
+  "explanation": "“日”的音节是整体认读音节 ri。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "8 zh ch sh r",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：shī（______）",
+  "options": null,
+  "answer": "shi",
+  "explanation": "“师”的音节是整体认读音节 shi。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "8 zh ch sh r",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "z 和 zh 读音有什么不同？请说一说。",
+  "options": null,
+  "answer": "z 是平舌音，舌尖平放；zh 是翘舌音，舌尖要翘起来。",
+  "explanation": "平舌音 z 与翘舌音 zh 的舌位不同。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "8 zh ch sh r",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "整体认读音节 zhi、chi、shi、ri 应该怎样读？",
+  "options": null,
+  "answer": "它们要直接读出来，不用拼读，也不能拆开拼。",
+  "explanation": "整体认读音节要整体认读，直接读出。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "8 zh ch sh r",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“y”和“w”都是什么？",
+  "options": [
+   "韵母",
+   "声母",
+   "整体认读音节",
+   "单韵母"
+  ],
+  "answer": "1",
+  "explanation": "y、w 是声母，读得轻短。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "9 y w",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“y”和“w”的样子，下面说法正确的是？",
+  "options": [
+   "y 像两个 v 连写",
+   "w 像小树杈",
+   "y 像小树杈，w 像两个 v 连写",
+   "y 像小圆圈"
+  ],
+  "answer": "2",
+  "explanation": "y 像小树杈，w 像两个 v 连写。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "9 y w",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "y 和 ü 相拼时，ü 上的两点要怎样？",
+  "options": [
+   "保留两点",
+   "去掉两点",
+   "变成一点",
+   "加上一点"
+  ],
+  "answer": "1",
+  "explanation": "y 与 ü 相拼，ü 上两点要去掉。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "9 y w",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "y 占中下格，w 占中格。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是 y、w 的书写位置。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "9 y w",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "y 可以和 u 直接相拼，写成 yu。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "y、w 不能与 u 直接相拼，yu 是整体认读音节。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "9 y w",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：y 和 ü 相拼，写成 ______。",
+  "options": null,
+  "answer": "yu",
+  "explanation": "y 与 ü 相拼，ü 上两点去掉。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "9 y w",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读一读，填一填：整体认读音节 yi、wu、______。",
+  "options": null,
+  "answer": "yu",
+  "explanation": "yi、wu、yu 是整体认读音节。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "9 y w",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "y 占______格，w 占中格。",
+  "options": null,
+  "answer": "中下",
+  "explanation": "y 占中下格，w 占中格。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "9 y w",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "w 像两个______连写。",
+  "options": null,
+  "answer": "v",
+  "explanation": "w 像两个 v 连写。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "9 y w",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读一读整体认读音节 yi、wu、yu，说说它们应该怎样读。",
+  "options": null,
+  "answer": "yi、wu、yu 是整体认读音节，要直接读出来，不用拼。",
+  "explanation": "整体认读音节直接读，不用拼。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "9 y w",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "y 和 ü 相拼时，ü 上的两点要去掉，请写出相拼后的音节。",
+  "options": null,
+  "answer": "y 和 ü 相拼，ü 上两点去掉，写成 yu。",
+  "explanation": "y 与 ü 相拼，ü 上两点要去掉。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "9 y w",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个音节是翘舌音？",
+  "options": [
+   "zi",
+   "ci",
+   "shi",
+   "si"
+  ],
+  "answer": "2",
+  "explanation": "zh、ch、sh是翘舌音，shi是翘舌音。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "语文园地三",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个音节是整体认读音节，要直接读，不拼读？",
+  "options": [
+   "zhi",
+   "zhɑ",
+   "zɑ",
+   "chɑ"
+  ],
+  "answer": "0",
+  "explanation": "zhi是整体认读音节，要直接读。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "语文园地三",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个音节写法正确？",
+  "options": [
+   "jü",
+   "qü",
+   "xü",
+   "ju"
+  ],
+  "answer": "3",
+  "explanation": "ü与j、q、x相拼，两点要去掉，写成ju。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "语文园地三",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“s”是平舌音，“sh”是翘舌音。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "s是平舌音，sh是翘舌音。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "语文园地三",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“y”和“ü”相拼时，ü上的两点不用去掉。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "ü与y相拼，两点要去掉，写成yu。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "语文园地三",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按声母表顺序填空：b p m f ______ t n l",
+  "options": null,
+  "answer": "d",
+  "explanation": "声母表顺序是b p m f d t n l。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "语文园地三",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：j + ü → ______",
+  "options": null,
+  "answer": "ju",
+  "explanation": "ü与j相拼，两点要去掉。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "语文园地三",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：q + ü → ______",
+  "options": null,
+  "answer": "qu",
+  "explanation": "ü与q相拼，两点要去掉。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "语文园地三",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：x + ü → ______",
+  "options": null,
+  "answer": "xu",
+  "explanation": "ü与x相拼，两点要去掉。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "语文园地三",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "标调口诀是什么？请写一写。",
+  "options": null,
+  "answer": "有a不放过，没a找o、e，i、u并列标在后。",
+  "explanation": "声调标在韵母上，要记牢标调口诀。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "语文园地三",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "整体认读音节“zhi”应该怎样读？",
+  "options": null,
+  "answer": "直接读zhi，不拼读。",
+  "explanation": "整体认读音节要直接读，不拼读。",
+  "unit": "第三单元·汉语拼音",
+  "lesson": "语文园地三",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个是复韵母？",
+  "options": [
+   "ɑ",
+   "ɑi",
+   "b",
+   "i"
+  ],
+  "answer": "1",
+  "explanation": "ɑi由ɑ和i两个单韵母组成，是复韵母。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "10 ɑi ei ui",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“白”的拼音是bái，声调标在哪个字母上？",
+  "options": [
+   "b",
+   "ɑ",
+   "i",
+   "都不标"
+  ],
+  "answer": "1",
+  "explanation": "ɑi标调标在ɑ上，所以bái的调号在ɑ上。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "10 ɑi ei ui",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“水”的拼音是shuǐ，声调标在哪个字母上？",
+  "options": [
+   "u",
+   "i",
+   "h",
+   "s"
+  ],
+  "answer": "1",
+  "explanation": "ui标调标在i上，shuǐ的调号在i上。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "10 ɑi ei ui",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个拼音写对了？",
+  "options": [
+   "niǐ",
+   "nuǐ",
+   "nǐ",
+   "nǚi"
+  ],
+  "answer": "2",
+  "explanation": "i上标调要去掉点，nǐ写法正确。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "10 ɑi ei ui",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“杯”的拼音是bēi，声调标在e上。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "ei标调标在e上，bēi的调号在e上，说法正确。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "10 ɑi ei ui",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "ui和iu写法不同，但读音一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "ui前是u，iu前是i，读音不同，说法错误。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "10 ɑi ei ui",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写韵母：bái 中的韵母是______。",
+  "options": null,
+  "answer": "ɑi",
+  "explanation": "bái去掉声母b，剩下的韵母是ɑi。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "10 ɑi ei ui",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写韵母：guī 中的韵母是______。",
+  "options": null,
+  "answer": "ui",
+  "explanation": "guī去掉声母g，剩下的韵母是ui。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "10 ɑi ei ui",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "给下面的韵母标上第二声：ei → ______。",
+  "options": null,
+  "answer": "éi",
+  "explanation": "ei标调标在e上，第二声写作éi。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "10 ɑi ei ui",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "拼一拼，写音节：h—uǐ→______。",
+  "options": null,
+  "answer": "huǐ",
+  "explanation": "声母h和韵母uǐ相拼，写成huǐ。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "10 ɑi ei ui",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读一读，说说ui和iu有什么不同。",
+  "options": null,
+  "answer": "ui前面是u，iu前面是i，写法不同，读音也不同。",
+  "explanation": "ui和iu字母顺序不同，读音也不同。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "10 ɑi ei ui",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "拼读时，声母和韵母应该怎样读？",
+  "options": null,
+  "answer": "声母读得轻短，韵母读得响亮，两音相连猛一碰。",
+  "explanation": "这是本课学习的拼读方法。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "10 ɑi ei ui",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个是复韵母“iu”的正确写法？",
+  "options": [
+   "iou",
+   "iu",
+   "ui",
+   "iuo"
+  ],
+  "answer": "1",
+  "explanation": "iu是iou的省写，写作iu。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "11 ɑo ou iu",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "给“niú”标调，声调应该标在哪个字母上？",
+  "options": [
+   "n",
+   "i",
+   "u",
+   "i和u都标"
+  ],
+  "answer": "2",
+  "explanation": "iu标调标在u上，如niú。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "11 ɑo ou iu",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个音节是“iu”自成音节时的写法？",
+  "options": [
+   "yiu",
+   "you",
+   "iu",
+   "yuo"
+  ],
+  "answer": "1",
+  "explanation": "iu自成音节时写作you，如yóu。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "11 ɑo ou iu",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“ɑo”标调时，声调要标在o上。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "ɑo标调标在a上，不标在o上。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "11 ɑo ou iu",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“iu”和“ui”字形相近，iu前面是i。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "iu和ui字形相近，iu前是i。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "11 ɑo ou iu",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：niú（______）",
+  "options": null,
+  "answer": "牛",
+  "explanation": "niú标调在u上，写作“牛”。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "11 ɑo ou iu",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：jiǔ（______）",
+  "options": null,
+  "answer": "九",
+  "explanation": "j与iu相拼，写作jiǔ，即“九”。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "11 ɑo ou iu",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：yóu（______）",
+  "options": null,
+  "answer": "油",
+  "explanation": "iu自成音节写作you，yóu即“油”。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "11 ɑo ou iu",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：cháo（______）",
+  "options": null,
+  "answer": "潮",
+  "explanation": "ɑo标调在a上，cháo即“潮”。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "11 ɑo ou iu",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“jiǔ”组一个词语，并写出它的拼音。",
+  "options": null,
+  "answer": "白酒（bái jiǔ）",
+  "explanation": "j与iu相拼，jiǔ可组词“白酒”。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "11 ɑo ou iu",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "说说“iu”和“ui”有什么不同？",
+  "options": null,
+  "answer": "iu前面是i，ui前面是u，字形相近，要注意区分。",
+  "explanation": "iu和ui字形相近，iu前是i。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "11 ɑo ou iu",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“雪”的拼音是哪个？",
+  "options": [
+   "xüě",
+   "xuě",
+   "xüe",
+   "xue"
+  ],
+  "answer": "1",
+  "explanation": "üe与x相拼，ü上两点省略，标调在e上。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "12 ie üe er",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个音节是整体认读音节？",
+  "options": [
+   "ye",
+   "ie",
+   "ei",
+   "er"
+  ],
+  "answer": "0",
+  "explanation": "ye是整体认读音节，不能拼读。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "12 ie üe er",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“耳朵”的“耳”正确拼音是？",
+  "options": [
+   "ér",
+   "ěr",
+   "èr",
+   "er"
+  ],
+  "answer": "1",
+  "explanation": "er标调标在e上，“耳”读第三声ěr。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "12 ie üe er",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“月”的拼音是yuè。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "üe与y相拼，两点省略，标调在e上。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "12 ie üe er",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "er可以和声母b相拼成ber。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "er是特殊韵母，不与声母相拼。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "12 ie üe er",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：xiě zì（______）",
+  "options": null,
+  "answer": "写字",
+  "explanation": "ie标调在e上，xiě对应“写”。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "12 ie üe er",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：yuè liang（______）",
+  "options": null,
+  "answer": "月亮",
+  "explanation": "üe与y相拼，两点省略，yuè对应“月”。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "12 ie üe er",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：jiě jie（______）",
+  "options": null,
+  "answer": "姐姐",
+  "explanation": "ie标调在e上，jiě对应“姐”。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "12 ie üe er",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：ěr duo（______）",
+  "options": null,
+  "answer": "耳朵",
+  "explanation": "er标调在e上，ěr对应“耳”。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "12 ie üe er",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“ie”组一个音节，并写出一个词语。",
+  "options": null,
+  "answer": "音节：xiě；词语：写字。",
+  "explanation": "ie是复韵母，可与声母x相拼成xiě。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "12 ie üe er",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "说说“yue”和“üe”有什么不同？",
+  "options": null,
+  "answer": "yue是整体认读音节，直接认读；üe是复韵母，与声母相拼时两点省略。",
+  "explanation": "yue是整体认读音节，üe是复韵母。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "12 ie üe er",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个是前鼻韵母？",
+  "options": [
+   "ɑn",
+   "ɑo",
+   "ɑng",
+   "ɑi"
+  ],
+  "answer": "0",
+  "explanation": "ɑn是前鼻韵母，ɑo、ɑi是复韵母，ɑng是后鼻韵母。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "13 ɑn en in un ün",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "j、q、x和ün相拼时，ü上两点要怎样？",
+  "options": [
+   "要保留",
+   "要省略",
+   "要写成u",
+   "要加两点"
+  ],
+  "answer": "1",
+  "explanation": "ün与j、q、x相拼时，ü上两点要省略。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "13 ɑn en in un ün",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "给“in”标调，声调应该标在哪里？",
+  "options": [
+   "标在i上",
+   "标在n上",
+   "标在i和n中间",
+   "不标调"
+  ],
+  "answer": "0",
+  "explanation": "in标调标在i上，i上标调要去点。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "13 ɑn en in un ün",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“un”是“uen”的省写，标调标在u上。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "un是uen的省写，标调标在u上。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "13 ɑn en in un ün",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "读前鼻音时，舌尖要抵住上齿龈。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "前鼻音发音时舌尖抵住上齿龈，气流从鼻腔出。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "13 ɑn en in un ün",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写韵母：qún zi的“qún”去掉声母，韵母是______。",
+  "options": null,
+  "answer": "ün",
+  "explanation": "qún的韵母是ün，与q相拼时ü上两点省略。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "13 ɑn en in un ün",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：y-u-ǎn→______。",
+  "options": null,
+  "answer": "yuan",
+  "explanation": "yuan是整体认读音节，要直接认读。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "13 ɑn en in un ün",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：y-in→______。",
+  "options": null,
+  "answer": "yin",
+  "explanation": "yin是整体认读音节，要直接认读。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "13 ɑn en in un ün",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：y-ün→______。",
+  "options": null,
+  "answer": "yun",
+  "explanation": "yun是整体认读音节，要直接认读。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "13 ɑn en in un ün",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读一读“ɑn、en、in、un、ün”，说说读前鼻音时舌头和气流是怎样的？",
+  "options": null,
+  "answer": "读前鼻音时，舌尖抵住上齿龈，气流从鼻腔出来。",
+  "explanation": "前鼻音发音时舌尖抵住上齿龈，气流从鼻腔出。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "13 ɑn en in un ün",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "j、q、x和ün相拼时，ü上的两点要怎样？请举一个例子。",
+  "options": null,
+  "answer": "ü上两点要省略，如j-ün→jun。",
+  "explanation": "ün与j、q、x相拼时，ü上两点要省略。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "13 ɑn en in un ün",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个韵母是后鼻韵母？",
+  "options": [
+   "an",
+   "en",
+   "ang",
+   "in"
+  ],
+  "answer": "2",
+  "explanation": "ɑng、eng、ing、ong是后鼻韵母，an、en、in是前鼻韵母。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "14 ɑng eng ing ong",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“星星”的“星”读xīng，它的韵母是什么？",
+  "options": [
+   "in",
+   "ing",
+   "en",
+   "eng"
+  ],
+  "answer": "1",
+  "explanation": "“星”的韵母是ing，是后鼻韵母。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "14 ɑng eng ing ong",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个音节要直接认读，不拼读？",
+  "options": [
+   "ying",
+   "yang",
+   "yong",
+   "ying的声母y"
+  ],
+  "answer": "0",
+  "explanation": "ying是整体认读音节，要直接认读，不拼读。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "14 ɑng eng ing ong",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“ing”标调时，声调要标在i上，i上的点要去掉。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "ing标调标在i上，i上标调要去点。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "14 ɑng eng ing ong",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“an”和“ang”的读音完全一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "an是前鼻音，ang是后鼻音，读音不同。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "14 ɑng eng ing ong",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写韵母：后鼻韵母有ɑng、eng、______、ong。",
+  "options": null,
+  "answer": "ing",
+  "explanation": "后鼻韵母是ɑng、eng、ing、ong。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "14 ɑng eng ing ong",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写音节：整体认读音节______要直接认读。",
+  "options": null,
+  "answer": "ying",
+  "explanation": "ying是整体认读音节，要直接认读。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "14 ɑng eng ing ong",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“星”的韵母是ing，标上第一声写作______。",
+  "options": null,
+  "answer": "īng",
+  "explanation": "ing标调标在i上，i上标调要去点。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "14 ɑng eng ing ong",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：fēng（______）",
+  "options": null,
+  "answer": "风",
+  "explanation": "fēng的韵母是eng，是后鼻韵母。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "14 ɑng eng ing ong",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读一读“ɑng、eng、ing、ong”，说说发后鼻音时舌头怎样动。",
+  "options": null,
+  "answer": "发后鼻音时，舌根后缩抵住软腭，气流从鼻腔出来。",
+  "explanation": "后鼻音发音时舌根后缩抵住软腭，气流从鼻腔出。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "14 ɑng eng ing ong",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "“ying”和“yong”哪个是整体认读音节？为什么？",
+  "options": null,
+  "answer": "ying是整体认读音节，要直接认读，不拼读；yong不是整体认读音节。",
+  "explanation": "ying是整体认读音节，要直接认读，不拼读。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "14 ɑng eng ing ong",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个音节是整体认读音节，要直接认读？",
+  "options": [
+   "zhi",
+   "zhā",
+   "zhī",
+   "zhǐ"
+  ],
+  "answer": "0",
+  "explanation": "zhi是整体认读音节，不拼读，直接认读。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "语文园地四",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个音节的标调位置正确？",
+  "options": [
+   "hǒu",
+   "hoǔ",
+   "huǒ",
+   "huoǔ"
+  ],
+  "answer": "0",
+  "explanation": "有a找a，没a找o、e，i、u并列标在后。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "语文园地四",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“小ü见到j、q、x，去掉两点还念ü。”下面哪个写法正确？",
+  "options": [
+   "jü",
+   "jǔ",
+   "ju",
+   "jù"
+  ],
+  "answer": "2",
+  "explanation": "ü与j、q、x相拼要去掉两点，写作ju。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "语文园地四",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“i”上标调时，要去掉上面的点。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "i上标调要去掉点，如“nǐ”。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "语文园地四",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“yuan”是整体认读音节，要拼读成y-u-an。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "yuan是整体认读音节，要直接认读，不拼读。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "语文园地四",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：shān shuǐ（______）",
+  "options": null,
+  "answer": "山水",
+  "explanation": "shān shuǐ对应词语“山水”。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "语文园地四",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：tiān shàng（______）",
+  "options": null,
+  "answer": "天上",
+  "explanation": "tiān shàng对应词语“天上”。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "语文园地四",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“小ü见到j、q、x，去掉两点还念______。”",
+  "options": null,
+  "answer": "ü",
+  "explanation": "ü与j、q、x相拼去两点，仍读ü。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "语文园地四",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "给“huǒ”标调，标在______上。",
+  "options": null,
+  "answer": "o",
+  "explanation": "有a找a，没a找o、e，huo标在o上。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "语文园地四",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读一读“zhi、chi、shi、ri”，说一说它们是什么音节，应该怎样读？",
+  "options": null,
+  "answer": "它们是整体认读音节，要直接认读，不拼读。",
+  "explanation": "整体认读音节直接认读，不拼读。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "语文园地四",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "看图读音节词“mā ma”，说说这个词的声调有什么特点。",
+  "options": null,
+  "answer": "第一个“ma”读第一声，第二个“ma”读轻声。",
+  "explanation": "看图读音节词要注意轻声和声调。",
+  "unit": "第四单元·汉语拼音",
+  "lesson": "语文园地四",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“秋”字的偏旁是什么？",
+  "options": [
+   "禾字旁",
+   "木字旁",
+   "火字旁",
+   "日字旁"
+  ],
+  "answer": "0",
+  "explanation": "“秋”是禾字旁，不要写成木字旁。",
+  "unit": "第五单元·阅读",
+  "lesson": "1 秋天",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“气”字的最后一笔是什么？",
+  "options": [
+   "横斜钩",
+   "横折弯钩",
+   "竖弯钩",
+   "横折钩"
+  ],
+  "answer": "0",
+  "explanation": "“气”的最后一笔是横斜钩，不是横折弯钩。",
+  "unit": "第五单元·阅读",
+  "lesson": "1 秋天",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“树叶黄了”中“了”应该怎么读？",
+  "options": [
+   "读轻声",
+   "读liǎo",
+   "读lè",
+   "读liào"
+  ],
+  "answer": "0",
+  "explanation": "“树叶黄了”的“了”读轻声。",
+  "unit": "第五单元·阅读",
+  "lesson": "1 秋天",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“一片片”中“一”读什么？",
+  "options": [
+   "yí",
+   "yī",
+   "yì",
+   "yǐ"
+  ],
+  "answer": "0",
+  "explanation": "“一片片”中“一”变调读yí。",
+  "unit": "第五单元·阅读",
+  "lesson": "1 秋天",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“一会儿”的“儿”读轻声，不读ér。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“一会儿”的“儿”读轻声。",
+  "unit": "第五单元·阅读",
+  "lesson": "1 秋天",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "课文《秋天》写的是天气热、树叶绿、大雁往北飞。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "课文写秋天天气凉、树叶黄、大雁南飞。",
+  "unit": "第五单元·阅读",
+  "lesson": "1 秋天",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：qiū tiān（______）",
+  "options": null,
+  "answer": "秋天",
+  "explanation": "“秋天”是本课要求会写的词语。",
+  "unit": "第五单元·阅读",
+  "lesson": "1 秋天",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：dà yàn（______）",
+  "options": null,
+  "answer": "大雁",
+  "explanation": "“大雁”是本课要求会写的词语。",
+  "unit": "第五单元·阅读",
+  "lesson": "1 秋天",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "填一填：天气______了，树叶黄了。",
+  "options": null,
+  "answer": "凉",
+  "explanation": "课文写秋天天气凉。",
+  "unit": "第五单元·阅读",
+  "lesson": "1 秋天",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "填一填：一群大雁往______飞。",
+  "options": null,
+  "answer": "南",
+  "explanation": "课文写大雁往南飞。",
+  "unit": "第五单元·阅读",
+  "lesson": "1 秋天",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "照样子写句子：树叶黄了。______了。",
+  "options": null,
+  "answer": "示例：天气凉了。|示例：小草绿了。",
+  "explanation": "仿照“树叶黄了”写秋天景物的变化。",
+  "unit": "第五单元·阅读",
+  "lesson": "1 秋天",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文《秋天》写了秋天的哪些景物？请写出两个。",
+  "options": null,
+  "answer": "天气凉、树叶黄、大雁南飞。",
+  "explanation": "课文写了天气凉、树叶黄、大雁南飞。",
+  "unit": "第五单元·阅读",
+  "lesson": "1 秋天",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“江”字的偏旁是什么？",
+  "options": [
+   "三点水",
+   "工字旁",
+   "提手旁",
+   "草字头"
+  ],
+  "answer": "0",
+  "explanation": "“江”左边是三点水，右边是“工”。",
+  "unit": "第五单元·阅读",
+  "lesson": "2 江南",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“南”字里面是哪个部件？",
+  "options": [
+   "羊",
+   "羊少一横",
+   "干",
+   "十"
+  ],
+  "answer": "1",
+  "explanation": "“南”里面是“羊”少一横，不是“羊”。",
+  "unit": "第五单元·阅读",
+  "lesson": "2 江南",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“采”字上面是什么？",
+  "options": [
+   "爪字头",
+   "草字头",
+   "竹字头",
+   "宝盖头"
+  ],
+  "answer": "0",
+  "explanation": "“采”上面是爪字头，不要写成“爫”加点。",
+  "unit": "第五单元·阅读",
+  "lesson": "2 江南",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“鱼戏莲叶间”的“间”读什么？",
+  "options": [
+   "jiān",
+   "jiàn",
+   "jiǎn",
+   "xián"
+  ],
+  "answer": "0",
+  "explanation": "“间”在这里读jiān，表示中间。",
+  "unit": "第五单元·阅读",
+  "lesson": "2 江南",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“莲”是草字头，和“连”不一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“莲”是草字头，与“连”区分。",
+  "unit": "第五单元·阅读",
+  "lesson": "2 江南",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“南”字里面就是一个“羊”字。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“南”里面是“羊”少一横，不是“羊”。",
+  "unit": "第五单元·阅读",
+  "lesson": "2 江南",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：jiang nan（______）",
+  "options": null,
+  "answer": "江南",
+  "explanation": "“江南”是本课要写的词语。",
+  "unit": "第五单元·阅读",
+  "lesson": "2 江南",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：cai lian（______）",
+  "options": null,
+  "answer": "采莲",
+  "explanation": "“采莲”是本课要写的词语。",
+  "unit": "第五单元·阅读",
+  "lesson": "2 江南",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“东、西、南、北”中，和“南”相对的方向是______。",
+  "options": null,
+  "answer": "北",
+  "explanation": "“南”和“北”是相对的方向。",
+  "unit": "第五单元·阅读",
+  "lesson": "2 江南",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文填空：鱼戏莲叶______。",
+  "options": null,
+  "answer": "间",
+  "explanation": "课文原句是“鱼戏莲叶间”。",
+  "unit": "第五单元·阅读",
+  "lesson": "2 江南",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“鱼戏莲叶间”的样子，说一说小鱼在莲叶间做什么。",
+  "options": null,
+  "answer": "小鱼在莲叶间游来游去，一会儿游到东，一会儿游到西，好像在玩游戏。",
+  "explanation": "围绕“戏”字，写出小鱼在莲叶间游动玩耍。",
+  "unit": "第五单元·阅读",
+  "lesson": "2 江南",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读课文，说说江南的莲叶是什么样子的。",
+  "options": null,
+  "answer": "江南的莲叶很多，一片挨着一片，绿绿的，铺满了水面。",
+  "explanation": "课文写莲叶多而美，能说出“多”“绿”即可。",
+  "unit": "第五单元·阅读",
+  "lesson": "2 江南",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“画”字的笔顺，下面哪一项是正确的？",
+  "options": [
+   "横、竖、横折、横、竖、横",
+   "横、竖、横折、横、横、竖",
+   "横、竖、横、横折、竖、横",
+   "横、横折、竖、横、竖、横"
+  ],
+  "answer": "0",
+  "explanation": "“画”的笔顺是横、竖、横折、横、竖、横。",
+  "unit": "第五单元·阅读",
+  "lesson": "3 雪地里的小画家",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个字是竹字头？",
+  "options": [
+   "笔",
+   "画",
+   "牙",
+   "着"
+  ],
+  "answer": "0",
+  "explanation": "“笔”上面是竹字头，左右两部分要写匀称。",
+  "unit": "第五单元·阅读",
+  "lesson": "3 雪地里的小画家",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“牙”字的最后一笔是什么？",
+  "options": [
+   "撇",
+   "竖钩",
+   "横",
+   "竖"
+  ],
+  "answer": "1",
+  "explanation": "“牙”的最后一笔是竖钩，不是撇。",
+  "unit": "第五单元·阅读",
+  "lesson": "3 雪地里的小画家",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "青蛙没参加画画，是因为什么？",
+  "options": [
+   "它怕冷",
+   "它在冬眠",
+   "它不会画",
+   "它睡着了怕吵"
+  ],
+  "answer": "1",
+  "explanation": "青蛙在冬天冬眠，所以没参加。",
+  "unit": "第五单元·阅读",
+  "lesson": "3 雪地里的小画家",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“睡着”的“着”读轻声zhe。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“睡着”的“着”读轻声zhe。",
+  "unit": "第五单元·阅读",
+  "lesson": "3 雪地里的小画家",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "小鸭画的是梅花。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "小鸭画枫叶，小狗才画梅花。",
+  "unit": "第五单元·阅读",
+  "lesson": "3 雪地里的小画家",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：zhú yè（______）",
+  "options": null,
+  "answer": "竹叶",
+  "explanation": "小鸡的脚印像竹叶，写作“竹叶”。",
+  "unit": "第五单元·阅读",
+  "lesson": "3 雪地里的小画家",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：yuè yá（______）",
+  "options": null,
+  "answer": "月牙",
+  "explanation": "小马画月牙，“牙”的末笔是竖钩。",
+  "unit": "第五单元·阅读",
+  "lesson": "3 雪地里的小画家",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文内容填空：小鸡画______，小狗画______。",
+  "options": null,
+  "answer": "竹叶|梅花",
+  "explanation": "课文写小鸡画竹叶，小狗画梅花。",
+  "unit": "第五单元·阅读",
+  "lesson": "3 雪地里的小画家",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文内容填空：小鸭画______，小马画______。",
+  "options": null,
+  "answer": "枫叶|月牙",
+  "explanation": "课文写小鸭画枫叶，小马画月牙。",
+  "unit": "第五单元·阅读",
+  "lesson": "3 雪地里的小画家",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "照样子写句子：小鸡画竹叶，小狗画梅花，小鸭画枫叶，小马画月牙。请仿写一句：______画______。",
+  "options": null,
+  "answer": "小猫画梅花，小兔画蘑菇。",
+  "explanation": "仿照课文句式，写出谁画什么即可。",
+  "unit": "第五单元·阅读",
+  "lesson": "3 雪地里的小画家",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "青蛙为什么没参加画画？请用一句话回答。",
+  "options": null,
+  "answer": "因为青蛙在冬眠，所以没参加画画。",
+  "explanation": "课文说青蛙在洞里睡着啦，是在冬眠。",
+  "unit": "第五单元·阅读",
+  "lesson": "3 雪地里的小画家",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“四”字的笔顺是（　）。",
+  "options": [
+   "竖、横折、撇、竖弯、横",
+   "竖、横折、撇、竖弯钩、横",
+   "竖、横折、横、撇、竖弯",
+   "竖、横折、撇、竖、横"
+  ],
+  "answer": "0",
+  "explanation": "“四”的笔顺是竖、横折、撇、竖弯、横。",
+  "unit": "第五单元·阅读",
+  "lesson": "4 四季",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个字下面是“疋”，不要写成“足”？（　）",
+  "options": [
+   "是",
+   "走",
+   "足",
+   "早"
+  ],
+  "answer": "0",
+  "explanation": "“是”下面是“疋”，不要写成“足”。",
+  "unit": "第五单元·阅读",
+  "lesson": "4 四季",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“天”字的笔顺是（　）。",
+  "options": [
+   "横、横、撇、捺",
+   "横、撇、横、捺",
+   "横、横、捺、撇",
+   "撇、横、横、捺"
+  ],
+  "answer": "0",
+  "explanation": "“天”的笔顺是横、横、撇、捺。",
+  "unit": "第五单元·阅读",
+  "lesson": "4 四季",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“荷叶圆圆”写的是哪个季节？（　）",
+  "options": [
+   "春天",
+   "夏天",
+   "秋天",
+   "冬天"
+  ],
+  "answer": "1",
+  "explanation": "课文里荷叶圆圆是夏天。",
+  "unit": "第五单元·阅读",
+  "lesson": "4 四季",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“草芽尖尖”写的是春天。（　）",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "课文里草芽尖尖是春天。",
+  "unit": "第五单元·阅读",
+  "lesson": "4 四季",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“谷穗弯弯”写的是冬天。（　）",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "谷穗弯弯是秋天，不是冬天。",
+  "unit": "第五单元·阅读",
+  "lesson": "4 四季",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：sì jì（______）",
+  "options": null,
+  "answer": "四季",
+  "explanation": "“四季”是本课会写词语。",
+  "unit": "第五单元·阅读",
+  "lesson": "4 四季",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：tiān dì（______）",
+  "options": null,
+  "answer": "天地",
+  "explanation": "“天地”是本课会写词语。",
+  "unit": "第五单元·阅读",
+  "lesson": "4 四季",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文内容填空：草芽尖尖，他对小鸟说：“我是______。”",
+  "options": null,
+  "answer": "春天",
+  "explanation": "课文里草芽尖尖说自己是春天。",
+  "unit": "第五单元·阅读",
+  "lesson": "4 四季",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“地”是多音字，在“慢慢地”中读______。",
+  "options": null,
+  "answer": "de",
+  "explanation": "“慢慢地”中的“地”读轻声de。",
+  "unit": "第五单元·阅读",
+  "lesson": "4 四季",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "照样子写句子：草芽尖尖，他对小鸟说：“我是春天。”请你写一句。",
+  "options": null,
+  "answer": "荷叶圆圆，他对青蛙说：“我是夏天。”",
+  "explanation": "仿照课文句式，写出季节和事物即可。",
+  "unit": "第五单元·阅读",
+  "lesson": "4 四季",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文里雪人是什么样子的？请用一句话写一写。",
+  "options": null,
+  "answer": "雪人大肚子一挺，他顽皮地说：“我就是冬天。”",
+  "explanation": "课文写雪人挺肚，说自己是冬天。",
+  "unit": "第五单元·阅读",
+  "lesson": "4 四季",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“日”字加一笔，可以变成下面哪个字？",
+  "options": [
+   "目",
+   "月",
+   "口",
+   "木"
+  ],
+  "answer": "0",
+  "explanation": "“日”加一笔可变成“目、田、白、旧”。",
+  "unit": "第五单元·阅读",
+  "lesson": "语文园地五",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“口”字加一笔，不能变成下面哪个字？",
+  "options": [
+   "中",
+   "日",
+   "田",
+   "木"
+  ],
+  "answer": "3",
+  "explanation": "“口”加一笔可变成“中、日、田”，不能变成“木”。",
+  "unit": "第五单元·阅读",
+  "lesson": "语文园地五",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“木”字加一笔，可以变成下面哪个字？",
+  "options": [
+   "本",
+   "日",
+   "口",
+   "中"
+  ],
+  "answer": "0",
+  "explanation": "“木”加一笔可变成“本、术、禾”。",
+  "unit": "第五单元·阅读",
+  "lesson": "语文园地五",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪组词是反义词？",
+  "options": [
+   "远——近",
+   "远——还",
+   "有——无",
+   "开——关"
+  ],
+  "answer": "2",
+  "explanation": "“有”和“无”是一对反义词，要会配对。",
+  "unit": "第五单元·阅读",
+  "lesson": "语文园地五",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“远、近、还”都是走之底，写的时候要先写里面，再写走之。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这三个字都是走之底，笔顺是先里后外。",
+  "unit": "第五单元·阅读",
+  "lesson": "语文园地五",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“来”和“去”是一对反义词。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“来”和“去”是反义词，说法正确，所以应选“错”。",
+  "unit": "第五单元·阅读",
+  "lesson": "语文园地五",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“日”加一笔，变成“______”（写出一个字）。",
+  "options": null,
+  "answer": "目|田|白|旧",
+  "explanation": "“日”加一笔可变成“目、田、白、旧”。",
+  "unit": "第五单元·阅读",
+  "lesson": "语文园地五",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“口”加一笔，变成“______”（写出一个字）。",
+  "options": null,
+  "answer": "中|日|田",
+  "explanation": "“口”加一笔可变成“中、日、田”。",
+  "unit": "第五单元·阅读",
+  "lesson": "语文园地五",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“木”加一笔，变成“______”（写出一个字）。",
+  "options": null,
+  "answer": "本|术|禾",
+  "explanation": "“木”加一笔可变成“本、术、禾”。",
+  "unit": "第五单元·阅读",
+  "lesson": "语文园地五",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "写出反义词：有——______，多——______。",
+  "options": null,
+  "answer": "无|少",
+  "explanation": "“有”的反义词是“无”，“多”的反义词是“少”。",
+  "unit": "第五单元·阅读",
+  "lesson": "语文园地五",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "“远、近、还”这三个字有什么相同的地方？写的时候要注意什么？",
+  "options": null,
+  "answer": "它们都是走之底，写的时候要先写里面，再写走之。",
+  "explanation": "三个字都是走之底，笔顺先里后外。",
+  "unit": "第五单元·阅读",
+  "lesson": "语文园地五",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "请写出两组反义词。",
+  "options": null,
+  "answer": "有——无，来——去（或开——关，多——少）。",
+  "explanation": "本课要求会配对的反义词有“有、无”“来、去”“开、关”“多、少”。",
+  "unit": "第五单元·阅读",
+  "lesson": "语文园地五",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“对”在“云对雨”中是什么意思？",
+  "options": [
+   "对着看",
+   "成双成对",
+   "回答",
+   "对面"
+  ],
+  "answer": "1",
+  "explanation": "“对”在这里表示成双成对、两两相对。",
+  "unit": "第六单元·识字",
+  "lesson": "5 对韵歌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“山”的第二笔是（ ）。",
+  "options": [
+   "竖",
+   "竖折",
+   "竖弯",
+   "横"
+  ],
+  "answer": "1",
+  "explanation": "“山”的笔顺是竖、竖折、竖，第二笔是竖折。",
+  "unit": "第六单元·识字",
+  "lesson": "5 对韵歌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“云”的第三笔是（ ）。",
+  "options": [
+   "点",
+   "撇",
+   "撇折",
+   "横"
+  ],
+  "answer": "2",
+  "explanation": "“云”的笔顺是横、横、撇折、点，第三笔是撇折。",
+  "unit": "第六单元·识字",
+  "lesson": "5 对韵歌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪一组是课文中的对子？",
+  "options": [
+   "云对雨",
+   "花对草",
+   "鸟对鱼",
+   "虫对山"
+  ],
+  "answer": "0",
+  "explanation": "课文中有“云对雨，雪对风”这样的对子。",
+  "unit": "第六单元·识字",
+  "lesson": "5 对韵歌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“云对雨，雪对风”读起来是对子。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "课文中有“云对雨，雪对风”，是对子。",
+  "unit": "第六单元·识字",
+  "lesson": "5 对韵歌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“山”的第二笔是竖弯。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“山”的第二笔是竖折，不是竖弯。",
+  "unit": "第六单元·识字",
+  "lesson": "5 对韵歌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：chong zi（______）",
+  "options": null,
+  "answer": "虫子",
+  "explanation": "“虫”是本课会写字，“虫子”是常见词语。",
+  "unit": "第六单元·识字",
+  "lesson": "5 对韵歌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：bai yun（______）",
+  "options": null,
+  "answer": "白云",
+  "explanation": "“云”是本课会写字，“白云”是常见词语。",
+  "unit": "第六单元·识字",
+  "lesson": "5 对韵歌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：da shan（______）",
+  "options": null,
+  "answer": "大山",
+  "explanation": "“山”是本课会写字，“大山”是常见词语。",
+  "unit": "第六单元·识字",
+  "lesson": "5 对韵歌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "照样子填一填：云对雨，雪对______。",
+  "options": null,
+  "answer": "风",
+  "explanation": "课文中有“云对雨，雪对风”。",
+  "unit": "第六单元·识字",
+  "lesson": "5 对韵歌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "照样子，写一个对子：云对雨，雪对风，花对______。",
+  "options": null,
+  "answer": "鸟。花对鸟，也是成双成对的对子。",
+  "explanation": "“花”和“鸟”都是本课会认字，可以组成对子。",
+  "unit": "第六单元·识字",
+  "lesson": "5 对韵歌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "“对”是成双成对的意思。请你说说“云对雨”是什么意思。",
+  "options": null,
+  "answer": "云和雨是成双成对的一对，云对雨就是云和雨相对。",
+  "explanation": "“对”表示成双成对，两两相对。",
+  "unit": "第六单元·识字",
+  "lesson": "5 对韵歌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“日月明”里的“明”是由哪两个字合起来表示的？",
+  "options": [
+   "日和水",
+   "日和月",
+   "月和目",
+   "日和火"
+  ],
+  "answer": "1",
+  "explanation": "“明”由“日”和“月”合起来，表示明亮。",
+  "unit": "第六单元·识字",
+  "lesson": "6 日月明",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“林”和“森”都表示树多，下面说法正确的是：",
+  "options": [
+   "“林”是三木，“森”是双木",
+   "“林”是双木，“森”是三木",
+   "“林”和“森”都是双木",
+   "“林”和“森”都是三木"
+  ],
+  "answer": "1",
+  "explanation": "“林”是双木，“森”是三木，都表示树多。",
+  "unit": "第六单元·识字",
+  "lesson": "6 日月明",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“从”和“众”都表示人多，下面说法正确的是：",
+  "options": [
+   "“从”是三人，“众”是两人",
+   "“从”是两人，“众”是三人",
+   "“从”和“众”都是两人",
+   "“从”和“众”都是三人"
+  ],
+  "answer": "1",
+  "explanation": "“从”是两人，“众”是三人，都表示人多。",
+  "unit": "第六单元·识字",
+  "lesson": "6 日月明",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“心”字的笔顺，正确的是：",
+  "options": [
+   "点、点、卧钩、点",
+   "点、卧钩、点、点",
+   "卧钩、点、点、点",
+   "点、卧钩、点、卧钩"
+  ],
+  "answer": "1",
+  "explanation": "“心”的笔顺是点、卧钩、点、点。",
+  "unit": "第六单元·识字",
+  "lesson": "6 日月明",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“尘”是“小”和“土”合起来，表示灰尘。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“尘”由“小”和“土”合起来，表示灰尘。",
+  "unit": "第六单元·识字",
+  "lesson": "6 日月明",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“林”是三个“木”合起来，表示树很多。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“林”是双木，“森”才是三木。",
+  "unit": "第六单元·识字",
+  "lesson": "6 日月明",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：mu lin（______）",
+  "options": null,
+  "answer": "木林",
+  "explanation": "“木林”是本课要求会写的词语。",
+  "unit": "第六单元·识字",
+  "lesson": "6 日月明",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：tu li（______）",
+  "options": null,
+  "answer": "土力",
+  "explanation": "“土力”是本课要求会写的词语。",
+  "unit": "第六单元·识字",
+  "lesson": "6 日月明",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“森”是______个“木”合起来，表示树很多。",
+  "options": null,
+  "answer": "三|3",
+  "explanation": "“森”是三木，表示树多。",
+  "unit": "第六单元·识字",
+  "lesson": "6 日月明",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“众”是______个“人”合起来，表示人多。",
+  "options": null,
+  "answer": "三|3",
+  "explanation": "“众”是三人，表示人多。",
+  "unit": "第六单元·识字",
+  "lesson": "6 日月明",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "照样子写一写：“日月明”是两个字合起来表意思。请你再写一个这样的字，并说说它由哪两个字合起来。",
+  "options": null,
+  "answer": "“尘”由“小”和“土”合起来，表示灰尘。",
+  "explanation": "两个字合起来表意思，如“尘”。",
+  "unit": "第六单元·识字",
+  "lesson": "6 日月明",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "“林”和“森”都表示树多，它们有什么不同？请简单说一说。",
+  "options": null,
+  "answer": "“林”是双木，表示树比较多；“森”是三木，表示树更多。",
+  "explanation": "“林”双木，“森”三木，都表示树多。",
+  "unit": "第六单元·识字",
+  "lesson": "6 日月明",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个字的读音是“shū”？",
+  "options": [
+   "书",
+   "包",
+   "尺",
+   "笔"
+  ],
+  "answer": "0",
+  "explanation": "“书”读shū，是本课要求会认的字。",
+  "unit": "第六单元·识字",
+  "lesson": "7 小书包",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“书包”的“包”读什么？",
+  "options": [
+   "bāo",
+   "bǎo",
+   "pāo",
+   "páo"
+  ],
+  "answer": "0",
+  "explanation": "“包”读bāo，第一声。",
+  "unit": "第六单元·识字",
+  "lesson": "7 小书包",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个文具的名称是“转笔刀”？",
+  "options": [
+   "尺子",
+   "作业本",
+   "铅笔",
+   "转笔刀"
+  ],
+  "answer": "3",
+  "explanation": "转笔刀是削铅笔用的文具。",
+  "unit": "第六单元·识字",
+  "lesson": "7 小书包",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“尺”字的最后一笔是什么？",
+  "options": [
+   "点",
+   "捺",
+   "横",
+   "竖"
+  ],
+  "answer": "1",
+  "explanation": "“尺”最后一笔是捺，不要写成点。",
+  "unit": "第六单元·识字",
+  "lesson": "7 小书包",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“书”字的第一笔是横折。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“书”第一笔是横折，第二笔是横折钩。",
+  "unit": "第六单元·识字",
+  "lesson": "7 小书包",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“少”字的第一笔是撇。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“少”第一笔是竖，不是撇。",
+  "unit": "第六单元·识字",
+  "lesson": "7 小书包",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：shū（______）",
+  "options": null,
+  "answer": "书",
+  "explanation": "“书”是本课要求会写的字。",
+  "unit": "第六单元·识字",
+  "lesson": "7 小书包",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：dāo（______）",
+  "options": null,
+  "answer": "刀",
+  "explanation": "“刀”是本课要求会写的字。",
+  "unit": "第六单元·识字",
+  "lesson": "7 小书包",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：chǐ（______）",
+  "options": null,
+  "answer": "尺",
+  "explanation": "“尺”是本课要求会写的字。",
+  "unit": "第六单元·识字",
+  "lesson": "7 小书包",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写汉字：běn（______）",
+  "options": null,
+  "answer": "本",
+  "explanation": "“本”是本课要求会写的字。",
+  "unit": "第六单元·识字",
+  "lesson": "7 小书包",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "你的小书包里有哪些文具？请写出两种。",
+  "options": null,
+  "answer": "我的小书包里有铅笔和尺子。",
+  "explanation": "考查文具名称，如书包、尺子、作业本、铅笔、转笔刀。",
+  "unit": "第六单元·识字",
+  "lesson": "7 小书包",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "“尺”字最后一笔是什么？写的时候要注意什么？",
+  "options": null,
+  "answer": "最后一笔是捺，不要写成点。",
+  "explanation": "“尺”最后一笔是捺，不要写成点。",
+  "unit": "第六单元·识字",
+  "lesson": "7 小书包",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“升国旗”的“升”读音是（  ）",
+  "options": [
+   "shēng",
+   "shēn",
+   "sēng",
+   "shèng"
+  ],
+  "answer": "0",
+  "explanation": "“升”是后鼻音，读shēng，一声。",
+  "unit": "第六单元·识字",
+  "lesson": "8 升国旗",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个字是“国”？（  ）",
+  "options": [
+   "园",
+   "圆",
+   "国",
+   "团"
+  ],
+  "answer": "2",
+  "explanation": "“国”是方框里一个“玉”，表示国家。",
+  "unit": "第六单元·识字",
+  "lesson": "8 升国旗",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "升国旗时，我们应该（  ）",
+  "options": [
+   "坐着看",
+   "立正、敬礼",
+   "大声说话",
+   "跑来跑去"
+  ],
+  "answer": "1",
+  "explanation": "升国旗时要立正、敬礼，唱国歌。",
+  "unit": "第六单元·识字",
+  "lesson": "8 升国旗",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“正”字一共有几画？（  ）",
+  "options": [
+   "三画",
+   "四画",
+   "五画",
+   "六画"
+  ],
+  "answer": "2",
+  "explanation": "“正”共五画，最后一笔是横。",
+  "unit": "第六单元·识字",
+  "lesson": "8 升国旗",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“中”的竖要写在竖中线上。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "写“中”时，竖要写在竖中线上。",
+  "unit": "第六单元·识字",
+  "lesson": "8 升国旗",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“五”的第二笔是横。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“五”第二笔是竖，第三笔是横折。",
+  "unit": "第六单元·识字",
+  "lesson": "8 升国旗",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：wǔ xīng（______）",
+  "options": null,
+  "answer": "五星",
+  "explanation": "“五”是本课要求会写的字，读wǔ。",
+  "unit": "第六单元·识字",
+  "lesson": "8 升国旗",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：lì zhèng（______）",
+  "options": null,
+  "answer": "立正",
+  "explanation": "“立”和“正”都是本课要求会写的字。",
+  "unit": "第六单元·识字",
+  "lesson": "8 升国旗",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“正”字共______画，最后一笔是______。",
+  "options": null,
+  "answer": "五|5",
+  "explanation": "“正”共五画，最后一笔是横。",
+  "unit": "第六单元·识字",
+  "lesson": "8 升国旗",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "升国旗时，我们要怎么做？请写一写。",
+  "options": null,
+  "answer": "升国旗时，我们要立正、敬礼，唱国歌。",
+  "explanation": "课文告诉我们升国旗时要立正、敬礼、唱国歌。",
+  "unit": "第六单元·识字",
+  "lesson": "8 升国旗",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“中”组一个词语，再写一句话。",
+  "options": null,
+  "answer": "中国。我是中国人。",
+  "explanation": "“中”可以组词“中国”，再写一句完整的话。",
+  "unit": "第六单元·识字",
+  "lesson": "8 升国旗",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“医院”的“医”读什么？",
+  "options": [
+   "yī",
+   "yí",
+   "yǐ",
+   "yì"
+  ],
+  "answer": "0",
+  "explanation": "“医”读第一声yī，如“医院”。",
+  "unit": "第六单元·识字",
+  "lesson": "语文园地六",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个地方是看病的地方？",
+  "options": [
+   "工厂",
+   "医院",
+   "学校",
+   "门卫"
+  ],
+  "answer": "1",
+  "explanation": "医院是医生给病人看病的地方。",
+  "unit": "第六单元·识字",
+  "lesson": "语文园地六",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“厂”字的第一笔是什么？",
+  "options": [
+   "撇",
+   "横",
+   "竖",
+   "点"
+  ],
+  "answer": "1",
+  "explanation": "“厂”字先写横，再写撇。",
+  "unit": "第六单元·识字",
+  "lesson": "语文园地六",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "《古朗月行》中“小时不识月”的下一句是？",
+  "options": [
+   "呼作白玉盘",
+   "又疑瑶台镜",
+   "飞在青云端",
+   "仙人垂两足"
+  ],
+  "answer": "0",
+  "explanation": "诗句是“小时不识月，呼作白玉盘”。",
+  "unit": "第六单元·识字",
+  "lesson": "语文园地六",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“工厂”的“厂”字第二笔是撇。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“厂”字笔顺为横、撇，第二笔是撇。",
+  "unit": "第六单元·识字",
+  "lesson": "语文园地六",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“学校”的“校”读xiào。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“校”在“学校”中读xiào。",
+  "unit": "第六单元·识字",
+  "lesson": "语文园地六",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：gong chang（______）",
+  "options": null,
+  "answer": "工厂",
+  "explanation": "“工厂”是本课要求会写的词语。",
+  "unit": "第六单元·识字",
+  "lesson": "语文园地六",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：yi yuan（______）",
+  "options": null,
+  "answer": "医院",
+  "explanation": "“医院”是本课要认的场所名称。",
+  "unit": "第六单元·识字",
+  "lesson": "语文园地六",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：men wei（______）",
+  "options": null,
+  "answer": "门卫",
+  "explanation": "“门卫”是本课要求会写的词语。",
+  "unit": "第六单元·识字",
+  "lesson": "语文园地六",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "古诗填空：小时不识月，______。",
+  "options": null,
+  "answer": "呼作白玉盘",
+  "explanation": "《古朗月行》前四句要会背会写。",
+  "unit": "第六单元·识字",
+  "lesson": "语文园地六",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "《古朗月行》中，诗人把月亮比作了什么？请写出两个。",
+  "options": null,
+  "answer": "把月亮比作白玉盘和瑶台镜。",
+  "explanation": "诗中“呼作白玉盘”“又疑瑶台镜”写出两个比喻。",
+  "unit": "第六单元·识字",
+  "lesson": "语文园地六",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "你在哪里见过“门卫”这两个字？请说一说。",
+  "options": null,
+  "answer": "我在学校门口的门卫室见过“门卫”两个字。",
+  "explanation": "生活中门卫室的门牌上有“门卫”二字。",
+  "unit": "第六单元·识字",
+  "lesson": "语文园地六",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“小小的船”中，“船”的读音是？",
+  "options": [
+   "chuán",
+   "cuán",
+   "chuáng",
+   "chán"
+  ],
+  "answer": "0",
+  "explanation": "“船”是翘舌音，读chuán。",
+  "unit": "第七单元·阅读",
+  "lesson": "5 小小的船",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“只”在“只看见闪闪的星星”中读什么？",
+  "options": [
+   "zhī",
+   "zhǐ",
+   "zī",
+   "zǐ"
+  ],
+  "answer": "0",
+  "explanation": "本课“只”表示“仅仅”，读zhī，不读zhǐ。",
+  "unit": "第七单元·阅读",
+  "lesson": "5 小小的船",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“弯弯的月儿”把月儿比作什么？",
+  "options": [
+   "小船",
+   "星星",
+   "蓝天",
+   "大船"
+  ],
+  "answer": "0",
+  "explanation": "课文把弯弯的月儿比作小小的船。",
+  "unit": "第七单元·阅读",
+  "lesson": "5 小小的船",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“月”字的第一笔是什么？",
+  "options": [
+   "撇",
+   "竖撇",
+   "横折钩",
+   "横"
+  ],
+  "answer": "1",
+  "explanation": "“月”字第一笔是竖撇，不是普通撇。",
+  "unit": "第七单元·阅读",
+  "lesson": "5 小小的船",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“闪”是翘舌音，“坐”是平舌音。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“闪”读shǎn是翘舌音，“坐”读zuò是平舌音。",
+  "unit": "第七单元·阅读",
+  "lesson": "5 小小的船",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“里”字一共6画。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“里”先写日再写土，共7画。",
+  "unit": "第七单元·阅读",
+  "lesson": "5 小小的船",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：yuè er（______）",
+  "options": null,
+  "answer": "月儿",
+  "explanation": "“月儿”是本课要求会写的词语。",
+  "unit": "第七单元·阅读",
+  "lesson": "5 小小的船",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：lǐ tou（______）",
+  "options": null,
+  "answer": "里头",
+  "explanation": "“里头”的“里”是本课要求会写的字。",
+  "unit": "第七单元·阅读",
+  "lesson": "5 小小的船",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "照样子填一填：弯弯的月儿、______的星星",
+  "options": null,
+  "answer": "闪闪",
+  "explanation": "课文中有“闪闪的星星”，是叠词搭配。",
+  "unit": "第七单元·阅读",
+  "lesson": "5 小小的船",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“里”字先写______，再写土，共7画。",
+  "options": null,
+  "answer": "日",
+  "explanation": "“里”的笔顺是先写日，再写土。",
+  "unit": "第七单元·阅读",
+  "lesson": "5 小小的船",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "照样子写一写：弯弯的月儿像小船。______像______。",
+  "options": null,
+  "answer": "圆圆的太阳像火球|红红的苹果像灯笼",
+  "explanation": "用“什么像什么”仿写比喻句，句子通顺即可。",
+  "unit": "第七单元·阅读",
+  "lesson": "5 小小的船",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读“弯弯的月儿、小小的船、闪闪的星星”，说说这些叠词怎么读。",
+  "options": null,
+  "answer": "叠词要读得轻柔一些，读出可爱、亲切的感觉。",
+  "explanation": "叠词“弯弯的、小小的、闪闪的”要读得轻柔。",
+  "unit": "第七单元·阅读",
+  "lesson": "5 小小的船",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“影子”的“影”读什么音？",
+  "options": [
+   "yǐn",
+   "yǐng",
+   "yīn",
+   "yíng"
+  ],
+  "answer": "1",
+  "explanation": "“影”是后鼻音，读yǐng，不要读成前鼻音。",
+  "unit": "第七单元·阅读",
+  "lesson": "6 影子",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个字写对了？",
+  "options": [
+   "在",
+   "再",
+   "载",
+   "栽"
+  ],
+  "answer": "0",
+  "explanation": "本课要求会写“在”，表示位置，如“影子在左边”。",
+  "unit": "第七单元·阅读",
+  "lesson": "6 影子",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“影子常常跟着我”中的“常常”是什么意思？",
+  "options": [
+   "长长",
+   "经常",
+   "有时候",
+   "很少"
+  ],
+  "answer": "1",
+  "explanation": "“常常”表示经常，不是“长长”。",
+  "unit": "第七单元·阅读",
+  "lesson": "6 影子",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文里写影子，用哪个“它”？",
+  "options": [
+   "他",
+   "她",
+   "它",
+   "牠"
+  ],
+  "answer": "2",
+  "explanation": "影子不是人，用“它”，不用“他”。",
+  "unit": "第七单元·阅读",
+  "lesson": "6 影子",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“影子”的“子”读轻声，不读zǐ。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“子”在“影子”中读轻声zi。",
+  "unit": "第七单元·阅读",
+  "lesson": "6 影子",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“我”字的斜钩要写得短一些。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“我”的斜钩要写长，写得舒展才好看。",
+  "unit": "第七单元·阅读",
+  "lesson": "6 影子",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：hòu（______）面",
+  "options": null,
+  "answer": "后",
+  "explanation": "“后”是本课要求会写的字，表示位置。",
+  "unit": "第七单元·阅读",
+  "lesson": "6 影子",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：wǒ（______）们",
+  "options": null,
+  "answer": "我",
+  "explanation": "“我”是本课要求会写的字，注意斜钩写长。",
+  "unit": "第七单元·阅读",
+  "lesson": "6 影子",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "写出反义词：前—______",
+  "options": null,
+  "answer": "后",
+  "explanation": "“前”和“后”是一对反义词。",
+  "unit": "第七单元·阅读",
+  "lesson": "6 影子",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "写出反义词：左—______",
+  "options": null,
+  "answer": "右",
+  "explanation": "“左”和“右”是一对反义词。",
+  "unit": "第七单元·阅读",
+  "lesson": "6 影子",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "影子会出现在我们的哪些位置？请用“前、后、左、右”说一说。",
+  "options": null,
+  "answer": "影子会出现在我的前面、后面、左边和右边，光线变了，影子位置也会变。",
+  "explanation": "课文写了影子在前后左右，随光线变化。",
+  "unit": "第七单元·阅读",
+  "lesson": "6 影子",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“常常”写一句话。",
+  "options": null,
+  "answer": "我常常在操场上和同学一起做游戏。",
+  "explanation": "“常常”表示经常，句子要通顺合理。",
+  "unit": "第七单元·阅读",
+  "lesson": "6 影子",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“宝”字上面是“宀”，下面是什么？",
+  "options": [
+   "王",
+   "玉",
+   "主",
+   "土"
+  ],
+  "answer": "1",
+  "explanation": "“宝”是“宀”加“玉”，不要写成“王”。",
+  "unit": "第七单元·阅读",
+  "lesson": "7 两件宝",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文中说的“两件宝”指的是什么？",
+  "options": [
+   "眼睛和耳朵",
+   "双手和大脑",
+   "嘴巴和鼻子",
+   "双脚和双手"
+  ],
+  "answer": "1",
+  "explanation": "课文说两件宝是“双手”和“大脑”。",
+  "unit": "第七单元·阅读",
+  "lesson": "7 两件宝",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“用手又用脑”这句话告诉我们什么？",
+  "options": [
+   "只用脑就行",
+   "只用手就行",
+   "手和脑要一起用",
+   "手和脑都不用"
+  ],
+  "answer": "2",
+  "explanation": "“用手又用脑”说明手脑要一起用。",
+  "unit": "第七单元·阅读",
+  "lesson": "7 两件宝",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个字读平舌音？",
+  "options": [
+   "事",
+   "做",
+   "手",
+   "脑"
+  ],
+  "answer": "1",
+  "explanation": "“做”是平舌音，“事”是翘舌音。",
+  "unit": "第七单元·阅读",
+  "lesson": "7 两件宝",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“也”字的竖弯钩要写得舒展。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "写“也”时竖弯钩要舒展。",
+  "unit": "第七单元·阅读",
+  "lesson": "7 两件宝",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“宝”字下面是“王”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“宝”下面是“玉”，不是“王”。",
+  "unit": "第七单元·阅读",
+  "lesson": "7 两件宝",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：hé（______）",
+  "options": null,
+  "answer": "和",
+  "explanation": "“和”是本课要求会写的字。",
+  "unit": "第七单元·阅读",
+  "lesson": "7 两件宝",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：yě（______）",
+  "options": null,
+  "answer": "也",
+  "explanation": "“也”是本课要求会写的字。",
+  "unit": "第七单元·阅读",
+  "lesson": "7 两件宝",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "选词填空：他______会唱歌，______会跳舞。（才  又）",
+  "options": null,
+  "answer": "又|又",
+  "explanation": "“又……又……”表示两种本领都有。",
+  "unit": "第七单元·阅读",
+  "lesson": "7 两件宝",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "选词填空：我______写完作业，就去玩了。（才  又）",
+  "options": null,
+  "answer": "才",
+  "explanation": "“才”表示刚刚、时间短。",
+  "unit": "第七单元·阅读",
+  "lesson": "7 两件宝",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“又……又……”写一句话。",
+  "options": null,
+  "answer": "示例：这个苹果又大又红。",
+  "explanation": "“又……又……”表示两种特点同时存在。",
+  "unit": "第七单元·阅读",
+  "lesson": "7 两件宝",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读课文，说说“两件宝”是什么，它们能做什么。",
+  "options": null,
+  "answer": "两件宝是双手和大脑。双手会做工，大脑会思考。",
+  "explanation": "课文说双手会做工，大脑会思考。",
+  "unit": "第七单元·阅读",
+  "lesson": "7 两件宝",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“明”字的偏旁是“日”，它和什么有关？",
+  "options": [
+   "太阳、时间",
+   "树木",
+   "水",
+   "火"
+  ],
+  "answer": "0",
+  "explanation": "“日”字旁的字多和太阳、时间有关。",
+  "unit": "第七单元·阅读",
+  "lesson": "语文园地七",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个字是“木”字旁？",
+  "options": [
+   "树",
+   "明",
+   "轮",
+   "早"
+  ],
+  "answer": "0",
+  "explanation": "“树”的偏旁是“木”，和树木有关。",
+  "unit": "第七单元·阅读",
+  "lesson": "语文园地七",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“人”字加一笔，可以变成下面哪个字？",
+  "options": [
+   "大",
+   "天",
+   "木",
+   "日"
+  ],
+  "answer": "0",
+  "explanation": "“人”加一横变成“大”。",
+  "unit": "第七单元·阅读",
+  "lesson": "语文园地七",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“轮”和“转”都是“车”字旁，它们和什么有关？",
+  "options": [
+   "车",
+   "太阳",
+   "树木",
+   "时间"
+  ],
+  "answer": "0",
+  "explanation": "“车”字旁的字多和车有关。",
+  "unit": "第七单元·阅读",
+  "lesson": "语文园地七",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“林”是“木”字旁，和树木有关。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“林”由两个“木”组成，和树木有关。",
+  "unit": "第七单元·阅读",
+  "lesson": "语文园地七",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“人”字加一笔可以变成“木”字。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“人”加一笔变成“大”或“个”，不是“木”。",
+  "unit": "第七单元·阅读",
+  "lesson": "语文园地七",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：míng tiān（______）",
+  "options": null,
+  "answer": "明天",
+  "explanation": "“明”是“日”字旁，和太阳、时间有关。",
+  "unit": "第七单元·阅读",
+  "lesson": "语文园地七",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：dà shù（______）",
+  "options": null,
+  "answer": "大树",
+  "explanation": "“树”是“木”字旁，和树木有关。",
+  "unit": "第七单元·阅读",
+  "lesson": "语文园地七",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“人”字加一笔，可以变成“______”或“______”。",
+  "options": null,
+  "answer": "大|个",
+  "explanation": "“人”加一横变“大”，加一竖变“个”。",
+  "unit": "第七单元·阅读",
+  "lesson": "语文园地七",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "《悯农》中写道：谁知盘中餐，粒粒皆______。",
+  "options": null,
+  "answer": "辛苦",
+  "explanation": "《悯农》要会背，知道“粒粒皆辛苦”。",
+  "unit": "第七单元·阅读",
+  "lesson": "语文园地七",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读一读《悯农》，说说“粒粒皆辛苦”告诉我们什么？",
+  "options": null,
+  "answer": "告诉我们粮食来得不容易，要爱惜粮食，不浪费。",
+  "explanation": "《悯农》要背，知道“粒粒皆辛苦”的意思。",
+  "unit": "第七单元·阅读",
+  "lesson": "语文园地七",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "照样子，用“木”字旁的字组词：树（大树）、林（______）。",
+  "options": null,
+  "answer": "树林|森林",
+  "explanation": "“木”字旁的字多和树木有关。",
+  "unit": "第七单元·阅读",
+  "lesson": "语文园地七",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“尾巴”的“巴”应该读什么？",
+  "options": [
+   "bā",
+   "bǎ",
+   "ba",
+   "pā"
+  ],
+  "answer": "2",
+  "explanation": "“尾巴”的“巴”读轻声ba。",
+  "unit": "第八单元·阅读",
+  "lesson": "8 比尾巴",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“比”的笔顺，哪一项是对的？",
+  "options": [
+   "先写竖提，再写横，最后写竖弯钩",
+   "先写横，再写竖提，最后写竖弯钩",
+   "先写竖弯钩，再写横，最后写竖提",
+   "先写横，再写竖弯钩，最后写竖提"
+  ],
+  "answer": "1",
+  "explanation": "“比”先写横，再写竖提，最后写竖弯钩。",
+  "unit": "第八单元·阅读",
+  "lesson": "8 比尾巴",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“松鼠的尾巴好像一把伞。”这句话把松鼠的尾巴比作什么？",
+  "options": [
+   "一把伞",
+   "一条绳子",
+   "一根棍子",
+   "一片叶子"
+  ],
+  "answer": "0",
+  "explanation": "句中用“好像”把尾巴比作一把伞。",
+  "unit": "第八单元·阅读",
+  "lesson": "8 比尾巴",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "读“谁的尾巴长？”时，句末语气应该怎样？",
+  "options": [
+   "平平的，像说陈述句",
+   "声音往下落",
+   "声音上扬，读出问的语气",
+   "读得特别快就行"
+  ],
+  "answer": "2",
+  "explanation": "这是问句，句末语气要上扬。",
+  "unit": "第八单元·阅读",
+  "lesson": "8 比尾巴",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“谁的尾巴长”这句话的句末应该用问号。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“谁的尾巴长”是问句，句末用问号。",
+  "unit": "第八单元·阅读",
+  "lesson": "8 比尾巴",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“松鼠的尾巴好像一把伞”这句话中的“好像”表示“很像”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“好像”在这里表示很像，是比喻。",
+  "unit": "第八单元·阅读",
+  "lesson": "8 比尾巴",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：cháng（______）",
+  "options": null,
+  "answer": "长",
+  "explanation": "“长”是本课要求会写的字。",
+  "unit": "第八单元·阅读",
+  "lesson": "8 比尾巴",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：bǐ（______）",
+  "options": null,
+  "answer": "比",
+  "explanation": "“比”是本课要求会写的字。",
+  "unit": "第八单元·阅读",
+  "lesson": "8 比尾巴",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：bǎ（______）",
+  "options": null,
+  "answer": "把",
+  "explanation": "“把”是本课要求会写的字。",
+  "unit": "第八单元·阅读",
+  "lesson": "8 比尾巴",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "照课文连一连：猴子的尾巴______。",
+  "options": null,
+  "answer": "长",
+  "explanation": "课文中猴子的尾巴长。",
+  "unit": "第八单元·阅读",
+  "lesson": "8 比尾巴",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "照样子说一说：松鼠的尾巴好像一把伞。______的______好像______。",
+  "options": null,
+  "answer": "兔子的尾巴好像一个小绒球。",
+  "explanation": "用“好像”把事物比作相似的东西。",
+  "unit": "第八单元·阅读",
+  "lesson": "8 比尾巴",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读一读，说一说：兔子的尾巴有什么特点？",
+  "options": null,
+  "answer": "兔子的尾巴短短的，像一个小绒球。",
+  "explanation": "课文中兔子的尾巴短。",
+  "unit": "第八单元·阅读",
+  "lesson": "8 比尾巴",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“到处找水喝”中的“处”应读作（　）。",
+  "options": [
+   "chǔ",
+   "chù",
+   "cù",
+   "chū"
+  ],
+  "answer": "1",
+  "explanation": "“处”表示地方时读chù，如“到处”。",
+  "unit": "第八单元·阅读",
+  "lesson": "9 乌鸦喝水",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个字是“乌鸦”的“乌”？（　）",
+  "options": [
+   "鸟",
+   "乌",
+   "马",
+   "写"
+  ],
+  "answer": "1",
+  "explanation": "“乌”比“鸟”少一点，是“乌鸦”的“乌”。",
+  "unit": "第八单元·阅读",
+  "lesson": "9 乌鸦喝水",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "乌鸦是怎样喝到水的？（　）",
+  "options": [
+   "把瓶子推倒",
+   "把石子放进瓶子",
+   "用吸管喝水",
+   "等水自己升高"
+  ],
+  "answer": "1",
+  "explanation": "乌鸦把石子放进瓶子，水升高才喝到水。",
+  "unit": "第八单元·阅读",
+  "lesson": "9 乌鸦喝水",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“乌鸦口渴了，到处找水喝。”这句话中“到处”的意思是（　）。",
+  "options": [
+   "一个地方",
+   "很多地方",
+   "家里",
+   "瓶子旁边"
+  ],
+  "answer": "1",
+  "explanation": "“到处”指各个地方，说明乌鸦找了很多地方。",
+  "unit": "第八单元·阅读",
+  "lesson": "9 乌鸦喝水",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“乌鸦”的“乌”字比“鸟”字少一点。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“乌”少一点，“鸟”多一点，不能写混。",
+  "unit": "第八单元·阅读",
+  "lesson": "9 乌鸦喝水",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "乌鸦把石子放进瓶子后，瓶子里的水变少了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "石子放进瓶子后，水升高了，不是变少。",
+  "unit": "第八单元·阅读",
+  "lesson": "9 乌鸦喝水",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：shí tou（______）",
+  "options": null,
+  "answer": "石头",
+  "explanation": "“石”是本课要求会写的字，“石头”要写正确。",
+  "unit": "第八单元·阅读",
+  "lesson": "9 乌鸦喝水",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：duō shǎo（______）",
+  "options": null,
+  "answer": "多少",
+  "explanation": "“多”是本课要求会写的字，“多少”要写正确。",
+  "unit": "第八单元·阅读",
+  "lesson": "9 乌鸦喝水",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：chū lái（______）",
+  "options": null,
+  "answer": "出来",
+  "explanation": "“出”是本课要求会写的字，注意笔顺。",
+  "unit": "第八单元·阅读",
+  "lesson": "9 乌鸦喝水",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文内容填空：乌鸦把______放进瓶子里，水升高了，它就喝着水了。",
+  "options": null,
+  "answer": "石子",
+  "explanation": "课文写乌鸦把石子放进瓶子，水升高才喝到水。",
+  "unit": "第八单元·阅读",
+  "lesson": "9 乌鸦喝水",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "乌鸦是怎么喝到水的？请用一两句话写一写。",
+  "options": null,
+  "answer": "乌鸦把石子一颗一颗放进瓶子里，瓶子里的水升高了，乌鸦就喝着水了。",
+  "explanation": "按课文内容回答，说清放石子和水升高。",
+  "unit": "第八单元·阅读",
+  "lesson": "9 乌鸦喝水",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "按顺序排一排：①喝着水　②找水　③放石子　④喝不着。请写出正确的顺序。",
+  "options": null,
+  "answer": "②找水—④喝不着—③放石子—①喝着水",
+  "explanation": "课文顺序是找水、喝不着、放石子、喝着水。",
+  "unit": "第八单元·阅读",
+  "lesson": "9 乌鸦喝水",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“数不清”的“数”应读什么？",
+  "options": [
+   "shù",
+   "shǔ",
+   "sù",
+   "shuò"
+  ],
+  "answer": "1",
+  "explanation": "“数不清”表示数不过来，读shǔ。",
+  "unit": "第八单元·阅读",
+  "lesson": "10 雨点儿",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“从”字的笔顺，第一笔是什么？",
+  "options": [
+   "撇",
+   "点",
+   "横",
+   "竖"
+  ],
+  "answer": "0",
+  "explanation": "“从”先写左边“人”的撇，再写点。",
+  "unit": "第八单元·阅读",
+  "lesson": "10 雨点儿",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "大雨点儿要去哪里？",
+  "options": [
+   "有花有草的地方",
+   "没花没草的地方",
+   "有树有花的地方",
+   "有山有水的地方"
+  ],
+  "answer": "1",
+  "explanation": "课文中大雨点儿去没花没草的地方。",
+  "unit": "第八单元·阅读",
+  "lesson": "10 雨点儿",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“数不清的雨点儿”是什么意思？",
+  "options": [
+   "雨点儿在数数",
+   "雨点儿很少",
+   "雨点儿很多，数不过来",
+   "雨点儿会说话"
+  ],
+  "answer": "2",
+  "explanation": "“数不清”是说数量多，数不过来。",
+  "unit": "第八单元·阅读",
+  "lesson": "10 雨点儿",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“数不清”的“数”读shù。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“数不清”的“数”读shǔ，不读shù。",
+  "unit": "第八单元·阅读",
+  "lesson": "10 雨点儿",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "小雨点儿去有花有草的地方。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "课文中说小雨点儿去有花有草的地方。",
+  "unit": "第八单元·阅读",
+  "lesson": "10 雨点儿",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：wen（______）",
+  "options": null,
+  "answer": "问",
+  "explanation": "“问”是本课要求会写的字。",
+  "unit": "第八单元·阅读",
+  "lesson": "10 雨点儿",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：you（______）",
+  "options": null,
+  "answer": "有",
+  "explanation": "“有”是本课要求会写的字。",
+  "unit": "第八单元·阅读",
+  "lesson": "10 雨点儿",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：ban（______）",
+  "options": null,
+  "answer": "半",
+  "explanation": "“半”是本课要求会写的字。",
+  "unit": "第八单元·阅读",
+  "lesson": "10 雨点儿",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：cong（______）",
+  "options": null,
+  "answer": "从",
+  "explanation": "“从”是本课要求会写的字。",
+  "unit": "第八单元·阅读",
+  "lesson": "10 雨点儿",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "大雨点儿和小雨点儿分别去了哪里？请写一写。",
+  "options": null,
+  "answer": "大雨点儿去没花没草的地方，小雨点儿去有花有草的地方。",
+  "explanation": "按课文内容回答即可。",
+  "unit": "第八单元·阅读",
+  "lesson": "10 雨点儿",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读句子，注意语气：大雨点儿问：“你要到哪里去？”小雨点儿会怎样回答？请写一句。",
+  "options": null,
+  "answer": "我要去有花有草的地方。你呢？",
+  "explanation": "分角色读对话，语气要自然。",
+  "unit": "第八单元·阅读",
+  "lesson": "10 雨点儿",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个词语表示的地方是看病的地方？",
+  "options": [
+   "学校",
+   "医院",
+   "工厂",
+   "公园"
+  ],
+  "answer": "1",
+  "explanation": "医院是看病的地方，学校是学习的地方。",
+  "unit": "第八单元·阅读",
+  "lesson": "语文园地八",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“曲项向天歌”中“曲”的读音是？",
+  "options": [
+   "qū",
+   "qǔ",
+   "qù",
+   "qú"
+  ],
+  "answer": "0",
+  "explanation": "“曲项”指弯着脖子，“曲”读qū。",
+  "unit": "第八单元·阅读",
+  "lesson": "语文园地八",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“门”字的笔顺，第一笔是？",
+  "options": [
+   "竖",
+   "点",
+   "横折钩",
+   "横"
+  ],
+  "answer": "1",
+  "explanation": "“门”字先写点，再写竖、横折钩。",
+  "unit": "第八单元·阅读",
+  "lesson": "语文园地八",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "《咏鹅》中“鹅，鹅，鹅”连用三个“鹅”，这样写是为了？",
+  "options": [
+   "写错了",
+   "表示鹅很多",
+   "模仿鹅的叫声",
+   "表示鹅很白"
+  ],
+  "answer": "2",
+  "explanation": "三个“鹅”连用，像鹅在叫，读起来有节奏。",
+  "unit": "第八单元·阅读",
+  "lesson": "语文园地八",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“工厂”和“医院”都是表示地方的词。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "工厂、医院都表示一个地方。",
+  "unit": "第八单元·阅读",
+  "lesson": "语文园地八",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“曲项向天歌”中的“曲”读qǔ。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“曲项”的“曲”读qū，表示弯曲。",
+  "unit": "第八单元·阅读",
+  "lesson": "语文园地八",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：gōng chǎng（______）",
+  "options": null,
+  "answer": "工厂",
+  "explanation": "“工厂”是本课要求会写的词语。",
+  "unit": "第八单元·阅读",
+  "lesson": "语文园地八",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：yī yuàn（______）",
+  "options": null,
+  "answer": "医院",
+  "explanation": "“医院”是本课要求会认会写的词语。",
+  "unit": "第八单元·阅读",
+  "lesson": "语文园地八",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：mén kǒu（______）",
+  "options": null,
+  "answer": "门口",
+  "explanation": "“门”是本课要求会写的字，注意笔顺。",
+  "unit": "第八单元·阅读",
+  "lesson": "语文园地八",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "背一背，填一填：鹅，鹅，鹅，曲项向天______。",
+  "options": null,
+  "answer": "歌",
+  "explanation": "《咏鹅》原句是“曲项向天歌”。",
+  "unit": "第八单元·阅读",
+  "lesson": "语文园地八",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "看图说一说：图上有谁？在哪里？在做什么？请写一句完整的话。",
+  "options": null,
+  "answer": "图上有两个小朋友，他们在学校里读书，读得很认真。",
+  "explanation": "说清谁、在哪里、做什么，句子就完整了。",
+  "unit": "第八单元·阅读",
+  "lesson": "语文园地八",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“学校”说一句完整的话。",
+  "options": null,
+  "answer": "我们的学校很大，教室里有很多同学在读书。",
+  "explanation": "句子要说清楚，把“学校”用进去。",
+  "unit": "第八单元·阅读",
+  "lesson": "语文园地八",
+  "term": "A"
+ }
+]

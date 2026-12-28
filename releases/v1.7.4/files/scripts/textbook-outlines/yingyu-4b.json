@@ -1,0 +1,342 @@
+{
+ "subject": "英语",
+ "grade": 4,
+ "term": "B",
+ "book": "小学四年级下册",
+ "edition": "人教PEP版 2026春版",
+ "source": "dzkbw.com/books/rjb/yingyu/pep4x_2026/",
+ "units": [
+  {
+   "title": "Unit 1 Class rules",
+   "lessons": [
+    {
+     "title": "Unit 1 Part A Let's talk 与 Let's learn（课堂规则词汇与对话）",
+     "points": [
+      "掌握 class rules、listen carefully、raise your hand 等规则表达",
+      "会用 Don't ... 和 Please ... 表达课堂要求",
+      "区分 listen to 与 listen carefully 的用法",
+      "注意 raise your hand 中 hand 用单数",
+      "理解 We should ... 表达应该做的事",
+      "朗读对话时注意祈使句语调"
+     ]
+    },
+    {
+     "title": "Unit 1 Part A Let's spell 与 Part B Let's talk（字母组合发音与规则问答）",
+     "points": [
+      "掌握 er 在词尾发 /ə/ 的规律，如 teacher、water",
+      "能拼读含 er 组合的单词并归类",
+      "会用 What are the class rules? 询问课堂规则",
+      "会用 We must ... 和 We can't ... 回答规则",
+      "区分 must 与 can't 的肯定否定含义",
+      "注意 can't 中 t 不发音的读法"
+     ]
+    },
+    {
+     "title": "Unit 1 Part B Let's learn 与 Let's do（更多课堂规则与动作指令）",
+     "points": [
+      "掌握 turn off the light、clean the blackboard 等短语",
+      "会用 Don't be late. 等否定祈使句提醒他人",
+      "区分 turn on 与 turn off 的相反含义",
+      "注意 clean the blackboard 中定冠词 the 的使用",
+      "能听懂并做出 Let's do 中的动作指令",
+      "短语中动词与名词搭配不能随意替换"
+     ]
+    },
+    {
+     "title": "Unit 1 Read and write 与 Story time（规则阅读与故事理解）",
+     "points": [
+      "能读懂关于课堂规则的短文并提取关键信息",
+      "会用 We should/shouldn't ... 表达建议",
+      "区分 should 与 shouldn't 的用法及含义",
+      "能根据图片和上下文猜测生词意思",
+      "理解故事中人物遵守或违反规则的情节",
+      "书写句子时注意首字母大写和句末标点"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 2 Family rules",
+   "lessons": [
+    {
+     "title": "Unit 2 Part A Let's talk 家庭规则对话",
+     "points": [
+      "认读并运用 family rules 表达家规",
+      "掌握 Don't... 祈使句否定形式",
+      "区分 Don't 与 Please 的礼貌用法",
+      "理解 can 表示允许与禁止的语境",
+      "注意 Don't 后接动词原形的用法",
+      "朗读对话注意语调与停顿"
+     ]
+    },
+    {
+     "title": "Unit 2 Part A Let's learn 家规词汇",
+     "points": [
+      "认读 wash dishes、clean room 等短语",
+      "掌握 make the bed、feed the dog 等表达",
+      "区分 do homework 与 read books 的搭配",
+      "注意短语中 the 的省略与保留",
+      "正确拼写 clean、wash、feed 等动词",
+      "用 I can... 描述自己能做的家务"
+     ]
+    },
+    {
+     "title": "Unit 2 Part B Let's talk 询问与回答家规",
+     "points": [
+      "运用 What can I do? 询问许可",
+      "掌握 Can I...? Yes, you can./No, you can't.",
+      "区分 can 与 can't 的读音与意义",
+      "理解 must 表示必须遵守的规则",
+      "注意回答中 you 的替换与省略",
+      "在情境中礼貌请求并回应"
+     ]
+    },
+    {
+     "title": "Unit 2 Part B Let's learn 规则表达与读写",
+     "points": [
+      "认读 must、should 等规则表达词",
+      "掌握 You must... 与 You should... 句型",
+      "区分 must 与 can 的语气强弱",
+      "注意 must 后接动词原形",
+      "读懂家规短文并提取关键信息",
+      "书写家规句子注意大小写与标点"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 3 Time for school",
+   "lessons": [
+    {
+     "title": "Unit 3 Part A Let's talk 对话与时间表达",
+     "points": [
+      "What time is it? 询问时间的固定句型",
+      "It's ... o'clock. 整点时间的回答方式",
+      "It's time for + 名词，表示该做某事",
+      "It's time to + 动词原形，注意 for 与 to 的区别",
+      "o'clock 只用于整点，不可与分钟数连用",
+      "答语中 It's 不可省略，避免说成 Time for..."
+     ]
+    },
+    {
+     "title": "Unit 3 Part A Let's learn 时间词汇与作息",
+     "points": [
+      "get up、go to school 等日常作息词组认读",
+      "breakfast、lunch、dinner 三餐名词拼写",
+      "时间表达中数字与 o'clock 的正确搭配",
+      "It's time for breakfast 中 for 后接名词",
+      "区分 It's time for 与 It's time to 的用法",
+      "作息词组动词用原形，不加 s"
+     ]
+    },
+    {
+     "title": "Unit 3 Part B Let's talk 询问与回答作息时间",
+     "points": [
+      "What time do you ...? 询问日常作息时间",
+      "回答用 I ... at + 时间，介词 at 不可漏",
+      "at 后接具体时间点，如 at seven o'clock",
+      "主语为第三人称时动词加 s 的用法",
+      "答语中时间前要加 at，避免直接说 seven",
+      "区分 What time is it? 与 What time do you...?"
+     ]
+    },
+    {
+     "title": "Unit 3 Part B Let's learn 课程与活动时间",
+     "points": [
+      "English class、music class 等课程词组认读",
+      "PE class 中 PE 大写，不写成 pe",
+      "It's time for English class 中 for 后接课程名",
+      "课程名词前用 for，不用 to",
+      "表示上课时间用 at + 时间点",
+      "课程词组中 class 不可漏写"
+     ]
+    },
+    {
+     "title": "Unit 3 Read and write 时间短文与书写",
+     "points": [
+      "短文中的时间表达与作息顺序理解",
+      "四线三格中时间句子的正确书写",
+      "句首字母大写，句末加标点",
+      "o'clock 中撇号位置不可写错",
+      "抄写时单词间距与大小写规范",
+      "根据短文判断人物作息时间的先后"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 4 Going shopping",
+   "lessons": [
+    {
+     "title": "Unit 4 Part A Let's talk 购物对话",
+     "points": [
+      "掌握 Can I help you? 的问答用法",
+      "会用 I'd like... 表达想买的东西",
+      "区分 How much is it? 与 How much are they?",
+      "注意单复数与 is/are 的对应关系",
+      "理解 I'd like 后接名词或名词短语",
+      "朗读对话时注意语调与礼貌用语"
+     ]
+    },
+    {
+     "title": "Unit 4 Part A Let's learn 服装词汇",
+     "points": [
+      "认读并拼写 coat、sweater、shirt 等词",
+      "区分 shirt 与 T-shirt 的书写与含义",
+      "注意 trousers、shorts 常用复数形式",
+      "会用 These/Those are... 描述衣物",
+      "掌握 a pair of 与复数名词的搭配",
+      "避免把 clothes 误写成 cloth"
+     ]
+    },
+    {
+     "title": "Unit 4 Part B Let's talk 询价与付款",
+     "points": [
+      "会用 How much is this...? 询问价格",
+      "掌握 It's... yuan. 的价格表达",
+      "区分 this/that 与 these/those 的指代",
+      "理解 Can I try it on? 的语境用法",
+      "注意 yuan 前不加 s 的书写规则",
+      "会用 Here you are. 与 Thank you. 应答"
+     ]
+    },
+    {
+     "title": "Unit 4 Part B Let's learn 价格与购物用语",
+     "points": [
+      "认读 cheap、expensive、size 等词",
+      "会用 too expensive 表达价格太贵",
+      "掌握 What size...? 询问尺码",
+      "区分 How much 与 How many 的用法",
+      "注意数字与 yuan 的正确搭配",
+      "会用 I'll take it. 表达决定购买"
+     ]
+    },
+    {
+     "title": "Unit 4 Read and write 购物短文",
+     "points": [
+      "读懂购物短文并提取价格信息",
+      "能根据短文判断正误并说明依据",
+      "注意短文中的单复数与代词指代",
+      "会仿写简单的购物句子",
+      "规范书写句子首字母与标点",
+      "避免抄写时漏词、错词"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 5 Farms and US",
+   "lessons": [
+    {
+     "title": "Unit 5 Part A 词汇与对话（农场动物与农场设施）",
+     "points": [
+      "认读并拼写 cow、horse、sheep、hen、duck 等农场动物词",
+      "区分 sheep 单复数同形，不能说 sheeps",
+      "认读 farm、farmer、field、barn 等农场相关词",
+      "用 What are these? They're... 问答复数动物",
+      "these/those 与 is/are 搭配要一致",
+      "注意 horse、hen 中字母组合的发音与拼写"
+     ]
+    },
+    {
+     "title": "Unit 5 Part A Let's learn & Let's chant",
+     "points": [
+      "听音指认动物图片，做到音形义对应",
+      "用 They are... 描述多个动物，名词用复数",
+      "chant 中节奏朗读，注意 sheep 不加 s",
+      "区分 a cow 与 some cows 的用法",
+      "正确书写动物单词，注意 sheep 双写 e",
+      "避免把 duck 与 hen 混淆，按特征辨认"
+     ]
+    },
+    {
+     "title": "Unit 5 Part B 词汇与对话（农场活动与方位）",
+     "points": [
+      "认读并运用 feed、pick、water、milk 等动词",
+      "用 What are you doing? I'm feeding the... 问答",
+      "动词加 -ing 的拼写：feed→feeding、pick→picking",
+      "区分 in the field、on the farm 等介词短语",
+      "用 How many... are there? 询问数量并回答",
+      "注意 milk 作动词“挤奶”与名词“牛奶”的区别"
+     ]
+    },
+    {
+     "title": "Unit 5 Part B Let's learn & Read and write",
+     "points": [
+      "用 There are... on the farm. 描述农场场景",
+      "正确使用 There is/are 与单复数名词搭配",
+      "读懂短文并提取动物数量与活动信息",
+      "书写句子时首字母大写、句末加标点",
+      "区分 these 与 those 的远近指代",
+      "朗读短文注意连读与语调，理解农场生活"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 6 On the farm",
+   "lessons": [
+    {
+     "title": "Unit 6 Part A 词汇与对话",
+     "points": [
+      "掌握 farm、cow、horse、sheep、hen 等农场动物词汇",
+      "注意 sheep 单复数同形，不加 s",
+      "区分 cow 与 horse 的外形特征描述",
+      "用 What are these? They're... 问答复数动物",
+      "these 与 those 的远近区分及发音",
+      "Are these...? 一般疑问句用 Yes/No 简答"
+     ]
+    },
+    {
+     "title": "Unit 6 Part A 语音与句型",
+     "points": [
+      "认读并拼读字母组合 or 的发音 /ɔː/",
+      "区分 horse、fork、corn 等含 or 单词",
+      "掌握 How many...? 询问数量及回答",
+      "注意 How many 后接可数名词复数",
+      "用 They are... 描述动物数量与特征",
+      "朗读对话注意升降调与连读"
+     ]
+    },
+    {
+     "title": "Unit 6 Part B 词汇与对话",
+     "points": [
+      "掌握 tomato、potato、carrot、green beans 等蔬菜词汇",
+      "注意 tomato、potato 复数加 -es",
+      "green beans 常用复数形式",
+      "用 What are those? They're... 问答",
+      "these 与 those 在对话中的正确使用",
+      "区分蔬菜与动物类词汇的归类"
+     ]
+    },
+    {
+     "title": "Unit 6 Part B 语音与读写",
+     "points": [
+      "认读字母组合 or 在词尾的发音 /ə/",
+      "区分 for、work 等词的 or 发音",
+      "掌握 Are those...? 及其简答",
+      "用 There are... 描述农场物品数量",
+      "阅读短文提取动物与蔬菜信息",
+      "书写句子注意首字母大写与标点"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Revision A great weekend plan",
+   "lessons": [
+    {
+     "title": "Revision A great weekend plan 复习",
+     "points": [
+      "区分一般现在时与一般将来时，周末计划用be going to。",
+      "be going to 后接动词原形，不能加s或ing。",
+      "What are you going to do? 回答用I'm going to...",
+      "星期前用on，如on Saturday；具体时刻前用at。",
+      "区分this weekend与next weekend，注意时间状语搭配。",
+      "常见活动短语：go swimming, play football, visit grandparents。"
+     ]
+    }
+   ]
+  }
+ ]
+}
