@@ -1,0 +1,364 @@
+{
+ "subject": "英语",
+ "grade": 5,
+ "term": "A",
+ "book": "小学五年级上册",
+ "edition": "人教PEP版 2026秋版",
+ "source": "dzkbw.com/books/rjb/yingyu/pep5s_2026/",
+ "units": [
+  {
+   "title": "Unit 1 Different friends",
+   "lessons": [
+    {
+     "title": "Unit 1 Part A Let's talk 问候与介绍朋友",
+     "points": [
+      "用 What's your name? 询问姓名并作答",
+      "用 Nice to meet you. 回应初次见面",
+      "区分 my 与 your 的用法",
+      "介绍朋友用 This is my friend...",
+      "注意 Nice to meet you too. 中 too 的位置",
+      "人名首字母大写，如 Amy、Mike"
+     ]
+    },
+    {
+     "title": "Unit 1 Part A Let's learn 描述朋友外貌特征",
+     "points": [
+      "tall、short、strong、thin 等形容词的正确使用",
+      "用 He/She is... 描述他人外貌",
+      "区分 he 与 she 的指代对象",
+      "形容词前加 be 动词，不可省略",
+      "描述朋友时用 friend 单复数形式",
+      "注意 strong 中 str 的发音"
+     ]
+    },
+    {
+     "title": "Unit 1 Part B Let's talk 谈论朋友的性格与爱好",
+     "points": [
+      "用 What's he/she like? 询问性格",
+      "用 He/She is kind/friendly/quiet 作答",
+      "like 作“像”与“喜欢”的区分",
+      "用 He/She likes... 表达爱好",
+      "第三人称单数动词加 s 的规则",
+      "注意 friendly 的拼写与发音"
+     ]
+    },
+    {
+     "title": "Unit 1 Part B Let's learn 朋友间的共同活动与爱好",
+     "points": [
+      "用 We both like... 表达共同爱好",
+      "play football/basketball 等短语搭配",
+      "用 He/She can... 表达能力",
+      "can 后接动词原形，不加 s",
+      "区分 like doing 与 like to do 的用法",
+      "注意 both 的位置在 be 动词后"
+     ]
+    },
+    {
+     "title": "Unit 1 Part C Story time 与单元复习",
+     "points": [
+      "理解故事中朋友互助的情节",
+      "用 We are good friends. 表达友谊",
+      "复习本单元形容词与性格词汇",
+      "区分 friend 与 friends 的单复数",
+      "用 He/She is my friend. 介绍朋友",
+      "注意故事中对话的语音语调"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 2 My feelings",
+   "lessons": [
+    {
+     "title": "Unit 2 Part A 词汇与句型",
+     "points": [
+      "掌握 happy、sad、angry、tired、afraid 等情绪词",
+      "注意 afraid 拼写，勿写成 afriad",
+      "用 I'm ... 表达自己的感受",
+      "用 How do you feel? 询问他人感受",
+      "区分 happy 与 sad 等反义情绪词",
+      "情绪词前用 be 动词，不用 have"
+     ]
+    },
+    {
+     "title": "Unit 2 Part A 对话与情景运用",
+     "points": [
+      "听懂并朗读 Part A 对话，理解大意",
+      "用 Why do you feel ...? 追问原因",
+      "用 Because ... 回答感受原因",
+      "注意 feel 后接形容词，不接名词",
+      "对话中注意 I'm 与 I am 的缩写",
+      "分角色朗读，注意语调表达情绪"
+     ]
+    },
+    {
+     "title": "Unit 2 Part B 词汇与句型",
+     "points": [
+      "掌握 excited、worried、bored、surprised 等词",
+      "注意 excited 与 exciting 用法区别",
+      "用 He/She feels ... 描述他人感受",
+      "用 They feel ... 描述多人感受",
+      "第三人称单数 feel 要加 s",
+      "区分 worried 与 bored 的拼写"
+     ]
+    },
+    {
+     "title": "Unit 2 Part B 对话与情感表达",
+     "points": [
+      "用 What's wrong? 关心他人情绪",
+      "用 Don't be sad. 等句型安慰他人",
+      "用 You should ... 给出建议",
+      "理解 Let's ... 表达共同行动",
+      "注意 Don't 后接动词原形",
+      "朗读对话体会关心他人的语气"
+     ]
+    },
+    {
+     "title": "Unit 2 语音与综合复习",
+     "points": [
+      "复习本单元情绪词汇的拼读与书写",
+      "掌握字母组合在单词中的发音规律",
+      "能用完整句子描述自己和他人的感受",
+      "能就情绪话题进行简单问答",
+      "注意 be 动词与主语的人称一致",
+      "综合运用本单元句型完成情景交流"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 3 Work and play",
+   "lessons": [
+    {
+     "title": "Unit 3 Part A Let's talk 对话与核心句型",
+     "points": [
+      "What do you do on the weekend? 问周末活动",
+      "I often/sometimes/usually... 频率副词位置",
+      "often 与 usually 程度不同，别混用",
+      "play 后接球类不加 the，乐器加 the",
+      "回答用完整句，注意动词第三人称单数",
+      "do homework 与 do housework 区分"
+     ]
+    },
+    {
+     "title": "Unit 3 Part A Let's learn 活动词汇",
+     "points": [
+      "do homework / do housework 拼写易漏 s",
+      "play sports 与 play football 搭配区别",
+      "go shopping / go swimming 中 go 后接动名词",
+      "watch TV 中 watch 后接 TV 不接 the",
+      "read books 复数 books 别漏 s",
+      "词汇与图片匹配，注意动作词首字母"
+     ]
+    },
+    {
+     "title": "Unit 3 Part B Let's talk 对话与询问",
+     "points": [
+      "What does he/she do...? 第三人称助动词用 does",
+      "does 后动词用原形，别加 s",
+      "He/She often... 主语三单动词加 s",
+      "How often...? 问频率，答用频度副词",
+      "回答中 often 位置在实义动词前",
+      "区分 do/does 提问，别漏助动词"
+     ]
+    },
+    {
+     "title": "Unit 3 Part B Let's learn 与 Read and write",
+     "points": [
+      "频度副词 always/usually/often/sometimes 排序",
+      "频度副词放实义动词前、be 动词后",
+      "第三人称单数动词变化：play→plays",
+      "短文阅读抓关键词判断活动频率",
+      "书写句子首字母大写、句末标点",
+      "sometimes 位置灵活，可放句首"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 4 Healthy habits",
+   "lessons": [
+    {
+     "title": "Unit 4 Part A 词汇与对话（健康习惯）",
+     "points": [
+      "掌握 healthy、habit、early、bed 等词汇的音形义",
+      "区分 healthy 与 health 的词性及用法",
+      "用 I usually... 描述日常作息习惯",
+      "频度副词 always、usually、often 的位置",
+      "一般现在时中第三人称单数动词加 s",
+      "对话中 What time do you...? 的问答"
+     ]
+    },
+    {
+     "title": "Unit 4 Part A 语音与句型（频度表达）",
+     "points": [
+      "字母组合发音规则在单词中的辨读",
+      "How often do you...? 的提问与回答",
+      "用 twice a week 等表达频率",
+      "频度副词在句中的正确语序",
+      "主语为 he/she 时动词形式的变化",
+      "朗读时重音与语调的自然表达"
+     ]
+    },
+    {
+     "title": "Unit 4 Part B 词汇与对话（保持健康）",
+     "points": [
+      "掌握 exercise、sleep、junk food 等词汇",
+      "区分可数与不可数名词的用法",
+      "用 should 和 shouldn't 提建议",
+      "You should... 句型的肯定与否定",
+      "eat too much 与 eat too many 的区别",
+      "对话中给出健康建议的礼貌表达"
+     ]
+    },
+    {
+     "title": "Unit 4 Part B 读写与综合运用",
+     "points": [
+      "读懂关于健康习惯的短文并提取信息",
+      "根据提示写出健康习惯的简单句子",
+      "正确使用 and、but 连接并列内容",
+      "书写时大小写与标点的规范",
+      "用 should 完成健康建议的书面表达",
+      "结合生活实际评价自己的健康习惯"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 5 Food we eat",
+   "lessons": [
+    {
+     "title": "Unit 5 Part A Let's learn 食物词汇",
+     "points": [
+      "掌握 bread、rice、noodles、soup 等食物单词的读音与拼写",
+      "区分可数名词与不可数名词，如 egg 与 rice 的用法",
+      "不可数名词前不加 a/an，如 a rice 为错",
+      "名词复数形式：egg→eggs，noodle→noodles",
+      "用 I'd like some... 表达想吃的食物",
+      "some 后接可数名词复数或不可数名词"
+     ]
+    },
+    {
+     "title": "Unit 5 Part A Let's talk 点餐对话",
+     "points": [
+      "What would you like to eat? 的问答句型",
+      "I'd like some noodles, please. 应答完整",
+      "What would you like to drink? 与 eat 的区分",
+      "Would you like some...? 肯定答 Yes, please. 否定答 No, thanks.",
+      "some 用于疑问句表示邀请或建议",
+      "please 在礼貌表达中的位置与用法"
+     ]
+    },
+    {
+     "title": "Unit 5 Part B Let's learn 味道与描述",
+     "points": [
+      "sweet、sour、hot、salty、fresh 等味道词拼写",
+      "It's sweet. 与 They're sweet. 的单复数一致",
+      "用 too 表示“太”，如 It's too hot.",
+      "描述食物：The soup is hot. 主谓一致",
+      "taste 与 be 动词描述味道的区别",
+      "hot 既可指辣也可指烫，需结合语境"
+     ]
+    },
+    {
+     "title": "Unit 5 Part B Let's talk 喜好与建议",
+     "points": [
+      "What's your favourite food? 的问答",
+      "My favourite food is... 后接单数或不可数名词",
+      "I like... but I don't like... 表达喜好对比",
+      "It's delicious. 与 They're delicious. 的单复数",
+      "What about you? 用于反问对方",
+      "favourite 拼写及在句中的位置"
+     ]
+    },
+    {
+     "title": "Unit 5 Read and write 阅读与书写",
+     "points": [
+      "读懂关于食物喜好的短文并提取信息",
+      "根据短文判断正误，注意细节词",
+      "书写句子时首字母大写、句末标点",
+      "and 连接并列食物名词的用法",
+      "because 引导原因，回答 Why 提问",
+      "抄写时注意单词间距与字母占格"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 6 Nature and us",
+   "lessons": [
+    {
+     "title": "Unit 6 Part A 词汇与句型",
+     "points": [
+      "掌握 nature, forest, river, mountain, lake 等自然词汇",
+      "区分 river 与 lake，注意 lake 前用冠词 a",
+      "用 There is/are 描述自然景物",
+      "There is 后接单数，There are 后接复数",
+      "注意 mountain 常用复数 mountains",
+      "forest 前用 in the forest 表地点"
+     ]
+    },
+    {
+     "title": "Unit 6 Part A 对话与运用",
+     "points": [
+      "听懂并朗读 Part A 对话，理解大意",
+      "用 What's in the nature park? 提问",
+      "回答 There is a.../There are... 句型",
+      "区分 Is there...? 与 Are there...? 的答语",
+      "注意 Yes, there is./No, there isn't. 的简答",
+      "朗读时注意 there is 的连读"
+     ]
+    },
+    {
+     "title": "Unit 6 Part B 词汇与句型",
+     "points": [
+      "掌握 bridge, building, village, tree, flower 等词",
+      "区分 building 与 bridge 的拼写与读音",
+      "用 Are there any...? 询问并回答",
+      "any 用于疑问句和否定句，some 用于肯定句",
+      "注意 village 中 -age 的读音",
+      "用 There are many... 描述数量"
+     ]
+    },
+    {
+     "title": "Unit 6 Part B 对话与读写",
+     "points": [
+      "理解 Part B 对话，能分角色朗读",
+      "用 How many...are there? 询问数量",
+      "回答 There are... 并注意名词复数",
+      "读写中正确使用 there be 句型",
+      "注意 there be 就近原则：There is a...and...",
+      "书写句子首字母大写、句末加标点"
+     ]
+    },
+    {
+     "title": "Unit 6 语音与单元复习",
+     "points": [
+      "认读并拼读本单元含字母组合的单词",
+      "区分 there 与 their 的读音与用法",
+      "综合运用 there be 句型描述自然景物",
+      "区分单复数名词与 be 动词的搭配",
+      "注意 in/on/near 等介词的正确使用",
+      "完成单元练习，检查拼写与标点"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Revision New Year's party",
+   "lessons": [
+    {
+     "title": "Revision New Year's party 复习",
+     "points": [
+      "Happy New Year! 用于新年祝福，注意大小写",
+      "party 前用 a New Year's party，注意's所有格",
+      "问句 What can you do? 答 I can sing and dance.",
+      "can 后接动词原形，不能加 to 或 -ing",
+      "Let's 后接动词原形，如 Let's sing together.",
+      "Would you like to come? 答 Yes, I'd love to. 注意缩写"
+     ]
+    }
+   ]
+  }
+ ]
+}

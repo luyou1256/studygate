@@ -1,0 +1,2355 @@
+[
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蜜蜂的家叫什么？",
+  "options": [
+   "蜂巢",
+   "鸟窝",
+   "蚁穴",
+   "山洞"
+  ],
+  "answer": "0",
+  "explanation": "蜜蜂住在蜂巢里，蜂巢由六边形小格组成。",
+  "unit": "第一单元 造房子",
+  "lesson": "1.动物的“家”",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "鸟窝大多搭在哪里？",
+  "options": [
+   "树上的枝杈间",
+   "地下的洞穴里",
+   "水边的石缝中",
+   "草地的土堆里"
+  ],
+  "answer": "0",
+  "explanation": "鸟窝多在树上，用树枝和草叶搭成。",
+  "unit": "第一单元 造房子",
+  "lesson": "1.动物的“家”",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚂蚁通常怎样生活？",
+  "options": [
+   "成群住在洞穴里",
+   "单独住在树上",
+   "成群住在蜂巢里",
+   "单独住在水边"
+  ],
+  "answer": "0",
+  "explanation": "蚂蚁住在洞穴里，常成群生活。",
+  "unit": "第一单元 造房子",
+  "lesson": "1.动物的“家”",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蜂巢里的小格是什么形状的？",
+  "options": [
+   "六边形",
+   "圆形",
+   "三角形",
+   "正方形"
+  ],
+  "answer": "0",
+  "explanation": "蜂巢由六边形小格组成。",
+  "unit": "第一单元 造房子",
+  "lesson": "1.动物的“家”",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "动物选择不同的家，主要和什么有关？",
+  "options": [
+   "生活环境",
+   "身体颜色",
+   "叫声大小",
+   "跑得快慢"
+  ],
+  "answer": "0",
+  "explanation": "不同动物选择的家与生活环境有关。",
+  "unit": "第一单元 造房子",
+  "lesson": "1.动物的“家”",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "动物的家能遮风挡雨、保护幼崽。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "动物的家能遮风挡雨，保护幼崽。",
+  "unit": "第一单元 造房子",
+  "lesson": "1.动物的“家”",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "鸟窝是用泥土和石头搭成的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "鸟窝多用树枝和草叶搭成，不是泥土石头。",
+  "unit": "第一单元 造房子",
+  "lesson": "1.动物的“家”",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚂蚁总是单独生活，不和其他蚂蚁住在一起。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "蚂蚁常成群生活，住在洞穴里。",
+  "unit": "第一单元 造房子",
+  "lesson": "1.动物的“家”",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蜜蜂的蜂巢由许多六边形小格组成。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蜂巢由六边形小格组成。",
+  "unit": "第一单元 造房子",
+  "lesson": "1.动物的“家”",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "鸟窝大多搭在______上，用树枝和草叶搭成。",
+  "options": null,
+  "answer": "树|树上|树枝",
+  "explanation": "鸟窝多在树上，用树枝草叶搭成。",
+  "unit": "第一单元 造房子",
+  "lesson": "1.动物的“家”",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "蜜蜂住在______里，里面由六边形小格组成。",
+  "options": null,
+  "answer": "蜂巢",
+  "explanation": "蜜蜂住在蜂巢里，蜂巢由六边形小格组成。",
+  "unit": "第一单元 造房子",
+  "lesson": "1.动物的“家”",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "动物的家对动物有什么作用？请写出两点。",
+  "options": null,
+  "answer": "能遮风挡雨，还能保护幼崽，让动物安全地生活。",
+  "explanation": "动物的家能遮风挡雨、保护幼崽。",
+  "unit": "第一单元 造房子",
+  "lesson": "1.动物的“家”",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "我们住的房子能遮风挡雨，主要是因为房子有（　）。",
+  "options": [
+   "屋顶和墙",
+   "门和窗",
+   "地板和台阶",
+   "电灯和家具"
+  ],
+  "answer": "0",
+  "explanation": "屋顶挡雨，墙挡风保温，能保护我们。",
+  "unit": "第一单元 造房子",
+  "lesson": "2.我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "房屋的门主要是用来（　）的。",
+  "options": [
+   "采光",
+   "通风",
+   "供人进出",
+   "挡雨"
+  ],
+  "answer": "2",
+  "explanation": "门是供人进出的通道，窗才用来采光通风。",
+  "unit": "第一单元 造房子",
+  "lesson": "2.我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "房屋的窗主要用来（　）。",
+  "options": [
+   "挡风保温",
+   "供人进出",
+   "挡雨",
+   "采光和通风"
+  ],
+  "answer": "3",
+  "explanation": "窗能让阳光照进来，还能让空气流通。",
+  "unit": "第一单元 造房子",
+  "lesson": "2.我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪个地方是我们居住、能遮风挡雨的地方？（　）",
+  "options": [
+   "家",
+   "操场",
+   "马路",
+   "商店"
+  ],
+  "answer": "0",
+  "explanation": "家是居住的地方，能遮风挡雨。",
+  "unit": "第一单元 造房子",
+  "lesson": "2.我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "不同地区的房屋样式各不相同，这是因为（　）。",
+  "options": [
+   "各地气候和生活习惯不同",
+   "房子越新越好",
+   "只有一种房子好看",
+   "房子都一样大"
+  ],
+  "answer": "0",
+  "explanation": "各地气候和生活习惯不同，房屋样式也不同。",
+  "unit": "第一单元 造房子",
+  "lesson": "2.我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "屋顶能挡雨，墙能挡风保温。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "屋顶挡雨、墙挡风保温，这是房屋的作用。",
+  "unit": "第一单元 造房子",
+  "lesson": "2.我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "房屋的窗主要是供人进出的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "供人进出的是门，窗用来采光和通风。",
+  "unit": "第一单元 造房子",
+  "lesson": "2.我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "家是我们居住的地方，能遮风挡雨。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "家是居住的地方，能遮风挡雨。",
+  "unit": "第一单元 造房子",
+  "lesson": "2.我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "所有地区的房屋样式都完全相同。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "不同地区房屋样式各不相同。",
+  "unit": "第一单元 造房子",
+  "lesson": "2.我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "房屋一般有门、窗、墙和______。",
+  "options": null,
+  "answer": "屋顶",
+  "explanation": "房屋一般由门、窗、墙、屋顶组成。",
+  "unit": "第一单元 造房子",
+  "lesson": "2.我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "窗主要用来采光和______。",
+  "options": null,
+  "answer": "通风",
+  "explanation": "窗能让阳光照进来，也能让空气流通。",
+  "unit": "第一单元 造房子",
+  "lesson": "2.我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "说一说你家的客厅和卧室分别有什么用途。",
+  "options": null,
+  "answer": "客厅用来接待客人、看电视和休息；卧室用来睡觉和休息。",
+  "explanation": "不同房间有不同用途，要按生活实际回答。",
+  "unit": "第一单元 造房子",
+  "lesson": "2.我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪一组物品都是家具？",
+  "options": [
+   "床、桌子、椅子",
+   "电视、冰箱、洗衣机",
+   "碗、筷子、勺子",
+   "铅笔、橡皮、尺子"
+  ],
+  "answer": "0",
+  "explanation": "家具是床、桌、椅、柜等，电视等是电器。",
+  "unit": "第一单元 造房子",
+  "lesson": "3.家里的物品",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪一组物品都是电器？",
+  "options": [
+   "床、柜子、椅子",
+   "电视、冰箱、洗衣机",
+   "碗、盘子、勺子",
+   "书本、书包、文具盒"
+  ],
+  "answer": "1",
+  "explanation": "电器有电视、冰箱、洗衣机等，需要用电。",
+  "unit": "第一单元 造房子",
+  "lesson": "3.家里的物品",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把物品按用途分类，下面哪一组是餐具？",
+  "options": [
+   "床、桌子、椅子",
+   "电视、冰箱、洗衣机",
+   "碗、筷子、勺子",
+   "木头、金属、塑料"
+  ],
+  "answer": "2",
+  "explanation": "餐具是吃饭用的碗、筷子、勺子等。",
+  "unit": "第一单元 造房子",
+  "lesson": "3.家里的物品",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种物品主要是用金属做的？",
+  "options": [
+   "木椅子",
+   "玻璃杯",
+   "塑料盆",
+   "铁勺子"
+  ],
+  "answer": "3",
+  "explanation": "铁勺子是用金属做的，其他分别是木头、玻璃、塑料。",
+  "unit": "第一单元 造房子",
+  "lesson": "3.家里的物品",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "使用电器时，下面哪种做法是安全的？",
+  "options": [
+   "用湿手去按开关",
+   "用湿布擦正在工作的电视",
+   "手擦干后再碰开关",
+   "把手指伸进插座孔"
+  ],
+  "answer": "2",
+  "explanation": "湿手不碰开关，手擦干后再碰开关才安全。",
+  "unit": "第一单元 造房子",
+  "lesson": "3.家里的物品",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "床、桌子、椅子、柜子都是家具。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "家具包括床、桌、椅、柜等。",
+  "unit": "第一单元 造房子",
+  "lesson": "3.家里的物品",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "冰箱和洗衣机不是电器。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "冰箱和洗衣机都是电器，需要用电。",
+  "unit": "第一单元 造房子",
+  "lesson": "3.家里的物品",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "湿手可以直接去碰电器的开关。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "湿手碰开关容易触电，不安全。",
+  "unit": "第一单元 造房子",
+  "lesson": "3.家里的物品",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "物品用完后放回原处，摆放整齐，是好的生活习惯。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "物品摆放整齐、用后放回原处是好习惯。",
+  "unit": "第一单元 造房子",
+  "lesson": "3.家里的物品",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "电视、冰箱、洗衣机都是______。",
+  "options": null,
+  "answer": "电器",
+  "explanation": "电视、冰箱、洗衣机都需要用电，是电器。",
+  "unit": "第一单元 造房子",
+  "lesson": "3.家里的物品",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "按材料分类，玻璃杯是用______做的。",
+  "options": null,
+  "answer": "玻璃",
+  "explanation": "玻璃杯的主要材料是玻璃。",
+  "unit": "第一单元 造房子",
+  "lesson": "3.家里的物品",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "使用电器时要注意哪些安全？请写出两点。",
+  "options": null,
+  "answer": "湿手不碰开关；不用湿布擦正在工作的电器；不把手指伸进插座孔等。",
+  "explanation": "使用电器要注意安全，湿手不碰开关。",
+  "unit": "第一单元 造房子",
+  "lesson": "3.家里的物品",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "设计小房子之前，首先要考虑的是什么？",
+  "options": [
+   "房子的用途和大小",
+   "房子的颜色好不好看",
+   "房子的屋顶是什么形状",
+   "房子要用多少胶水"
+  ],
+  "answer": "0",
+  "explanation": "设计前要先想好房子的用途和大小，再动手画图。",
+  "unit": "第一单元 造房子",
+  "lesson": "4.设计小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "画设计图时，门窗的位置应该怎样表示？",
+  "options": [
+   "不用画出来，做好房子再说",
+   "在图上标出门窗的位置",
+   "只画门，不画窗",
+   "用文字写在图旁边就行"
+  ],
+  "answer": "1",
+  "explanation": "设计图要标出门窗的位置，方便别人看懂。",
+  "unit": "第一单元 造房子",
+  "lesson": "4.设计小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小房子的设计图一般要画出哪两个面？",
+  "options": [
+   "正面和顶面",
+   "正面和侧面",
+   "侧面和底面",
+   "顶面和底面"
+  ],
+  "answer": "1",
+  "explanation": "设计图要画出正面和侧面，才能看清房子的样子。",
+  "unit": "第一单元 造房子",
+  "lesson": "4.设计小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "选做小房子的材料时，下面哪个要求最重要？",
+  "options": [
+   "越贵越好",
+   "越花哨越好",
+   "结实、轻便、易加工",
+   "越重越稳越好"
+  ],
+  "answer": "2",
+  "explanation": "选材料要考虑结实、轻便、易加工。",
+  "unit": "第一单元 造房子",
+  "lesson": "4.设计小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "想让小房子站得稳，设计时底部应该怎样？",
+  "options": [
+   "底部做得宽一些",
+   "底部做得窄一些",
+   "底部做成尖的",
+   "底部只用一根柱子"
+  ],
+  "answer": "0",
+  "explanation": "底部宽一些，小房子才站得稳。",
+  "unit": "第一单元 造房子",
+  "lesson": "4.设计小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "设计小房子前，要先想好它的用途和大小。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是设计前必须考虑的内容。",
+  "unit": "第一单元 造房子",
+  "lesson": "4.设计小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "设计图越复杂越好，别人看不懂也没关系。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "设计图要简单清楚，别人能看懂。",
+  "unit": "第一单元 造房子",
+  "lesson": "4.设计小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "小房子的设计图只要画出正面就可以了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "设计图要画出正面和侧面。",
+  "unit": "第一单元 造房子",
+  "lesson": "4.设计小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "小房子底部做得宽一些，可以站得更稳。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "底部宽，重心稳，房子不容易倒。",
+  "unit": "第一单元 造房子",
+  "lesson": "4.设计小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "画设计图时，要在图上标出______的位置。",
+  "options": null,
+  "answer": "门窗",
+  "explanation": "设计图要标出门窗的位置。",
+  "unit": "第一单元 造房子",
+  "lesson": "4.设计小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "选材料时，要考虑结实、轻便和______。",
+  "options": null,
+  "answer": "易加工",
+  "explanation": "选材料要考虑结实、轻便、易加工。",
+  "unit": "第一单元 造房子",
+  "lesson": "4.设计小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请说一说，设计小房子时要注意哪些事情？（至少写出三点）",
+  "options": null,
+  "answer": "先想好房子的用途和大小；画出正面和侧面的设计图，标出门窗位置；选结实、轻便、易加工的材料；底部要宽，让房子站得稳；设计图要简单清楚，别人能看懂。",
+  "explanation": "这些是本课设计小房子的主要要求。",
+  "unit": "第一单元 造房子",
+  "lesson": "4.设计小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "搭建小房子时，应该按照什么来做？",
+  "options": [
+   "自己的想象随意搭",
+   "设计图一步步搭",
+   "先搭屋顶再搭墙",
+   "想到哪搭到哪"
+  ],
+  "answer": "1",
+  "explanation": "按设计图一步步搭建，房子才符合计划。",
+  "unit": "第一单元 造房子",
+  "lesson": "5.建造小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小房子的连接处用什么粘牢比较好？",
+  "options": [
+   "胶带或胶水",
+   "清水",
+   "沙子",
+   "树叶"
+  ],
+  "answer": "0",
+  "explanation": "胶带或胶水能把连接处粘牢。",
+  "unit": "第一单元 造房子",
+  "lesson": "5.建造小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "想让小房子站得稳，底部应该怎样做？",
+  "options": [
+   "底部做窄一些",
+   "底部做宽一些",
+   "底部用纸团垫高",
+   "底部只粘一个角"
+  ],
+  "answer": "1",
+  "explanation": "底部宽、重心低，房子才更稳。",
+  "unit": "第一单元 造房子",
+  "lesson": "5.建造小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "搭建小房子时，正确的做法是？",
+  "options": [
+   "用力拍打让它更牢",
+   "轻拿轻放，防止倒塌",
+   "搭一半就推倒重来",
+   "把材料扔到桌上"
+  ],
+  "answer": "1",
+  "explanation": "轻拿轻放能防止房子倒塌。",
+  "unit": "第一单元 造房子",
+  "lesson": "5.建造小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "使用剪刀和美工刀时，要注意什么？",
+  "options": [
+   "刀口对着同学",
+   "边跑边剪",
+   "注意安全，小心使用",
+   "用手直接摸刀刃"
+  ],
+  "answer": "2",
+  "explanation": "剪刀、美工刀有危险，要注意安全。",
+  "unit": "第一单元 造房子",
+  "lesson": "5.建造小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "小房子建好后，要检查是否牢固、门窗能否打开。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "建好后检查牢固和门窗是必要步骤。",
+  "unit": "第一单元 造房子",
+  "lesson": "5.建造小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "搭建小房子时，底部越窄房子越稳。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "底部宽、重心低才稳，越窄越不稳。",
+  "unit": "第一单元 造房子",
+  "lesson": "5.建造小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "连接处不用粘，直接放上去也能牢固。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "连接处要用胶带或胶水粘牢。",
+  "unit": "第一单元 造房子",
+  "lesson": "5.建造小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "搭建时轻拿轻放，可以减少房子倒塌。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "轻拿轻放能防止搭建中倒塌。",
+  "unit": "第一单元 造房子",
+  "lesson": "5.建造小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "搭建小房子时，要按______一步步搭建。",
+  "options": null,
+  "answer": "设计图",
+  "explanation": "按设计图一步步搭建是基本要求。",
+  "unit": "第一单元 造房子",
+  "lesson": "5.建造小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "小房子的连接处要用胶带或______粘牢。",
+  "options": null,
+  "answer": "胶水",
+  "explanation": "胶带或胶水都能把连接处粘牢。",
+  "unit": "第一单元 造房子",
+  "lesson": "5.建造小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小房子建好后，我们应该检查哪些方面？",
+  "options": null,
+  "answer": "检查房子是否牢固，门窗能不能正常打开。",
+  "explanation": "建好后要检查牢固和门窗能否开。",
+  "unit": "第一单元 造房子",
+  "lesson": "5.建造小房子",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "在“小房子”展示会上，介绍自己的房子时，首先要说清楚什么？",
+  "options": [
+   "房子的名称和特点",
+   "自己的名字和年龄",
+   "房子的价格",
+   "房子的颜色"
+  ],
+  "answer": "0",
+  "explanation": "展示时要介绍房子的名称和特点。",
+  "unit": "第一单元 造房子",
+  "lesson": "6.“小房子”展示会",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "介绍小房子时，下面哪一项最需要说清楚？",
+  "options": [
+   "用了哪些材料和怎么搭建的",
+   "房子放在哪里",
+   "房子有多重",
+   "房子是谁买的"
+  ],
+  "answer": "0",
+  "explanation": "要讲清用了哪些材料、怎么搭建的。",
+  "unit": "第一单元 造房子",
+  "lesson": "6.“小房子”展示会",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "别人介绍小房子时，我们应该怎么做？",
+  "options": [
+   "认真倾听，有疑问就提问",
+   "大声说自己的房子更好",
+   "低头玩自己的材料",
+   "马上打断别人"
+  ],
+  "answer": "0",
+  "explanation": "要认真倾听别人的介绍并提问。",
+  "unit": "第一单元 造房子",
+  "lesson": "6.“小房子”展示会",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "评价同学的小房子时，怎样说比较合适？",
+  "options": [
+   "说出优点，再提改进建议",
+   "只说缺点，不说优点",
+   "说“不好看”就行",
+   "什么都不说"
+  ],
+  "answer": "0",
+  "explanation": "评价时要说优点和改进建议。",
+  "unit": "第一单元 造房子",
+  "lesson": "6.“小房子”展示会",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "展示会结束后，我们应该做什么？",
+  "options": [
+   "整理材料，保持场地整洁",
+   "把材料留在桌上就走",
+   "把材料带回家",
+   "等老师来收拾"
+  ],
+  "answer": "0",
+  "explanation": "展示后要整理材料，保持场地整洁。",
+  "unit": "第一单元 造房子",
+  "lesson": "6.“小房子”展示会",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "展示小房子时，要介绍自己的设计想法和遇到的困难。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "介绍设计想法和困难是展示的内容之一。",
+  "unit": "第一单元 造房子",
+  "lesson": "6.“小房子”展示会",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "听别人介绍时，可以随意打断，不用听完。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "要认真倾听，有疑问再提问，不能随意打断。",
+  "unit": "第一单元 造房子",
+  "lesson": "6.“小房子”展示会",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "评价别人的作品时，只挑毛病、不提优点也是可以的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "评价时既要说出优点，也要提改进建议。",
+  "unit": "第一单元 造房子",
+  "lesson": "6.“小房子”展示会",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "展示会后把用过的材料整理好，是保持场地整洁的好办法。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "展示后整理材料能保持场地整洁。",
+  "unit": "第一单元 造房子",
+  "lesson": "6.“小房子”展示会",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "展示小房子时，要介绍房子的名称和______。",
+  "options": null,
+  "answer": "特点",
+  "explanation": "展示时要介绍房子的名称和特点。",
+  "unit": "第一单元 造房子",
+  "lesson": "6.“小房子”展示会",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "介绍小房子时，要说清用了哪些材料、怎么______的。",
+  "options": null,
+  "answer": "搭建",
+  "explanation": "要讲清用了哪些材料、怎么搭建的。",
+  "unit": "第一单元 造房子",
+  "lesson": "6.“小房子”展示会",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "展示会上，同学介绍完小房子后，你想提问，应该怎样做？请写一写。",
+  "options": null,
+  "answer": "先认真听完介绍，再举手提问，问自己不明白的地方，比如用了什么材料、怎么搭的。",
+  "explanation": "倾听后提问，能了解更多信息。",
+  "unit": "第一单元 造房子",
+  "lesson": "6.“小房子”展示会",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪一组都是地球家园里的东西？",
+  "options": [
+   "空气、水、土壤",
+   "太阳、月亮、星星",
+   "空气、太阳、水",
+   "月亮、土壤、动植物"
+  ],
+  "answer": "0",
+  "explanation": "地球家园有空气、水、土壤和动植物，太阳、月亮不是地球家园里的东西。",
+  "unit": "第二单元 地球家园",
+  "lesson": "1.地球家园有什么",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于空气，下面说法正确的是？",
+  "options": [
+   "空气有颜色，看得见",
+   "空气看不见摸不着，但到处都有",
+   "空气只在高山上才有",
+   "空气只在教室里才有"
+  ],
+  "answer": "1",
+  "explanation": "空气看不见摸不着，但到处都有。",
+  "unit": "第二单元 地球家园",
+  "lesson": "1.地球家园有什么",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "说地球家园有什么时，下面哪一项不能漏掉？",
+  "options": [
+   "太阳和月亮",
+   "水和土壤",
+   "星星和云朵",
+   "月亮和星星"
+  ],
+  "answer": "1",
+  "explanation": "地球家园有空气、水、土壤和动植物，水和土壤不能漏掉。",
+  "unit": "第二单元 地球家园",
+  "lesson": "1.地球家园有什么",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明说：“地球是人的家，也是动植物的家。”这句话说明？",
+  "options": [
+   "地球只是人的家",
+   "地球是人和动植物共同的家",
+   "动植物没有家",
+   "地球只属于动物"
+  ],
+  "answer": "1",
+  "explanation": "地球是人和动植物共同的家。",
+  "unit": "第二单元 地球家园",
+  "lesson": "1.地球家园有什么",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪一项不是地球家园里的东西？",
+  "options": [
+   "土壤",
+   "水",
+   "月亮",
+   "小草"
+  ],
+  "answer": "2",
+  "explanation": "太阳、月亮不是地球家园里的东西。",
+  "unit": "第二单元 地球家园",
+  "lesson": "1.地球家园有什么",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "地球家园里有空气、水、土壤和动植物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "地球家园有空气、水、土壤和动植物。",
+  "unit": "第二单元 地球家园",
+  "lesson": "1.地球家园有什么",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "太阳和月亮都是地球家园里的东西。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "太阳、月亮不是地球家园里的东西。",
+  "unit": "第二单元 地球家园",
+  "lesson": "1.地球家园有什么",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "空气看不见摸不着，但到处都有。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "空气看不见摸不着，但到处都有。",
+  "unit": "第二单元 地球家园",
+  "lesson": "1.地球家园有什么",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "地球只是人类的家，不是动植物的家。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "地球是人和动植物共同的家。",
+  "unit": "第二单元 地球家园",
+  "lesson": "1.地球家园有什么",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "地球家园有空气、______、土壤和动植物。",
+  "options": null,
+  "answer": "水",
+  "explanation": "地球家园有空气、水、土壤和动植物。",
+  "unit": "第二单元 地球家园",
+  "lesson": "1.地球家园有什么",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "空气看不见摸不着，但______都有。",
+  "options": null,
+  "answer": "到处",
+  "explanation": "空气看不见摸不着，但到处都有。",
+  "unit": "第二单元 地球家园",
+  "lesson": "1.地球家园有什么",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请说一说地球家园里有什么？至少说出四样。",
+  "options": null,
+  "answer": "地球家园有空气、水、土壤和动植物。地球是人和动植物共同的家。",
+  "explanation": "按考点说出空气、水、土壤和动植物四样即可。",
+  "unit": "第二单元 地球家园",
+  "lesson": "1.地球家园有什么",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "我们的校园里通常会有哪些地方？",
+  "options": [
+   "教学楼、操场、花坛",
+   "教学楼、操场、游泳池",
+   "教学楼、花坛、动物园",
+   "操场、花坛、游乐场"
+  ],
+  "answer": "0",
+  "explanation": "校园里常见教学楼、操场和花坛等。",
+  "unit": "第二单元 地球家园",
+  "lesson": "2.我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察校园时，我们应该怎样做？",
+  "options": [
+   "只观察教室",
+   "按一定顺序观察，不遗漏",
+   "随便看看就行",
+   "只观察操场"
+  ],
+  "answer": "1",
+  "explanation": "观察校园要按顺序，才能不遗漏。",
+  "unit": "第二单元 地球家园",
+  "lesson": "2.我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "校园里的植物和动物属于校园的一部分吗？",
+  "options": [
+   "不属于",
+   "只有植物属于",
+   "只有动物属于",
+   "属于"
+  ],
+  "answer": "3",
+  "explanation": "植物和动物也是校园的一部分。",
+  "unit": "第二单元 地球家园",
+  "lesson": "2.我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "记录校园里的物体时，应该写清楚什么？",
+  "options": [
+   "只写名字",
+   "位置和样子",
+   "只写颜色",
+   "只写大小"
+  ],
+  "answer": "1",
+  "explanation": "记录时要写清位置和样子。",
+  "unit": "第二单元 地球家园",
+  "lesson": "2.我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种做法是正确的？",
+  "options": [
+   "只写教室里的东西",
+   "只写操场上的东西",
+   "写整个校园的主要地方",
+   "只写花坛里的植物"
+  ],
+  "answer": "2",
+  "explanation": "不能只写教室，要写整个校园。",
+  "unit": "第二单元 地球家园",
+  "lesson": "2.我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "校园里只有教学楼和操场。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "校园里还有花坛、植物和动物等。",
+  "unit": "第二单元 地球家园",
+  "lesson": "2.我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察校园时可以按从门口到里面的顺序进行。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "按一定顺序观察能避免遗漏。",
+  "unit": "第二单元 地球家园",
+  "lesson": "2.我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "记录校园时，只需要写物体名称，不用写位置。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "记录时要写清位置和样子。",
+  "unit": "第二单元 地球家园",
+  "lesson": "2.我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "校园里的植物和动物也是校园的一部分。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "植物和动物是校园环境的重要组成部分。",
+  "unit": "第二单元 地球家园",
+  "lesson": "2.我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "校园里常见的地方有教学楼、______和花坛等。",
+  "options": null,
+  "answer": "操场",
+  "explanation": "操场是校园里常见的地方。",
+  "unit": "第二单元 地球家园",
+  "lesson": "2.我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "观察校园要按一定______，不遗漏。",
+  "options": null,
+  "answer": "顺序",
+  "explanation": "按顺序观察才能不遗漏。",
+  "unit": "第二单元 地球家园",
+  "lesson": "2.我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请你说一说，观察校园时应该怎样做？",
+  "options": null,
+  "answer": "按一定顺序观察，比如从门口到里面，记录时写清位置和样子，不遗漏植物和动物。",
+  "explanation": "观察要按顺序，记录要写清位置和样子。",
+  "unit": "第二单元 地球家园",
+  "lesson": "2.我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于空气，下列说法正确的是：",
+  "options": [
+   "空气是白色的，看得见",
+   "空气有香味，闻得到",
+   "空气无色无味，看不见摸不着",
+   "空气是固体，摸得着"
+  ],
+  "answer": "2",
+  "explanation": "空气是无色无味、看不见摸不着的气体。",
+  "unit": "第二单元 地球家园",
+  "lesson": "3.我们周围的空气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "风是怎样形成的？",
+  "options": [
+   "空气静止不动",
+   "空气流动形成风",
+   "水流动形成风",
+   "太阳照射形成风"
+  ],
+  "answer": "1",
+  "explanation": "空气流动就形成了风。",
+  "unit": "第二单元 地球家园",
+  "lesson": "3.我们周围的空气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用塑料袋装空气，可以证明：",
+  "options": [
+   "空气是空的",
+   "空气不存在",
+   "空气占据空间，真实存在",
+   "空气有颜色"
+  ],
+  "answer": "2",
+  "explanation": "塑料袋鼓起说明空气占据空间，证明空气存在。",
+  "unit": "第二单元 地球家园",
+  "lesson": "3.我们周围的空气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "教室里、操场上、我们身体周围都充满了空气，这说明：",
+  "options": [
+   "空气只存在于教室里",
+   "空气只存在于操场上",
+   "空气充满我们周围的空间",
+   "空气只存在于空中"
+  ],
+  "answer": "2",
+  "explanation": "空气充满我们周围的空间。",
+  "unit": "第二单元 地球家园",
+  "lesson": "3.我们周围的空气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列关于空气的说法，错误的是：",
+  "options": [
+   "空气看不见摸不着",
+   "空气会流动",
+   "空气是空的，不存在",
+   "空气充满周围空间"
+  ],
+  "answer": "2",
+  "explanation": "空气虽然看不见，但真实存在，不是空的。",
+  "unit": "第二单元 地球家园",
+  "lesson": "3.我们周围的空气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "空气是无色无味的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "空气没有颜色和气味。",
+  "unit": "第二单元 地球家园",
+  "lesson": "3.我们周围的空气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "风就是流动的空气。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "空气流动形成风。",
+  "unit": "第二单元 地球家园",
+  "lesson": "3.我们周围的空气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "空气是空的，所以不存在。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "空气真实存在，不是空的。",
+  "unit": "第二单元 地球家园",
+  "lesson": "3.我们周围的空气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用塑料袋装空气，袋子会鼓起来。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "空气占据空间，使袋子鼓起。",
+  "unit": "第二单元 地球家园",
+  "lesson": "3.我们周围的空气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "空气会流动，流动的空气形成了______。",
+  "options": null,
+  "answer": "风",
+  "explanation": "空气流动形成风。",
+  "unit": "第二单元 地球家园",
+  "lesson": "3.我们周围的空气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "空气无色无味，看不见也摸不着，但空气是______的。",
+  "options": null,
+  "answer": "存在|真实存在",
+  "explanation": "空气虽然看不见，但真实存在。",
+  "unit": "第二单元 地球家园",
+  "lesson": "3.我们周围的空气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "怎样用塑料袋证明空气的存在？请写出你的做法和看到的现象。",
+  "options": null,
+  "answer": "用塑料袋在空中挥动后扎紧袋口，袋子鼓起来，说明空气占据了空间，证明空气存在。",
+  "explanation": "塑料袋鼓起说明空气占据空间。",
+  "unit": "第二单元 地球家园",
+  "lesson": "3.我们周围的空气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪一组都是常见的天气现象？",
+  "options": [
+   "晴、阴、雨",
+   "晴、阴、树",
+   "雨、雪、花",
+   "风、云、鸟"
+  ],
+  "answer": "0",
+  "explanation": "晴、阴、雨、雪、风是常见天气现象。",
+  "unit": "第二单元 地球家园",
+  "lesson": "4.不同的天气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明用天气符号记录天气，下面说法正确的是？",
+  "options": [
+   "天气符号只能记录下雨",
+   "天气符号可以记录不同的天气",
+   "天气符号不能记录阴天",
+   "天气符号每天都必须一样"
+  ],
+  "answer": "1",
+  "explanation": "天气可以用不同的天气符号来记录。",
+  "unit": "第二单元 地球家园",
+  "lesson": "4.不同的天气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "同一天，学校这边是晴天，山那边却在下雨，这说明什么？",
+  "options": [
+   "天气符号画错了",
+   "同一天不同地方天气可能不同",
+   "山那边不是地球家园",
+   "下雨不是天气现象"
+  ],
+  "answer": "1",
+  "explanation": "同一天不同地方的天气可能不一样。",
+  "unit": "第二单元 地球家园",
+  "lesson": "4.不同的天气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察天气时，下面哪一项是必须记录的？",
+  "options": [
+   "同学的姓名",
+   "日期和天气现象",
+   "当天的作业",
+   "教室的座位"
+  ],
+  "answer": "1",
+  "explanation": "观察天气要记录日期和天气现象。",
+  "unit": "第二单元 地球家园",
+  "lesson": "4.不同的天气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪一项不属于天气现象？",
+  "options": [
+   "下雨",
+   "下雪",
+   "刮风",
+   "上课"
+  ],
+  "answer": "3",
+  "explanation": "下雨、下雪、刮风都是天气现象，上课不是。",
+  "unit": "第二单元 地球家园",
+  "lesson": "4.不同的天气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "晴、阴、雨、雪、风都是常见的天气。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这些是教材中常见的天气。",
+  "unit": "第二单元 地球家园",
+  "lesson": "4.不同的天气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "天气符号只能用来记录晴天。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "不同的天气都可以用天气符号记录。",
+  "unit": "第二单元 地球家园",
+  "lesson": "4.不同的天气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "同一天，不同地方的天气一定完全相同。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "同一天不同地方的天气可能不同。",
+  "unit": "第二单元 地球家园",
+  "lesson": "4.不同的天气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "下雨和下雪都属于天气现象。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "下雨、下雪都是天气现象。",
+  "unit": "第二单元 地球家园",
+  "lesson": "4.不同的天气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "常见的天气有晴、阴、雨、雪和______。",
+  "options": null,
+  "answer": "风",
+  "explanation": "风是常见天气之一。",
+  "unit": "第二单元 地球家园",
+  "lesson": "4.不同的天气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "观察天气时，要记录______和天气现象。",
+  "options": null,
+  "answer": "日期",
+  "explanation": "观察天气要记录日期和天气现象。",
+  "unit": "第二单元 地球家园",
+  "lesson": "4.不同的天气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请说一说，观察天气时应该记录哪些内容？",
+  "options": null,
+  "answer": "要记录观察的日期，还要记录当时的天气现象，比如晴、阴、雨、雪、风等。",
+  "explanation": "观察天气要记录日期和天气现象。",
+  "unit": "第二单元 地球家园",
+  "lesson": "4.不同的天气",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一年有几个季节？",
+  "options": [
+   "两个",
+   "三个",
+   "四个",
+   "五个"
+  ],
+  "answer": "2",
+  "explanation": "一年有春、夏、秋、冬四个季节。",
+  "unit": "第二单元 地球家园",
+  "lesson": "5.不同的季节",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "夏天最明显的天气特点是？",
+  "options": [
+   "变暖",
+   "炎热",
+   "凉爽",
+   "寒冷"
+  ],
+  "answer": "1",
+  "explanation": "夏天天气炎热，是四季中气温最高的季节。",
+  "unit": "第二单元 地球家园",
+  "lesson": "5.不同的季节",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "秋天到了，很多树叶会怎样？",
+  "options": [
+   "变绿",
+   "变黄掉落",
+   "开花",
+   "结冰"
+  ],
+  "answer": "1",
+  "explanation": "秋天天气转凉，许多树叶变黄并掉落。",
+  "unit": "第二单元 地球家园",
+  "lesson": "5.不同的季节",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "季节变化的正确顺序是？",
+  "options": [
+   "春夏秋冬",
+   "夏秋冬春",
+   "秋冬春夏",
+   "冬春夏秋"
+  ],
+  "answer": "0",
+  "explanation": "季节按春、夏、秋、冬的顺序循环变化。",
+  "unit": "第二单元 地球家园",
+  "lesson": "5.不同的季节",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于冬天，下列说法正确的是？",
+  "options": [
+   "冬天一定下雪",
+   "冬天一定下雨",
+   "冬天天气寒冷",
+   "冬天一定刮大风"
+  ],
+  "answer": "2",
+  "explanation": "冬天天气寒冷，但不一定下雪或下雨。",
+  "unit": "第二单元 地球家园",
+  "lesson": "5.不同的季节",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "春天天气变暖，很多植物开始发芽生长。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "春天变暖，植物发芽生长，这是春季的变化。",
+  "unit": "第二单元 地球家园",
+  "lesson": "5.不同的季节",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "夏天一定会下雨。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "夏天炎热，但不一定下雨，天气有变化。",
+  "unit": "第二单元 地球家园",
+  "lesson": "5.不同的季节",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "冬天天气寒冷，有些动物会躲起来过冬。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "冬天寒冷，一些动物会冬眠或躲藏过冬。",
+  "unit": "第二单元 地球家园",
+  "lesson": "5.不同的季节",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "季节变化没有顺序，可以随便换。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "季节变化有顺序，春夏秋冬依次循环。",
+  "unit": "第二单元 地球家园",
+  "lesson": "5.不同的季节",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "一年有春、夏、秋、______四个季节。",
+  "options": null,
+  "answer": "冬",
+  "explanation": "四季分别是春、夏、秋、冬。",
+  "unit": "第二单元 地球家园",
+  "lesson": "5.不同的季节",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "秋天天气______，树叶变黄掉落。",
+  "options": null,
+  "answer": "凉爽",
+  "explanation": "秋天天气凉爽，是秋季的天气特点。",
+  "unit": "第二单元 地球家园",
+  "lesson": "5.不同的季节",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请说一说春天和冬天，植物或动物有什么不同变化？",
+  "options": null,
+  "answer": "春天变暖，植物发芽、动物出来活动；冬天寒冷，植物落叶，有些动物躲起来过冬。",
+  "explanation": "不同季节植物和动物的变化不同。",
+  "unit": "第二单元 地球家园",
+  "lesson": "5.不同的季节",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "早上，太阳从哪个方向升起来？",
+  "options": [
+   "东边",
+   "西边",
+   "南边",
+   "北边"
+  ],
+  "answer": "0",
+  "explanation": "太阳东升西落，早上从东边升起。",
+  "unit": "第二单元 地球家园",
+  "lesson": "6.太阳与白天",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "太阳落山以后，我们看到的景象是（ ）。",
+  "options": [
+   "白天开始了",
+   "夜晚来临了",
+   "太阳挂在头顶",
+   "天更亮了"
+  ],
+  "answer": "1",
+  "explanation": "太阳落下是夜晚，太阳升起是白天。",
+  "unit": "第二单元 地球家园",
+  "lesson": "6.太阳与白天",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "白天的天空中，除了太阳，还常常能看到（ ）。",
+  "options": [
+   "月亮和星星",
+   "云",
+   "萤火虫",
+   "流星"
+  ],
+  "answer": "1",
+  "explanation": "白天能看到太阳，也能看到云。",
+  "unit": "第二单元 地球家园",
+  "lesson": "6.太阳与白天",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "太阳给地球带来了（ ）。",
+  "options": [
+   "光和热",
+   "风和雨",
+   "水和空气",
+   "声音"
+  ],
+  "answer": "0",
+  "explanation": "太阳是地球光和热的主要来源。",
+  "unit": "第二单元 地球家园",
+  "lesson": "6.太阳与白天",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一天中，太阳在天空中的位置（ ）。",
+  "options": [
+   "一直挂在头顶不动",
+   "从东向西慢慢移动",
+   "从西向东慢慢移动",
+   "忽上忽下没有规律"
+  ],
+  "answer": "1",
+  "explanation": "太阳东升西落，白天位置会慢慢变化。",
+  "unit": "第二单元 地球家园",
+  "lesson": "6.太阳与白天",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "太阳升起的时候，白天就开始了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "太阳升起是白天，太阳落下是夜晚。",
+  "unit": "第二单元 地球家园",
+  "lesson": "6.太阳与白天",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "白天太阳一直挂在头顶，一动也不动。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "太阳东升西落，位置会随时间变化。",
+  "unit": "第二单元 地球家园",
+  "lesson": "6.太阳与白天",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "白天的天空中有阳光，也能看到云。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "白天有阳光，也能看到太阳和云。",
+  "unit": "第二单元 地球家园",
+  "lesson": "6.太阳与白天",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "太阳落山后，白天才刚刚开始。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "太阳落下是夜晚，不是白天开始。",
+  "unit": "第二单元 地球家园",
+  "lesson": "6.太阳与白天",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "太阳从______边升起，从西边落下。",
+  "options": null,
+  "answer": "东",
+  "explanation": "太阳东升西落是常见现象。",
+  "unit": "第二单元 地球家园",
+  "lesson": "6.太阳与白天",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "太阳给地球带来______和热。",
+  "options": null,
+  "answer": "光",
+  "explanation": "太阳是地球光和热的来源。",
+  "unit": "第二单元 地球家园",
+  "lesson": "6.太阳与白天",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "为什么说太阳和白天有关系？请写出你的理由。",
+  "options": null,
+  "answer": "太阳升起时天亮了，就是白天；太阳落下后变黑，就是夜晚。",
+  "explanation": "太阳升起是白天，落下是夜晚。",
+  "unit": "第二单元 地球家园",
+  "lesson": "6.太阳与白天",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "晴朗的夜晚，我们抬头看天空，通常能看到什么？",
+  "options": [
+   "太阳和云朵",
+   "月亮和星星",
+   "彩虹和雨滴",
+   "树叶和小鸟"
+  ],
+  "answer": "1",
+  "explanation": "夜晚天空中最常见的是月亮和星星。",
+  "unit": "第二单元 地球家园",
+  "lesson": "7.夜晚的月亮",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "月亮在天空中的形状有时圆、有时弯，这是因为什么？",
+  "options": [
+   "月亮每天在变形",
+   "月亮被云遮住了",
+   "月亮形状会变化",
+   "月亮被风吹弯了"
+  ],
+  "answer": "2",
+  "explanation": "月亮有时圆有时弯，形状会发生变化。",
+  "unit": "第二单元 地球家园",
+  "lesson": "7.夜晚的月亮",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于月亮发光，下列说法正确的是？",
+  "options": [
+   "月亮自己会发光",
+   "月亮反射太阳光",
+   "月亮反射星星的光",
+   "月亮被地球照亮"
+  ],
+  "answer": "1",
+  "explanation": "月亮本身不发光，它反射太阳光。",
+  "unit": "第二单元 地球家园",
+  "lesson": "7.夜晚的月亮",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明连续几天在同一时间观察月亮，发现月亮的位置不一样，这说明什么？",
+  "options": [
+   "月亮在天空中位置会变化",
+   "月亮每天换一个地方住",
+   "月亮被风吹着走",
+   "月亮跟着小明走"
+  ],
+  "answer": "0",
+  "explanation": "月亮在天空中的位置会发生变化。",
+  "unit": "第二单元 地球家园",
+  "lesson": "7.夜晚的月亮",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种说法是正确的？",
+  "options": [
+   "每天晚上都能看到月亮",
+   "只有冬天才能看到月亮",
+   "不是每天晚上都能看到月亮",
+   "月亮只在白天出现"
+  ],
+  "answer": "2",
+  "explanation": "不是每天晚上都能看到月亮。",
+  "unit": "第二单元 地球家园",
+  "lesson": "7.夜晚的月亮",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "夜晚的天空中可以看到月亮和星星。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "晴朗夜晚能看到月亮和星星。",
+  "unit": "第二单元 地球家园",
+  "lesson": "7.夜晚的月亮",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "月亮自己会发光，所以晚上很亮。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "月亮本身不发光，它反射太阳光。",
+  "unit": "第二单元 地球家园",
+  "lesson": "7.夜晚的月亮",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "月亮在天空中的位置一直不变。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "月亮在天空中的位置会变化。",
+  "unit": "第二单元 地球家园",
+  "lesson": "7.夜晚的月亮",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "月亮有时是圆的，有时是弯的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "月亮的形状会发生变化。",
+  "unit": "第二单元 地球家园",
+  "lesson": "7.夜晚的月亮",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "月亮本身不发光，它反射的是______的光。",
+  "options": null,
+  "answer": "太阳",
+  "explanation": "月亮反射太阳光。",
+  "unit": "第二单元 地球家园",
+  "lesson": "7.夜晚的月亮",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "月亮在天空中的形状有时圆，有时______。",
+  "options": null,
+  "answer": "弯",
+  "explanation": "月亮形状会变化，有时圆有时弯。",
+  "unit": "第二单元 地球家园",
+  "lesson": "7.夜晚的月亮",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "为什么我们晚上能看到月亮？请简要说明。",
+  "options": null,
+  "answer": "月亮本身不发光，它反射太阳光，所以晚上能看到明亮的月亮。",
+  "explanation": "月亮反射太阳光，因此夜晚可见。",
+  "unit": "第二单元 地球家园",
+  "lesson": "7.夜晚的月亮",
+  "term": "A"
+ }
+]

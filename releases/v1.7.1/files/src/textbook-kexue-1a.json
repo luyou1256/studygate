@@ -1,0 +1,2343 @@
+[
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种东西是植物？",
+  "options": [
+   "石头",
+   "玩具熊",
+   "小草",
+   "小汽车"
+  ],
+  "answer": "2",
+  "explanation": "小草是植物，石头、玩具熊和小汽车都不是植物。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "1.我们知道的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "植物长大需要什么？",
+  "options": [
+   "阳光、水和空气",
+   "只需要阳光",
+   "只需要水",
+   "什么也不需要"
+  ],
+  "answer": "0",
+  "explanation": "植物生长需要阳光、水和空气。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "1.我们知道的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种说法是对的？",
+  "options": [
+   "植物不会生长",
+   "植物是活的，会生长",
+   "石头会开花",
+   "玩具会枯萎"
+  ],
+  "answer": "1",
+  "explanation": "植物是活的，会生长、会枯萎。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "1.我们知道的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种动物不是植物？",
+  "options": [
+   "大树",
+   "小草",
+   "小猫",
+   "向日葵"
+  ],
+  "answer": "2",
+  "explanation": "小猫是动物，不是植物。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "1.我们知道的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一棵完整的植物通常有哪几部分？",
+  "options": [
+   "根、茎、叶",
+   "只有叶子",
+   "只有根",
+   "只有花"
+  ],
+  "answer": "0",
+  "explanation": "植物有根、茎、叶，能开花结果。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "1.我们知道的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "植物是活的，会慢慢长大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "植物是活的，会生长。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "1.我们知道的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "石头也能像植物一样生长。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "石头不是植物，不能生长。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "1.我们知道的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "植物开花结果说明它是活的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "植物能开花结果，是活的。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "1.我们知道的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "小狗和小树一样，都是植物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "小狗是动物，小树是植物，要分清。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "1.我们知道的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "植物生长需要阳光、水和______。",
+  "options": null,
+  "answer": "空气",
+  "explanation": "植物生长需要阳光、水和空气。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "1.我们知道的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "植物有根、茎、______三部分。",
+  "options": null,
+  "answer": "叶",
+  "explanation": "植物有根、茎、叶。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "1.我们知道的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明把一盆植物放在黑暗的柜子里，几天后叶子变黄了。这是为什么？",
+  "options": null,
+  "answer": "因为植物生长需要阳光，柜子里没有阳光，植物得不到阳光就会变黄、枯萎。",
+  "explanation": "植物生长需要阳光，缺少阳光会影响生长。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "1.我们知道的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察一株植物时，下面哪种做法是正确的？",
+  "options": [
+   "用眼睛看叶子的颜色和形状",
+   "用嘴尝一尝叶子的味道",
+   "把花摘下来带回家观察",
+   "用力把枝条折断看里面"
+  ],
+  "answer": "0",
+  "explanation": "观察植物可以用眼睛看、鼻子闻、手轻摸，不能尝、不能摘折。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "2.观察植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用鼻子闻植物的气味时，正确的做法是（　）。",
+  "options": [
+   "把鼻子紧紧贴住花朵用力吸",
+   "用手轻轻扇一扇，闻一闻气味",
+   "把叶子揉碎后凑近鼻子闻",
+   "把花放进嘴里尝一尝"
+  ],
+  "answer": "1",
+  "explanation": "闻气味要轻轻扇闻，不能紧贴猛吸，也不能用嘴尝。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "2.观察植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察一棵植物，按顺序应该（　）。",
+  "options": [
+   "先看一片叶子，再看整株植物",
+   "先看整株植物，再看根、茎、叶等局部",
+   "只看根，不看其他部分",
+   "随便看哪里都可以，不用讲顺序"
+  ],
+  "answer": "1",
+  "explanation": "观察要按顺序，从整体到局部。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "2.观察植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪句话是观察植物时“我闻到……”的说法？",
+  "options": [
+   "我看到叶子是绿色的",
+   "我闻到花朵有淡淡的香味",
+   "我摸到茎是硬的",
+   "我数出有5片叶子"
+  ],
+  "answer": "1",
+  "explanation": "“我闻到……”用来表达用鼻子闻到的气味。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "2.观察植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察植物时，下面哪种做法最合适？",
+  "options": [
+   "看一眼就马上说观察完了",
+   "耐心地多看一会儿，再记录发现",
+   "只观察花，不看叶和茎",
+   "把植物拔出来看根"
+  ],
+  "answer": "1",
+  "explanation": "观察要有耐心，不能只看一眼，还要按顺序观察。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "2.观察植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察植物时，可以用手轻轻摸一摸叶子的表面。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "手轻摸是观察植物的方法之一，但动作要轻。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "2.观察植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察植物时，可以用嘴尝一尝叶子的味道。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "不能用嘴尝植物，有些植物可能有毒。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "2.观察植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "看到好看的花，可以随手摘下来观察。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "不能随意摘花折枝，要爱护植物。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "2.观察植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "记录观察结果时，可以画图，也可以用简单的文字写下来。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "记录观察结果可以用画图或简单文字。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "2.观察植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "观察植物时，可以用眼睛看、鼻子闻、手轻______。",
+  "options": null,
+  "answer": "摸",
+  "explanation": "观察植物可以用眼睛看、鼻子闻、手轻摸。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "2.观察植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "观察植物要按顺序，从______到局部。",
+  "options": null,
+  "answer": "整体",
+  "explanation": "观察要按顺序，从整体到局部。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "2.观察植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明观察一株植物时，只看了一眼就跑开了。这样做对吗？应该怎样做？",
+  "options": null,
+  "answer": "不对。观察植物要有耐心，要多看一会儿，按从整体到局部的顺序观察，并把发现画下来或写下来。",
+  "explanation": "观察要有耐心，不能只看一眼，还要按顺序并记录。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "2.观察植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "大多数植物的根扎在哪里？",
+  "options": [
+   "水里",
+   "土壤里",
+   "石头缝里",
+   "空气中"
+  ],
+  "answer": "1",
+  "explanation": "大多数植物长在土壤中，根扎在土里吸收水分和养料。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "3.植物长在哪里",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种植物是长在水里的？",
+  "options": [
+   "荷花",
+   "向日葵",
+   "松树",
+   "仙人掌"
+  ],
+  "answer": "0",
+  "explanation": "荷花是水生植物，长在水里。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "3.植物长在哪里",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "植物的根有什么作用？",
+  "options": [
+   "只用来开花",
+   "吸收水分和养料，还能固定植物",
+   "只用来结果",
+   "让植物长得更高"
+  ],
+  "answer": "1",
+  "explanation": "根能吸收水分和养料，还能把植物固定在土里。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "3.植物长在哪里",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明在石头缝里看到一棵小草，这说明什么？",
+  "options": [
+   "植物只能长在土里",
+   "石头缝里不能长植物",
+   "植物不一定只长在土里",
+   "小草是假的"
+  ],
+  "answer": "2",
+  "explanation": "植物还能长在石头缝里，不能认为植物只能长在土里。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "3.植物长在哪里",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察校园里的植物时，正确的做法是？",
+  "options": [
+   "把根拔出来看",
+   "踩在花草上观察",
+   "只观察不拔根、不踩踏",
+   "摘下一片叶子带回家"
+  ],
+  "answer": "2",
+  "explanation": "观察时要爱护植物，不拔根、不踩踏。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "3.植物长在哪里",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水草长在水里。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "水草是水生植物，长在水里。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "3.植物长在哪里",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "植物只能长在土里，别的地方都不能长。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "植物还能长在水里、石头缝里，不能认为只能长在土里。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "3.植物长在哪里",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "植物的根能吸收水分和养料。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "根能吸收水分和养料，这是根的作用。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "3.植物长在哪里",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "为了看清楚，可以把植物的根拔出来观察。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "观察时要爱护植物，不能拔根。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "3.植物长在哪里",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "大多数植物长在______中，根扎在土里。",
+  "options": null,
+  "answer": "土壤|土",
+  "explanation": "大多数植物长在土壤中，根扎在土里。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "3.植物长在哪里",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "植物的根能吸收水分和______，还能固定植物。",
+  "options": null,
+  "answer": "养料",
+  "explanation": "根能吸收水分和养料，还能固定植物。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "3.植物长在哪里",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "为什么说植物不一定只长在土里？请举一个例子说明。",
+  "options": null,
+  "answer": "因为荷花、水草长在水里，小草还能长在石头缝里，所以植物不一定只长在土里。",
+  "explanation": "水生植物长在水里，有的植物长在石头缝里。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "3.植物长在哪里",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "给植物画“像”时，下面哪一项是必须要画出来的？",
+  "options": [
+   "根、茎、叶的样子",
+   "花盆的颜色",
+   "泥土里的小石子",
+   "旁边的小虫子"
+  ],
+  "answer": "0",
+  "explanation": "画植物要画出根、茎、叶的样子。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "4.给植物画张“像”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "画植物“像”时，应该怎样画？",
+  "options": [
+   "照着眼前的植物画",
+   "照着想象画",
+   "照着图画书画",
+   "想怎么画就怎么画"
+  ],
+  "answer": "0",
+  "explanation": "画“像”要照着植物画，不是画想象。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "4.给植物画张“像”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "画叶子时，下面哪种做法是正确的？",
+  "options": [
+   "画出叶子的形状和排列",
+   "把叶子都画成一样的圆形",
+   "只画一片叶子",
+   "把叶子涂成自己喜欢的颜色"
+  ],
+  "answer": "0",
+  "explanation": "要画出叶子的形状和排列，不能乱画。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "4.给植物画张“像”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "动笔画植物之前，应该先做什么？",
+  "options": [
+   "先仔细观察植物",
+   "先给植物浇水",
+   "先把植物拔出来",
+   "先和同学玩一会儿"
+  ],
+  "answer": "0",
+  "explanation": "画前先仔细观察，再动笔画。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "4.给植物画张“像”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "怎样判断自己画的植物“像”不像？",
+  "options": [
+   "看画得是否与植物一致",
+   "看画得漂不漂亮",
+   "看画得快不快",
+   "看画得大不大"
+  ],
+  "answer": "0",
+  "explanation": "画得像不像，要看是否与植物一致。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "4.给植物画张“像”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "给植物画“像”时，可以标出根、茎、叶等各部分的名称。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "画植物时可以标出各部分的名称。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "4.给植物画张“像”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "画植物“像”时，可以凭自己的想象把叶子画成各种形状。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "画“像”要照着植物画，不能凭想象乱画。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "4.给植物画张“像”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "画植物“像”时，只要画出叶子就行，不用画根和茎。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "画植物要画出根、茎、叶的样子。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "4.给植物画张“像”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "画得像不像，要看画出来的植物和真实的植物是否一致。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "画得像不像，要看是否与植物一致。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "4.给植物画张“像”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "给植物画“像”时，要画出根、茎、______的样子。",
+  "options": null,
+  "answer": "叶",
+  "explanation": "画植物要画出根、茎、叶的样子。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "4.给植物画张“像”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "画植物“像”之前，要先______，再动笔画。",
+  "options": null,
+  "answer": "观察|仔细观察",
+  "explanation": "画前先仔细观察，再动笔画。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "4.给植物画张“像”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "要给一盆植物画张“像”，你会按什么顺序做？请写出主要步骤。",
+  "options": null,
+  "answer": "先仔细观察植物的根、茎、叶和叶子的形状、排列，再照着植物动笔画，最后标出各部分的名称。",
+  "explanation": "画“像”要先观察、照着画，并标出各部分名称。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "4.给植物画张“像”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "种子发芽时，最先长出来的是什么？",
+  "options": [
+   "叶子",
+   "茎",
+   "根",
+   "花"
+  ],
+  "answer": "2",
+  "explanation": "种子发芽先长根，再长茎和叶。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "5.植物的变化",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小苗一天天长大，下面哪种变化最明显？",
+  "options": [
+   "叶子变多，茎变粗",
+   "叶子变少，茎变细",
+   "颜色变成蓝色",
+   "不再需要水"
+  ],
+  "answer": "0",
+  "explanation": "植物从小长大，叶子会变多，茎会变粗。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "5.植物的变化",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "植物生长需要下面哪一组条件？",
+  "options": [
+   "阳光、水、空气",
+   "阳光、石头、沙子",
+   "水、玩具、音乐",
+   "空气、泥土、糖果"
+  ],
+  "answer": "0",
+  "explanation": "植物生长需要阳光、水和空气。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "5.植物的变化",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "秋天到了，有的植物叶子变黄、落下，这说明什么？",
+  "options": [
+   "植物一定死了",
+   "植物在枯萎落叶",
+   "植物在开花结果",
+   "植物不需要阳光了"
+  ],
+  "answer": "1",
+  "explanation": "植物会枯萎落叶，这是植物变化的一部分。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "5.植物的变化",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察植物变化时，下面哪种做法最合适？",
+  "options": [
+   "只看一次就下结论",
+   "隔几天连续观察并记录",
+   "凭想象画出来",
+   "只记自己记得住的部分"
+  ],
+  "answer": "1",
+  "explanation": "不同植物变化不一样，要连续观察并记录。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "5.植物的变化",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "植物会开花、结果，也会枯萎落叶。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "开花、结果、枯萎落叶都是植物的变化。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "5.植物的变化",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "种子发芽时先长出叶子，再长出根。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "种子发芽先长根，再长茎和叶。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "5.植物的变化",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "记录植物变化时，可以按时间顺序记，也可以随便乱记。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "变化要按时间顺序记录，不能乱记。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "5.植物的变化",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "不同植物的变化是不一样的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "不同植物变化不一样，要连续观察。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "5.植物的变化",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "种子发芽时，先长出______，再长出茎和叶。",
+  "options": null,
+  "answer": "根",
+  "explanation": "种子发芽先长根，再长茎和叶。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "5.植物的变化",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明想记录一盆植物的变化，他应该怎样做？",
+  "options": null,
+  "answer": "按时间顺序连续观察，定期记录叶子、茎等变化，不能乱记。",
+  "explanation": "变化要连续观察并按时间顺序记录。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "5.植物的变化",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "校园里观察植物时，下面哪种做法是正确的？",
+  "options": [
+   "摘一片叶子带回教室",
+   "用鼻子闻一闻花香",
+   "踩进花坛看花",
+   "折一根树枝做记号"
+  ],
+  "answer": "1",
+  "explanation": "观察植物要爱护，不摘不踩，可以用鼻子闻。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "6.校园里的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察校园植物时，下面哪种做法是不对的？",
+  "options": [
+   "用眼睛看",
+   "用鼻子闻",
+   "用嘴巴尝",
+   "用笔画下来"
+  ],
+  "answer": "2",
+  "explanation": "观察植物不尝不折，用嘴巴尝是不对的。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "6.校园里的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "校园里的大树和地上的小草相比，它们的不同主要是：",
+  "options": [
+   "大树高，小草矮",
+   "大树矮，小草高",
+   "大树和小草一样高",
+   "大树不会生长"
+  ],
+  "answer": "0",
+  "explanation": "比较植物时，大树高，小草矮，高矮不同。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "6.校园里的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "校园里的植物，生长地点各不相同。下面说法正确的是：",
+  "options": [
+   "所有植物都长在花坛里",
+   "树长在花坛里，草长在树上",
+   "植物有的长在花坛里，有的长在路边",
+   "植物都长在教室里"
+  ],
+  "answer": "2",
+  "explanation": "校园植物生长地点不同，有的在花坛，有的在路边。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "6.校园里的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察完校园植物后，我们应该怎么做？",
+  "options": [
+   "把植物摘下来带回家",
+   "把看到的植物画下来或写下来",
+   "把花坛里的花拔掉",
+   "把树叶全部捡走"
+  ],
+  "answer": "1",
+  "explanation": "观察后要记录，可以画图或写简单文字。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "6.校园里的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "校园里有树、花、草等多种植物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "校园里植物种类很多，有树、花、草等。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "6.校园里的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察校园植物时，可以摘一片叶子闻一闻。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "观察植物要爱护，不能摘叶子。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "6.校园里的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "不同的植物，叶子的形状和颜色可能不一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "比较植物时，叶形和颜色可能不同。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "6.校园里的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察校园植物时，可以用嘴巴尝一尝叶子的味道。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "观察植物不尝不折，用嘴巴尝是不对的。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "6.校园里的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "校园里观察植物，可以用眼睛看，用鼻子______。",
+  "options": null,
+  "answer": "闻",
+  "explanation": "观察植物用眼睛看、鼻子闻，不尝不折。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "6.校园里的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "观察完校园植物后，要把看到的内容______下来，可以画图或写简单文字。",
+  "options": null,
+  "answer": "记录|记",
+  "explanation": "观察后要记录，画图或写简单文字。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "6.校园里的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请说一说，观察校园植物时应该怎样爱护植物？",
+  "options": null,
+  "answer": "观察校园植物时，用眼睛看、鼻子闻，不摘叶子、不踩花草、不折树枝，爱护校园里的植物。",
+  "explanation": "观察植物要爱护，不摘不踩，不尝不折。",
+  "unit": "第一单元 周围的植物",
+  "lesson": "6.校园里的植物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "我们的身体外部可以分为几个部分？",
+  "options": [
+   "头、颈、躯干、四肢",
+   "头、手、脚",
+   "头、身体、腿",
+   "头、胸、腹"
+  ],
+  "answer": "0",
+  "explanation": "身体外部由头、颈、躯干、四肢组成。",
+  "unit": "第二单元 我们自己",
+  "lesson": "1.我们的身体",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪一组器官都长在头上？",
+  "options": [
+   "眼、耳、鼻、口",
+   "眼、手、脚",
+   "鼻、胸、腹",
+   "耳、手、脚"
+  ],
+  "answer": "0",
+  "explanation": "眼、耳、鼻、口是头上的器官。",
+  "unit": "第二单元 我们自己",
+  "lesson": "1.我们的身体",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "躯干包括身体的哪两部分？",
+  "options": [
+   "胸部和腹部",
+   "上肢和下肢",
+   "头和颈",
+   "手和脚"
+  ],
+  "answer": "0",
+  "explanation": "躯干包括胸部和腹部。",
+  "unit": "第二单元 我们自己",
+  "lesson": "1.我们的身体",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "四肢中，手属于哪一部分？",
+  "options": [
+   "上肢",
+   "下肢",
+   "躯干",
+   "颈部"
+  ],
+  "answer": "0",
+  "explanation": "四肢分上肢和下肢，手属于上肢。",
+  "unit": "第二单元 我们自己",
+  "lesson": "1.我们的身体",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察自己身体的外部时，最合适的做法是？",
+  "options": [
+   "用眼看、用手摸",
+   "只用耳朵听",
+   "只用鼻子闻",
+   "闭上眼睛猜"
+  ],
+  "answer": "0",
+  "explanation": "观察身体外部可以用眼看、用手摸。",
+  "unit": "第二单元 我们自己",
+  "lesson": "1.我们的身体",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "我们的身体外部有头、颈、躯干和四肢。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "身体外部确实由这四部分组成。",
+  "unit": "第二单元 我们自己",
+  "lesson": "1.我们的身体",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "脚属于上肢。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "脚属于下肢，不属于上肢。",
+  "unit": "第二单元 我们自己",
+  "lesson": "1.我们的身体",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "躯干包括胸部和腹部。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "躯干由胸部和腹部组成。",
+  "unit": "第二单元 我们自己",
+  "lesson": "1.我们的身体",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察身体时，只能用手摸，不能用眼看。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "观察身体可以用眼看，也可以用手摸。",
+  "unit": "第二单元 我们自己",
+  "lesson": "1.我们的身体",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "身体外部有头、颈、______和四肢。",
+  "options": null,
+  "answer": "躯干",
+  "explanation": "身体外部由头、颈、躯干、四肢组成。",
+  "unit": "第二单元 我们自己",
+  "lesson": "1.我们的身体",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "四肢分为上肢和______。",
+  "options": null,
+  "answer": "下肢",
+  "explanation": "四肢包括上肢和下肢。",
+  "unit": "第二单元 我们自己",
+  "lesson": "1.我们的身体",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请说出你身体外部的四个部分名称，并指出手和脚分别属于哪一部分。",
+  "options": null,
+  "answer": "头、颈、躯干、四肢；手属于上肢，脚属于下肢。",
+  "explanation": "身体外部四部分及四肢的组成要能指认说出。",
+  "unit": "第二单元 我们自己",
+  "lesson": "1.我们的身体",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明上一年级后，发现去年的衣服穿不上了，这说明什么？",
+  "options": [
+   "衣服洗缩水了",
+   "小明长高了",
+   "衣服颜色变旧了",
+   "天气变冷了"
+  ],
+  "answer": "1",
+  "explanation": "衣服变小说明身体长大了，是长高的表现。",
+  "unit": "第二单元 我们自己",
+  "lesson": "2.发现生长",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "要比较两个小朋友谁高，最合适的做法是：",
+  "options": [
+   "一个站地上，一个站椅子上比",
+   "两人背靠背站好，用同一把尺子量",
+   "看谁的衣服长",
+   "看谁跑得快"
+  ],
+  "answer": "1",
+  "explanation": "比较身高要用同一标准测量才公平。",
+  "unit": "第二单元 我们自己",
+  "lesson": "2.发现生长",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "我们小时候的乳牙会慢慢换成恒牙，这说明：",
+  "options": [
+   "牙齿坏了要拔掉",
+   "身体在生长变化",
+   "牙齿会越换越多",
+   "恒牙比乳牙小"
+  ],
+  "answer": "1",
+  "explanation": "乳牙换恒牙是身体生长变化的证据。",
+  "unit": "第二单元 我们自己",
+  "lesson": "2.发现生长",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种做法最有利于我们长身体？",
+  "options": [
+   "多吃零食少睡觉",
+   "每天吃好、睡好、多运动",
+   "只吃水果不吃饭",
+   "天天坐着看电视"
+  ],
+  "answer": "1",
+  "explanation": "吃好、睡好、多运动是生长需要的条件。",
+  "unit": "第二单元 我们自己",
+  "lesson": "2.发现生长",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "从婴儿时的照片和现在的照片对比，能发现：",
+  "options": [
+   "照片会自己变大",
+   "身体在慢慢长大变化",
+   "小时候比现在高",
+   "照片颜色会变"
+  ],
+  "answer": "1",
+  "explanation": "对比照片能看出身体随年龄增长而变化。",
+  "unit": "第二单元 我们自己",
+  "lesson": "2.发现生长",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "随着年龄增长，我们的身高和体重都会增加。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "身高和体重随年龄增长而增加。",
+  "unit": "第二单元 我们自己",
+  "lesson": "2.发现生长",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "鞋子变小了，是因为鞋子自己缩水了，不是脚长大了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "鞋子变小说明脚长大了，是生长的表现。",
+  "unit": "第二单元 我们自己",
+  "lesson": "2.发现生长",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "比较身高时，一个小朋友踮脚、另一个不踮脚，量出来也一样公平。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "比较身高要用同一标准，姿势要一致。",
+  "unit": "第二单元 我们自己",
+  "lesson": "2.发现生长",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "乳牙换成恒牙是我们身体生长变化的一种表现。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "换牙是身体生长变化的证据。",
+  "unit": "第二单元 我们自己",
+  "lesson": "2.发现生长",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "我们小时候的牙齿叫乳牙，长大后换成的牙齿叫______。",
+  "options": null,
+  "answer": "恒牙",
+  "explanation": "乳牙会逐渐换成恒牙。",
+  "unit": "第二单元 我们自己",
+  "lesson": "2.发现生长",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "要比较身高，必须用______的标准来测量。",
+  "options": null,
+  "answer": "同一|相同|一样",
+  "explanation": "比较身高要用同一标准量。",
+  "unit": "第二单元 我们自己",
+  "lesson": "2.发现生长",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请说一说，怎样才能让自己长得更好？至少写出两点做法。",
+  "options": null,
+  "answer": "要每天吃好饭、睡好觉，还要多运动，这样身体才能长得更好。",
+  "explanation": "生长需要吃好、睡好、多运动。",
+  "unit": "第二单元 我们自己",
+  "lesson": "2.发现生长",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "在游戏中观察物体，下面哪种做法是正确的？",
+  "options": [
+   "只用眼睛看，不用耳朵听",
+   "用眼睛看、耳朵听、手摸，多种感官一起观察",
+   "只用耳朵听声音，不用眼睛看",
+   "先猜一猜，不用动手验证"
+  ],
+  "answer": "1",
+  "explanation": "观察要用眼看、耳听、手摸，多种感官同时观察更全面。",
+  "unit": "第二单元 我们自己",
+  "lesson": "3.游戏中的观察",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "玩“猜猜盒子里是什么”的游戏时，先猜一猜之后应该怎么做？",
+  "options": [
+   "猜完就直接说出答案",
+   "猜完不用管，直接换下一个",
+   "猜完要动手摸一摸、试一试来验证",
+   "猜完请别人告诉答案"
+  ],
+  "answer": "2",
+  "explanation": "猜一猜后要动手验证，才能知道猜得对不对。",
+  "unit": "第二单元 我们自己",
+  "lesson": "3.游戏中的观察",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "在操场上做游戏时，下面哪种行为是安全的？",
+  "options": [
+   "推挤前面的同学抢位置",
+   "排队按顺序玩，不推挤打闹",
+   "在跑动时故意撞别人",
+   "爬到高处往下跳"
+  ],
+  "answer": "1",
+  "explanation": "游戏时要注意安全，不推挤打闹。",
+  "unit": "第二单元 我们自己",
+  "lesson": "3.游戏中的观察",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察一个苹果时，下面哪种做法观察得更全面？",
+  "options": [
+   "只看它的颜色",
+   "只摸它的表面",
+   "只看它的形状",
+   "看颜色、摸表面、闻气味，多种感官一起观察"
+  ],
+  "answer": "3",
+  "explanation": "用多种感官同时观察，得到的信息更全面。",
+  "unit": "第二单元 我们自己",
+  "lesson": "3.游戏中的观察",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "记录游戏中的观察结果，下面哪种方法合适？",
+  "options": [
+   "把看到的样子画下来，或说给同学听",
+   "只在心里想一想，不记录",
+   "随便乱画，不用管观察到了什么",
+   "记录时不用按顺序，想到哪写到哪"
+  ],
+  "answer": "0",
+  "explanation": "记录观察结果可以用画图或说，观察要有顺序。",
+  "unit": "第二单元 我们自己",
+  "lesson": "3.游戏中的观察",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察时可以用眼睛看、耳朵听、手摸。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "观察要用眼看、耳听、手摸，这是本课考点。",
+  "unit": "第二单元 我们自己",
+  "lesson": "3.游戏中的观察",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "游戏时为了玩得开心，可以推挤同学、打打闹闹。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "游戏时要注意安全，不推挤打闹。",
+  "unit": "第二单元 我们自己",
+  "lesson": "3.游戏中的观察",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察时按一定顺序进行，不容易遗漏细节。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "观察要有顺序，不遗漏细节。",
+  "unit": "第二单元 我们自己",
+  "lesson": "3.游戏中的观察",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "猜一猜之后，不用动手验证，猜的就是对的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "猜一猜后要动手验证，才能确认结果。",
+  "unit": "第二单元 我们自己",
+  "lesson": "3.游戏中的观察",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "观察物体时，可以用眼睛看、耳朵听、手______。",
+  "options": null,
+  "answer": "摸",
+  "explanation": "观察要用眼看、耳听、手摸。",
+  "unit": "第二单元 我们自己",
+  "lesson": "3.游戏中的观察",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "用多种感官同时观察，得到的信息更______。",
+  "options": null,
+  "answer": "全面",
+  "explanation": "多种感官同时观察更全面。",
+  "unit": "第二单元 我们自己",
+  "lesson": "3.游戏中的观察",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "在游戏中观察一个物体，你会怎样做才能观察得更全面？请写出你的做法。",
+  "options": null,
+  "answer": "我会用眼睛看它的颜色和形状，用耳朵听它发出的声音，用手摸它的表面，按顺序观察，并把结果画下来或说给同学听。",
+  "explanation": "用多种感官按顺序观察，并用画图或说记录结果。",
+  "unit": "第二单元 我们自己",
+  "lesson": "3.游戏中的观察",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "我们用什么器官来闻气味？",
+  "options": [
+   "眼睛",
+   "耳朵",
+   "鼻子",
+   "舌头"
+  ],
+  "answer": "2",
+  "explanation": "鼻子是嗅觉器官，能闻出各种气味。",
+  "unit": "第二单元 我们自己",
+  "lesson": "4.气味告诉我们",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "想闻一瓶液体的气味，正确的做法是：",
+  "options": [
+   "把鼻子凑到瓶口直接闻",
+   "用手把气味轻轻扇到鼻子前闻",
+   "把液体倒出来闻",
+   "用嘴尝一尝"
+  ],
+  "answer": "1",
+  "explanation": "闻气味要用扇闻法，不能直接凑近。",
+  "unit": "第二单元 我们自己",
+  "lesson": "4.气味告诉我们",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列气味中，属于“酸”味的是：",
+  "options": [
+   "醋",
+   "香水",
+   "臭鸡蛋",
+   "烤面包"
+  ],
+  "answer": "0",
+  "explanation": "醋的气味是酸的，香水是香的，臭鸡蛋是臭的。",
+  "unit": "第二单元 我们自己",
+  "lesson": "4.气味告诉我们",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "妈妈想知道牛奶有没有变质，可以用鼻子闻一闻，这是因为：",
+  "options": [
+   "鼻子能看出颜色变化",
+   "鼻子能帮我们辨别食物是否变质",
+   "鼻子能尝出味道",
+   "鼻子能称出重量"
+  ],
+  "answer": "1",
+  "explanation": "鼻子能通过气味帮我们辨别食物是否变质。",
+  "unit": "第二单元 我们自己",
+  "lesson": "4.气味告诉我们",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一瓶没有标签的液体，闻起来没有气味，下面说法正确的是：",
+  "options": [
+   "它一定是水，可以放心喝",
+   "闻不到气味就不能判断它好坏，不能随便喝",
+   "没有气味说明它已经变质",
+   "没有气味说明它很香"
+  ],
+  "answer": "1",
+  "explanation": "闻不到气味时不能判断好坏，不能随便喝。",
+  "unit": "第二单元 我们自己",
+  "lesson": "4.气味告诉我们",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "鼻子能闻出香、臭、酸等不同的气味。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "气味有香、臭、酸等不同，鼻子能闻出来。",
+  "unit": "第二单元 我们自己",
+  "lesson": "4.气味告诉我们",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "闻气味时，可以把鼻子直接凑到瓶口去闻。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "闻气味要用扇闻法，不能直接凑近。",
+  "unit": "第二单元 我们自己",
+  "lesson": "4.气味告诉我们",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "不认识的液体，即使闻起来很香也不能随便闻。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "不能随便闻不认识的液体，以免有危险。",
+  "unit": "第二单元 我们自己",
+  "lesson": "4.气味告诉我们",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "只要闻不到气味，就说明这种食物是好的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "闻不到气味时不能判断好坏。",
+  "unit": "第二单元 我们自己",
+  "lesson": "4.气味告诉我们",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "闻气味时，要用手把气味轻轻______到鼻子前闻。",
+  "options": null,
+  "answer": "扇",
+  "explanation": "这种方法叫扇闻法，能避免直接凑近。",
+  "unit": "第二单元 我们自己",
+  "lesson": "4.气味告诉我们",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "鼻子能闻出各种______。",
+  "options": null,
+  "answer": "气味",
+  "explanation": "鼻子是嗅觉器官，能闻出各种气味。",
+  "unit": "第二单元 我们自己",
+  "lesson": "4.气味告诉我们",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明想闻一闻一瓶醋的气味，他应该怎样做？为什么不能把鼻子直接凑到瓶口？",
+  "options": null,
+  "answer": "用手把瓶口的气味轻轻扇到鼻子前闻，用扇闻法。不能直接凑近，因为气味太浓可能刺激鼻子，不认识的液体还可能有害。",
+  "explanation": "闻气味要用扇闻法，不能直接凑近。",
+  "unit": "第二单元 我们自己",
+  "lesson": "4.气味告诉我们",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "我们用眼睛观察物体时，主要能发现它的什么？",
+  "options": [
+   "颜色和形状",
+   "声音的高低",
+   "味道的酸甜",
+   "冷热和软硬"
+  ],
+  "answer": "0",
+  "explanation": "眼是感觉器官，能看颜色和形状。",
+  "unit": "第二单元 我们自己",
+  "lesson": "5.通过感官来发现",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "闭上眼睛，用手摸一摸桌面和棉布，主要能比较出它们的什么不同？",
+  "options": [
+   "颜色",
+   "声音",
+   "软硬",
+   "气味"
+  ],
+  "answer": "2",
+  "explanation": "皮肤能感觉冷热软硬，摸能比较软硬。",
+  "unit": "第二单元 我们自己",
+  "lesson": "5.通过感官来发现",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明想判断两个苹果哪个更甜，最合适的方法是用什么感官？",
+  "options": [
+   "眼睛看",
+   "耳朵听",
+   "鼻子闻",
+   "舌头尝"
+  ],
+  "answer": "3",
+  "explanation": "舌能尝味道，判断甜味要用舌头尝。",
+  "unit": "第二单元 我们自己",
+  "lesson": "5.通过感官来发现",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于用感官观察，下面说法正确的是哪一项？",
+  "options": [
+   "只用一种感官观察就足够准确",
+   "用多种感官观察比用一种更准确",
+   "感官观察不需要反复比较",
+   "用鼻子闻一闻就能知道物体颜色"
+  ],
+  "answer": "1",
+  "explanation": "用多种感官观察比只用一种更准确。",
+  "unit": "第二单元 我们自己",
+  "lesson": "5.通过感官来发现",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "在科学课上，遇到不认识的物品时，正确的做法是什么？",
+  "options": [
+   "用舌头尝一尝味道",
+   "用鼻子凑近闻一闻",
+   "不能随便用舌尝，要先问老师",
+   "用手捏一捏放进嘴里"
+  ],
+  "answer": "2",
+  "explanation": "不能用舌尝不认识的物品，要先问老师。",
+  "unit": "第二单元 我们自己",
+  "lesson": "5.通过感官来发现",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "眼、耳、鼻、舌、皮肤都是我们的感觉器官。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "眼耳鼻舌皮肤都是感觉器官。",
+  "unit": "第二单元 我们自己",
+  "lesson": "5.通过感官来发现",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "耳朵可以用来分辨物体的颜色。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "耳能听声音，不能看颜色。",
+  "unit": "第二单元 我们自己",
+  "lesson": "5.通过感官来发现",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "皮肤能感觉物体的冷热和软硬。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "皮肤能感觉冷热软硬。",
+  "unit": "第二单元 我们自己",
+  "lesson": "5.通过感官来发现",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "只要用眼睛看一看，就能知道物体是不是甜的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "甜味要用舌尝，眼睛看不出味道。",
+  "unit": "第二单元 我们自己",
+  "lesson": "5.通过感官来发现",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "我们能用______听声音，也能用______看颜色和形状。",
+  "options": null,
+  "answer": "耳|耳朵",
+  "explanation": "耳是感觉器官，能听声音。",
+  "unit": "第二单元 我们自己",
+  "lesson": "5.通过感官来发现",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "舌能尝______，皮肤能感觉冷热和______。",
+  "options": null,
+  "answer": "味道|软硬",
+  "explanation": "舌尝味道，皮肤感觉冷热软硬。",
+  "unit": "第二单元 我们自己",
+  "lesson": "5.通过感官来发现",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "观察一个不认识的果子时，我们应该怎样做才安全又准确？请写出你的做法。",
+  "options": null,
+  "answer": "先用眼睛看颜色形状，再用鼻子闻气味，用手摸一摸；不能随便用舌尝，要问老师后再决定。",
+  "explanation": "多种感官观察更准确，不认识的物品不能尝。",
+  "unit": "第二单元 我们自己",
+  "lesson": "5.通过感官来发现",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "比较两个苹果的大小，首先应该做什么？",
+  "options": [
+   "直接用手掂一掂",
+   "先确定比什么、怎么比",
+   "先尝一尝味道",
+   "先看颜色好不好看"
+  ],
+  "answer": "1",
+  "explanation": "比较前要先确定比什么、怎么比，再动手。",
+  "unit": "第二单元 我们自己",
+  "lesson": "6.观察与比较",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用天平比较两个物体的轻重时，怎样做才公平？",
+  "options": [
+   "把两个物体都放在同一个盘里",
+   "把物体放在天平外面比较",
+   "把两个物体分别放在两个盘里",
+   "用手按住天平让它不动"
+  ],
+  "answer": "2",
+  "explanation": "天平比较轻重时，两个物体要分别放在两个盘里。",
+  "unit": "第二单元 我们自己",
+  "lesson": "6.观察与比较",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "要比较两支铅笔的长短，最合适的方法是？",
+  "options": [
+   "用眼睛随便看一看",
+   "把它们并排放在一起，一端对齐",
+   "用手掂一掂",
+   "用鼻子闻一闻"
+  ],
+  "answer": "1",
+  "explanation": "比较长短要一端对齐，这样才公平准确。",
+  "unit": "第二单元 我们自己",
+  "lesson": "6.观察与比较",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "比较三块橡皮的轻重，最重的那块应该怎么说？",
+  "options": [
+   "这块橡皮更重",
+   "这块橡皮最重",
+   "这块橡皮不重",
+   "这块橡皮一样重"
+  ],
+  "answer": "1",
+  "explanation": "三个物体比较时，最重的用“最”来描述。",
+  "unit": "第二单元 我们自己",
+  "lesson": "6.观察与比较",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察一个橘子时，下面哪种做法比较好？",
+  "options": [
+   "只看颜色，不看大小",
+   "只用手摸，不看颜色",
+   "同时观察颜色、大小、软硬等多个特征",
+   "只闻气味，不看其他"
+  ],
+  "answer": "2",
+  "explanation": "比较时要同时观察多个特征，才能了解得更全面。",
+  "unit": "第二单元 我们自己",
+  "lesson": "6.观察与比较",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "比较两个物体时，条件要相同，这样才公平。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "条件相同才能公平比较，这是比较的基本要求。",
+  "unit": "第二单元 我们自己",
+  "lesson": "6.观察与比较",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用尺子量长短时，尺子的零刻度不用对准物体的一端。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "用尺子量长短，零刻度要对准物体的一端。",
+  "unit": "第二单元 我们自己",
+  "lesson": "6.观察与比较",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "把比较的结果记录下来，便于和同学交流分享。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "记录比较结果便于交流分享，是科学观察的好习惯。",
+  "unit": "第二单元 我们自己",
+  "lesson": "6.观察与比较",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "比较两个物体时，只要看一个特征就够了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "比较时要同时观察多个特征，不能只看一个。",
+  "unit": "第二单元 我们自己",
+  "lesson": "6.观察与比较",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "用尺子量物体的长短，用______比较物体的轻重。",
+  "options": null,
+  "answer": "天平",
+  "explanation": "天平是专门用来比较物体轻重的工具。",
+  "unit": "第二单元 我们自己",
+  "lesson": "6.观察与比较",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "比较三个物体时，最重的那个可以用“______”来描述。",
+  "options": null,
+  "answer": "最重|最",
+  "explanation": "三个物体比较，最重的用“最”来描述。",
+  "unit": "第二单元 我们自己",
+  "lesson": "6.观察与比较",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明想比较两个杯子哪个装水多，他应该怎样做才公平？请写出做法。",
+  "options": null,
+  "answer": "把两个杯子放在同一水平面上，用同一个量杯分别量出两杯水的水量，再比较多少。",
+  "explanation": "比较要公平，条件相同，用同一工具量才准确。",
+  "unit": "第二单元 我们自己",
+  "lesson": "6.观察与比较",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "做“时间胶囊”时，最适合放进去的是（　）。",
+  "options": [
+   "刚摘的新鲜水果",
+   "自己现在的照片",
+   "一碗热汤",
+   "一片新鲜树叶"
+  ],
+  "answer": "1",
+  "explanation": "照片能保存，能代表现在的自己。",
+  "unit": "第二单元 我们自己",
+  "lesson": "7.做个“时间胶囊”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪样东西放进时间胶囊最容易腐烂？（　）",
+  "options": [
+   "一张画",
+   "身高记录卡",
+   "一块新鲜面包",
+   "一张照片"
+  ],
+  "answer": "2",
+  "explanation": "新鲜面包容易腐烂，不适合长期保存。",
+  "unit": "第二单元 我们自己",
+  "lesson": "7.做个“时间胶囊”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "封存时间胶囊前，最应该做的是（　）。",
+  "options": [
+   "把胶囊埋在最深的地方",
+   "写清日期和名字",
+   "把胶囊装满水",
+   "把胶囊放在太阳下晒"
+  ],
+  "answer": "1",
+  "explanation": "写清日期和名字，以后打开才知道是谁的。",
+  "unit": "第二单元 我们自己",
+  "lesson": "7.做个“时间胶囊”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于时间胶囊，下面说法正确的是（　）。",
+  "options": [
+   "放进去的东西越重越好",
+   "打开时间可以随便定，不用约定",
+   "它记录成长，能见证自己的变化",
+   "时间胶囊只能放玩具"
+  ],
+  "answer": "2",
+  "explanation": "时间胶囊记录成长，见证变化。",
+  "unit": "第二单元 我们自己",
+  "lesson": "7.做个“时间胶囊”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明想在时间胶囊里放一样东西代表“现在的我”，最合适的是（　）。",
+  "options": [
+   "自己画的一幅画",
+   "昨天吃剩的糖果",
+   "一块湿毛巾",
+   "一朵刚摘的花"
+  ],
+  "answer": "0",
+  "explanation": "画能代表现在的自己，也容易保存。",
+  "unit": "第二单元 我们自己",
+  "lesson": "7.做个“时间胶囊”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "时间胶囊里可以放照片、画和身高记录。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "照片、画、身高记录都能代表现在的自己。",
+  "unit": "第二单元 我们自己",
+  "lesson": "7.做个“时间胶囊”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "放进时间胶囊的物品越容易腐烂越好。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "物品要能保存、不易腐烂才行。",
+  "unit": "第二单元 我们自己",
+  "lesson": "7.做个“时间胶囊”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "封存时间胶囊前，要在上面写清日期和名字。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "写清日期和名字，以后打开才清楚。",
+  "unit": "第二单元 我们自己",
+  "lesson": "7.做个“时间胶囊”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "时间胶囊封好后，可以随时打开看一看。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "要约定以后打开，不能随时打开。",
+  "unit": "第二单元 我们自己",
+  "lesson": "7.做个“时间胶囊”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "时间胶囊里放的物品要能保存，不易______。",
+  "options": null,
+  "answer": "腐烂",
+  "explanation": "物品要能保存，不易腐烂。",
+  "unit": "第二单元 我们自己",
+  "lesson": "7.做个“时间胶囊”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "封存时间胶囊前，要写清______和名字。",
+  "options": null,
+  "answer": "日期",
+  "explanation": "写清日期和名字，方便以后对照。",
+  "unit": "第二单元 我们自己",
+  "lesson": "7.做个“时间胶囊”",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "为什么时间胶囊里要放照片、画和身高记录？请简要回答。",
+  "options": null,
+  "answer": "因为它们能代表现在的自己，记录成长，以后打开可以看自己的变化。",
+  "explanation": "这些物品代表现在，能见证成长变化。",
+  "unit": "第二单元 我们自己",
+  "lesson": "7.做个“时间胶囊”",
+  "term": "A"
+ }
+]
