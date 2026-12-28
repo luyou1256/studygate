@@ -1,326 +1,326 @@
 {
-  "version": "1.5.2",
+  "version": "1.5.3",
   "released": "2026-12-28",
-  "notes": "主题：修正语文接句选择题的“改字干扰项”（选对了却判错）。\n现象（用户截图）\n· 题：「我劝天公重抖擞」的下一句是哪一句？选项 B「不拘一格降人材」、D「不拘一格降人才」；孩子选了 B 被判错，正确答案显示 D。\n· 原因不是判分错：选择题按选项下标精确判分，答案下标指向 D。问题在题库出题方式——一批接句题用“给正确诗句改一个字”（人才→人材、挂前川→挂前山、疑是银河落九天→落九川）造干扰项，题面却只问“下一句是哪一句”，没提示要辨认错别字，孩子按背诵印象选到改字句就被判错。\n排查（`data/gate.db` 全量扫描）\n· 语文 `choice` 接句/最后一句类且选项与答案只差一个字的题：91 道；其中 2 道是《江南》“鱼戏莲叶东/西/南/北/间”这种原诗本来就有的一字排比句（不是改字），需要修的是 89 道。\n· 其它语文/数学/英语/科学的近似选项（如拼音声调、近义词、公式 ×/+、英语方位词）共 68 道，属于正常辨析题，不动。\n· 孩子做错过的不同题目只有 1 道，正是截图这道 #5128。选项重复、答案下标越界：没有。\n改动\n· 新增 `src/choice-fix.js`：`fixPoemChoiceOptions(db)` 扫描语文 `choice` 接句类题，保留正确答案和正常干扰项，只把“与答案只差一个字且不在原诗里的”干扰项换掉——优先同诗剩余句子，其次同年级同字数其它诗句；选句避开与答案/其它选项相近，且尽量分散不重复使用。选项顺序和答案下标都不变；`openDb()` 在 `seedPoems()` 之后调用，幂等（修过再跑无改动）。\n· `src/db.js`：每次启动用 `seedPoems()` 同步 `poem` 表（原来只在 `content_version` 变化时导），并调用 `fixPoemChoiceOptions()`。\n· `src/content-extra2.js`：补全《江南》为 7 句；补录 5 首原诗表缺失的诗（咏柳、闻官军收河南河北、西江月·夜行黄沙道中、七律·长征、十五夜望月），共 83 首。\n· 不…",
+  "notes": "主题：GitHub 上报（游戏 → 上报）失败修复。\n现象\n· 家长端点「上报」弹出：`自动上报没成功：GitHub 上报失败：To get started with GitHub CLI, please run: gh auth login`。\n原因\n· StudyGate 服务以 SYSTEM 账户运行（防孩子结束进程），而 `gh` 的登录凭据在用户「小许」的 Windows 凭据里，SYSTEM 下的 `gh` 读不到 → 报未登录；库里又没配 `github_token`，于是失败。\n· 网络本身没问题：服务端直连 `api.github.com` 正常。\n改动\n· `src/github.js`：配了 `github_token` 时优先走 REST API（401 提示 Token 无效/过期，403/404 提示权限不足）；没配才试 `gh`；失败时生成 `prefillUrl`（`https://github.com/luyou1256/studygate/issues/new?title=…&body=…`），错误文案改成能看懂的指引。\n· `src/server.js`：新增 `GET/PUT /api/parent/github`（读配置/保存 Token，保存前用 `/user` 校验并返回登录名，支持传空清除）；`POST /api/parent/games/report` 502 响应带 `prefill_url`。\n· `public/parent.html`：设置页加「GitHub 上报（可选）」卡（Token 输入、保存、生成步骤说明）；加 `#reportFailModal` 失败弹窗。\n· `public/parent-games.js`：上报失败弹出窗口，显示原因，提供【打开 GitHub 新建页（内容已填好）】【复制内容】按钮；同时自动复制到剪贴板。\n验证\n· 临时库 + `GH_CONFIG_DIR` 指向空目录模拟 SYSTEM 未登录 gh：无 Token 上报返回 502 + 指引文案 + `prefill_url`（…",
   "files": {
     "README.md": {
-      "sha256": "3ebf2cb57f898e9432d1b379812a2b9a9617ed1e34653ef54257e8bb2d712960",
+      "sha256": "6aa4e1ad01ae21c0008eec446757a2abfcc9511755d09d9cc2297a76b0a3bc35",
       "size": 25094,
-      "repo": "releases/v1.5.2/files/README.md"
+      "repo": "releases/v1.5.3/files/README.md"
     },
     "docs/CHANGELOG.md": {
-      "sha256": "1845749ef79b9b2eb7ba98958ba9b3bd9bd2570e5d53af7b186457c4fff0ea35",
-      "size": 50287,
-      "repo": "releases/v1.5.2/files/docs/CHANGELOG.md"
+      "sha256": "6bdc552b6af825f569b23278fbbf01ac90e41bcd4aa525014ec4990af5793928",
+      "size": 52280,
+      "repo": "releases/v1.5.3/files/docs/CHANGELOG.md"
     },
     "docs/PROJECT-GUIDE.md": {
-      "sha256": "7be47e784e5100a50a6c0360dc9d79e18bd7bb9cd536e7f8425719af3e141a55",
-      "size": 22156,
-      "repo": "releases/v1.5.2/files/docs/PROJECT-GUIDE.md"
+      "sha256": "f0c15c0f2dae3628b6a76e615dced93c90cdde2f5cc4f4cfa90dd1f8bcdd8703",
+      "size": 22477,
+      "repo": "releases/v1.5.3/files/docs/PROJECT-GUIDE.md"
     },
     "package.json": {
-      "sha256": "99160db76ba81e09a749f5ea338afee356f264834d6b836ab19dc78a71672d31",
+      "sha256": "4dee7d2dc3b3394f59f610b535a841ddb942c59fc9e86a89e7aca2f80f965e32",
       "size": 434,
-      "repo": "releases/v1.5.2/files/package.json"
+      "repo": "releases/v1.5.3/files/package.json"
     },
     "public/index.html": {
       "sha256": "5c9277ce335452c0ca2db3881beb266e1991bc574cc9605f3c9412a024745715",
       "size": 40010,
-      "repo": "releases/v1.5.2/files/public/index.html"
+      "repo": "releases/v1.5.3/files/public/index.html"
     },
     "public/parent-bank.js": {
       "sha256": "2f3a987a92d3b32b5f9d64f08086861a9ac717fc18b08aedc928160c9bb76e3d",
       "size": 22370,
-      "repo": "releases/v1.5.2/files/public/parent-bank.js"
+      "repo": "releases/v1.5.3/files/public/parent-bank.js"
     },
     "public/parent-games.js": {
-      "sha256": "b7220a60f291a6113f56b8009a7406f85dfe88fe816f519db72e967ca456a7ca",
-      "size": 14905,
-      "repo": "releases/v1.5.2/files/public/parent-games.js"
+      "sha256": "698642ca72882b8061b41bb3c32b9b9c67169bfda5cf287d675ba653cb735cdb",
+      "size": 15526,
+      "repo": "releases/v1.5.3/files/public/parent-games.js"
     },
     "public/parent.html": {
-      "sha256": "ad6075cddc16def3f7ddf524de22580c2c0b8bce856a59b1dc46ff7cfae8bb57",
-      "size": 69267,
-      "repo": "releases/v1.5.2/files/public/parent.html"
+      "sha256": "bf99f9ba5ec9267526118409d5d92719936d92a788e11ca208116efb29bc699b",
+      "size": 71890,
+      "repo": "releases/v1.5.3/files/public/parent.html"
     },
     "scripts/analyze-taxonomy.js": {
       "sha256": "a38963f351b3368d72dce1588e20ecdd129fe1f98393368188aa58f44dca7f76",
       "size": 2645,
-      "repo": "releases/v1.5.2/files/scripts/analyze-taxonomy.js"
+      "repo": "releases/v1.5.3/files/scripts/analyze-taxonomy.js"
     },
     "scripts/build-taxonomy-seed.js": {
       "sha256": "7d16bbbc29e9ab0979447a221c6e6f2411ef4823e5e5d04bf5cf95ec9bbfe833",
       "size": 4850,
-      "repo": "releases/v1.5.2/files/scripts/build-taxonomy-seed.js"
+      "repo": "releases/v1.5.3/files/scripts/build-taxonomy-seed.js"
     },
     "scripts/check-pages.js": {
       "sha256": "edb13da9ddf299d4bfd0770f3433b78211e3d04d357c76d7fe7808b6119c421e",
       "size": 762,
-      "repo": "releases/v1.5.2/files/scripts/check-pages.js"
+      "repo": "releases/v1.5.3/files/scripts/check-pages.js"
     },
     "scripts/clean-mulan-math.js": {
       "sha256": "d2b9256ecd26a38ec0a55acd7e3fdabcbc0b9d8b2f0643b694e2b02ca725c9fa",
       "size": 5048,
-      "repo": "releases/v1.5.2/files/scripts/clean-mulan-math.js"
+      "repo": "releases/v1.5.3/files/scripts/clean-mulan-math.js"
     },
     "scripts/doctor.ps1": {
       "sha256": "a20ef598aa4852ecf83112c765199aed438af18bed7a439d2b521712146d0bfe",
       "size": 3114,
-      "repo": "releases/v1.5.2/files/scripts/doctor.ps1"
+      "repo": "releases/v1.5.3/files/scripts/doctor.ps1"
     },
     "scripts/extract-mulan-math.py": {
       "sha256": "247bd219df1d9180497f4f405f965724c85663566d7b3608ef7e27273ad234d9",
       "size": 16072,
-      "repo": "releases/v1.5.2/files/scripts/extract-mulan-math.py"
+      "repo": "releases/v1.5.3/files/scripts/extract-mulan-math.py"
     },
     "scripts/harden.ps1": {
       "sha256": "f3e24cf5123716190b48a33ced25c0ef8203c3577dc9a6ccda850084f4f927f2",
       "size": 5899,
-      "repo": "releases/v1.5.2/files/scripts/harden.ps1"
+      "repo": "releases/v1.5.3/files/scripts/harden.ps1"
     },
     "scripts/import-chinese.js": {
       "sha256": "2bc6df5dc8eeb2f3f598a3e9cea5032d2291ab1830f67991175021d1dc333671",
       "size": 3422,
-      "repo": "releases/v1.5.2/files/scripts/import-chinese.js"
+      "repo": "releases/v1.5.3/files/scripts/import-chinese.js"
     },
     "scripts/import-essays.js": {
       "sha256": "b248372bbffc413fc7b1484b6ac8de5c179ff06133ea7a2c25b82931055ad41f",
       "size": 13452,
-      "repo": "releases/v1.5.2/files/scripts/import-essays.js"
+      "repo": "releases/v1.5.3/files/scripts/import-essays.js"
     },
     "scripts/import-mulan-math.js": {
       "sha256": "dbfd17ff513dc8a7345e158a9a8830fed27f9cc40ffcf4f3a9c7d0ccf0396d87",
       "size": 3041,
-      "repo": "releases/v1.5.2/files/scripts/import-mulan-math.js"
+      "repo": "releases/v1.5.3/files/scripts/import-mulan-math.js"
     },
     "scripts/import-taxonomy.js": {
       "sha256": "bb46a27b286262c106e563872f61b72b11980ecf905c452b22fc1e43d6fa6ec5",
       "size": 3515,
-      "repo": "releases/v1.5.2/files/scripts/import-taxonomy.js"
+      "repo": "releases/v1.5.3/files/scripts/import-taxonomy.js"
     },
     "scripts/inspect-questions.js": {
       "sha256": "7cd30a03d7959355169afb555be76abf7e6fa52d19f9c7fb4cdaff933a1175ba",
       "size": 966,
-      "repo": "releases/v1.5.2/files/scripts/inspect-questions.js"
+      "repo": "releases/v1.5.3/files/scripts/inspect-questions.js"
     },
     "scripts/install.ps1": {
       "sha256": "0142f1dced72121c7c21b605d8c02468e09713fc2efad6e2437569b703a86306",
       "size": 8475,
-      "repo": "releases/v1.5.2/files/scripts/install.ps1"
+      "repo": "releases/v1.5.3/files/scripts/install.ps1"
     },
     "scripts/list-procs.ps1": {
       "sha256": "c310a7c2b94a7e6186a2a29160e4f64077073669dd5d3cb2ae5c14918c71510e",
       "size": 2029,
-      "repo": "releases/v1.5.2/files/scripts/list-procs.ps1"
+      "repo": "releases/v1.5.3/files/scripts/list-procs.ps1"
     },
     "scripts/list-windows.ps1": {
       "sha256": "3404d4b404c24c266d6c8c0ec1cd4383ce300da8f741378bf585306ef1a76a75",
       "size": 3750,
-      "repo": "releases/v1.5.2/files/scripts/list-windows.ps1"
+      "repo": "releases/v1.5.3/files/scripts/list-windows.ps1"
     },
     "scripts/public-shortcuts.ps1": {
       "sha256": "1b2dcd300d3f7ca2051dbc75606b0785e00a0eff8d6c1af48af6c40a0bbc3994",
       "size": 1216,
-      "repo": "releases/v1.5.2/files/scripts/public-shortcuts.ps1"
+      "repo": "releases/v1.5.3/files/scripts/public-shortcuts.ps1"
     },
     "scripts/push-release-api.js": {
       "sha256": "5b625c20dbc0ad88c49df3996390b75bf4cea3ad57d677ab8f0aaa8ce80b3ebe",
       "size": 3301,
-      "repo": "releases/v1.5.2/files/scripts/push-release-api.js"
+      "repo": "releases/v1.5.3/files/scripts/push-release-api.js"
     },
     "scripts/reset-password.js": {
       "sha256": "01f8991b0e98b80a12ddb7afb9909826fae1c3ab47b17d22c1b0e5cb96fd2a94",
       "size": 544,
-      "repo": "releases/v1.5.2/files/scripts/reset-password.js"
+      "repo": "releases/v1.5.3/files/scripts/reset-password.js"
     },
     "scripts/reset-password.ps1": {
       "sha256": "a4ff1a5d77c0695b13824ef9f0971cc20fcc676c16a8a0c1b1907f7efd3537e9",
       "size": 3095,
-      "repo": "releases/v1.5.2/files/scripts/reset-password.ps1"
+      "repo": "releases/v1.5.3/files/scripts/reset-password.ps1"
     },
     "scripts/stats.js": {
       "sha256": "40bd03a16759eda4c39646476a7adbc7676c56e1b094c773556a5f033dd69a96",
       "size": 921,
-      "repo": "releases/v1.5.2/files/scripts/stats.js"
+      "repo": "releases/v1.5.3/files/scripts/stats.js"
     },
     "scripts/ui-agent.ps1": {
       "sha256": "c2ae04228f57dea8fec162d821c1ab30af71a6f4ea0aae6108c4d9d55c118ec4",
       "size": 12464,
-      "repo": "releases/v1.5.2/files/scripts/ui-agent.ps1"
+      "repo": "releases/v1.5.3/files/scripts/ui-agent.ps1"
     },
     "scripts/ui-agent.vbs": {
       "sha256": "9ea8f71e23f3e37109e563d6a5c35963f6b1d4758f0f929c0354f4cb0186f971",
       "size": 459,
-      "repo": "releases/v1.5.2/files/scripts/ui-agent.vbs"
+      "repo": "releases/v1.5.3/files/scripts/ui-agent.vbs"
     },
     "scripts/uninstall.ps1": {
       "sha256": "21c1b5939f45df77755b9692dac1858e588474c573db4a5e27d4d33caf16667f",
       "size": 2648,
-      "repo": "releases/v1.5.2/files/scripts/uninstall.ps1"
+      "repo": "releases/v1.5.3/files/scripts/uninstall.ps1"
     },
     "scripts/unlock.ps1": {
       "sha256": "fe0c9273b54b393a496e6388601b6292e81b33d9404bffd4443aedbfcc23400d",
       "size": 2154,
-      "repo": "releases/v1.5.2/files/scripts/unlock.ps1"
+      "repo": "releases/v1.5.3/files/scripts/unlock.ps1"
     },
     "scripts/watchdog.ps1": {
       "sha256": "7a1c62b82fe224b252fa98df6d73291d3887b148121d7da63226e5a94be6f86c",
       "size": 1136,
-      "repo": "releases/v1.5.2/files/scripts/watchdog.ps1"
+      "repo": "releases/v1.5.3/files/scripts/watchdog.ps1"
     },
     "scripts/watchdog.vbs": {
       "sha256": "70880440a71679a2cc27e237c5f3b9ed16d96635a8292c0e56398603c1d90da7",
       "size": 357,
-      "repo": "releases/v1.5.2/files/scripts/watchdog.vbs"
+      "repo": "releases/v1.5.3/files/scripts/watchdog.vbs"
     },
     "src/ai.js": {
       "sha256": "0f8b5169b61dff8c0a2393d4d35728753f4bfaf86354c296a900b2748a1cc1a5",
       "size": 10734,
-      "repo": "releases/v1.5.2/files/src/ai.js"
+      "repo": "releases/v1.5.3/files/src/ai.js"
     },
     "src/chinese-mujuan-4.json": {
       "sha256": "7a528643e0308dd94fcd2078d06227586687763505176cc865b3112d7c393da2",
       "size": 30471,
-      "repo": "releases/v1.5.2/files/src/chinese-mujuan-4.json"
+      "repo": "releases/v1.5.3/files/src/chinese-mujuan-4.json"
     },
     "src/chinese-mujuan-5.json": {
       "sha256": "30c42e7e42354304f1c537797080eacc49c1228ff806fcc3398bd1da2341ff4c",
       "size": 29754,
-      "repo": "releases/v1.5.2/files/src/chinese-mujuan-5.json"
+      "repo": "releases/v1.5.3/files/src/chinese-mujuan-5.json"
     },
     "src/choice-fix.js": {
       "sha256": "f23348188232943f127e8baceb3d2266a8ae68d7ae02838288e17bda39ded2c7",
       "size": 8203,
-      "repo": "releases/v1.5.2/files/src/choice-fix.js"
+      "repo": "releases/v1.5.3/files/src/choice-fix.js"
     },
     "src/content-en.js": {
       "sha256": "159b52cfefa711e53465eda63cdde890207b1ff4b3eb63f769ababf3db8393ca",
       "size": 10723,
-      "repo": "releases/v1.5.2/files/src/content-en.js"
+      "repo": "releases/v1.5.3/files/src/content-en.js"
     },
     "src/content-extra.js": {
       "sha256": "64f8d2fd4dd93615367d37024fa12c3b54fc98724801187c0b7ee1143a5c736e",
       "size": 17586,
-      "repo": "releases/v1.5.2/files/src/content-extra.js"
+      "repo": "releases/v1.5.3/files/src/content-extra.js"
     },
     "src/content-extra2.js": {
       "sha256": "f6608c3a367dd5d0bae183855d2dcda92920a23a750abf7f5092d4ebad3a839b",
       "size": 14927,
-      "repo": "releases/v1.5.2/files/src/content-extra2.js"
+      "repo": "releases/v1.5.3/files/src/content-extra2.js"
     },
     "src/content-grammar.js": {
       "sha256": "07d809f2df13bd6029fa93b3572a9f86cda39478c8395f6653f5874ee6d504d0",
       "size": 6426,
-      "repo": "releases/v1.5.2/files/src/content-grammar.js"
+      "repo": "releases/v1.5.3/files/src/content-grammar.js"
     },
     "src/content-judge.js": {
       "sha256": "f56d4807481b31fad87c138a5916cb098595e39740e2828eb4a459b0b7ca0685",
       "size": 11338,
-      "repo": "releases/v1.5.2/files/src/content-judge.js"
+      "repo": "releases/v1.5.3/files/src/content-judge.js"
     },
     "src/content-math.js": {
       "sha256": "e6ad9195f11c1092294d8e339127079795d477006140de7c824b2d726ec701e6",
       "size": 9305,
-      "repo": "releases/v1.5.2/files/src/content-math.js"
+      "repo": "releases/v1.5.3/files/src/content-math.js"
     },
     "src/content.js": {
       "sha256": "8c550837f9b4792e25f9ad241722fec72939b37609436141bc1221b55111f003",
       "size": 34490,
-      "repo": "releases/v1.5.2/files/src/content.js"
+      "repo": "releases/v1.5.3/files/src/content.js"
     },
     "src/db.js": {
       "sha256": "a56582598a75a143cc521d8e7d5a9af8a350d63a3cc8c3939c6fd33793df381c",
       "size": 41053,
-      "repo": "releases/v1.5.2/files/src/db.js"
+      "repo": "releases/v1.5.3/files/src/db.js"
     },
     "src/enforcer.js": {
       "sha256": "fdb3d0323b9a4764e2aa5f9ecb76db1a32926faa4a4cb65616d70892f250540a",
       "size": 20551,
-      "repo": "releases/v1.5.2/files/src/enforcer.js"
+      "repo": "releases/v1.5.3/files/src/enforcer.js"
     },
     "src/essays.json": {
       "sha256": "340f89996026b2313975ba9ba533b99a81caea53605f2f31d824ba3047d3637b",
       "size": 163405,
-      "repo": "releases/v1.5.2/files/src/essays.json"
+      "repo": "releases/v1.5.3/files/src/essays.json"
     },
     "src/github.js": {
-      "sha256": "52c330f0282cc99f4bae532375bef51e136c99712b7256ee8a2568ba800d044a",
-      "size": 3744,
-      "repo": "releases/v1.5.2/files/src/github.js"
+      "sha256": "7d6657aae1300811c80d68829149349100994dd5086f6f7ba06a343b89501667",
+      "size": 5278,
+      "repo": "releases/v1.5.3/files/src/github.js"
     },
     "src/index.js": {
       "sha256": "cbdaa1c36444f51f099d45030faacd53d96b056469ae522011863fc1eae83004",
       "size": 24237,
-      "repo": "releases/v1.5.2/files/src/index.js"
+      "repo": "releases/v1.5.3/files/src/index.js"
     },
     "src/math-mulan.json": {
       "sha256": "618b541e613049a001a73e25092d7a3269f29b5c333faf2cdc5f032ef89b1489",
       "size": 232192,
-      "repo": "releases/v1.5.2/files/src/math-mulan.json"
+      "repo": "releases/v1.5.3/files/src/math-mulan.json"
     },
     "src/mdns.js": {
       "sha256": "99f2387330c285100f021239107990d42cf5f9c612f998a417394c2e12dc41e8",
       "size": 3228,
-      "repo": "releases/v1.5.2/files/src/mdns.js"
+      "repo": "releases/v1.5.3/files/src/mdns.js"
     },
     "src/policy.js": {
       "sha256": "f993d9e3ede2b08003f1c8df66de54461f51572b938f29b74983c18759c1a10c",
       "size": 6328,
-      "repo": "releases/v1.5.2/files/src/policy.js"
+      "repo": "releases/v1.5.3/files/src/policy.js"
     },
     "src/quiz.js": {
       "sha256": "81d9b8779c7139f20014ee4b3b676c13c0aa6280d384bfb5d0fdc9f4042a783c",
       "size": 21279,
-      "repo": "releases/v1.5.2/files/src/quiz.js"
+      "repo": "releases/v1.5.3/files/src/quiz.js"
     },
     "src/scoring.js": {
       "sha256": "699642e84f3662370b53a66404e1fe67b5e21ced3ae8c154578d8dc2185d9d54",
       "size": 1673,
-      "repo": "releases/v1.5.2/files/src/scoring.js"
+      "repo": "releases/v1.5.3/files/src/scoring.js"
     },
     "src/seed-taxonomy.json": {
       "sha256": "b8f9dcf51acc5763dde8200b4fb8cfdf794bf31414232aedef47f481c847517b",
       "size": 1932189,
-      "repo": "releases/v1.5.2/files/src/seed-taxonomy.json"
+      "repo": "releases/v1.5.3/files/src/seed-taxonomy.json"
     },
     "src/seed-topics.json": {
       "sha256": "9d3d33c5bb34ccfaf82a7cb795328d7c4bfdbf2d037ab9678502c1ed0991b1ac",
       "size": 524539,
-      "repo": "releases/v1.5.2/files/src/seed-topics.json"
+      "repo": "releases/v1.5.3/files/src/seed-topics.json"
     },
     "src/server.js": {
-      "sha256": "78739b51a1e3bc941ec96c300c2d7e5a36015c532ae64d0843387c0e47333c1b",
-      "size": 60861,
-      "repo": "releases/v1.5.2/files/src/server.js"
+      "sha256": "b11817c15bd74e8367c25569bf61909f7272f529e4d6bbecb68b93ef5766b519",
+      "size": 62832,
+      "repo": "releases/v1.5.3/files/src/server.js"
     },
     "src/tamper.js": {
       "sha256": "81f692afe15186fac43b29a73c09d7a1fa133fb972f33d61bb87d23679d1c8f5",
       "size": 933,
-      "repo": "releases/v1.5.2/files/src/tamper.js"
+      "repo": "releases/v1.5.3/files/src/tamper.js"
     },
     "src/updater.js": {
       "sha256": "1d2009d75c1312b0a23c233a84db1ef5cca874ceb0268e6ecc350fddfad1e223",
       "size": 13928,
-      "repo": "releases/v1.5.2/files/src/updater.js"
+      "repo": "releases/v1.5.3/files/src/updater.js"
     },
     "src/version.js": {
       "sha256": "8e44d8c960011cdba2e91202098c07d7094ce50bf9fc7d06455a512f6c22ead8",
       "size": 874,
-      "repo": "releases/v1.5.2/files/src/version.js"
+      "repo": "releases/v1.5.3/files/src/version.js"
     },
     "src/warn.js": {
       "sha256": "ccfb5d9f59bda18a113b5a305a645339bb6af1c6d7b909cb0242ef8534fc81c1",
       "size": 827,
-      "repo": "releases/v1.5.2/files/src/warn.js"
+      "repo": "releases/v1.5.3/files/src/warn.js"
     },
     "安装与验证指南.md": {
       "sha256": "8ab8bf65ce18c4d048347719902809c7f0838c82025f666e3672f6a966319426",
       "size": 17585,
-      "repo": "releases/v1.5.2/files/安装与验证指南.md"
+      "repo": "releases/v1.5.3/files/安装与验证指南.md"
     }
   },
   "full": {
-    "name": "studygate-full-v1.5.2.zip",
-    "release": "https://github.com/luyou1256/studygate/releases/download/v1.5.2/studygate-full-v1.5.2.zip"
+    "name": "studygate-full-v1.5.3.zip",
+    "release": "https://github.com/luyou1256/studygate/releases/download/v1.5.3/studygate-full-v1.5.3.zip"
   }
 }
