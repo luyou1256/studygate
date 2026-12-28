@@ -1,0 +1,2355 @@
+[
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于恐龙，下列说法正确的是？",
+  "options": [
+   "恐龙现在仍然生活在地球上",
+   "恐龙是生活在很久以前的动物，现在已经灭绝",
+   "恐龙是神话传说中的动物",
+   "恐龙和人类一起生活过"
+  ],
+  "answer": "1",
+  "explanation": "恐龙是远古动物，早已灭绝，现在地球上没有恐龙。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "1.恐龙的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "恐龙可以分为哪两类？",
+  "options": [
+   "食草恐龙和食肉恐龙",
+   "会飞的恐龙和会跑的恐龙",
+   "大恐龙和小恐龙",
+   "陆地上的恐龙和水里的恐龙"
+  ],
+  "answer": "0",
+  "explanation": "恐龙按食性分为食草恐龙和食肉恐龙两类。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "1.恐龙的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "“恐龙”这个名字里的“龙”字，是什么意思？",
+  "options": [
+   "恐龙是神话中的龙",
+   "恐龙会喷火",
+   "恐龙的名字里没有“龙”字的意思",
+   "恐龙是龙的一种"
+  ],
+  "answer": "2",
+  "explanation": "恐龙不是龙，名字里的“龙”只是译名用字，没有龙的意思。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "1.恐龙的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于恐龙灭绝的原因，科学界目前怎么看？",
+  "options": [
+   "已经确定是火山爆发造成的",
+   "已经确定是小行星撞击造成的",
+   "有多种猜测，不能确定唯一答案",
+   "恐龙没有灭绝，只是搬家了"
+  ],
+  "answer": "2",
+  "explanation": "恐龙灭绝原因有多种猜测，目前没有唯一确定的答案。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "1.恐龙的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "科学家主要是通过什么来了解恐龙的样子和生活习性的？",
+  "options": [
+   "观察活着的恐龙",
+   "研究恐龙化石",
+   "阅读神话故事",
+   "观看恐龙电影"
+  ],
+  "answer": "1",
+  "explanation": "恐龙化石能告诉我们恐龙的样子和生活习性。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "1.恐龙的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "所有的恐龙都非常巨大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "恐龙有的大有的小，不是所有恐龙都很巨大。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "1.恐龙的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "恐龙都是凶猛的食肉动物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "恐龙有食草和食肉两类，不能都说成凶猛。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "1.恐龙的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "恐龙化石可以帮助我们了解恐龙的样子。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "化石能提供恐龙外形和生活习性的信息。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "1.恐龙的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "恐龙是神话传说中的龙，会喷火。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "恐龙不是龙，名字里没有“龙”字的意思。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "1.恐龙的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "恐龙是生活在很久以前的动物，现在已经______。",
+  "options": null,
+  "answer": "灭绝",
+  "explanation": "恐龙早已灭绝，现在地球上没有恐龙。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "1.恐龙的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "恐龙化石能告诉我们恐龙的______和生活习性。",
+  "options": null,
+  "answer": "样子|外形",
+  "explanation": "化石能反映恐龙的外形特征和生活习性。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "1.恐龙的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "为什么说恐龙不是龙？请简要回答。",
+  "options": null,
+  "answer": "恐龙是远古动物，不是神话中的龙，名字里的“龙”字没有龙的意思，只是译名用字。",
+  "explanation": "恐龙不是龙，名字中的“龙”只是译名用字。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "1.恐龙的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "挖掘恐龙“化石”时，下面哪种工具和动作最合适？",
+  "options": [
+   "用锤子用力砸开",
+   "用小铲和毛刷轻轻清理",
+   "用手直接硬抠出来",
+   "用剪刀剪开"
+  ],
+  "answer": "1",
+  "explanation": "挖掘要用小铲、毛刷等工具，动作要轻。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "2.挖掘恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "为什么挖掘“化石”时不能用手硬抠？",
+  "options": [
+   "手会弄脏“化石”",
+   "“化石”很脆弱，容易损坏",
+   "手不够有力气",
+   "“化石”会咬手"
+  ],
+  "answer": "1",
+  "explanation": "化石很脆弱，不能用手硬抠或猛砸。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "2.挖掘恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "挖出一块“化石”后，最应该做的是什么？",
+  "options": [
+   "马上放进书包带回家",
+   "给它编号，并记录位置和名称",
+   "把它擦得干干净净再放回去",
+   "和同学交换着玩"
+  ],
+  "answer": "1",
+  "explanation": "挖出的“化石”要编号，记录位置和名称。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "2.挖掘恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "挖掘“化石”时戴手套主要是为了什么？",
+  "options": [
+   "让手看起来更酷",
+   "防止手被工具或碎块伤到",
+   "让“化石”更干净",
+   "方便拿毛刷"
+  ],
+  "answer": "1",
+  "explanation": "挖掘时要戴手套，注意安全，不伤到手。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "2.挖掘恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于我们挖出的“化石”，下面说法正确的是？",
+  "options": [
+   "它是真的恐龙骨头",
+   "它是模型，不是真的恐龙骨头",
+   "它是石头做的真化石",
+   "它是恐龙蛋"
+  ],
+  "answer": "1",
+  "explanation": "“化石”是模型，不是真的恐龙骨头。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "2.挖掘恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "挖掘“化石”时，可以用锤子猛砸，这样挖得更快。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "化石很脆弱，不能用锤子猛砸。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "2.挖掘恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "挖完“化石”后，要把工具放回原处，并清理现场。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "挖完要清理现场，把工具放回原处。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "2.挖掘恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "挖出的“化石”不用编号，随便放在桌上就行。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "挖出的“化石”要编号并记录位置和名称。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "2.挖掘恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "挖掘“化石”时动作要轻，避免损坏“化石”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "挖掘要用小铲、毛刷等工具，动作要轻。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "2.挖掘恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "挖掘“化石”时，要用小铲、______等工具，动作要轻。",
+  "options": null,
+  "answer": "毛刷",
+  "explanation": "挖掘要用小铲、毛刷等工具，动作要轻。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "2.挖掘恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "我们挖出的“化石”是______，不是真的恐龙骨头。",
+  "options": null,
+  "answer": "模型",
+  "explanation": "“化石”是模型，不是真的恐龙骨头。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "2.挖掘恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "挖出一块“化石”后，我们应该怎样做？请写出两点。",
+  "options": null,
+  "answer": "给“化石”编号，记录它的位置和名称；挖完后清理现场，把工具放回原处。",
+  "explanation": "挖出的“化石”要编号、记录，挖完要清理现场。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "2.挖掘恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用直尺测量恐龙化石模型时，应该从直尺的哪个刻度开始量？",
+  "options": [
+   "1厘米处",
+   "0刻度处",
+   "任意刻度处",
+   "最左端边缘"
+  ],
+  "answer": "1",
+  "explanation": "测量要从0刻度开始，才能得到准确长度。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "3.测量恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "读数时，视线应该怎样看刻度？",
+  "options": [
+   "斜着看",
+   "从上往下看",
+   "与刻度垂直看",
+   "从下往上看"
+  ],
+  "answer": "2",
+  "explanation": "视线与刻度垂直，读数才准确。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "3.测量恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "测量结果写成“15”，漏掉了单位，应该补上什么单位？",
+  "options": [
+   "厘米",
+   "米",
+   "千克",
+   "秒"
+  ],
+  "answer": "0",
+  "explanation": "测量长度要带单位，15后面应写厘米。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "3.测量恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "测量弯曲的恐龙模型时，正确的做法是？",
+  "options": [
+   "直接量弯曲的长度",
+   "把模型拉直再量",
+   "量模型最弯的地方",
+   "不用拉直，随便量"
+  ],
+  "answer": "1",
+  "explanation": "测量时要放平拉直，不能弯曲。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "3.测量恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明三次测量同一块化石模型，结果分别是12厘米、12厘米、13厘米，他应该记录哪个值？",
+  "options": [
+   "12厘米",
+   "13厘米",
+   "12.5厘米",
+   "随便选一个"
+  ],
+  "answer": "0",
+  "explanation": "多次测量取相近值，12厘米出现两次更可信。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "3.测量恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "测量恐龙化石模型时，直尺可以从1厘米刻度开始量。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "测量要从0刻度开始，不能从1厘米开始。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "3.测量恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "读数时视线要与刻度垂直，不能斜看。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "视线垂直刻度，读数才准确。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "3.测量恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "测量结果可以只写数字，不用写单位。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "测量结果必须带单位，如厘米、米。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "3.测量恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "测量弯曲的物体时，要把它拉直再量。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "拉直测量才能得到准确长度。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "3.测量恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "测量长度时，直尺要从______刻度开始量。",
+  "options": null,
+  "answer": "0",
+  "explanation": "从0刻度开始量，结果才准确。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "3.测量恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "测量结果要带单位，常用的长度单位有厘米和______。",
+  "options": null,
+  "answer": "米",
+  "explanation": "厘米和米都是常用的长度单位。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "3.测量恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "为什么测量恐龙化石模型时要多次测量？",
+  "options": null,
+  "answer": "多次测量可以取相近值，减少误差，让结果更准确。",
+  "explanation": "多次测量取相近值能减少误差。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "3.测量恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "拼接恐龙“化石”前，我们应该先做什么？",
+  "options": [
+   "直接把所有块拼在一起",
+   "先观察每块“化石”的形状和特征",
+   "先数一数一共有多少块",
+   "先给“化石”涂上颜色"
+  ],
+  "answer": "1",
+  "explanation": "拼接前要先观察形状和特征，才能知道每块是什么部位。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "4.拼接恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "拼接恐龙“化石”时，正确的顺序是？",
+  "options": [
+   "尾巴、头、身体、四肢",
+   "四肢、身体、头、尾巴",
+   "头、身体、尾巴、四肢",
+   "身体、四肢、尾巴、头"
+  ],
+  "answer": "2",
+  "explanation": "按头、身体、尾巴、四肢的顺序拼接，结构更清楚。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "4.拼接恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "拼接恐龙“化石”时，为什么要对照恐龙骨架图？",
+  "options": [
+   "为了给“化石”涂颜色",
+   "为了数清一共有多少块",
+   "为了把“化石”拼得更好看",
+   "为了知道每块“化石”应该放在哪里"
+  ],
+  "answer": "3",
+  "explanation": "对照骨架图才能知道各部位的位置，不能随意拼。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "4.拼接恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "两块“化石”连接时，正确的做法是？",
+  "options": [
+   "连接处对齐、接牢，不留缝隙",
+   "连接处留一点缝隙也没关系",
+   "把两块用力压在一起就行",
+   "只要看起来像就行，不用对齐"
+  ],
+  "answer": "0",
+  "explanation": "连接处要对齐、接牢，不能留缝隙。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "4.拼接恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "拼接时发现一块“化石”怎么也放不进去，应该怎么办？",
+  "options": [
+   "用力硬塞进去",
+   "用胶水粘住",
+   "拆开重拼，检查是不是放错了位置",
+   "把这块“化石”扔掉"
+  ],
+  "answer": "2",
+  "explanation": "拼错要拆开重拼，不能硬塞硬压。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "4.拼接恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "拼接恐龙“化石”时，可以不对照骨架图，随意拼。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "拼接要对照恐龙骨架图，不能随意拼。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "4.拼接恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "拼好恐龙“化石”后，要检查是否完整，缺块要补上。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "拼好后要检查完整性，缺块要补上。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "4.拼接恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "两块“化石”连接处留一点缝隙没有关系。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "连接处要对齐、接牢，不能留缝隙。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "4.拼接恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "拼接前先观察“化石”的形状和特征，可以帮助我们判断它是什么部位。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "观察形状和特征是判断部位的重要依据。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "4.拼接恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "拼接恐龙“化石”时，要对照______图，不能随意拼。",
+  "options": null,
+  "answer": "恐龙骨架|骨架",
+  "explanation": "对照恐龙骨架图才能确定各部位的位置。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "4.拼接恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "两块“化石”的连接处要对齐、接牢，不能留______。",
+  "options": null,
+  "answer": "缝隙",
+  "explanation": "连接处要对齐、接牢，不能留缝隙。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "4.拼接恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明拼接恐龙“化石”时，有一块怎么也放不进去，他用力硬压。这样做对吗？他应该怎么做？",
+  "options": null,
+  "answer": "不对。不能硬塞硬压，应该拆开重拼，对照恐龙骨架图检查是不是放错了位置。",
+  "explanation": "拼错要拆开重拼，不能硬塞硬压。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "4.拼接恐龙“化石”",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "科学家复原恐龙时，最可靠的依据是什么？",
+  "options": [
+   "化石",
+   "动画片里的样子",
+   "想象出来的样子",
+   "故事书里的图画"
+  ],
+  "answer": "0",
+  "explanation": "复原恐龙要依据化石证据，不能凭空想象。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "5.复原恐龙",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于恐龙的颜色，下列说法正确的是哪一项？",
+  "options": [
+   "恐龙的颜色已经完全确定",
+   "恐龙的颜色只能合理推测",
+   "恐龙的颜色可以随便涂",
+   "恐龙的颜色和化石完全一样"
+  ],
+  "answer": "1",
+  "explanation": "恐龙颜色不能确定，只能根据证据合理推测。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "5.复原恐龙",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "复原恐龙时，除了外形，还需要考虑下面哪一项？",
+  "options": [
+   "恐龙喜欢吃什么零食",
+   "恐龙的生活环境和习性",
+   "恐龙会不会写字",
+   "恐龙喜欢什么玩具"
+  ],
+  "answer": "1",
+  "explanation": "复原时要考虑恐龙的生活环境和习性。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "5.复原恐龙",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一张合格的恐龙复原图，应该标出什么？",
+  "options": [
+   "恐龙的名称和主要特征",
+   "画图人的名字",
+   "恐龙的电话号码",
+   "恐龙的生日"
+  ],
+  "answer": "0",
+  "explanation": "复原图要标出恐龙的名称和主要特征。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "5.复原恐龙",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "两位同学复原同一种恐龙，结果不完全一样，但都能说出理由。这说明什么？",
+  "options": [
+   "复原结果可以不同，但要说出理由",
+   "只有一个人的结果一定对",
+   "复原结果必须完全一样",
+   "谁画得好看谁就对"
+  ],
+  "answer": "0",
+  "explanation": "复原结果可以不同，但要有依据并说出理由。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "5.复原恐龙",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "复原恐龙时，可以完全凭自己的想象来画，不需要看化石。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "复原要依据化石证据，不能凭空想象。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "5.复原恐龙",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "恐龙的颜色目前不能完全确定，只能进行合理推测。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "恐龙颜色不能确定，只能合理推测。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "5.复原恐龙",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "复原恐龙时，只需要画出外形，不用考虑它的生活环境和习性。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "复原时要考虑恐龙的生活环境和习性。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "5.复原恐龙",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "恐龙复原图上标出名称和主要特征，能帮助别人看懂这张图。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "复原图要标出恐龙的名称和主要特征。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "5.复原恐龙",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "科学家复原恐龙时，最重要的证据是______。",
+  "options": null,
+  "answer": "化石",
+  "explanation": "化石是复原恐龙的重要依据。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "5.复原恐龙",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "恐龙的颜色不能确定，只能进行合理______。",
+  "options": null,
+  "answer": "推测",
+  "explanation": "恐龙颜色不能确定，只能合理推测。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "5.复原恐龙",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "复原恐龙时，为什么不能凭空想象？请简要说明。",
+  "options": null,
+  "answer": "因为复原要依据化石等证据，凭空想象没有依据，画出的恐龙可能不符合真实情况。",
+  "explanation": "复原要依据化石证据，不能凭空想象。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "5.复原恐龙",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "制作恐龙模型前，第一步应该做什么？",
+  "options": [
+   "先画出模型草图",
+   "先找同学借材料",
+   "先给模型涂颜色",
+   "先想好介绍的话"
+  ],
+  "answer": "0",
+  "explanation": "制作前先设计，画出模型草图。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "6.制作恐龙模型",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种材料最适合做恐龙模型？",
+  "options": [
+   "玻璃片",
+   "小石子",
+   "黏土和纸板",
+   "铁钉"
+  ],
+  "answer": "2",
+  "explanation": "材料要选轻便、安全的，如黏土、纸板。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "6.制作恐龙模型",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "做长颈龙模型时，最应该突出它的什么特征？",
+  "options": [
+   "翅膀",
+   "长脖子",
+   "尖耳朵",
+   "大尾巴毛"
+  ],
+  "answer": "1",
+  "explanation": "模型要体现恐龙的主要特征，如长颈。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "6.制作恐龙模型",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "模型各部件连接后，怎样检查是否牢固？",
+  "options": [
+   "用手轻轻碰一碰",
+   "用水冲一冲",
+   "放在太阳下晒",
+   "用嘴吹一吹"
+  ],
+  "answer": "0",
+  "explanation": "连接要牢固，轻轻碰一碰能检验是否一碰就散。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "6.制作恐龙模型",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "制作完模型后，下面哪种做法是正确的？",
+  "options": [
+   "把剩余材料留在桌上",
+   "把材料随手扔掉",
+   "把用过的材料收拾好",
+   "把剪刀放在地上"
+  ],
+  "answer": "2",
+  "explanation": "制作时注意卫生，用完材料要收拾。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "6.制作恐龙模型",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "制作恐龙模型前，可以先画出模型草图。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "制作前先设计，画出模型草图。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "6.制作恐龙模型",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "做恐龙模型时，材料越重越好，这样模型更结实。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "材料要选轻便、安全的，不是越重越好。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "6.制作恐龙模型",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "模型做好后，要检查一下再向同学介绍自己的作品。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "模型完成后要检查并介绍自己的作品。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "6.制作恐龙模型",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "模型各部件只要粘上就行，不用管它牢不牢固。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "连接要牢固，不能一碰就散。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "6.制作恐龙模型",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "制作恐龙模型前，要先设计，画出模型的______。",
+  "options": null,
+  "answer": "草图",
+  "explanation": "制作前先设计，画出模型草图。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "6.制作恐龙模型",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "做恐龙模型时，材料要选轻便、______的，如黏土、纸板。",
+  "options": null,
+  "answer": "安全",
+  "explanation": "材料要选轻便、安全的。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "6.制作恐龙模型",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "做完恐龙模型后，你应该做哪两件事？请写一写。",
+  "options": null,
+  "answer": "先检查模型是否牢固、是否体现恐龙特征，再向同学介绍自己的作品。",
+  "explanation": "模型完成后要检查并介绍自己的作品。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "6.制作恐龙模型",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "布置恐龙公园时，应该按照什么来安排恐龙的位置？",
+  "options": [
+   "恐龙的生活环境",
+   "恐龙的名字长短",
+   "恐龙的身高",
+   "恐龙的食性"
+  ],
+  "answer": "0",
+  "explanation": "恐龙公园要按恐龙的生活环境布置。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "7.我们的恐龙公园",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "恐龙公园里为什么要给恐龙做名称牌？",
+  "options": [
+   "为了写清恐龙的名字",
+   "为了装饰公园",
+   "为了区分恐龙的大小",
+   "为了介绍恐龙的食性"
+  ],
+  "answer": "0",
+  "explanation": "名称牌要写清恐龙名字，方便参观者认识。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "7.我们的恐龙公园",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "在恐龙公园里参观时，下面哪种做法是正确的？",
+  "options": [
+   "用手触摸恐龙模型",
+   "爱护展品，不随意触摸",
+   "爬到恐龙模型上拍照",
+   "把名称牌取下来看"
+  ],
+  "answer": "1",
+  "explanation": "参观时要爱护展品，不随意触摸。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "7.我们的恐龙公园",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小组合作布置恐龙公园时，最好的做法是：",
+  "options": [
+   "一个人完成所有工作",
+   "大家分工明确，互相配合",
+   "各自做自己的，不用商量",
+   "谁力气大谁说了算"
+  ],
+  "answer": "1",
+  "explanation": "小组合作要分工明确，互相配合。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "7.我们的恐龙公园",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "向参观者介绍恐龙时，应该怎样说？",
+  "options": [
+   "只说恐龙的名字",
+   "说出恐龙的特点和依据",
+   "随便编一个故事",
+   "只说恐龙很大"
+  ],
+  "answer": "1",
+  "explanation": "介绍时要说出恐龙的特点和依据。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "7.我们的恐龙公园",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "恐龙公园的展示要整齐、美观，方便参观。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "展示整齐美观方便参观是布置要求。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "7.我们的恐龙公园",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "参观恐龙公园时，可以随意触摸展品。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "参观时要爱护展品，不随意触摸。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "7.我们的恐龙公园",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "恐龙公园里，不同生活环境的恐龙可以随意混在一起摆放。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "恐龙公园要按恐龙的生活环境布置。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "7.我们的恐龙公园",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "小组合作时，分工明确、互相配合能把公园布置得更好。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "小组合作要分工明确，互相配合。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "7.我们的恐龙公园",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "恐龙公园里，每个恐龙旁边都要有______，写清恐龙的名字。",
+  "options": null,
+  "answer": "名称牌",
+  "explanation": "公园里要有名称牌，写清恐龙名字。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "7.我们的恐龙公园",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "布置恐龙公园时，要按恐龙的______来安排位置。",
+  "options": null,
+  "answer": "生活环境",
+  "explanation": "恐龙公园要按恐龙的生活环境布置。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "7.我们的恐龙公园",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "向参观者介绍恐龙时，应该怎样介绍？请写出两点要求。",
+  "options": null,
+  "answer": "要说出恐龙的特点，还要说出这样说的依据，比如根据化石知道它吃什么。",
+  "explanation": "介绍时要说出恐龙的特点和依据。",
+  "unit": "第一单元 探秘恐龙",
+  "lesson": "7.我们的恐龙公园",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列物体中，能被磁铁吸引的是（　　）。",
+  "options": [
+   "铁钉",
+   "铜钥匙",
+   "铝箔",
+   "塑料尺"
+  ],
+  "answer": "0",
+  "explanation": "磁铁能吸引铁，铁钉是铁制品。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "1.磁铁能吸引什么",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用磁铁靠近下列物体，磁铁不能吸引的是（　　）。",
+  "options": [
+   "回形针",
+   "铁夹子",
+   "木块",
+   "铁螺丝"
+  ],
+  "answer": "2",
+  "explanation": "磁铁不能吸引木头，木块不会被吸住。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "1.磁铁能吸引什么",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于磁铁能吸引的物体，下列说法正确的是（　　）。",
+  "options": [
+   "磁铁能吸引所有金属",
+   "磁铁能吸引铜和铝",
+   "磁铁能吸引铁、钴、镍",
+   "磁铁能吸引塑料和纸"
+  ],
+  "answer": "2",
+  "explanation": "磁铁能吸引铁、钴、镍等物体。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "1.磁铁能吸引什么",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明用磁铁去吸一枚硬币，硬币被吸住了。这枚硬币可能是（　　）。",
+  "options": [
+   "铁制的",
+   "铜制的",
+   "铝制的",
+   "塑料制的"
+  ],
+  "answer": "0",
+  "explanation": "能被磁铁吸引的物体是铁制品。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "1.磁铁能吸引什么",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "要判断一个物体能不能被磁铁吸引，最合适的做法是（　　）。",
+  "options": [
+   "用磁铁逐一靠近物体，看是否被吸住",
+   "用手摸一摸物体是否光滑",
+   "用放大镜观察物体颜色",
+   "把物体放进水里看是否下沉"
+  ],
+  "answer": "0",
+  "explanation": "用磁铁逐一靠近物体，看是否被吸住。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "1.磁铁能吸引什么",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁能吸引铁、钴、镍等物体。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁铁能吸引铁、钴、镍等物体。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "1.磁铁能吸引什么",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁能吸引所有的金属。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "磁铁不能吸引铜、铝等金属。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "1.磁铁能吸引什么",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "铜钥匙和铝箔都能被磁铁吸引。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "铜和铝不能被磁铁吸引。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "1.磁铁能吸引什么",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁不能吸引木头、塑料和纸。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁铁不能吸引木头、塑料、纸。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "1.磁铁能吸引什么",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "能被磁铁吸引的物体叫______。",
+  "options": null,
+  "answer": "铁制品",
+  "explanation": "能被磁铁吸引的物体叫铁制品。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "1.磁铁能吸引什么",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "磁铁能吸引铁、______、镍等物体。",
+  "options": null,
+  "answer": "钴",
+  "explanation": "磁铁能吸引铁、钴、镍等物体。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "1.磁铁能吸引什么",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "怎样用磁铁判断一个物体是不是铁制品？请写出你的做法。",
+  "options": null,
+  "answer": "用磁铁逐一靠近物体，如果物体被磁铁吸住，说明它是铁制品；如果没有被吸住，就不是铁制品。",
+  "explanation": "用磁铁逐一靠近物体，看是否被吸住。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "1.磁铁能吸引什么",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用磁铁去吸回形针，回形针最容易吸在磁铁的哪个部位？",
+  "options": [
+   "磁铁中间",
+   "磁铁两端",
+   "磁铁表面任意位置",
+   "磁铁背面"
+  ],
+  "answer": "1",
+  "explanation": "磁铁两端磁力最强，叫磁极。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "2.比较力量的大小",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一块条形磁铁有几个磁极？",
+  "options": [
+   "1个",
+   "2个",
+   "3个",
+   "4个"
+  ],
+  "answer": "1",
+  "explanation": "磁铁有两个磁极：南极和北极。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "2.比较力量的大小",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把两块磁铁的南极和南极靠近，会发生什么现象？",
+  "options": [
+   "相互吸引",
+   "相互排斥",
+   "先吸引后排斥",
+   "没有变化"
+  ],
+  "answer": "1",
+  "explanation": "同名磁极相互排斥。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "2.比较力量的大小",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "要比较两块磁铁磁力的大小，下面哪种方法最合适？",
+  "options": [
+   "比一比哪块磁铁更长",
+   "比一比哪块磁铁更重",
+   "看哪块磁铁吸起的回形针数量多",
+   "看哪块磁铁颜色深"
+  ],
+  "answer": "2",
+  "explanation": "吸回形针的数量越多，说明磁力越大。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "2.比较力量的大小",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把一块磁铁的北极和另一块磁铁的南极靠近，它们会怎样？",
+  "options": [
+   "相互排斥",
+   "相互吸引",
+   "不动",
+   "先排斥后吸引"
+  ],
+  "answer": "1",
+  "explanation": "异名磁极相互吸引。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "2.比较力量的大小",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁中间部位的磁力最强。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "磁铁两端磁力最强，中间磁力较弱。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "2.比较力量的大小",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁有两个磁极，分别是南极和北极。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁铁有南极和北极两个磁极。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "2.比较力量的大小",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "两块磁铁的同名磁极靠近时会相互吸引。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "同名磁极相互排斥，不是吸引。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "2.比较力量的大小",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用同一块磁铁吸回形针，吸起的数量越多，说明磁力越大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "吸回形针数量可以比较磁力大小。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "2.比较力量的大小",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "磁铁两端磁力最强，这两个部位叫______。",
+  "options": null,
+  "answer": "磁极",
+  "explanation": "磁铁两端磁力最强，叫磁极。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "2.比较力量的大小",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "磁铁有两个磁极，分别是南极和______。",
+  "options": null,
+  "answer": "北极",
+  "explanation": "磁铁有南极和北极两个磁极。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "2.比较力量的大小",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明想比较两块磁铁磁力的大小，他应该怎样做？请写出方法和判断依据。",
+  "options": null,
+  "answer": "用两块磁铁分别去吸回形针，吸起回形针数量多的那块磁力大。",
+  "explanation": "吸回形针数量越多，磁力越大。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "2.比较力量的大小",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用磁铁靠近一辆小车，但磁铁没有碰到小车，小车却动了起来。这说明（　）。",
+  "options": [
+   "磁铁必须碰到小车才能吸引它",
+   "磁铁隔着一定距离也能吸引小车",
+   "小车自己会动",
+   "磁铁只能吸引铁做的小车"
+  ],
+  "answer": "1",
+  "explanation": "磁铁不接触小车也能吸引它，说明磁力可以隔着距离起作用。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "3.让小车动起来",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把一块磁铁慢慢靠近小车，小车被吸过去了。小车运动的方向是（　）。",
+  "options": [
+   "远离磁铁的方向",
+   "靠近磁铁的方向",
+   "先远离再靠近",
+   "小车不动"
+  ],
+  "answer": "1",
+  "explanation": "磁铁吸引小车时，小车会朝磁铁方向运动。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "3.让小车动起来",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "两块磁铁靠近时，小车被推开了。这是因为两块磁铁（　）。",
+  "options": [
+   "相互吸引",
+   "相互排斥",
+   "没有磁力",
+   "只有一块有磁力"
+  ],
+  "answer": "1",
+  "explanation": "磁铁相斥时会产生排斥力，把小车推开。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "3.让小车动起来",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用同一块磁铁吸引小车，磁铁离小车近时比离小车远时（　）。",
+  "options": [
+   "磁力更小",
+   "磁力更大",
+   "磁力一样大",
+   "没有磁力"
+  ],
+  "answer": "1",
+  "explanation": "磁铁离小车越近，磁力越大；越远，磁力越小。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "3.让小车动起来",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于磁铁吸引小车，下列说法正确的是（　）。",
+  "options": [
+   "磁铁必须碰到小车才有力",
+   "磁铁不碰到小车也可能吸引小车",
+   "磁铁离小车越远，吸引力越大",
+   "磁铁只能推开小车"
+  ],
+  "answer": "1",
+  "explanation": "磁铁隔着一定距离也能吸引小车，不一定要碰到。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "3.让小车动起来",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁必须碰到小车，小车才会被吸引。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "磁铁隔着一定距离也能吸引小车，不一定要碰到。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "3.让小车动起来",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "两块磁铁相互排斥时，小车会被推开。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁铁相斥产生排斥力，会把小车推开。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "3.让小车动起来",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁离小车越远，吸引小车的磁力越大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "磁铁离小车越远，磁力越小。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "3.让小车动起来",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁靠近小车时，小车被吸过去，说明小车受到了吸引力。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "小车被吸过去，说明它受到磁铁的吸引力。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "3.让小车动起来",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "磁铁隔着一定______也能吸引小车。",
+  "options": null,
+  "answer": "距离",
+  "explanation": "磁力可以隔着一定距离起作用。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "3.让小车动起来",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "两块磁铁相斥时，小车会被______。",
+  "options": null,
+  "answer": "推开",
+  "explanation": "磁铁相斥产生排斥力，把小车推开。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "3.让小车动起来",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "用磁铁让小车动起来时，怎样做小车会被吸过去？怎样做小车会被推开？请简要说明。",
+  "options": null,
+  "answer": "用磁铁靠近小车，小车被吸过去；用两块磁铁相斥靠近小车，小车被推开。",
+  "explanation": "磁铁吸引小车时小车靠近，磁铁相斥时小车被推开。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "3.让小车动起来",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用磁铁隔着什么物体不能吸起回形针？",
+  "options": [
+   "一张纸",
+   "一块布",
+   "一块塑料板",
+   "一块厚木板"
+  ],
+  "answer": "3",
+  "explanation": "厚木板太厚，磁力穿不过去，所以吸不起回形针。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "4.隔物吸铁",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "磁铁隔着纸吸铁时，纸越厚，吸起的回形针数量会怎样？",
+  "options": [
+   "越多",
+   "越少",
+   "不变",
+   "先多后少"
+  ],
+  "answer": "1",
+  "explanation": "隔的物体越厚，磁力越弱，吸起的回形针越少。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "4.隔物吸铁",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种物体能被磁铁隔着吸起来？",
+  "options": [
+   "铁片",
+   "塑料尺",
+   "木块",
+   "纸片"
+  ],
+  "answer": "0",
+  "explanation": "铁片能被磁铁吸引，塑料、木头、纸不能被吸引。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "4.隔物吸铁",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "磁铁隔着布吸铁，说明什么？",
+  "options": [
+   "磁力能穿过布",
+   "布有磁性",
+   "磁铁没磁力了",
+   "布把磁力挡住了"
+  ],
+  "answer": "0",
+  "explanation": "磁铁能隔着布吸铁，说明磁力能穿过布。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "4.隔物吸铁",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用磁铁隔着一本书吸回形针，吸不起来，最可能的原因是？",
+  "options": [
+   "回形针不是铁做的",
+   "书太厚了",
+   "磁铁太小了",
+   "回形针太轻了"
+  ],
+  "answer": "1",
+  "explanation": "书太厚，磁力穿不过去，所以吸不起来。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "4.隔物吸铁",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁隔着纸就不能吸铁了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "磁铁能隔着纸吸铁，磁力可以穿过纸。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "4.隔物吸铁",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "隔的物体越厚，磁铁吸铁的能力越弱。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "隔的物体越厚，磁力越弱。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "4.隔物吸铁",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁能隔着任何厚物体吸铁。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "隔的物体太厚，磁力穿不过去，就不能吸铁。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "4.隔物吸铁",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "回形针能被磁铁隔着塑料片吸起来。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁铁能隔着薄塑料片吸起回形针。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "4.隔物吸铁",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "磁铁能隔着纸、布、塑料吸铁，说明磁力能______这些物体。",
+  "options": null,
+  "answer": "穿过",
+  "explanation": "磁力能穿过纸、布、塑料等薄物体。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "4.隔物吸铁",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "隔物吸铁时，隔的物体越厚，磁力越______。",
+  "options": null,
+  "answer": "弱",
+  "explanation": "隔的物体越厚，磁力越弱。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "4.隔物吸铁",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "用磁铁隔着不同厚度的纸吸回形针，你看到了什么现象？为什么？",
+  "options": null,
+  "answer": "纸越厚，吸起的回形针越少；因为隔的物体越厚，磁力越弱。",
+  "explanation": "隔的物体越厚，磁力越弱，吸起的回形针越少。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "4.隔物吸铁",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "制作钓鱼玩具时，鱼竿顶端应该装什么？",
+  "options": [
+   "磁铁",
+   "铁片",
+   "回形针",
+   "塑料片"
+  ],
+  "answer": "0",
+  "explanation": "鱼竿顶端装磁铁，才能吸住鱼身上的铁制品。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "5.设计钓鱼玩具",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "塑料做的鱼，怎样才能被钓鱼竿吸起来？",
+  "options": [
+   "在鱼身上装一块磁铁",
+   "在鱼身上装铁片或回形针",
+   "把鱼竿换成塑料的",
+   "把鱼做得更小一些"
+  ],
+  "answer": "1",
+  "explanation": "塑料鱼本身不能被磁铁吸住，要装铁片或回形针才行。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "5.设计钓鱼玩具",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明把磁铁装在鱼身上，鱼竿顶端装铁片，这样设计会怎样？",
+  "options": [
+   "能正常钓起鱼",
+   "磁铁和铁片会互相吸住，但鱼竿顶端没有磁铁，不好操作",
+   "鱼会变得太重，钓不起来",
+   "铁片会把鱼吸到水底"
+  ],
+  "answer": "1",
+  "explanation": "磁铁应装在鱼竿顶端，铁制品装在鱼身上，装反了不好操作。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "5.设计钓鱼玩具",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "设计钓鱼玩具时，下面哪种考虑最合理？",
+  "options": [
+   "鱼做得越大，磁铁越小越好",
+   "磁铁大小和鱼的大小要搭配好",
+   "磁铁越大越好，不用管鱼的大小",
+   "鱼的大小和磁铁大小都没有关系"
+  ],
+  "answer": "1",
+  "explanation": "设计时要考虑磁铁大小和鱼的大小，搭配合理才好钓。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "5.设计钓鱼玩具",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种鱼不能被磁铁鱼竿吸住？",
+  "options": [
+   "身上装回形针的纸鱼",
+   "身上装铁片的塑料鱼",
+   "身上什么都没装的塑料鱼",
+   "身上装铁钉的纸鱼"
+  ],
+  "answer": "2",
+  "explanation": "塑料鱼身上不装铁制品，磁铁就吸不住它。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "5.设计钓鱼玩具",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "钓鱼玩具要用磁铁吸住鱼身上的铁。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁铁能吸铁，这是钓鱼玩具的原理。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "5.设计钓鱼玩具",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "鱼竿顶端装铁片，鱼身上装磁铁，这样设计最好。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "应该鱼竿顶端装磁铁，鱼身上装铁制品。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "5.设计钓鱼玩具",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "塑料鱼不用装铁片，也能被磁铁鱼竿钓起来。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "塑料不能被磁铁吸住，必须装铁片或回形针。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "5.设计钓鱼玩具",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "设计钓鱼玩具时，要考虑磁铁的大小和鱼的大小。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁铁和鱼的大小要搭配，钓鱼玩具才好用。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "5.设计钓鱼玩具",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "钓鱼玩具的鱼竿顶端要装______，鱼身上要装铁片或回形针。",
+  "options": null,
+  "answer": "磁铁",
+  "explanation": "鱼竿顶端装磁铁，才能吸住鱼身上的铁制品。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "5.设计钓鱼玩具",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "鱼身上装______或回形针，才能被磁铁鱼竿吸住。",
+  "options": null,
+  "answer": "铁片",
+  "explanation": "铁片和回形针都是铁制品，能被磁铁吸住。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "5.设计钓鱼玩具",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请你设计一个钓鱼玩具，说说鱼竿顶端和鱼身上分别要装什么，为什么这样设计。",
+  "options": null,
+  "answer": "鱼竿顶端装磁铁，鱼身上装铁片或回形针。因为磁铁能吸铁，这样鱼竿才能吸住鱼，把鱼钓起来。",
+  "explanation": "磁铁吸铁是钓鱼玩具能钓起鱼的关键。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "5.设计钓鱼玩具",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "玩钓鱼游戏时，磁铁应该靠近鱼身上的什么部位才能把鱼钓起来？",
+  "options": [
+   "鱼身上的铁片",
+   "鱼身上的塑料片",
+   "鱼身上的纸片",
+   "鱼身上的木片"
+  ],
+  "answer": "0",
+  "explanation": "磁铁能吸引铁片，所以要对准鱼身上的铁片。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "6.我们来钓鱼",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用磁铁钓鱼时，磁铁离鱼身上的铁片越近，会怎样？",
+  "options": [
+   "越不容易钓起来",
+   "越容易钓起来",
+   "完全没有影响",
+   "鱼会自己跳起来"
+  ],
+  "answer": "1",
+  "explanation": "磁铁离铁片越近，吸引力越明显，越容易钓起来。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "6.我们来钓鱼",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明用磁铁钓鱼，磁铁没有对准鱼身上的铁片，结果会怎样？",
+  "options": [
+   "鱼更容易被钓起来",
+   "鱼会被磁铁吸住",
+   "鱼钓不起来",
+   "鱼会变成磁铁"
+  ],
+  "answer": "2",
+  "explanation": "磁铁没对准铁片，吸引力不够，鱼就钓不起来。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "6.我们来钓鱼",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "两人轮流玩钓鱼游戏时，下面哪种做法是正确的？",
+  "options": [
+   "一个人一直钓，不让别人钓",
+   "谁钓到鱼就归谁，不用计数",
+   "轮流钓，钓到的鱼按规则放回或计数",
+   "把钓到的鱼藏起来不告诉别人"
+  ],
+  "answer": "2",
+  "explanation": "游戏要轮流进行，钓到的鱼要按规则放回或计数。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "6.我们来钓鱼",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "钓鱼游戏中，钓到一条鱼后不按规则计数，会造成什么结果？",
+  "options": [
+   "游戏更公平",
+   "计数结果不准确",
+   "鱼会变多",
+   "磁铁会失效"
+  ],
+  "answer": "1",
+  "explanation": "不按规则计数，就不能准确知道钓到了几条鱼。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "6.我们来钓鱼",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "钓鱼时，磁铁要靠近鱼身上的铁片才能把鱼钓起来。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁铁能吸引铁片，靠近铁片才能钓起鱼。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "6.我们来钓鱼",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁离鱼身上的铁片越远，越容易把鱼钓起来。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "磁铁离铁片越近才越容易钓起来，越远越难。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "6.我们来钓鱼",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "两人玩钓鱼游戏时，可以一个人一直钓，不用轮流。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "游戏要两人轮流钓鱼，遵守规则才公平。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "6.我们来钓鱼",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "钓到的鱼要按游戏规则放回或计数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "按规则放回或计数，游戏才能顺利进行。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "6.我们来钓鱼",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "钓鱼时，磁铁要靠近鱼身上的______，才能把鱼钓起来。",
+  "options": null,
+  "answer": "铁片",
+  "explanation": "磁铁能吸引铁片，所以要对准铁片。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "6.我们来钓鱼",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "磁铁离铁片越______，越容易把鱼钓起来。",
+  "options": null,
+  "answer": "近",
+  "explanation": "距离越近，磁铁的吸引力越明显。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "6.我们来钓鱼",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "玩钓鱼游戏时，为什么磁铁没对准鱼身上的铁片就钓不起来？",
+  "options": null,
+  "answer": "因为磁铁只能吸引铁片，没对准铁片时吸引力不够，所以钓不起来。",
+  "explanation": "磁铁吸引铁片，对准铁片才能钓起鱼。",
+  "unit": "第二单元 玩磁铁",
+  "lesson": "6.我们来钓鱼",
+  "term": "B"
+ }
+]
