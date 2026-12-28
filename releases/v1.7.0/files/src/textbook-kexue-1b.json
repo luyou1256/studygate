@@ -1,0 +1,2355 @@
+[
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察一个苹果时，用眼睛不能直接知道的是（ ）。",
+  "options": [
+   "颜色",
+   "形状",
+   "软硬",
+   "大小"
+  ],
+  "answer": "2",
+  "explanation": "软硬需要用手的触摸来感知，眼睛只能看颜色、形状和大小。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "1.观察物体的特征",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用手摸一块布料，主要能感觉它的（ ）。",
+  "options": [
+   "气味",
+   "颜色",
+   "光滑或粗糙",
+   "轻重"
+  ],
+  "answer": "2",
+  "explanation": "手摸可以感觉物体的光滑或粗糙、软硬等特征。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "1.观察物体的特征",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "闻一个不认识的物体时，正确的做法是（ ）。",
+  "options": [
+   "把鼻子凑近物体用力闻",
+   "用手扇动少量气味到鼻子边闻",
+   "直接闻很久",
+   "用嘴尝一尝"
+  ],
+  "answer": "1",
+  "explanation": "闻气味时要用扇闻法，不能随便闻，更不能用嘴尝。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "1.观察物体的特征",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "描述一个物体时，下面说法最完整的是（ ）。",
+  "options": [
+   "它是圆的",
+   "它是红色的",
+   "这个苹果是红色的、圆圆的、摸起来光滑",
+   "它很大"
+  ],
+  "answer": "2",
+  "explanation": "说清多个特征并用完整的一句话描述，才更完整。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "1.观察物体的特征",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察物体时，正确的顺序是（ ）。",
+  "options": [
+   "先闻气味，再看颜色",
+   "先摸软硬，再看形状",
+   "先看颜色形状，再摸软硬，最后闻气味",
+   "随便观察，不用顺序"
+  ],
+  "answer": "2",
+  "explanation": "观察要按顺序进行，一般先看，再摸，最后闻。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "1.观察物体的特征",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用眼睛可以观察物体的颜色、形状和大小。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "眼睛是观察颜色、形状、大小的主要感觉器官。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "1.观察物体的特征",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "不认识的物体，可以用嘴尝一尝是什么味道。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "不认识的物体不能随便用嘴尝，以免发生危险。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "1.观察物体的特征",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "闻物体气味时，可以把鼻子直接凑到物体上用力闻。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "闻气味要用扇闻法，不能把鼻子直接凑近用力闻。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "1.观察物体的特征",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用手摸可以感觉物体是软的还是硬的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "手摸能感知物体的软硬、光滑或粗糙。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "1.观察物体的特征",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "用眼睛看，可以知道物体的颜色、形状和______。",
+  "options": null,
+  "answer": "大小",
+  "explanation": "眼睛能观察颜色、形状和大小。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "1.观察物体的特征",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "用手摸，可以感觉物体是软的还是______。",
+  "options": null,
+  "answer": "硬的|硬",
+  "explanation": "手摸可以感觉物体的软硬。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "1.观察物体的特征",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请按顺序说一说，观察一个橘子时，你可以用哪些方法，分别能知道它的什么特征？",
+  "options": null,
+  "answer": "先用眼睛看，知道它是橙色的、圆圆的；再用手摸，感觉它软软的、有点粗糙；最后用鼻子闻，闻到清香的气味。",
+  "explanation": "观察要按顺序，用不同感官说清物体的特征。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "1.观察物体的特征",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "给物体分类前，要先做什么？",
+  "options": [
+   "先确定一个标准",
+   "先把物体摆整齐",
+   "先数一数有多少个",
+   "先给物体起名字"
+  ],
+  "answer": "0",
+  "explanation": "分类前要先确定一个标准，才能按标准分。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "2.给物体分类",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把一堆纽扣按颜色分，下面哪种做法是正确的？",
+  "options": [
+   "只把红色的纽扣挑出来",
+   "把纽扣按颜色分成几堆，每堆颜色相同",
+   "把纽扣随便分成两堆",
+   "把纽扣按大小分成两堆"
+  ],
+  "answer": "1",
+  "explanation": "按颜色分就要把同色的放一起，所有纽扣都分完。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "2.给物体分类",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "同样的几块积木，按颜色分和按形状分，结果会怎样？",
+  "options": [
+   "结果一定相同",
+   "结果可能不同",
+   "按颜色分的结果一定更多",
+   "按形状分的结果一定更多"
+  ],
+  "answer": "1",
+  "explanation": "标准不同，分法就不同，结果可能不一样。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "2.给物体分类",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "分类后，每一类物体应该怎样放？",
+  "options": [
+   "随便放在一起",
+   "把同一类的物体放在一起",
+   "把不同类的物体混在一起",
+   "只放一个物体"
+  ],
+  "answer": "1",
+  "explanation": "每类物体要放在一起，才能说清楚。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "2.给物体分类",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "想把分类结果记录下来，下面哪种方法最合适？",
+  "options": [
+   "用表格记录",
+   "用嘴巴说一说",
+   "用眼睛看一看",
+   "用手摸一摸"
+  ],
+  "answer": "0",
+  "explanation": "分类结果可以用表格记录，清楚又方便。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "2.给物体分类",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "分类前先确定一个标准，再按这个标准分。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "分类前先确定标准，这是分类的第一步。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "2.给物体分类",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "按一个标准分类时，可以剩下一些物体不分。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "同一标准下物体要分完，不能剩下。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "2.给物体分类",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "同一堆物体，按颜色分和按形状分，分法可能不同。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "标准不同，分法就不同。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "2.给物体分类",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "分类时把不同类的物体放在一起也没关系。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "每类物体要放在一起，才能说清楚。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "2.给物体分类",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "给物体分类前，要先确定一个______。",
+  "options": null,
+  "answer": "标准",
+  "explanation": "分类前先确定一个标准。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "2.给物体分类",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "分类结果可以用______来记录。",
+  "options": null,
+  "answer": "表格",
+  "explanation": "分类结果可以用表格记录。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "2.给物体分类",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "桌上有红、黄、蓝三种颜色的圆形和方形卡片各一张。请你说一说：按颜色分可以怎样分？按形状分又可以怎样分？",
+  "options": null,
+  "answer": "按颜色分：红色一类、黄色一类、蓝色一类；按形状分：圆形一类、方形一类。",
+  "explanation": "标准不同，分法就不同，结果也不一样。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "2.给物体分类",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用手掂一掂两个苹果，感觉一个沉一些，一个轻一些。这说明什么？",
+  "options": [
+   "用手掂一掂能大致比较物体的轻重",
+   "苹果的大小一定和轻重有关",
+   "用手掂一掂能准确知道苹果的重量",
+   "轻的苹果一定比重的苹果小"
+  ],
+  "answer": "0",
+  "explanation": "用手掂一掂只能大致比较轻重，不能准确测量。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "3.比较物体的轻重",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把两个物体分别放在天平两边，天平放平后，左边低、右边高。下面说法正确的是？",
+  "options": [
+   "左边的物体重",
+   "右边的物体重",
+   "两边一样重",
+   "无法判断哪边重"
+  ],
+  "answer": "0",
+  "explanation": "天平低的一边重，高的一边轻。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "3.比较物体的轻重",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "比较三个物体的轻重时，下面做法正确的是？",
+  "options": [
+   "先用天平称一个，再用手掂另一个",
+   "都用同一种方法比较",
+   "先看大小，再用手掂",
+   "随便选一种方法，结果都一样"
+  ],
+  "answer": "1",
+  "explanation": "比较轻重要用同一种方法，结果才可靠。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "3.比较物体的轻重",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明说：“这个皮球很重。”下面哪种说法更科学？",
+  "options": [
+   "皮球比乒乓球重",
+   "皮球是世界上最重的物体",
+   "皮球一定比所有球都重",
+   "皮球很重，不用和别的物体比"
+  ],
+  "answer": "0",
+  "explanation": "轻重是相对的，要说清楚和谁比。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "3.比较物体的轻重",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用天平比较物体轻重时，下面操作正确的是？",
+  "options": [
+   "把天平放在倾斜的桌面上",
+   "把物体放在天平托盘的一边",
+   "把天平放平，物体放在托盘中间",
+   "用手按住天平的一边再放物体"
+  ],
+  "answer": "2",
+  "explanation": "天平要放平，物体要放在托盘中间。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "3.比较物体的轻重",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用手掂一掂，能大致比较出两个物体的轻重。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "用手掂一掂可以大致比较轻重。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "3.比较物体的轻重",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "天平两边放物体，高的一边物体重。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "天平低的一边重，高的一边轻。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "3.比较物体的轻重",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "比较物体轻重要用同一种方法。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "用同一种方法比较，结果才可靠。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "3.比较物体的轻重",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "物体越大，就一定越重。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "不能只看大小判断轻重，大的物体不一定重。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "3.比较物体的轻重",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "用天平比较轻重时，天平两边放物体，低的一边物体______。",
+  "options": null,
+  "answer": "重",
+  "explanation": "天平低的一边重，高的一边轻。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "3.比较物体的轻重",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "比较物体的轻重要用______的方法。",
+  "options": null,
+  "answer": "同一种|一样",
+  "explanation": "比较轻重要用同一种方法。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "3.比较物体的轻重",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "用天平比较两个物体轻重时，应该怎样操作？",
+  "options": null,
+  "answer": "先把天平放平，再把两个物体分别放在天平两边的托盘中间，观察哪边低，低的一边物体重。",
+  "explanation": "天平要放平，物体放中间，低的一边重。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "3.比较物体的轻重",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种形状的物体能滚动？",
+  "options": [
+   "方块",
+   "球",
+   "三角形积木",
+   "长方形纸片"
+  ],
+  "answer": "1",
+  "explanation": "球和圆柱能滚动，方块不能滚动。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "4.认识物体的形状",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用积木搭高时，应该用积木的哪一面？",
+  "options": [
+   "尖尖的角",
+   "弯弯的边",
+   "平平的面",
+   "圆圆的边"
+  ],
+  "answer": "2",
+  "explanation": "搭高要用平平的面，才能放稳。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "4.认识物体的形状",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种物体摸起来是圆圆的、没有角？",
+  "options": [
+   "魔方",
+   "三角尺",
+   "皮球",
+   "书本"
+  ],
+  "answer": "2",
+  "explanation": "皮球是球，圆圆的没有角。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "4.认识物体的形状",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于同一形状的物体，下面说法正确的是？",
+  "options": [
+   "大小一定相同",
+   "大小可以不同",
+   "颜色一定相同",
+   "轻重一定相同"
+  ],
+  "answer": "1",
+  "explanation": "同一形状的物体大小可以不同。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "4.认识物体的形状",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "描述一个方形物体时，要说清楚它的什么特征？",
+  "options": [
+   "有几条边和几个角",
+   "是什么颜色",
+   "有多重",
+   "放在哪里"
+  ],
+  "answer": "0",
+  "explanation": "说形状要说出边和角的特征。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "4.认识物体的形状",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "圆柱形的物体可以滚动。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "圆柱和球都能滚动。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "4.认识物体的形状",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "三角形有三条边和三个角。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "三角形有三条边、三个角。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "4.认识物体的形状",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "所有方形的物体大小都一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "同一形状的物体大小可以不同。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "4.认识物体的形状",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用手摸一摸，可以感知物体的形状。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "摸一摸能感知物体的形状。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "4.认识物体的形状",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "球和圆柱能滚动，方块不能______。",
+  "options": null,
+  "answer": "滚动",
+  "explanation": "滚动的是球和圆柱，方块不滚。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "4.认识物体的形状",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "常见的形状有圆形、方形和______。",
+  "options": null,
+  "answer": "三角形",
+  "explanation": "常见形状有圆形、方形、三角形。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "4.认识物体的形状",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "用积木搭高时，为什么要把平平的面朝下放？",
+  "options": null,
+  "answer": "因为平平的面放得稳，搭起来不容易倒，能搭得更高。",
+  "explanation": "搭高要用平平的面，才能放稳。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "4.认识物体的形状",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把一杯水放在白纸前面，透过水能看清纸上的字。这说明水是（　）。",
+  "options": [
+   "无色的",
+   "透明的",
+   "会流动的",
+   "没有固定形状的"
+  ],
+  "answer": "1",
+  "explanation": "能透过水看清后面的字，说明水是透明的。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "5.观察一杯水",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用鼻子闻一杯水，正确的做法是（　）。",
+  "options": [
+   "把鼻子凑到杯口深吸一口气",
+   "用手把水扇到鼻子前闻",
+   "把水倒出来闻",
+   "用舌头尝一尝"
+  ],
+  "answer": "1",
+  "explanation": "闻气味要用手轻轻扇，不能凑近深吸，也不能尝。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "5.观察一杯水",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把同样多的水分别倒进圆杯和方盒，水的形状（　）。",
+  "options": [
+   "都变成圆杯的形状",
+   "都变成方盒的形状",
+   "跟着容器变，没有固定形状",
+   "一直保持原来的形状"
+  ],
+  "answer": "2",
+  "explanation": "水没有固定形状，装进什么容器就是什么形状。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "5.观察一杯水",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面关于一杯水的说法，正确的是（　）。",
+  "options": [
+   "水是白色的",
+   "水有甜味",
+   "水是透明的",
+   "水有固定的形状"
+  ],
+  "answer": "2",
+  "explanation": "水无色、无味、透明，没有固定形状。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "5.观察一杯水",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "倒水时，下面做法正确的是（　）。",
+  "options": [
+   "把杯子倒得很快",
+   "一边倒一边跑",
+   "慢慢倒，眼睛看着杯子",
+   "把水杯举得很高往下倒"
+  ],
+  "answer": "2",
+  "explanation": "水会流动，倒水要慢慢倒并看着杯子，防止洒出。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "5.观察一杯水",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水是无色、无味、透明的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是观察一杯水得出的基本特征。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "5.观察一杯水",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水有固定的形状，装在什么容器里都是圆的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "水没有固定形状，会随容器改变形状。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "5.观察一杯水",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察水时，可以用手直接伸进水里搅一搅。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "观察水要用眼睛看、鼻子闻，不能用手直接伸进水里搅。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "5.观察一杯水",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水会流动，所以倒水时要小心，慢慢倒。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "水会流动，倒水要小心，避免洒出来。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "5.观察一杯水",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "水没有固定的______，会流动。",
+  "options": null,
+  "answer": "形状",
+  "explanation": "水会随容器改变形状，没有固定形状。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "5.观察一杯水",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "观察一杯水，可以用眼睛看，还可以用鼻子______。",
+  "options": null,
+  "answer": "闻",
+  "explanation": "观察水要用眼睛看、鼻子闻。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "5.观察一杯水",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "把一杯水倒进一个方形的盒子里，水的形状会怎样？为什么？",
+  "options": null,
+  "answer": "水的形状会变成盒子的方形，因为水没有固定形状，会随容器改变形状。",
+  "explanation": "水没有固定形状，装进什么容器就是什么形状。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "5.观察一杯水",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把水和食用油分别倒在倾斜的玻璃板上，哪种液体流动得更快？",
+  "options": [
+   "食用油",
+   "水",
+   "一样快",
+   "要看玻璃板的颜色"
+  ],
+  "answer": "1",
+  "explanation": "水比食用油黏稠度小，所以水流动得更快。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "6.哪个流动得快",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "液体流动的快慢主要和它的什么特点有关？",
+  "options": [
+   "颜色深浅",
+   "黏稠程度",
+   "装液体的杯子大小",
+   "液体的温度高低"
+  ],
+  "answer": "1",
+  "explanation": "液体越黏稠，流动得越慢；越稀，流动得越快。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "6.哪个流动得快",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用同一块玻璃板比较水和油流动快慢时，下面哪种做法是公平的？",
+  "options": [
+   "先倒油，过一会儿再倒水",
+   "水和油同时倒、同时开始",
+   "油倒得多，水倒得少",
+   "把水倒在陡坡上，油倒在平坡上"
+  ],
+  "answer": "1",
+  "explanation": "公平比较要同时倒、同时开始，其他条件保持相同。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "6.哪个流动得快",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把同一杯水倒在玻璃板上，玻璃板越陡，水流动得怎样？",
+  "options": [
+   "越慢",
+   "越快",
+   "快慢不变",
+   "先变慢后变快"
+  ],
+  "answer": "1",
+  "explanation": "坡越陡，液体流得越快。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "6.哪个流动得快",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明想比较两种液体的流动快慢，下面哪个条件必须保持相同？",
+  "options": [
+   "液体的颜色",
+   "倾斜的玻璃板角度",
+   "液体的名字",
+   "观察的人是谁"
+  ],
+  "answer": "1",
+  "explanation": "公平比较要控制相同条件，倾斜角度必须一样。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "6.哪个流动得快",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "液体越黏稠，流动得越慢。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "黏稠的液体流动慢，稀的液体流动快。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "6.哪个流动得快",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "在同样的倾斜玻璃板上，食用油比水流动得快。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "水比油流动得快，因为油更黏稠。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "6.哪个流动得快",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "比较两种液体流动快慢时，可以先倒一种，再倒另一种。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "要同时倒、同时开始，才能公平比较。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "6.哪个流动得快",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "玻璃板倾斜得越陡，上面的液体流得越快。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "坡越陡，液体流得越快。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "6.哪个流动得快",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "液体流动的快慢和液体的______有关，越黏稠流动得越慢。",
+  "options": null,
+  "answer": "黏稠|黏稠度|黏稠程度",
+  "explanation": "黏稠度越大，液体流动越慢。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "6.哪个流动得快",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "在同样倾斜的玻璃板上，______比油流动得快。",
+  "options": null,
+  "answer": "水",
+  "explanation": "水的黏稠度比油小，所以流动更快。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "6.哪个流动得快",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "要公平地比较水和油哪个流动得快，实验中哪些条件要保持相同？请写出两点。",
+  "options": null,
+  "answer": "要用同样的玻璃板，倾斜角度相同，水和油要同时倒、同时开始，倒的量也要相同。",
+  "explanation": "公平比较要控制相同条件，只改变液体种类。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "6.哪个流动得快",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把一小勺白糖放进一杯水里，用筷子搅拌一会儿，白糖会怎样？",
+  "options": [
+   "沉在杯底不动",
+   "漂在水面上",
+   "溶解在水里，看不见了",
+   "变成沙子沉下去"
+  ],
+  "answer": "2",
+  "explanation": "糖放进水里会溶解，溶解后看不见颗粒。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "7.它们去哪里了",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "盐放进水里溶解后，这杯水看起来是怎样的？",
+  "options": [
+   "变得浑浊，有很多小颗粒",
+   "仍然是透明的，看不见盐粒",
+   "变成白色，像牛奶一样",
+   "水面浮着一层盐"
+  ],
+  "answer": "1",
+  "explanation": "盐溶解后水变透明，看不见颗粒。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "7.它们去哪里了",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把沙子放进水里，不搅拌，过一会儿会看到什么？",
+  "options": [
+   "沙子溶解了，水变透明",
+   "沙子浮在水面上",
+   "沙子沉到杯底",
+   "沙子变成糖一样消失"
+  ],
+  "answer": "2",
+  "explanation": "沙子不溶解，会沉到水底。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "7.它们去哪里了",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "想让盐在水里溶解得更快，下面哪种做法最好？",
+  "options": [
+   "把水倒掉一半",
+   "用筷子不停搅拌",
+   "把杯子放在一边不动",
+   "把盐放在杯口外面"
+  ],
+  "answer": "1",
+  "explanation": "搅拌能加快溶解。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "7.它们去哪里了",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明说：“盐溶解在水里就消失了，没有了。”你认为对吗？",
+  "options": [
+   "对，盐真的没有了",
+   "不对，盐还在水里，只是看不见",
+   "对，盐变成了水",
+   "不对，盐变成了空气"
+  ],
+  "answer": "1",
+  "explanation": "溶解不是消失，盐还在水里。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "7.它们去哪里了",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "糖放进水里搅拌后溶解了，水还是透明的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "糖溶解后水变透明，看不见颗粒。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "7.它们去哪里了",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "沙子放进水里搅拌后也会溶解，水会变透明。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "沙子不溶解，搅拌后仍会沉底。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "7.它们去哪里了",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "盐溶解在水里后，盐并没有消失，它还在水里。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "溶解不是消失，物质还在水里。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "7.它们去哪里了",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "比较盐和糖谁溶解得快时，一杯水多、一杯水少也可以直接比。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "比较溶解要放同样多的水。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "7.它们去哪里了",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "盐和糖放进水里会______，水变透明，看不见颗粒。",
+  "options": null,
+  "answer": "溶解",
+  "explanation": "盐和糖放进水里会溶解。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "7.它们去哪里了",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "沙子放进水里不溶解，会______到杯底。",
+  "options": null,
+  "answer": "沉|沉底",
+  "explanation": "沙子不溶解，会沉到杯底。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "7.它们去哪里了",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "做“比较盐和糖溶解快慢”的实验时，为什么要用同样多的水？",
+  "options": null,
+  "answer": "因为水一样多，才能公平比较；水多水少会影响溶解快慢，结果就不准确。",
+  "explanation": "比较溶解要放同样多的水，才公平。",
+  "unit": "第一单元 身边的物体",
+  "lesson": "7.它们去哪里了",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "在校园里，我们经常能看到哪种动物？",
+  "options": [
+   "蝴蝶",
+   "老虎",
+   "鲸鱼",
+   "企鹅"
+  ],
+  "answer": "0",
+  "explanation": "蝴蝶是校园里常见的昆虫，老虎、鲸鱼、企鹅不生活在校园。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "1.我们周围的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪句话说明动物是有生命的？",
+  "options": [
+   "动物会动",
+   "动物会呼吸",
+   "动物会生长",
+   "以上都是"
+  ],
+  "answer": "3",
+  "explanation": "会动、会呼吸、会生长都是动物的生命特征。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "1.我们周围的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种东西不是动物？",
+  "options": [
+   "蚂蚁",
+   "蜗牛",
+   "小草",
+   "麻雀"
+  ],
+  "answer": "2",
+  "explanation": "小草是植物，蚂蚁、蜗牛、麻雀都是动物。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "1.我们周围的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察校园里的小鸟时，我们应该怎么做？",
+  "options": [
+   "大声喊叫",
+   "用石头扔它",
+   "安静地看和听",
+   "把它抓回家"
+  ],
+  "answer": "2",
+  "explanation": "观察动物时要安静，不打扰、不伤害它们。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "1.我们周围的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "我们主要用身体的哪些部位来发现动物？",
+  "options": [
+   "眼睛和耳朵",
+   "手和脚",
+   "鼻子和嘴巴",
+   "牙齿和舌头"
+  ],
+  "answer": "0",
+  "explanation": "用眼睛看、耳朵听是发现动物的主要方法。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "1.我们周围的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "动物和植物一样，都是有生命的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "动物和植物都是有生命的物体。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "1.我们周围的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "植物会动，所以植物也是动物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "植物不会像动物那样自由运动，植物不是动物。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "1.我们周围的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察动物时，我们可以用手去抓它来仔细看。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "观察动物时不打扰、不伤害，不能用手抓。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "1.我们周围的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "动物会呼吸，植物不会呼吸。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "植物也会呼吸，只是方式不同。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "1.我们周围的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "动物是有生命的，它们会动，也会______。",
+  "options": null,
+  "answer": "呼吸",
+  "explanation": "呼吸是动物的生命特征之一。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "1.我们周围的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "观察动物时，我们可以用眼睛看，用耳朵______。",
+  "options": null,
+  "answer": "听",
+  "explanation": "耳朵用来听声音，帮助发现动物。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "1.我们周围的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请你说出动物和植物的两个不同之处。",
+  "options": null,
+  "answer": "动物会自由运动，植物一般不会；动物会呼吸，植物也会呼吸但方式不同；动物需要吃食物，植物自己制造养分。",
+  "explanation": "从运动、呼吸、获取养分等方面比较动物和植物的不同。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "1.我们周围的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察小蜗牛时，下面哪种做法是正确的？",
+  "options": [
+   "用手把蜗牛抓起来看",
+   "用放大镜看蜗牛的触角",
+   "大声喊叫让蜗牛爬快些",
+   "把蜗牛放进水里观察"
+  ],
+  "answer": "1",
+  "explanation": "观察动物可以用放大镜，但不能用手抓，要安静不惊吓动物。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "2.观察一种动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察一种小动物时，正确的观察顺序是：",
+  "options": [
+   "从尾巴到头",
+   "从头到尾",
+   "只看身体中间",
+   "先看脚再看头"
+  ],
+  "answer": "1",
+  "explanation": "观察动物要按从头到尾的顺序，这样不会漏掉身体部位。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "2.观察一种动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "记录小动物的样子时，最应该记录的是：",
+  "options": [
+   "它今天吃了什么",
+   "它的身体形状和颜色",
+   "它喜欢和谁玩",
+   "它住在哪个笼子里"
+  ],
+  "answer": "1",
+  "explanation": "本课要求记录动物的身体形状和颜色。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "2.观察一种动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察小动物时，我们可以用哪些感觉器官？",
+  "options": [
+   "眼睛看、耳朵听",
+   "用手摸、用嘴尝",
+   "用鼻子闻、用手抓",
+   "只用眼睛看"
+  ],
+  "answer": "0",
+  "explanation": "观察动物要用眼睛看、耳朵听，不能用手抓。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "2.观察一种动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小蜗牛身体上长着两根长长的小“角”，它们主要用来：",
+  "options": [
+   "走路",
+   "听声音",
+   "看东西和感觉",
+   "呼吸空气"
+  ],
+  "answer": "2",
+  "explanation": "蜗牛头上的触角能感觉和看东西，是身体的重要部位。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "2.观察一种动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察小动物时，要安静，不要惊吓它们。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "安静观察才不会惊吓动物，这是观察的要求。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "2.观察一种动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察蚂蚁时，可以用手把它捏起来仔细看。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "观察动物不能用手抓，以免伤害动物。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "2.观察一种动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用放大镜观察小动物，可以看得更清楚。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "放大镜能帮助看清动物的细小部位。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "2.观察一种动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察动物时，只要用眼睛看就够了，不用耳朵听。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "观察动物要用眼睛看，也要用耳朵听。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "2.观察一种动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "观察小动物时，我们可以用______来把动物看得更清楚。",
+  "options": null,
+  "answer": "放大镜",
+  "explanation": "放大镜能放大动物的细小部位，帮助观察。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "2.观察一种动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "观察动物要按从______到______的顺序进行。",
+  "options": null,
+  "answer": "头|尾",
+  "explanation": "按从头到尾的顺序观察，才不会漏掉部位。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "2.观察一种动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请说出小蜗牛身体的主要部位名称（至少三个）。",
+  "options": null,
+  "answer": "蜗牛身体主要有头、触角、壳、身体（腹足）等部位。",
+  "explanation": "说出头、触角、壳、身体等主要部位即可。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "2.观察一种动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "给蜗牛建“家”时，应该把蜗牛的家放在哪里？",
+  "options": [
+   "阳光充足的窗台上",
+   "阴暗潮湿的墙角",
+   "干燥通风的柜子里",
+   "温暖明亮的灯下"
+  ],
+  "answer": "1",
+  "explanation": "蜗牛喜欢阴暗潮湿的环境，应放在阴暗潮湿处。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "3.给蜗牛建个“家”",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蜗牛“家”的盖子应该怎样处理？",
+  "options": [
+   "用塑料膜完全封死",
+   "用玻璃盖严实",
+   "留一些小孔透气",
+   "用胶带粘紧"
+  ],
+  "answer": "2",
+  "explanation": "蜗牛的家要透气，不能密封，要留小孔。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "3.给蜗牛建个“家”",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "为了让蜗牛的家不干燥，可以在里面放什么？",
+  "options": [
+   "干沙子和石头",
+   "湿土和菜叶",
+   "干燥的棉花",
+   "小灯泡"
+  ],
+  "answer": "1",
+  "explanation": "蜗牛怕干燥，要放湿土或菜叶保持湿润。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "3.给蜗牛建个“家”",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蜗牛爬行时，身体哪一部分贴着地面移动？",
+  "options": [
+   "触角",
+   "壳",
+   "腹足",
+   "眼睛"
+  ],
+  "answer": "2",
+  "explanation": "蜗牛用腹足爬行，爬过的地方会留下痕迹。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "3.给蜗牛建个“家”",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察完蜗牛后，我们应该怎么做？",
+  "options": [
+   "把它养在盒子里不拿出来",
+   "把它放回大自然",
+   "把它放在阳光下晒",
+   "把它扔进垃圾桶"
+  ],
+  "answer": "1",
+  "explanation": "观察完要把蜗牛放回大自然，爱护小动物。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "3.给蜗牛建个“家”",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蜗牛喜欢生活在干燥明亮的地方。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "蜗牛喜欢阴暗潮湿的环境，怕干燥。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "3.给蜗牛建个“家”",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蜗牛的家要留小孔，让空气流通。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蜗牛的家要透气，不能密封。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "3.给蜗牛建个“家”",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蜗牛的身体软软的，外面有一个壳。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蜗牛有壳，身体软软的，这是它的特征。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "3.给蜗牛建个“家”",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蜗牛爬行时不会留下任何痕迹。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "蜗牛用腹足爬行，会留下一条痕迹。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "3.给蜗牛建个“家”",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "蜗牛喜欢______、潮湿的环境。",
+  "options": null,
+  "answer": "阴暗",
+  "explanation": "蜗牛喜欢阴暗潮湿的环境。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "3.给蜗牛建个“家”",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "蜗牛用______爬行，爬过的地方会留下痕迹。",
+  "options": null,
+  "answer": "腹足",
+  "explanation": "蜗牛用腹足爬行，并留下痕迹。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "3.给蜗牛建个“家”",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请说一说，给蜗牛建“家”时要注意哪些方面？",
+  "options": null,
+  "answer": "要放在阴暗潮湿的地方，家要透气不能密封，里面放湿土或菜叶保持湿润，观察完把蜗牛放回大自然。",
+  "explanation": "综合考查蜗牛家的环境、透气、湿润和放归要求。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "3.给蜗牛建个“家”",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "鱼在水中前进和转弯，主要靠什么？",
+  "options": [
+   "用鳃摆动",
+   "用鳍游泳",
+   "用鳞片划水",
+   "用嘴吹水"
+  ],
+  "answer": "1",
+  "explanation": "鱼用鳍游泳，鳍能帮助鱼前进和转弯。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "4.水中的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "鱼在水中呼吸时，用什么器官？",
+  "options": [
+   "鼻子",
+   "嘴",
+   "鳃",
+   "鳍"
+  ],
+  "answer": "2",
+  "explanation": "鱼用鳃呼吸，鳃能吸收水中的氧气。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "4.水中的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "鱼身上一片一片、排列整齐的是（　）。",
+  "options": [
+   "鳞片",
+   "鳍",
+   "鳃",
+   "尾巴"
+  ],
+  "answer": "0",
+  "explanation": "鱼身上有鳞片，鳞片能保护鱼的身体。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "4.水中的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种动物是水中的动物？",
+  "options": [
+   "麻雀",
+   "金鱼",
+   "蝴蝶",
+   "蚯蚓"
+  ],
+  "answer": "1",
+  "explanation": "金鱼生活在水中，是常见的水中动物。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "4.水中的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察水中的鱼时，正确的做法是（　）。",
+  "options": [
+   "用手把鱼捞出来看",
+   "用网把鱼捞起来",
+   "隔着鱼缸静静观察",
+   "把鱼拿出水面仔细看"
+  ],
+  "answer": "2",
+  "explanation": "观察鱼时不要用手捞出来，以免伤害鱼。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "4.水中的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "鲫鱼和金鱼都是水中的动物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "鲫鱼和金鱼都生活在水中，属于水中动物。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "4.水中的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "鱼离开水以后还能长时间正常生活。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "水中动物离不开水，离开水会死。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "4.水中的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "鱼游泳时，尾巴会左右摆动。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "鱼靠尾巴摆动来帮助游泳和改变方向。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "4.水中的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "鱼用鳍呼吸，用鳃游泳。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "鱼用鳃呼吸，用鳍游泳，不能颠倒。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "4.水中的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "鱼用______呼吸，用鳍游泳。",
+  "options": null,
+  "answer": "鳃",
+  "explanation": "鳃是鱼的呼吸器官，能吸收水中的氧气。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "4.水中的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "鱼身上有______，能保护身体。",
+  "options": null,
+  "answer": "鳞片",
+  "explanation": "鱼身上覆盖鳞片，鳞片有保护作用。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "4.水中的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "观察鱼缸里的鱼时，为什么不能用手把鱼捞出来？",
+  "options": null,
+  "answer": "因为鱼离开水会死，用手捞出来会伤害鱼，所以应隔着鱼缸静静观察。",
+  "explanation": "水中动物离不开水，观察时不能用手捞鱼。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "4.水中的动物",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蜗牛最喜欢吃下面哪种食物？",
+  "options": [
+   "菜叶",
+   "鱼",
+   "肉",
+   "面包"
+  ],
+  "answer": "0",
+  "explanation": "蜗牛吃菜叶、黄瓜等植物。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "5.它们吃什么",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "兔子主要吃什么？",
+  "options": [
+   "草和菜叶",
+   "鱼和肉",
+   "昆虫",
+   "水果"
+  ],
+  "answer": "0",
+  "explanation": "兔子吃草和菜叶，是吃植物的。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "5.它们吃什么",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "猫主要吃什么？",
+  "options": [
+   "草",
+   "菜叶",
+   "鱼和肉",
+   "水果"
+  ],
+  "answer": "2",
+  "explanation": "猫吃鱼和肉，是吃动物的。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "5.它们吃什么",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种动物和兔子吃的食物不一样？",
+  "options": [
+   "猫",
+   "牛",
+   "羊",
+   "马"
+  ],
+  "answer": "0",
+  "explanation": "猫吃鱼和肉，兔子吃植物，食物不一样。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "5.它们吃什么",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "给动物喂食时，下面做法正确的是？",
+  "options": [
+   "喂得越多越好",
+   "喂食要适量",
+   "随便喂什么都行",
+   "一次喂很多"
+  ],
+  "answer": "1",
+  "explanation": "给动物喂食要适量，不能乱喂。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "5.它们吃什么",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蜗牛吃菜叶、黄瓜等植物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蜗牛吃菜叶、黄瓜等植物。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "5.它们吃什么",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "兔子是吃动物的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "兔子吃草和菜叶，是吃植物的。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "5.它们吃什么",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "猫吃鱼和肉，是吃动物的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "猫吃鱼和肉，是吃动物的。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "5.它们吃什么",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "所有动物吃的食物都是一样的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "不同动物吃的食物不一样。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "5.它们吃什么",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "兔子吃草和菜叶，是吃______的动物。",
+  "options": null,
+  "answer": "植物",
+  "explanation": "兔子吃草和菜叶，是吃植物的。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "5.它们吃什么",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "猫吃鱼和肉，是吃______的动物。",
+  "options": null,
+  "answer": "动物",
+  "explanation": "猫吃鱼和肉，是吃动物的。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "5.它们吃什么",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "把蜗牛、兔子、猫按食性分分类，并说出它们分别吃什么。",
+  "options": null,
+  "answer": "蜗牛和兔子吃植物，是一类；猫吃动物，是另一类。蜗牛吃菜叶、黄瓜，兔子吃草和菜叶，猫吃鱼和肉。",
+  "explanation": "按食性可分为吃植物的和吃动物的。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "5.它们吃什么",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种动物会飞？",
+  "options": [
+   "金鱼",
+   "麻雀",
+   "乌龟",
+   "蜗牛"
+  ],
+  "answer": "1",
+  "explanation": "麻雀有翅膀，能在空中飞。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "6.动物联欢会",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种动物会游？",
+  "options": [
+   "蚯蚓",
+   "蝴蝶",
+   "金鱼",
+   "蚂蚁"
+  ],
+  "answer": "2",
+  "explanation": "金鱼生活在水里，用鳍游泳。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "6.动物联欢会",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种动物会爬？",
+  "options": [
+   "燕子",
+   "蜗牛",
+   "鲤鱼",
+   "蜜蜂"
+  ],
+  "answer": "1",
+  "explanation": "蜗牛靠腹足在地面慢慢爬行。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "6.动物联欢会",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "介绍一种动物时，除了说它的样子，还要说清什么？",
+  "options": [
+   "它住在哪里",
+   "它喜欢吃什么零食",
+   "它会不会说话",
+   "它的名字有几个字"
+  ],
+  "answer": "0",
+  "explanation": "介绍动物要说清它住在哪里。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "6.动物联欢会",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "在动物联欢会上表演模仿动物时，下面哪种做法最合适？",
+  "options": [
+   "模仿动物的动作和声音",
+   "大声喊动物的名字",
+   "把动物画在纸上",
+   "给动物喂食物"
+  ],
+  "answer": "0",
+  "explanation": "表演时模仿动物的动作和声音。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "6.动物联欢会",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "动物是我们的朋友，我们要爱护它们。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "动物是人类的朋友，应该爱护。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "6.动物联欢会",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蝴蝶会飞，所以它和麻雀一样属于会飞的动物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蝴蝶和麻雀都能在空中飞。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "6.动物联欢会",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "乌龟生活在水里，所以它属于会游的动物，不会爬。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "乌龟既能游，也能在陆地上爬行。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "6.动物联欢会",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "介绍动物时，只要说出它的名字就可以了，不用管它住在哪里。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "介绍动物要说清它住在哪里。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "6.动物联欢会",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "麻雀有翅膀，能在空中飞，它属于会______的动物。",
+  "options": null,
+  "answer": "飞",
+  "explanation": "麻雀靠翅膀在空中飞行。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "6.动物联欢会",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "金鱼生活在水里，用鳍在水中游动，它属于会______的动物。",
+  "options": null,
+  "answer": "游",
+  "explanation": "金鱼用鳍在水里游泳。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "6.动物联欢会",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请你介绍一种本单元学过的动物：说出它的名字、主要特征和它住在哪里。",
+  "options": null,
+  "answer": "例如：麻雀，身上有羽毛，有翅膀会飞，住在树上或屋檐下。介绍时要说出名字、特征和住处。",
+  "explanation": "介绍动物要说清名称、特征和住处。",
+  "unit": "第二单元 常见的动物",
+  "lesson": "6.动物联欢会",
+  "term": "B"
+ }
+]

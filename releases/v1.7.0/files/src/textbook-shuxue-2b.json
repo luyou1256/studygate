@@ -1,0 +1,4239 @@
+[
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "钟面上，分针走1小格，经过的时间是（　）。",
+  "options": [
+   "1时",
+   "1分",
+   "5分",
+   "60分"
+  ],
+  "answer": "1",
+  "explanation": "分针走1小格是1分。",
+  "unit": "综合与实践",
+  "lesson": "时间在哪里",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "时针从数字3走到数字5，经过的时间是（　）。",
+  "options": [
+   "2分",
+   "5时",
+   "2时",
+   "10时"
+  ],
+  "answer": "2",
+  "explanation": "时针走1大格是1时，3到5有2大格。",
+  "unit": "综合与实践",
+  "lesson": "时间在哪里",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面说法正确的是（　）。",
+  "options": [
+   "分针走1圈是60分，也就是1时",
+   "分针走1圈是12分",
+   "时针走1圈是60分",
+   "分针走1大格是1分"
+  ],
+  "answer": "0",
+  "explanation": "分针走1圈是60分，也就是1时。",
+  "unit": "综合与实践",
+  "lesson": "时间在哪里",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "1时＝60分，1分＝60秒。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "时间单位换算：1时＝60分，1分＝60秒。",
+  "unit": "综合与实践",
+  "lesson": "时间在哪里",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "钟面上时针走1小格是1分。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "时针走1大格是1时，不是1分。",
+  "unit": "综合与实践",
+  "lesson": "时间在哪里",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：60分＝______时",
+  "options": null,
+  "answer": "1",
+  "explanation": "60分＝1时。",
+  "unit": "综合与实践",
+  "lesson": "时间在哪里",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：1分＝______秒",
+  "options": null,
+  "answer": "60",
+  "explanation": "1分＝60秒。",
+  "unit": "综合与实践",
+  "lesson": "时间在哪里",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "钟面上，分针走1圈是______分。",
+  "options": null,
+  "answer": "60",
+  "explanation": "分针走1圈是60分。",
+  "unit": "综合与实践",
+  "lesson": "时间在哪里",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：45＋38＝______",
+  "options": null,
+  "answer": "83",
+  "explanation": "45＋38＝83，个位5＋8＝13，向十位进1。",
+  "unit": "综合与实践",
+  "lesson": "时间在哪里",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "钟面上，时针走1大格是______时。",
+  "options": null,
+  "answer": "1",
+  "explanation": "时针走1大格是1时。",
+  "unit": "综合与实践",
+  "lesson": "时间在哪里",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明7时30分开始读书，读了30分。他几时几分读完？",
+  "options": null,
+  "answer": "7时30分＋30分＝8时，答：他8时读完。",
+  "explanation": "30分＋30分＝60分＝1时，7时30分过1时是8时。",
+  "unit": "综合与实践",
+  "lesson": "时间在哪里",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一节课40分，课间休息10分。从8时开始上课，几时几分下课？",
+  "options": null,
+  "answer": "40分＋10分＝50分，8时＋50分＝8时50分，答：8时50分下课。",
+  "explanation": "先算上课加课间共50分，再从8时往后数50分。",
+  "unit": "综合与实践",
+  "lesson": "时间在哪里",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "画数学连环画，第一步应该做什么？",
+  "options": [
+   "先想清楚故事要讲什么",
+   "先画漂亮的边框",
+   "先涂上颜色",
+   "先写结尾"
+  ],
+  "answer": "0",
+  "explanation": "要先想清楚故事内容，再画图。",
+  "unit": "综合与实践",
+  "lesson": "数学连环画",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "连环画的图与图之间应该怎样？",
+  "options": [
+   "随便摆，好看就行",
+   "按先后顺序排好",
+   "把结尾放最前面",
+   "只画一幅图"
+  ],
+  "answer": "1",
+  "explanation": "图与图要有先后顺序，不能乱。",
+  "unit": "综合与实践",
+  "lesson": "数学连环画",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明画了3个苹果，旁边写“有5个苹果”。这样对吗？",
+  "options": [
+   "对，画得好看就行",
+   "对，文字可以随便写",
+   "不对，画面数量要和文字一致",
+   "不对，应该只写文字不画图"
+  ],
+  "answer": "2",
+  "explanation": "画面中的数量要和文字说的一致。",
+  "unit": "综合与实践",
+  "lesson": "数学连环画",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "连环画每幅图都要配一句简短的话说明意思。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "每幅图配一句简短的话，能说明图意。",
+  "unit": "综合与实践",
+  "lesson": "数学连环画",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "连环画只要有图就行，不需要开头、经过和结尾。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "连环画要有开头、经过和结尾。",
+  "unit": "综合与实践",
+  "lesson": "数学连环画",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：23＋45＝______",
+  "options": null,
+  "answer": "68",
+  "explanation": "个位3＋5＝8，十位2＋4＝6，得68。",
+  "unit": "综合与实践",
+  "lesson": "数学连环画",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：76－28＝______",
+  "options": null,
+  "answer": "48",
+  "explanation": "个位6减8不够减，退1当10，得48。",
+  "unit": "综合与实践",
+  "lesson": "数学连环画",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：7×8＝______",
+  "options": null,
+  "answer": "56",
+  "explanation": "七八五十六，所以7×8＝56。",
+  "unit": "综合与实践",
+  "lesson": "数学连环画",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：36÷6＝______",
+  "options": null,
+  "answer": "6",
+  "explanation": "六六三十六，所以36÷6＝6。",
+  "unit": "综合与实践",
+  "lesson": "数学连环画",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1时＝______分",
+  "options": null,
+  "answer": "60",
+  "explanation": "1时等于60分。",
+  "unit": "综合与实践",
+  "lesson": "数学连环画",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红画连环画：第一幅画了4个气球，第二幅又画了3个气球。两幅图一共画了几个气球？",
+  "options": null,
+  "answer": "4＋3＝7（个），答：一共画了7个气球。",
+  "explanation": "把两幅图的气球数相加，4＋3＝7。",
+  "unit": "综合与实践",
+  "lesson": "数学连环画",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小华上午8时开始画画，画了1时。他几时画完？",
+  "options": null,
+  "answer": "8时＋1时＝9时，答：他9时画完。",
+  "explanation": "开始时刻加经过时间，8时加1时是9时。",
+  "unit": "综合与实践",
+  "lesson": "数学连环画",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "钟面上有12个大格，每个大格里有几个小格？",
+  "options": [
+   "5个",
+   "10个",
+   "12个",
+   "60个"
+  ],
+  "answer": "0",
+  "explanation": "每个大格里有5个小格。",
+  "unit": "准备",
+  "lesson": "认识时间",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "分针走1小格，经过的时间是（　）。",
+  "options": [
+   "1时",
+   "1分",
+   "5分",
+   "60分"
+  ],
+  "answer": "1",
+  "explanation": "分针走1小格是1分。",
+  "unit": "准备",
+  "lesson": "认识时间",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "分针从12走到6，经过了多少分？",
+  "options": [
+   "6分",
+   "12分",
+   "30分",
+   "60分"
+  ],
+  "answer": "2",
+  "explanation": "分针走半圈是30分。",
+  "unit": "准备",
+  "lesson": "认识时间",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "1时=60分。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "1时等于60分。",
+  "unit": "准备",
+  "lesson": "认识时间",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "分针走1圈，时针正好走1大格，也就是1时。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "分针走1圈是60分，时针走1大格是1时。",
+  "unit": "准备",
+  "lesson": "认识时间",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1时=______分",
+  "options": null,
+  "answer": "60",
+  "explanation": "1时等于60分。",
+  "unit": "准备",
+  "lesson": "认识时间",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "分针走1圈是______分。",
+  "options": null,
+  "answer": "60",
+  "explanation": "分针走1圈是60分。",
+  "unit": "准备",
+  "lesson": "认识时间",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "半时是______分，分针指向______。",
+  "options": null,
+  "answer": "30|6",
+  "explanation": "半时是30分，分针指向6。",
+  "unit": "准备",
+  "lesson": "认识时间",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "分针走1大格是______分。",
+  "options": null,
+  "answer": "5",
+  "explanation": "1大格有5小格，是5分。",
+  "unit": "准备",
+  "lesson": "认识时间",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：25+37＝______",
+  "options": null,
+  "answer": "62",
+  "explanation": "25+37=62。",
+  "unit": "准备",
+  "lesson": "认识时间",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明下午3时开始看书，看了1时，他几时看完？",
+  "options": null,
+  "answer": "3+1=4（时），答：他4时看完。",
+  "explanation": "开始时间加经过时间。",
+  "unit": "准备",
+  "lesson": "认识时间",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红从家到学校要走半时，她7时出发，几时到学校？",
+  "options": null,
+  "answer": "半时是30分，7时+30分=7时30分，答：7时30分到学校。",
+  "explanation": "半时是30分，7时加30分。",
+  "unit": "准备",
+  "lesson": "认识时间",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明说：“我早上7时起床。”下面说法正确的是（　）。",
+  "options": [
+   "7时就是7时0分",
+   "7时就是7时几分",
+   "7时就是7时半",
+   "7时就是7时60分"
+  ],
+  "answer": "0",
+  "explanation": "几时就是整点，7时也就是7时0分。",
+  "unit": "准备",
+  "lesson": "我与时间的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "从8时到8时30分，经过了多长时间？（　）",
+  "options": [
+   "半分钟",
+   "半小时",
+   "30时",
+   "8时30分"
+  ],
+  "answer": "1",
+  "explanation": "8时到8时30分经过了30分，也就是半小时。",
+  "unit": "准备",
+  "lesson": "我与时间的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小红讲故事时这样说：“我先洗手，再吃饭，最后写作业。”这句话是在讲（　）。",
+  "options": [
+   "事情发生的时间",
+   "做事情用了多久",
+   "做事情的先后顺序",
+   "事情在哪里发生"
+  ],
+  "answer": "2",
+  "explanation": "“先……再……最后……”表示做事的先后顺序。",
+  "unit": "准备",
+  "lesson": "我与时间的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "“我早上7时起床，7时30分吃早饭。”这句话把时间说清楚了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "句子说清了起床和吃早饭的具体时间。",
+  "unit": "准备",
+  "lesson": "我与时间的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "从9时到9时30分，经过了半分钟。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "9时到9时30分经过了30分，是半小时。",
+  "unit": "准备",
+  "lesson": "我与时间的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：3时＝______分",
+  "options": null,
+  "answer": "180",
+  "explanation": "1时＝60分，3时就是3个60分，共180分。",
+  "unit": "准备",
+  "lesson": "我与时间的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：半小时＝______分",
+  "options": null,
+  "answer": "30",
+  "explanation": "半小时就是30分。",
+  "unit": "准备",
+  "lesson": "我与时间的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "早上7时起床，7时30分吃早饭，从起床到吃早饭经过了______分。",
+  "options": null,
+  "answer": "30",
+  "explanation": "7时到7时30分经过了30分。",
+  "unit": "准备",
+  "lesson": "我与时间的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "讲事情顺序时，常用“先……______……最后……”来说。",
+  "options": null,
+  "answer": "再",
+  "explanation": "“先……再……最后……”是讲清顺序的常用说法。",
+  "unit": "准备",
+  "lesson": "我与时间的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明早上7时起床，7时30分吃早饭。从起床到吃早饭经过了多长时间？",
+  "options": null,
+  "answer": "7时30分－7时＝30分，答：经过了30分。",
+  "explanation": "用结束时间减开始时间，得到经过的时间。",
+  "unit": "准备",
+  "lesson": "我与时间的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红先写作业用了30分，再读书用了20分，最后跳绳用了10分。她一共用了多长时间？",
+  "options": null,
+  "answer": "30＋20＋10＝60（分），答：一共用了60分。",
+  "explanation": "把三段用的时间相加，得到总时间。",
+  "unit": "准备",
+  "lesson": "我与时间的故事",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "做时间小书时，封面上应该写什么？",
+  "options": [
+   "只画一幅画",
+   "写书名和页码",
+   "写书名和作者",
+   "写页码和日期"
+  ],
+  "answer": "2",
+  "explanation": "封面要有书名，还要有作者，页码写在书页上。",
+  "unit": "准备",
+  "lesson": "我的时间小书",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "画钟面时，时针和分针应该怎么画？",
+  "options": [
+   "时针长，分针短",
+   "时针短，分针长",
+   "两根一样长",
+   "两根都短"
+  ],
+  "answer": "1",
+  "explanation": "时针短，分针长，这样才容易分清。",
+  "unit": "准备",
+  "lesson": "我的时间小书",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "时间小书里的时间应该怎样排？",
+  "options": [
+   "从晚到早排",
+   "随便排",
+   "按先后顺序排",
+   "从大到小排"
+  ],
+  "answer": "2",
+  "explanation": "时间要按先后顺序排，不能颠倒。",
+  "unit": "准备",
+  "lesson": "我的时间小书",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "时间小书的每一页都要写清一个时间点和做的事。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "每页写一个时间点和做的事，内容才清楚。",
+  "unit": "准备",
+  "lesson": "我的时间小书",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "时间小书里，配图可以和文字内容不一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "配图要和文字内容对应一致。",
+  "unit": "准备",
+  "lesson": "我的时间小书",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "7时30分，钟面上分针指向______。",
+  "options": null,
+  "answer": "6",
+  "explanation": "30分时，分针指向6。",
+  "unit": "准备",
+  "lesson": "我的时间小书",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "8时整，钟面上时针指向______。",
+  "options": null,
+  "answer": "8",
+  "explanation": "整点时，时针指向8。",
+  "unit": "准备",
+  "lesson": "我的时间小书",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "小书有5页，每页写1件事，一共写了______件事。",
+  "options": null,
+  "answer": "5",
+  "explanation": "5页每页1件事，共5件事。",
+  "unit": "准备",
+  "lesson": "我的时间小书",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：24＋35＝______",
+  "options": null,
+  "answer": "59",
+  "explanation": "个位4＋5＝9，十位2＋3＝5，得59。",
+  "unit": "准备",
+  "lesson": "我的时间小书",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：63－28＝______",
+  "options": null,
+  "answer": "35",
+  "explanation": "63减28，个位借位后13－8＝5，十位5－2＝3，得35。",
+  "unit": "准备",
+  "lesson": "我的时间小书",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明7时起床，8时吃早饭，9时做作业。他把这三件事写进时间小书，应该按什么顺序排？",
+  "options": null,
+  "answer": "按7时、8时、9时的顺序排，先起床，再吃早饭，最后做作业。",
+  "explanation": "时间要按先后顺序排列。",
+  "unit": "准备",
+  "lesson": "我的时间小书",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红的时间小书有6页，每页写1个时间点。她写完了4页，还有几页没写？",
+  "options": null,
+  "answer": "6－4＝2（页），答：还有2页没写。",
+  "explanation": "用总页数减去已写页数。",
+  "unit": "准备",
+  "lesson": "我的时间小书",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小丽要讲“我的一天”，讲前应该先做什么？",
+  "options": [
+   "先想好说什么，再按顺序讲",
+   "先请同学提问，再开始讲",
+   "想到哪里就讲到哪里",
+   "先大声喊同学的名字"
+  ],
+  "answer": "0",
+  "explanation": "讲前先想好说什么，按顺序讲。",
+  "unit": "准备",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小刚讲时间知识时说：“1时=100分。”这句话错在哪里？",
+  "options": [
+   "1时应该等于60分",
+   "1时应该等于30分",
+   "1时应该等于10分",
+   "1时应该等于24分"
+  ],
+  "answer": "0",
+  "explanation": "时间知识要用准确的词，1时=60分。",
+  "unit": "准备",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "同学在台上讲小讲堂时，我们应该怎么做？",
+  "options": [
+   "认真听，不打断别人",
+   "马上举手打断他",
+   "和同桌小声说话",
+   "低头做自己的事"
+  ],
+  "answer": "0",
+  "explanation": "听同学讲时要认真听，不打断别人。",
+  "unit": "准备",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "讲小讲堂时声音要响亮，让全班同学都听得见。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "声音响亮，全班都听得见。",
+  "unit": "准备",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "评价同学的小讲堂时，只要说缺点，不用提建议。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "评价时要说清优点，再提一条建议。",
+  "unit": "准备",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "填空：1时=______分。",
+  "options": null,
+  "answer": "60",
+  "explanation": "时间单位换算，1时=60分。",
+  "unit": "准备",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "填空：1分=______秒。",
+  "options": null,
+  "answer": "60",
+  "explanation": "1分=60秒。",
+  "unit": "准备",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：36+24=______。",
+  "options": null,
+  "answer": "60",
+  "explanation": "36+24=60。",
+  "unit": "准备",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：7×8=______。",
+  "options": null,
+  "answer": "56",
+  "explanation": "七八五十六。",
+  "unit": "准备",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：45+38=______。",
+  "options": null,
+  "answer": "83",
+  "explanation": "45+38=83。",
+  "unit": "准备",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明讲小讲堂用了25分钟，小红用了30分钟。两人一共用了多少分钟？",
+  "options": null,
+  "answer": "25+30=55（分），答：两人一共用了55分钟。",
+  "explanation": "求两人一共用的时间，用加法。",
+  "unit": "准备",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小华讲小讲堂，先讲了8分钟，又讲了9分钟。他一共讲了多少分钟？",
+  "options": null,
+  "answer": "8+9=17（分），答：他一共讲了17分钟。",
+  "explanation": "求一共讲的时间，用加法。",
+  "unit": "准备",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "17÷5=3……2，这里的余数2表示什么？",
+  "options": [
+   "商是2",
+   "平均分后剩下2",
+   "每份是2",
+   "一共分掉2"
+  ],
+  "answer": "1",
+  "explanation": "余数是平均分后剩下的部分。",
+  "unit": "一 有余数的除法",
+  "lesson": "有余数的除法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪个算式的余数写错了？",
+  "options": [
+   "14÷3=4……2",
+   "20÷6=3……2",
+   "19÷4=4……3",
+   "25÷5=4……5"
+  ],
+  "answer": "3",
+  "explanation": "余数必须比除数小，5等于除数5。",
+  "unit": "一 有余数的除法",
+  "lesson": "有余数的除法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用竖式计算23÷4，商5应该写在哪里？",
+  "options": [
+   "被除数的十位上",
+   "被除数的个位上",
+   "除数4的下面",
+   "余数3的旁边"
+  ],
+  "answer": "1",
+  "explanation": "除法竖式中商要写在被除数个位上。",
+  "unit": "一 有余数的除法",
+  "lesson": "有余数的除法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "在有余数的除法里，余数一定比除数小。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "余数必须比除数小，不能等于除数。",
+  "unit": "一 有余数的除法",
+  "lesson": "有余数的除法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "13÷4=3……1，这个算式里的余数是3。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "13÷4的商是3，余数是1。",
+  "unit": "一 有余数的除法",
+  "lesson": "有余数的除法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：17÷4=______",
+  "options": null,
+  "answer": "4……1",
+  "explanation": "4×4=16，17减16余1。",
+  "unit": "一 有余数的除法",
+  "lesson": "有余数的除法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：29÷6=______",
+  "options": null,
+  "answer": "4……5",
+  "explanation": "4×6=24，29减24余5。",
+  "unit": "一 有余数的除法",
+  "lesson": "有余数的除法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：38÷5=______",
+  "options": null,
+  "answer": "7……3",
+  "explanation": "7×5=35，38减35余3。",
+  "unit": "一 有余数的除法",
+  "lesson": "有余数的除法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "□÷7=5……□，余数最大是______。",
+  "options": null,
+  "answer": "6",
+  "explanation": "余数要比除数7小，最大是6。",
+  "unit": "一 有余数的除法",
+  "lesson": "有余数的除法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "22个苹果，每盘放4个，能放______盘，还剩______个。",
+  "options": null,
+  "answer": "5|5盘；2|5盘，2个",
+  "explanation": "22÷4=5……2，能放5盘还剩2个。",
+  "unit": "一 有余数的除法",
+  "lesson": "有余数的除法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有26个桃子，每只小猴分4个，最多能分给几只小猴？还剩几个？",
+  "options": null,
+  "answer": "26÷4=6（只）……2（个），答：最多分给6只小猴，还剩2个。",
+  "explanation": "用除法求商和余数，商是只数，余数是剩下的个数。",
+  "unit": "一 有余数的除法",
+  "lesson": "有余数的除法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买回30个鸡蛋，每盒装8个，能装满几盒？还剩几个？",
+  "options": null,
+  "answer": "30÷8=3（盒）……6（个），答：能装满3盒，还剩6个。",
+  "explanation": "30除以8，商3表示装满的盒数，余6表示剩下的个数。",
+  "unit": "一 有余数的除法",
+  "lesson": "有余数的除法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "在有余数的除法中，余数最大是（　）。",
+  "options": [
+   "除数",
+   "除数减1",
+   "除数加1",
+   "被除数减1"
+  ],
+  "answer": "1",
+  "explanation": "余数要比除数小，所以最大是除数减1。",
+  "unit": "一 有余数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个除法算式的余数是6，除数可能是（　）。",
+  "options": [
+   "6",
+   "5",
+   "7",
+   "4"
+  ],
+  "answer": "2",
+  "explanation": "余数要比除数小，除数必须大于6。",
+  "unit": "一 有余数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "有23个苹果，每盘放5个，至少需要（　）个盘子。",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "3"
+  ],
+  "answer": "1",
+  "explanation": "23÷5=4（盘）……3（个），余下的3个还要1个盘子，共5个。",
+  "unit": "一 有余数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "在有余数的除法中，余数可以比除数大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "余数必须比除数小，不能比除数大。",
+  "unit": "一 有余数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "验算有余数的除法，可以用商×除数+余数，看是否等于被除数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "被除数=商×除数+余数，可以用来验算。",
+  "unit": "一 有余数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：38÷6＝______……2",
+  "options": null,
+  "answer": "6",
+  "explanation": "6×6=36，38-36=2，商是6。",
+  "unit": "一 有余数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：29÷4＝7……______",
+  "options": null,
+  "answer": "1",
+  "explanation": "4×7=28，29-28=1，余数是1。",
+  "unit": "一 有余数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：47÷5＝______……2",
+  "options": null,
+  "answer": "9",
+  "explanation": "5×9=45，47-45=2，商是9。",
+  "unit": "一 有余数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个除法算式中，除数是8，余数最大是______。",
+  "options": null,
+  "answer": "7",
+  "explanation": "余数最大是除数减1，8-1=7。",
+  "unit": "一 有余数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "□÷7＝5……□，余数最大是______。",
+  "options": null,
+  "answer": "6",
+  "explanation": "除数是7，余数最大是7-1=6。",
+  "unit": "一 有余数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有30个桃子，每盘放4个，最多能放满几盘？还剩几个？",
+  "options": null,
+  "answer": "30÷4=7（盘）……2（个），答：最多能放满7盘，还剩2个。",
+  "explanation": "用除法计算，商是盘数，余数是剩下的个数。",
+  "unit": "一 有余数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有25人去划船，每条船最多坐6人，至少需要几条船？",
+  "options": null,
+  "answer": "25÷6=4（条）……1（人），4+1=5（条），答：至少需要5条船。",
+  "explanation": "余下1人也要1条船，所以要用4+1=5条。",
+  "unit": "一 有余数的除法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明有4支铅笔，小红的铅笔数是小明的3倍。小红有多少支铅笔？",
+  "options": [
+   "7支",
+   "12支",
+   "1支",
+   "16支"
+  ],
+  "answer": "1",
+  "explanation": "求一个数的几倍是多少，用乘法：4×3=12。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "数量间的乘除关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "有12个苹果，3个梨。苹果的个数是梨的几倍？",
+  "options": [
+   "4倍",
+   "9倍",
+   "15倍",
+   "3倍"
+  ],
+  "answer": "0",
+  "explanation": "求一个数是另一个数的几倍，用除法：12÷3=4。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "数量间的乘除关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "“倍”不是单位名称，所以算式后面不写“倍”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“倍”表示两个量的关系，不是单位名称。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "数量间的乘除关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求6是2的几倍，可以用6-2=4来算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“几倍”和“多几”不同，求几倍要用除法。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "数量间的乘除关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：5×3＝______",
+  "options": null,
+  "answer": "15",
+  "explanation": "求5的3倍是多少，用乘法计算。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "数量间的乘除关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：18÷6＝______",
+  "options": null,
+  "answer": "3",
+  "explanation": "求18是6的几倍，用除法计算。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "数量间的乘除关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：24×3＝______",
+  "options": null,
+  "answer": "72",
+  "explanation": "24×3，个位4×3=12，十位2×3=6，得72。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "数量间的乘除关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "先找准1份：红花有6朵，黄花有3个6朵，黄花是红花的______倍。",
+  "options": null,
+  "answer": "3",
+  "explanation": "红花是1份，黄花有3份，所以是3倍。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "数量间的乘除关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "8是4的______倍；4的8倍是______。",
+  "options": null,
+  "answer": "2|32",
+  "explanation": "8÷4=2；4×8=32。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "数量间的乘除关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了5个苹果，买的橘子是苹果的4倍。妈妈买了多少个橘子？",
+  "options": null,
+  "answer": "5×4=20（个），答：妈妈买了20个橘子。",
+  "explanation": "求5的4倍是多少，用乘法计算。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "数量间的乘除关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小华有15张卡片，小明有5张卡片。小华的卡片数是小明的几倍？",
+  "options": null,
+  "answer": "15÷5=3，答：小华的卡片数是小明的3倍。",
+  "explanation": "求一个数是另一个数的几倍，用除法计算。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "数量间的乘除关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 7×8=56 后，可以用下面哪个算式来检验？",
+  "options": [
+   "56÷8=7",
+   "56-8=48",
+   "56+8=64",
+   "8+7=15"
+  ],
+  "answer": "0",
+  "explanation": "乘法和除法互为逆运算，用积除以一个因数得另一个因数。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明有 6 个苹果，小红有 12 个苹果。小红是小明的几倍？",
+  "options": [
+   "12-6=6",
+   "12+6=18",
+   "12÷6=2",
+   "6×12=72"
+  ],
+  "answer": "2",
+  "explanation": "求倍数用除法，12÷6=2。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "有 4 盒铅笔，每盒 5 支。求一共有多少支，下面列式正确的是？",
+  "options": [
+   "5-4=1",
+   "5+4=9",
+   "5÷4",
+   "5×4=20"
+  ],
+  "answer": "3",
+  "explanation": "已知1份数和份数，求总数用乘法。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "“倍”不是单位，答语中不写“倍”字。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“倍”表示两个数的关系，不作单位。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求一个数是另一个数的几倍，用减法计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "求倍数用除法，比较“多几”才用减法。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：42÷6=______",
+  "options": null,
+  "answer": "7",
+  "explanation": "六七四十二，42÷6=7。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：8×9=______",
+  "options": null,
+  "answer": "72",
+  "explanation": "八九七十二，8×9=72。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：23×4=______",
+  "options": null,
+  "answer": "92",
+  "explanation": "23×4=92，个位3×4=12写2进1，十位2×4+1=9。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "15 是 5 的______倍。",
+  "options": null,
+  "answer": "3",
+  "explanation": "求倍数用除法，15÷5=3。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "有 3 份，每份 6 个，一共______个。",
+  "options": null,
+  "answer": "18",
+  "explanation": "已知1份数和份数，求总数用乘法，6×3=18。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了 4 袋苹果，每袋 6 个。一共有多少个苹果？",
+  "options": null,
+  "answer": "6×4=24（个），答：一共有24个苹果。",
+  "explanation": "已知1份数和份数，求总数用乘法。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小华有 8 张画片，小丽有 24 张画片。小丽的画片是小华的几倍？",
+  "options": null,
+  "answer": "24÷8=3，答：小丽的画片是小华的3倍。",
+  "explanation": "求倍数用除法，24÷8=3。",
+  "unit": "二 数量间的乘除关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "从右边起，第一位是（　）。",
+  "options": [
+   "个位",
+   "十位",
+   "百位",
+   "千位"
+  ],
+  "answer": "0",
+  "explanation": "从右起依次是个位、十位、百位。",
+  "unit": "三 万以内数的认识",
+  "lesson": "1000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "10个一百是（　）。",
+  "options": [
+   "一百",
+   "一千",
+   "一万",
+   "十个一"
+  ],
+  "answer": "1",
+  "explanation": "10个一百是一千。",
+  "unit": "三 万以内数的认识",
+  "lesson": "1000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "读数时，中间有0要（　）。",
+  "options": [
+   "不读",
+   "读一个零",
+   "读两个零",
+   "读三个零"
+  ],
+  "answer": "1",
+  "explanation": "读数从高位读起，中间有0要读一个零。",
+  "unit": "三 万以内数的认识",
+  "lesson": "1000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "10个十是一百。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "10个十就是一百，表述正确。",
+  "unit": "三 万以内数的认识",
+  "lesson": "1000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "写数时，哪一位没有就空着不写。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "哪一位没有要写0占位，不能空着。",
+  "unit": "三 万以内数的认识",
+  "lesson": "1000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：300＋500＝______",
+  "options": null,
+  "answer": "800",
+  "explanation": "3个百加5个百是8个百，即800。",
+  "unit": "三 万以内数的认识",
+  "lesson": "1000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：1000－600＝______",
+  "options": null,
+  "answer": "400",
+  "explanation": "10个百减6个百是4个百，即400。",
+  "unit": "三 万以内数的认识",
+  "lesson": "1000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：238＋461＝______",
+  "options": null,
+  "answer": "699",
+  "explanation": "个位8＋1＝9，十位3＋6＝9，百位2＋4＝6，得699。",
+  "unit": "三 万以内数的认识",
+  "lesson": "1000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "199后面一个数是______。",
+  "options": null,
+  "answer": "200",
+  "explanation": "199接近整百，数到200要进位。",
+  "unit": "三 万以内数的认识",
+  "lesson": "1000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "由5个百、3个十和8个一组成的数是______。",
+  "options": null,
+  "answer": "538",
+  "explanation": "百位5、十位3、个位8，写作538。",
+  "unit": "三 万以内数的认识",
+  "lesson": "1000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有3盒铅笔，每盒100支，又买了50支。他一共有多少支铅笔？",
+  "options": null,
+  "answer": "3×100=300（支），300＋50=350（支），答：一共有350支。",
+  "explanation": "先算3盒共300支，再加50支得350支。",
+  "unit": "三 万以内数的认识",
+  "lesson": "1000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一本书有200页，小红第一天看了80页，第二天看了90页。还剩多少页没看？",
+  "options": null,
+  "answer": "80＋90=170（页），200－170=30（页），答：还剩30页。",
+  "explanation": "先算两天共看170页，再用总页数减去看的页数。",
+  "unit": "三 万以内数的认识",
+  "lesson": "1000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个四位数，千位上是5，百位上是0，十位上是8，个位上是3。这个数写作（　）。",
+  "options": [
+   "5083",
+   "5803",
+   "5038",
+   "5830"
+  ],
+  "answer": "0",
+  "explanation": "百位上一个也没有，要写0占位，所以是5083。",
+  "unit": "三 万以内数的认识",
+  "lesson": "10000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各数中，读作“六千零五”的是（　）。",
+  "options": [
+   "6005",
+   "6050",
+   "6500",
+   "60005"
+  ],
+  "answer": "0",
+  "explanation": "中间的0要读一个零，末尾的0不读，6005读作六千零五。",
+  "unit": "三 万以内数的认识",
+  "lesson": "10000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "与998最接近的整千数是（　）。",
+  "options": [
+   "900",
+   "1000",
+   "990",
+   "10000"
+  ],
+  "answer": "1",
+  "explanation": "998比1000少2，最接近1000，约是1000。",
+  "unit": "三 万以内数的认识",
+  "lesson": "10000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "10个一千是一万，一万写作10000。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "10个一千就是一万，写作10000。",
+  "unit": "三 万以内数的认识",
+  "lesson": "10000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "读数时，数末尾的0也要读出来。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "读数时末尾的0不读，中间的0才读一个零。",
+  "unit": "三 万以内数的认识",
+  "lesson": "10000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "10个一千是______。",
+  "options": null,
+  "answer": "一万|10000",
+  "explanation": "10个一千合起来是一万，写作10000。",
+  "unit": "三 万以内数的认识",
+  "lesson": "10000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在数位顺序表中，万位在千位的______边。",
+  "options": null,
+  "answer": "左",
+  "explanation": "数位从右往左依次是个、十、百、千、万，万位在千位左边。",
+  "unit": "三 万以内数的认识",
+  "lesson": "10000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：3000＋5000＝______。",
+  "options": null,
+  "answer": "8000",
+  "explanation": "3个千加5个千是8个千，即8000。",
+  "unit": "三 万以内数的认识",
+  "lesson": "10000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：10000－6000＝______。",
+  "options": null,
+  "answer": "4000",
+  "explanation": "1万减6个千，剩4个千，即4000。",
+  "unit": "三 万以内数的认识",
+  "lesson": "10000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：2345＋1200＝______。",
+  "options": null,
+  "answer": "3545",
+  "explanation": "相同数位对齐相加，2345＋1200＝3545。",
+  "unit": "三 万以内数的认识",
+  "lesson": "10000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校图书室有故事书3200本，科技书比故事书少800本。科技书有多少本？",
+  "options": null,
+  "answer": "3200－800＝2400（本），答：科技书有2400本。",
+  "explanation": "求比3200少800的数，用减法计算。",
+  "unit": "三 万以内数的认识",
+  "lesson": "10000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一台电视机998元，大约是多少元？买一台电视机和一台电风扇（电风扇300元），大约一共要多少元？",
+  "options": null,
+  "answer": "998约是1000元，1000＋300＝1300（元），答：大约一共要1300元。",
+  "explanation": "998接近1000，约是1000，再与300相加。",
+  "unit": "三 万以内数的认识",
+  "lesson": "10000以内数的认识",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "300+500=（　）",
+  "options": [
+   "800",
+   "80",
+   "700",
+   "900"
+  ],
+  "answer": "0",
+  "explanation": "3个百加5个百是8个百，就是800。",
+  "unit": "三 万以内数的认识",
+  "lesson": "简单的加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "2000+3000=（　）",
+  "options": [
+   "500",
+   "5000",
+   "50000",
+   "4000"
+  ],
+  "answer": "1",
+  "explanation": "2个千加3个千是5个千，就是5000。",
+  "unit": "三 万以内数的认识",
+  "lesson": "简单的加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "500+500=（　）",
+  "options": [
+   "100",
+   "1000",
+   "10000",
+   "900"
+  ],
+  "answer": "1",
+  "explanation": "5个百加5个百是10个百，就是1000，末尾的0不能漏。",
+  "unit": "三 万以内数的认识",
+  "lesson": "简单的加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算320+40时，相同数位要对齐，先算20+40。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "几百几十加整十数，十位对齐，先算十位上的数。",
+  "unit": "三 万以内数的认识",
+  "lesson": "简单的加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "估算598+302时，可以把598看成600，302看成300，得900。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "把数看成整百数再加减，估算结果是900。",
+  "unit": "三 万以内数的认识",
+  "lesson": "简单的加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：400+600=______",
+  "options": null,
+  "answer": "1000",
+  "explanation": "4个百加6个百是10个百，即1000。",
+  "unit": "三 万以内数的认识",
+  "lesson": "简单的加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：7000-2000=______",
+  "options": null,
+  "answer": "5000",
+  "explanation": "7个千减2个千是5个千，即5000。",
+  "unit": "三 万以内数的认识",
+  "lesson": "简单的加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：450+30=______",
+  "options": null,
+  "answer": "480",
+  "explanation": "450加30，十位5+3=8，得480。",
+  "unit": "三 万以内数的认识",
+  "lesson": "简单的加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：360+50=______",
+  "options": null,
+  "answer": "410",
+  "explanation": "相同数位对齐，60+50=110，向百位进1，得410。",
+  "unit": "三 万以内数的认识",
+  "lesson": "简单的加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "验算：800-300=500，用500+______=800来检查。",
+  "options": null,
+  "answer": "300",
+  "explanation": "用和减一个加数，看是否得另一个加数。",
+  "unit": "三 万以内数的认识",
+  "lesson": "简单的加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校有300本故事书，又买来500本，现在一共有多少本？",
+  "options": null,
+  "answer": "300+500=800（本），答：现在一共有800本。",
+  "explanation": "求一共有多少本，用加法计算。",
+  "unit": "三 万以内数的认识",
+  "lesson": "简单的加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "商店有2000个气球，卖出1000个，还剩多少个？",
+  "options": null,
+  "answer": "2000-1000=1000（个），答：还剩1000个。",
+  "explanation": "求还剩多少，用减法计算。",
+  "unit": "三 万以内数的认识",
+  "lesson": "简单的加、减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "从右边起，万位是第几位？",
+  "options": [
+   "第二位",
+   "第三位",
+   "第四位",
+   "第五位"
+  ],
+  "answer": "3",
+  "explanation": "数位顺序表从右起是个、十、百、千、万，万位是第五位。",
+  "unit": "三 万以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪个数读作“三千零五”？",
+  "options": [
+   "3500",
+   "3050",
+   "3005",
+   "30005"
+  ],
+  "answer": "2",
+  "explanation": "3005中百位和十位都是0，读作三千零五。",
+  "unit": "三 万以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各数中，最大的是哪个？",
+  "options": [
+   "999",
+   "1000",
+   "998",
+   "1001"
+  ],
+  "answer": "3",
+  "explanation": "位数多的数大，1001是四位数，比三位数大。",
+  "unit": "三 万以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "读数时，中间有一个0或两个0，都只读一个“零”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "读数时中间连续的0只读一个零。",
+  "unit": "三 万以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "比较两个数的大小时，位数少的数一定小。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "位数多的数大，位数少的数小，但位数相同要从高位比。",
+  "unit": "三 万以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：6000－2000＝______",
+  "options": null,
+  "answer": "4000",
+  "explanation": "6个千减2个千是4个千，即4000。",
+  "unit": "三 万以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：420＋380＝______",
+  "options": null,
+  "answer": "800",
+  "explanation": "相同数位对齐，个位0＋0＝0，十位2＋8＝10进1，百位4＋3＋1＝8。",
+  "unit": "三 万以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "999后面一个数是______。",
+  "options": null,
+  "answer": "1000",
+  "explanation": "数数时满十进一，999加1是1000。",
+  "unit": "三 万以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1998约是______。",
+  "options": null,
+  "answer": "2000",
+  "explanation": "1998接近2000，用“约是”表示近似数。",
+  "unit": "三 万以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了1台洗衣机，价格是1998元，约是多少元？",
+  "options": null,
+  "answer": "1998约是2000元。答：约2000元。",
+  "explanation": "1998接近2000，用近似数表示。",
+  "unit": "三 万以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校有图书3000本，又买来2000本，现在一共有多少本？",
+  "options": null,
+  "answer": "3000＋2000＝5000（本），答：现在一共有5000本。",
+  "explanation": "3个千加2个千是5个千，即5000。",
+  "unit": "三 万以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 356＋278 时，个位 6＋8＝14，应该怎样写？",
+  "options": [
+   "个位写4，向十位进1",
+   "个位写14，不进位",
+   "个位写4，向百位进1",
+   "个位写1，向十位进4"
+  ],
+  "answer": "0",
+  "explanation": "个位满十要向十位进一，个位写4。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "1.加法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "竖式计算 248＋365，十位 4＋6＋1＝11，十位应写几？",
+  "options": [
+   "1",
+   "11",
+   "0",
+   "2"
+  ],
+  "answer": "0",
+  "explanation": "十位满十向百位进一，十位写1。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "1.加法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪道题的和满一千？",
+  "options": [
+   "456＋328",
+   "523＋416",
+   "387＋512",
+   "642＋359"
+  ],
+  "answer": "3",
+  "explanation": "642＋359＝1001，满一千。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "1.加法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "三位数加三位数，和一定还是三位数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "和可能满一千，变成四位数。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "1.加法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "验算加法时，可以交换两个加数的位置再算一遍。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "交换加数位置，和不变，可以验算。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "1.加法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：45＋38＝______",
+  "options": null,
+  "answer": "83",
+  "explanation": "个位5＋8＝13，向十位进1。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "1.加法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：276＋148＝______",
+  "options": null,
+  "answer": "424",
+  "explanation": "个位6＋8＝14进1，十位7＋4＋1＝12进1。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "1.加法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：358＋467＝______",
+  "options": null,
+  "answer": "825",
+  "explanation": "个位8＋7＝15进1，十位5＋6＋1＝12进1。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "1.加法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "竖式计算时，进位的数字要写在横线的______方。",
+  "options": null,
+  "answer": "上",
+  "explanation": "进位数字写在横线上方，方便记住。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "1.加法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "计算 529＋386，百位 5＋3＋1＝______。",
+  "options": null,
+  "answer": "9",
+  "explanation": "十位2＋8＋1＝11，向百位进1。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "1.加法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角有故事书 268 本，科技书 175 本。两种书一共有多少本？",
+  "options": null,
+  "answer": "268＋175＝443（本），答：一共有443本。",
+  "explanation": "把两种书的本数相加，注意进位。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "1.加法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校买来 356 个气球，又买来 289 个。一共买了多少个气球？",
+  "options": null,
+  "answer": "356＋289＝645（个），答：一共买了645个气球。",
+  "explanation": "两个数相加，个位和十位都要进位。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "1.加法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 503－278 时，个位 3 减 8 不够减，应该怎样做？",
+  "options": [
+   "向十位借 1，十位 0 变成 9，个位 13－8",
+   "向百位借 1，百位 5 变成 4，个位 13－8",
+   "把 3 和 8 交换位置再减",
+   "个位不够减就直接写 0"
+  ],
+  "answer": "0",
+  "explanation": "个位不够减，要从十位退一当十；十位是0，再向百位退一，0变9。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "2.减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 742－356 时，十位 4 退 1 后剩 3，3 减 5 不够减，应该怎样做？",
+  "options": [
+   "十位写 0，个位写 8",
+   "向百位退 1，十位变成 13，13－5＝8",
+   "十位直接写 8，百位不变",
+   "把十位的 3 和 5 交换位置再减"
+  ],
+  "answer": "1",
+  "explanation": "十位退一后要少一，不够减还要向百位退一当十。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "2.减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪道题计算时，个位和十位都要退位？",
+  "options": [
+   "456－123",
+   "508－209",
+   "630－415",
+   "789－456"
+  ],
+  "answer": "2",
+  "explanation": "630－415：个位0减5不够退位，十位3退1后剩2，2减1够减；十位不够再退，需连续退位。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "2.减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 600－247 时，个位 0 减 7 不够减，向十位退一，十位 0 变成 9。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "被减数中间有0，退位后0变9，这是正确的。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "2.减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "验算 532－187＝345 时，可以用 532＋187 看是否等于 345。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "验算减法要用差加减数，看是否等于被减数，即345＋187。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "2.减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：85－37＝______",
+  "options": null,
+  "answer": "48",
+  "explanation": "个位5减7不够，向十位退一，15－7＝8，十位7－3＝4。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "2.减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：420－160＝______",
+  "options": null,
+  "answer": "260",
+  "explanation": "相同数位对齐，个位0－0＝0，十位2－6不够向百位退一。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "2.减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：706－358＝______",
+  "options": null,
+  "answer": "348",
+  "explanation": "个位6减8不够退位，十位0变9再退一，百位7变6。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "2.减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "计算 800－456 时，百位 8 退一后变成______。",
+  "options": null,
+  "answer": "7",
+  "explanation": "百位退一给十位，8少1变成7。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "2.减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个数减去 236 得 148，这个数是______。",
+  "options": null,
+  "answer": "384",
+  "explanation": "用差加减数求被减数：148＋236＝384。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "2.减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角有 500 本书，借出 276 本，还剩多少本？",
+  "options": null,
+  "answer": "500－276＝224（本），答：还剩224本。",
+  "explanation": "用被减数减借出的本数，注意连续退位。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "2.减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈带了 600 元，买衣服用了 348 元，还剩多少元？怎样验算？",
+  "options": null,
+  "answer": "600－348＝252（元），答：还剩252元。验算：252＋348＝600。",
+  "explanation": "求剩余用减法，验算用差加减数看是否得被减数。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "2.减法",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "在加法算式中，一个加数=______。",
+  "options": [
+   "和+另一个加数",
+   "和-另一个加数",
+   "另一个加数-和",
+   "和×另一个加数"
+  ],
+  "answer": "1",
+  "explanation": "由和-一个加数=另一个加数可知。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "3.加减法各部分间的关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "在减法算式中，减数=______。",
+  "options": [
+   "被减数+差",
+   "差-被减数",
+   "被减数-差",
+   "被减数×差"
+  ],
+  "answer": "2",
+  "explanation": "减数=被减数-差。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "3.加减法各部分间的关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "已知□+356=800，□里应填______。",
+  "options": [
+   "456",
+   "444",
+   "544",
+   "1156"
+  ],
+  "answer": "1",
+  "explanation": "□=800-356=444。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "3.加减法各部分间的关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "被减数=差+减数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "减法各部分间的关系正确。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "3.加减法各部分间的关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "在加法中，和一定比两个加数都大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "加数中有0时，和不一定比加数大。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "3.加减法各部分间的关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：420+380=______",
+  "options": null,
+  "answer": "800",
+  "explanation": "420+380=800。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "3.加减法各部分间的关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：900-460=______",
+  "options": null,
+  "answer": "440",
+  "explanation": "900-460=440。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "3.加减法各部分间的关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：527+348=______",
+  "options": null,
+  "answer": "875",
+  "explanation": "527+348=875。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "3.加减法各部分间的关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "已知一个加数是275，和是600，另一个加数是______。",
+  "options": null,
+  "answer": "325",
+  "explanation": "600-275=325。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "3.加减法各部分间的关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在减法中，被减数是850，差是390，减数是______。",
+  "options": null,
+  "answer": "460",
+  "explanation": "850-390=460。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "3.加减法各部分间的关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了一件上衣和一条裤子，上衣268元，一共花了500元。裤子多少元？",
+  "options": null,
+  "answer": "500-268=232（元），答：裤子232元。",
+  "explanation": "用和减一个加数求另一个加数。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "3.加减法各部分间的关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角有故事书和科技书共720本，其中故事书有450本。科技书有多少本？",
+  "options": null,
+  "answer": "720-450=270（本），答：科技书有270本。",
+  "explanation": "总数减故事书本数得科技书本数。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "3.加减法各部分间的关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "在4×4数独中，每行、每列、每个2×2宫格里的数字都不能重复。下面说法正确的是（　）。",
+  "options": [
+   "每行可以有2个相同的数字",
+   "每列可以有2个相同的数字",
+   "每个2×2宫格里不能有重复数字",
+   "只要每行不重复，其他不用管"
+  ],
+  "answer": "2",
+  "explanation": "数独要求每行、每列、每宫都不能重复。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "数独游戏",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "某一行已经填了1、3、4，这一行还缺的数字是（　）。",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "1",
+  "explanation": "每行数字不能重复，缺的数字是2。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "数独游戏",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "填数独时，下面做法正确的是（　）。",
+  "options": [
+   "随便猜一个数填进去",
+   "先找只缺一个数的行或列",
+   "只看宫格，不看行和列",
+   "填完不用检查"
+  ],
+  "answer": "1",
+  "explanation": "先找只缺一个数的行或列，推理更可靠。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "数独游戏",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "数独中，每行、每列、每个宫格里的数字都不能重复。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是数独的基本规则。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "数独游戏",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "填数独时，只要每行不重复，就可以不用检查每列和每宫。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "填完要检查每行、每列和每宫。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "数独游戏",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：360＋240＝______",
+  "options": null,
+  "answer": "600",
+  "explanation": "36个十加24个十是60个十，即600。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "数独游戏",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：800－350＝______",
+  "options": null,
+  "answer": "450",
+  "explanation": "800减300得500，再减50得450。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "数独游戏",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：456＋278＝______",
+  "options": null,
+  "answer": "734",
+  "explanation": "个位6＋8＝14，向十位进1，结果是734。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "数独游戏",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "某一行已有1、2、4，这一行还缺的数字是______。",
+  "options": null,
+  "answer": "3",
+  "explanation": "每行数字不重复，缺的数字是3。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "数独游戏",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "3×4的宫格里已有1、2、3，这个宫格还缺的数字是______。",
+  "options": null,
+  "answer": "4",
+  "explanation": "宫格内数字不重复，缺的数字是4。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "数独游戏",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有356元，买书用了128元，还剩多少元？",
+  "options": null,
+  "answer": "356－128＝228（元），答：还剩228元。",
+  "explanation": "用总钱数减去用去的钱数。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "数独游戏",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角有425本书，又买来196本，现在一共有多少本？",
+  "options": null,
+  "answer": "425＋196＝621（本），答：现在一共有621本。",
+  "explanation": "把原来的本数加上新买的本数。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "数独游戏",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 356+287 时，个位 6+7=13，写 3 向十位进 1。十位 5+8+1=14，写 4 向百位进 1。百位 3+2+1=6。结果是（ ）。",
+  "options": [
+   "643",
+   "633",
+   "743",
+   "644"
+  ],
+  "answer": "0",
+  "explanation": "进位要加上，百位3+2+1=6，得643。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 502-278 时，个位 2 减 8 不够减，从十位借 1，十位是 0，要先从百位借 1。个位变成 12-8=4，十位变成 9-7=2，百位 4-2=2。结果是（ ）。",
+  "options": [
+   "224",
+   "234",
+   "324",
+   "226"
+  ],
+  "answer": "0",
+  "explanation": "退位后十位是9，9-7=2，得224。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "估算 398+205 的结果，最接近（ ）。",
+  "options": [
+   "500",
+   "600",
+   "700",
+   "400"
+  ],
+  "answer": "1",
+  "explanation": "398≈400，205≈200，和约600。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算加法竖式时，哪一位相加满十，就要向前一位进 1。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "加法进位规则：满十进一。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算减法竖式时，哪一位不够减，从前一位借 1 后，前一位不用减 1。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "借1后前一位要减1，否则会算错。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：45+38=______",
+  "options": null,
+  "answer": "83",
+  "explanation": "45+38=83，个位5+8=13进1。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：72-46=______",
+  "options": null,
+  "answer": "26",
+  "explanation": "72-46=26，个位2减6不够减，退位。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：356+247=______",
+  "options": null,
+  "answer": "603",
+  "explanation": "356+247=603，个位6+7=13进1。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：600-358=______",
+  "options": null,
+  "answer": "242",
+  "explanation": "600-358=242，连续退位要细心。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "验算 435+278=713，可以用 713-278，结果是______。",
+  "options": null,
+  "answer": "435",
+  "explanation": "和减一个加数等于另一个加数。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了一件上衣 268 元，一条裤子 156 元。妈妈一共花了多少钱？",
+  "options": null,
+  "answer": "268+156=424（元），答：一共花了424元。",
+  "explanation": "求一共花多少钱，用加法计算。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角有 500 本书，借出 237 本。还剩多少本？",
+  "options": null,
+  "answer": "500-237=263（本），答：还剩263本。",
+  "explanation": "求还剩多少本，用减法计算。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "讲连环画时，怎样说才清楚？",
+  "options": [
+   "想到哪页就讲哪页",
+   "按页码顺序一页一页讲",
+   "只讲最后一页",
+   "先讲结尾再讲开头"
+  ],
+  "answer": "1",
+  "explanation": "按页码顺序讲，别人才能听明白。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "连环画分享会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用“先……再……最后……”说过程，哪个说法对？",
+  "options": [
+   "先洗手，再吃饭，最后擦嘴",
+   "先擦嘴，再洗手，最后吃饭",
+   "先吃饭，再洗手，最后擦嘴",
+   "先擦嘴，再吃饭，最后洗手"
+  ],
+  "answer": "0",
+  "explanation": "顺序要符合事情发生的先后。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "连环画分享会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "看图说话时，下面哪句说得好？",
+  "options": [
+   "图上有东西",
+   "小明在看书",
+   "小明坐在椅子上，低头认真看书",
+   "小明很好"
+  ],
+  "answer": "2",
+  "explanation": "说出人物和动作，内容才具体。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "连环画分享会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "别人发言时，要认真听，不打断。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "倾听时不打断是分享会的好习惯。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "连环画分享会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "分享连环画时，声音越小越好。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "分享时声音要响亮，大家才听得清。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "连环画分享会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：356＋248＝______",
+  "options": null,
+  "answer": "604",
+  "explanation": "个位6＋8＝14，十位5＋4＋1＝10，百位3＋2＋1＝6。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "连环画分享会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：702－358＝______",
+  "options": null,
+  "answer": "344",
+  "explanation": "个位2减8不够减，向十位借1，结果是344。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "连环画分享会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：400＋500＝______",
+  "options": null,
+  "answer": "900",
+  "explanation": "4个百加5个百是9个百，即900。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "连环画分享会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：860－60＝______",
+  "options": null,
+  "answer": "800",
+  "explanation": "86个十减6个十是80个十，即800。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "连环画分享会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "讲连环画时，要按______的顺序讲。",
+  "options": null,
+  "answer": "页码|顺序",
+  "explanation": "按页码顺序讲，内容才连贯清楚。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "连环画分享会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红有故事书128本，小明有95本。两人一共有多少本？",
+  "options": null,
+  "answer": "128＋95＝223（本），答：两人一共有223本。",
+  "explanation": "求一共多少本，用加法计算。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "连环画分享会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角有故事书350本，借出128本，还剩多少本？",
+  "options": null,
+  "answer": "350－128＝222（本），答：还剩222本。",
+  "explanation": "求还剩多少本，用减法计算。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "连环画分享会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "画一幅画之前，我们应该先做什么？",
+  "options": [
+   "先想好画什么",
+   "直接开始画",
+   "先涂颜色",
+   "先数数"
+  ],
+  "answer": "0",
+  "explanation": "画图前先想好画什么，才能画得更好。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "我是小画家",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用简单图形组合成图案时，下面哪种做法是对的？",
+  "options": [
+   "把图形随便乱放",
+   "用圆形和三角形拼成小房子",
+   "只用一种图形",
+   "把图形涂成黑色"
+  ],
+  "answer": "1",
+  "explanation": "简单图形组合可以拼出有趣的图案。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "我是小画家",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "画中数量要数清楚再写，下面哪种做法正确？",
+  "options": [
+   "大概估一估",
+   "数一遍就写",
+   "数两遍再写",
+   "不用数直接写"
+  ],
+  "answer": "2",
+  "explanation": "数清楚再写，可以避免写错数量。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "我是小画家",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "展示作品时，要完整地介绍自己画了什么、有几个。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "完整介绍作品是展示的重要要求。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "我是小画家",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "颜色搭配越杂乱越好看。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "颜色搭配要协调，不能杂乱。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "我是小画家",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：35 + 24 = ______",
+  "options": null,
+  "answer": "59",
+  "explanation": "35加24，个位5+4=9，十位3+2=5，得59。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "我是小画家",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：78 - 36 = ______",
+  "options": null,
+  "answer": "42",
+  "explanation": "78减36，个位8-6=2，十位7-3=4，得42。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "我是小画家",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：245 + 137 = ______",
+  "options": null,
+  "answer": "382",
+  "explanation": "245加137，个位5+7=12写2进1，十位4+3+1=8，百位2+1=3，得382。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "我是小画家",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：500 - 268 = ______",
+  "options": null,
+  "answer": "232",
+  "explanation": "500减268，个位0减8不够借位，得232。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "我是小画家",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "画中一共有______个三角形。（图中有3个三角形）",
+  "options": null,
+  "answer": "3",
+  "explanation": "数清楚图中的三角形个数是3个。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "我是小画家",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明画了4朵花，每朵花有5个花瓣。他一共画了多少个花瓣？",
+  "options": null,
+  "answer": "4×5=20（个），答：一共画了20个花瓣。",
+  "explanation": "求4个5是多少，用乘法计算。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "我是小画家",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红画了12个圆，小刚画了8个圆。两人一共画了多少个圆？",
+  "options": null,
+  "answer": "12+8=20（个），答：两人一共画了20个圆。",
+  "explanation": "求两人一共画的数量，用加法计算。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "我是小画家",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "讲故事时，最应该先讲清楚什么？",
+  "options": [
+   "故事的道理",
+   "时间、地点和人物",
+   "自己的感受",
+   "故事的结尾"
+  ],
+  "answer": "1",
+  "explanation": "讲故事要先交代时间、地点、人物。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "小小故事会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "讲一个故事，下面哪种顺序最合适？",
+  "options": [
+   "结果—起因—经过",
+   "经过—起因—结果",
+   "起因—经过—结果",
+   "起因—结果—经过"
+  ],
+  "answer": "2",
+  "explanation": "故事应按起因、经过、结果的顺序讲。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "小小故事会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "听同学讲故事时，怎样做最好？",
+  "options": [
+   "边听边想别的事",
+   "认真听，记住要点",
+   "马上打断他提问",
+   "只记住故事的名字"
+  ],
+  "answer": "1",
+  "explanation": "听故事要认真，能复述要点。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "小小故事会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "讲故事时加上动作和表情，会让故事更生动。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "动作和表情能让讲述更生动。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "小小故事会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "讲故事时声音越小越好，这样才显得认真。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "讲故事要声音响亮，让大家都听清。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "小小故事会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：300＋500＝______",
+  "options": null,
+  "answer": "800",
+  "explanation": "3个百加5个百是8个百。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "小小故事会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：900－400＝______",
+  "options": null,
+  "answer": "500",
+  "explanation": "9个百减4个百是5个百。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "小小故事会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：356＋247＝______",
+  "options": null,
+  "answer": "603",
+  "explanation": "个位6＋7＝13，向十位进1。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "小小故事会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按规律填数：120、220、320、______、520。",
+  "options": null,
+  "answer": "420",
+  "explanation": "每次增加100。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "小小故事会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明讲故事用了8分钟，小红用了6分钟。两人一共用了多少分钟？",
+  "options": null,
+  "answer": "8＋6＝14（分钟），答：两人一共用了14分钟。",
+  "explanation": "求一共用多少分钟，用加法。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "小小故事会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "故事会共有48人参加，其中男生20人，女生有多少人？",
+  "options": null,
+  "answer": "48－20＝28（人），答：女生有28人。",
+  "explanation": "总人数减去男生人数就是女生人数。",
+  "unit": "四 万以内的加法和减法",
+  "lesson": "小小故事会",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 36÷6 时，想哪句乘法口诀？",
+  "options": [
+   "五六三十",
+   "六六三十六",
+   "四九三十六",
+   "三六十八"
+  ],
+  "answer": "1",
+  "explanation": "因为 6×6=36，所以 36÷6=6。",
+  "unit": "五 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪个数中的“0”要读出来？",
+  "options": [
+   "3005",
+   "3500",
+   "3050",
+   "5300"
+  ],
+  "answer": "0",
+  "explanation": "3005 中间的 0 要读作“三千零五”。",
+  "unit": "五 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "比较 999 和 1000，哪个大？",
+  "options": [
+   "999 大",
+   "1000 大",
+   "一样大",
+   "不能比较"
+  ],
+  "answer": "1",
+  "explanation": "四位数比三位数大，所以 1000 大。",
+  "unit": "五 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "在有余数的除法里，余数可以比除数大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "余数必须比除数小，不能比除数大。",
+  "unit": "五 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 24÷4 时，可以想乘法口诀“四六二十四”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "除法是乘法的逆运算，想乘法算除法。",
+  "unit": "五 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：42÷7＝______",
+  "options": null,
+  "answer": "6",
+  "explanation": "想 7×6=42，所以 42÷7=6。",
+  "unit": "五 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：8×9＝______",
+  "options": null,
+  "answer": "72",
+  "explanation": "八九七十二，所以 8×9=72。",
+  "unit": "五 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：356＋278＝______",
+  "options": null,
+  "answer": "634",
+  "explanation": "个位 6+8=14 进 1，十位 5+7+1=13 进 1，百位 3+2+1=6。",
+  "unit": "五 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在有余数的除法中，除数是 7，余数最大是______。",
+  "options": null,
+  "answer": "6",
+  "explanation": "余数必须比除数小，比 7 小的最大数是 6。",
+  "unit": "五 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个数由 5 个千、3 个十和 8 个一组成，这个数写作______。",
+  "options": null,
+  "answer": "5038",
+  "explanation": "千位是 5，百位是 0，十位是 3，个位是 8。",
+  "unit": "五 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有 24 个苹果，平均分给 4 个小朋友，每个小朋友分几个？",
+  "options": null,
+  "answer": "24÷4=6（个），答：每个小朋友分6个。",
+  "explanation": "求每份是多少，用除法计算。",
+  "unit": "五 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盒装 6 个鸡蛋，4 盒一共装多少个鸡蛋？",
+  "options": null,
+  "answer": "6×4=24（个），答：一共装24个鸡蛋。",
+  "explanation": "求总数，用乘法计算。",
+  "unit": "五 复习与关联",
+  "lesson": "整理复习",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各数中，一个零也不读的是（　）。",
+  "options": [
+   "3004",
+   "3400",
+   "3040",
+   "4003"
+  ],
+  "answer": "1",
+  "explanation": "3400末尾的0不读，3400读作三千四百。",
+  "unit": "五 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算5000－2000时，可以想（　）。",
+  "options": [
+   "5个千减2个千得3个千",
+   "5个百减2个百得3个百",
+   "5个十减2个十得3个十",
+   "5个一减2个一得3个一"
+  ],
+  "answer": "0",
+  "explanation": "5000是5个千，2000是2个千，相减得3个千。",
+  "unit": "五 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用竖式计算有余数的除法时，商应该写在（　）。",
+  "options": [
+   "被除数十位的上面",
+   "被除数个位的上面",
+   "被除数个位的下面",
+   "被除数个位的右边"
+  ],
+  "answer": "1",
+  "explanation": "有余数除法竖式中，商要对齐被除数的个位。",
+  "unit": "五 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "读6008时，中间的0要读出来，读作六千零八。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "6008中间只有一个0，要读作六千零八。",
+  "unit": "五 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "写四千零五十时，可以写成405，末尾的0不用写。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "写数时末尾的0不能漏写，四千零五十应写作4050。",
+  "unit": "五 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：3000＋4000＝______",
+  "options": null,
+  "answer": "7000",
+  "explanation": "3个千加4个千是7个千，即7000。",
+  "unit": "五 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：8000－5000＝______",
+  "options": null,
+  "answer": "3000",
+  "explanation": "8个千减5个千是3个千，即3000。",
+  "unit": "五 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：23÷4＝______……______",
+  "options": null,
+  "answer": "5……3|5余3",
+  "explanation": "23÷4商5余3，商要对齐个位。",
+  "unit": "五 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个数由5个千和3个十组成，这个数写作______。",
+  "options": null,
+  "answer": "5030",
+  "explanation": "5个千是5000，3个十是30，合起来是5030。",
+  "unit": "五 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "验算：商×除数＋余数＝______。",
+  "options": null,
+  "answer": "被除数",
+  "explanation": "有余数除法的验算方法是商×除数＋余数＝被除数。",
+  "unit": "五 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了3袋苹果，每袋8个，平均分给4个小朋友，每个小朋友分几个？还剩几个？",
+  "options": null,
+  "answer": "3×8=24（个），24÷4=6（个），答：每个小朋友分6个，还剩0个。",
+  "explanation": "先求苹果总数，再平均分，24÷4=6没有余数。",
+  "unit": "五 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校有2000本图书，借出800本，还剩多少本？",
+  "options": null,
+  "answer": "2000－800=1200（本），答：还剩1200本。",
+  "explanation": "2个千减8个百，2000－800=1200。",
+  "unit": "五 复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "每盒有6个鸡蛋，4盒一共有多少个？下面列式正确的是（　）。",
+  "options": [
+   "6＋4",
+   "6×4",
+   "6÷4",
+   "4－6"
+  ],
+  "answer": "1",
+  "explanation": "求4个6相加，用乘法6×4。",
+  "unit": "五 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "有18个苹果，平均分给3个小朋友，每人分几个？下面列式正确的是（　）。",
+  "options": [
+   "18×3",
+   "18＋3",
+   "18÷3",
+   "18－3"
+  ],
+  "answer": "2",
+  "explanation": "求平均分，用除法18÷3。",
+  "unit": "五 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明有12本书，小红有8本书。小明比小红多几本？下面列式正确的是（　）。",
+  "options": [
+   "12＋8",
+   "12－8",
+   "12×8",
+   "8－12"
+  ],
+  "answer": "1",
+  "explanation": "求一个数比另一个数多几，用减法。",
+  "unit": "五 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求“比8多5的数”，要用加法计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "求比一个数多几的数，用加法8＋5。",
+  "unit": "五 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "把20个桃子平均分给4只猴子，每只猴子分5个，列式是20×4。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "平均分用除法，应列20÷4。",
+  "unit": "五 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：7×5＝______",
+  "options": null,
+  "answer": "35",
+  "explanation": "五七三十五，7×5＝35。",
+  "unit": "五 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：36÷6＝______",
+  "options": null,
+  "answer": "6",
+  "explanation": "六六三十六，36÷6＝6。",
+  "unit": "五 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：48÷5＝______……______",
+  "options": null,
+  "answer": "9……3|9余3|9……3个",
+  "explanation": "48÷5商9余3，商是份数，余数是剩下。",
+  "unit": "五 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "每份有4个，5份一共有______个。",
+  "options": null,
+  "answer": "20",
+  "explanation": "每份数×份数＝总数，4×5＝20。",
+  "unit": "五 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "15比9多______。",
+  "options": null,
+  "answer": "6",
+  "explanation": "求一个数比另一个数多几，用15－9＝6。",
+  "unit": "五 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了3袋苹果，每袋8个。吃掉5个后，还剩多少个？",
+  "options": null,
+  "answer": "3×8＝24（个），24－5＝19（个），答：还剩19个。",
+  "explanation": "先求总数，再求剩下，两步问题先找中间问题。",
+  "unit": "五 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有23个气球，每5个扎成一束，可以扎几束？还剩几个？",
+  "options": null,
+  "answer": "23÷5＝4（束）……3（个），答：可以扎4束，还剩3个。",
+  "explanation": "商是份数，余数是剩下，23÷5商4余3。",
+  "unit": "五 复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "每盒有8支彩笔，买3盒，一共多少支？列式正确的是（　）。",
+  "options": [
+   "8＋3",
+   "8×3",
+   "8－3",
+   "3＋3＋3"
+  ],
+  "answer": "1",
+  "explanation": "“每盒8支，买3盒”求一共，用乘法8×3。",
+  "unit": "五 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把24个苹果平均分给6个小朋友，每人分几个？列式正确的是（　）。",
+  "options": [
+   "24＋6",
+   "24－6",
+   "24÷6",
+   "24×6"
+  ],
+  "answer": "2",
+  "explanation": "“平均分”用除法，24÷6=4。",
+  "unit": "五 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "有25人租车，每辆车坐6人，至少需要几辆车？",
+  "options": [
+   "4辆",
+   "5辆",
+   "6辆",
+   "7辆"
+  ],
+  "answer": "1",
+  "explanation": "25÷6=4（辆）……1（人），余下1人还要1辆，共5辆。",
+  "unit": "五 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "估算398＋205时，可以把398看成400，205看成200，得600。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "估算把数看成整百数再算，400＋200=600。",
+  "unit": "五 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "有32人坐船，每船坐5人，32÷5=6（条）……2（人），所以租6条船就够了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "余下2人也要租1条船，应租7条。",
+  "unit": "五 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：7×8＝______",
+  "options": null,
+  "answer": "56",
+  "explanation": "七八五十六。",
+  "unit": "五 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：63÷9＝______",
+  "options": null,
+  "answer": "7",
+  "explanation": "七九六十三，63÷9=7。",
+  "unit": "五 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：48＋27＝______",
+  "options": null,
+  "answer": "75",
+  "explanation": "个位8＋7=15，向十位进1，得75。",
+  "unit": "五 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "估算：把503看成______，再算503＋298≈800。",
+  "options": null,
+  "answer": "500",
+  "explanation": "503接近整百数500。",
+  "unit": "五 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "有20个桃子，每盘放4个，可以放______盘。",
+  "options": null,
+  "answer": "5",
+  "explanation": "20÷4=5（盘）。",
+  "unit": "五 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有35元，买一本故事书用了18元，还剩多少元？",
+  "options": null,
+  "answer": "35－18＝17（元），答：还剩17元。",
+  "explanation": "求“还剩”用减法，35－18=17。",
+  "unit": "五 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ },
+ {
+  "grade": 2,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有38人去划船，每条船坐6人，至少要租几条船？",
+  "options": null,
+  "answer": "38÷6＝6（条）……2（人），6＋1＝7（条），答：至少要租7条船。",
+  "explanation": "有余数要再加1份，共7条船。",
+  "unit": "五 复习与关联",
+  "lesson": "应用提升",
+  "term": "B"
+ }
+]
