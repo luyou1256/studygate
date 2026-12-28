@@ -1,0 +1,4883 @@
+[
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问新同学的姓名，应该说：",
+  "options": [
+   "What's your name?",
+   "What's my name?",
+   "Nice to meet you.",
+   "This is my friend."
+  ],
+  "answer": "0",
+  "explanation": "询问对方姓名用 What's your name?",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's talk 问候与介绍朋友",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "初次见面，对方说 Nice to meet you.，你应回答：",
+  "options": [
+   "Nice to meet you.",
+   "Nice to meet you too.",
+   "Thank you.",
+   "What's your name?"
+  ],
+  "answer": "1",
+  "explanation": "回应初次见面用 Nice to meet you too.，too 放句末。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's talk 问候与介绍朋友",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "介绍朋友给同学认识，应该说：",
+  "options": [
+   "This is my friend, Amy.",
+   "This is your friend, Amy.",
+   "What's your name, Amy?",
+   "Nice to meet you, Amy."
+  ],
+  "answer": "0",
+  "explanation": "介绍朋友用 This is my friend...",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's talk 问候与介绍朋友",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出书写正确的一项：",
+  "options": [
+   "this is my friend, amy.",
+   "This is my friend, Amy.",
+   "This is my friend, AMY.",
+   "This is my Friend, Amy."
+  ],
+  "answer": "1",
+  "explanation": "人名首字母大写，句首字母大写，如 Amy。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's talk 问候与介绍朋友",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Nice to meet you too.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "too 放在句末，表达“我也很高兴见到你”。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's talk 问候与介绍朋友",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：What's my name? 可以用来询问对方姓名。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "询问对方姓名应用 your，不能用 my。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's talk 问候与介绍朋友",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：这是我的朋友迈克。This is my ______, Mike.",
+  "options": null,
+  "answer": "friend",
+  "explanation": "介绍朋友用 This is my friend...",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's talk 问候与介绍朋友",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Nice to meet ______ (you).",
+  "options": null,
+  "answer": "you",
+  "explanation": "Nice to meet you. 是初次见面的固定表达。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's talk 问候与介绍朋友",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全单词：What's your n______?",
+  "options": null,
+  "answer": "ame",
+  "explanation": "name 意为“名字”，询问姓名用 What's your name?",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's talk 问候与介绍朋友",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：很高兴见到你。Nice to ______ you.",
+  "options": null,
+  "answer": "meet",
+  "explanation": "Nice to meet you. 是初次见面的问候语。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's talk 问候与介绍朋友",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / This / friend / my / Amy",
+  "options": null,
+  "answer": "This is my friend Amy.",
+  "explanation": "介绍朋友用 This is my friend...",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's talk 问候与介绍朋友",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：新同学对你说 Nice to meet you.，请写出你的回答。",
+  "options": null,
+  "answer": "Nice to meet you too.",
+  "explanation": "回应初次见面用 Nice to meet you too.，too 放句末。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's talk 问候与介绍朋友",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 tall 意思相反的词。",
+  "options": [
+   "short",
+   "thin",
+   "strong",
+   "big"
+  ],
+  "answer": "0",
+  "explanation": "tall 意为“高的”，其反义词是 short“矮的”。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's learn 描述朋友外貌特征",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My friend is a girl. ______ is thin.",
+  "options": [
+   "He",
+   "She",
+   "It",
+   "They"
+  ],
+  "answer": "1",
+  "explanation": "friend 是女孩，用 She 指代，且 be 动词用 is。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's learn 描述朋友外貌特征",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "看图片：一个男孩很强壮。哪句话正确？",
+  "options": [
+   "He is strong.",
+   "He strong.",
+   "She is strong.",
+   "He are strong."
+  ],
+  "answer": "0",
+  "explanation": "男孩用 He，形容词 strong 前要有 be 动词 is。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's learn 描述朋友外貌特征",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Who is that boy? —______ my friend.",
+  "options": [
+   "He is",
+   "She is",
+   "It is",
+   "They are"
+  ],
+  "answer": "0",
+  "explanation": "boy 是男孩，用 He is 介绍朋友。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's learn 描述朋友外貌特征",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She is a tall girl.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "girl 用 She 指代，tall 前有 be 动词 is，句子正确。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's learn 描述朋友外貌特征",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：My friend is short and thin. He are strong.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "He 后面应接 is，不能用 are。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's learn 描述朋友外貌特征",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：高的 t______",
+  "options": null,
+  "answer": "tall",
+  "explanation": "“高的”英文是 tall。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's learn 描述朋友外貌特征",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She ______ (be) thin.",
+  "options": null,
+  "answer": "is",
+  "explanation": "She 后面 be 动词用 is。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's learn 描述朋友外貌特征",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：他是强壮的。He is ______.",
+  "options": null,
+  "answer": "strong",
+  "explanation": "“强壮的”英文是 strong。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's learn 描述朋友外貌特征",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I have two ______ (friend).",
+  "options": null,
+  "answer": "friends",
+  "explanation": "two 后接可数名词复数 friends。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's learn 描述朋友外貌特征",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / He / strong / .",
+  "options": null,
+  "answer": "He is strong.",
+  "explanation": "主语 He 后接 be 动词 is，再接形容词 strong。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's learn 描述朋友外貌特征",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据情景回答：别人问 Who is that girl? 她是你的朋友，她很瘦。请用英文回答。",
+  "options": null,
+  "answer": "She is my friend. She is thin.",
+  "explanation": "girl 用 She 指代，描述外貌用 She is thin.",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part A Let's learn 描述朋友外貌特征",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What's she like? —She is ______.",
+  "options": [
+   "kind",
+   "kinds",
+   "a kind",
+   "kindly"
+  ],
+  "answer": "0",
+  "explanation": "What's she like? 问性格，be 动词后用形容词 kind。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's talk 谈论朋友的性格与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Tom is very ______. He often helps his classmates.",
+  "options": [
+   "quiet",
+   "friendly",
+   "friendlys",
+   "friend"
+  ],
+  "answer": "1",
+  "explanation": "friendly 意为“友好的”，符合“经常帮助同学”的语境。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's talk 谈论朋友的性格与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What does your brother like? —He ______ music.",
+  "options": [
+   "like",
+   "likes",
+   "liking",
+   "is like"
+  ],
+  "answer": "1",
+  "explanation": "主语 He 是第三人称单数，like 作“喜欢”时要加 s。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's talk 谈论朋友的性格与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What's your friend like? —______",
+  "options": [
+   "He likes football.",
+   "He is quiet.",
+   "He is ten.",
+   "He likes apples."
+  ],
+  "answer": "1",
+  "explanation": "What's he like? 询问性格，应回答 He is quiet.",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's talk 谈论朋友的性格与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断正误：She is friendly.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "friendly 拼写正确，意为“友好的”，句子正确。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's talk 谈论朋友的性格与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断正误：He like music.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语 He 是第三人称单数，like 应加 s，改为 likes。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's talk 谈论朋友的性格与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Amy ______ (like) singing.",
+  "options": null,
+  "answer": "likes",
+  "explanation": "主语 Amy 是第三人称单数，动词 like 加 s。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's talk 谈论朋友的性格与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：友好的 fr______ly",
+  "options": null,
+  "answer": "iend",
+  "explanation": "friendly 的拼写是 f-r-i-e-n-d-l-y。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's talk 谈论朋友的性格与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "—What's he like? —He is ______ (安静的).",
+  "options": null,
+  "answer": "quiet",
+  "explanation": "quiet 意为“安静的”，用于回答性格提问。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's talk 谈论朋友的性格与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My sister ______ (like) drawing.",
+  "options": null,
+  "answer": "likes",
+  "explanation": "主语 My sister 是第三人称单数，like 加 s。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's talk 谈论朋友的性格与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据中文完成句子：他喜欢打篮球。He ______ ______ basketball.",
+  "options": null,
+  "answer": "He likes playing basketball.|He likes to play basketball.",
+  "explanation": "like 作“喜欢”时，第三人称单数加 s，后接动名词或不定式。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's talk 谈论朋友的性格与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：like, is, she, what (?)",
+  "options": null,
+  "answer": "What is she like?",
+  "explanation": "What's she like? 是询问性格的固定句型。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's talk 谈论朋友的性格与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子。",
+  "options": [
+   "We both like play football.",
+   "We both like playing football.",
+   "We both likes playing football.",
+   "We both are like playing football."
+  ],
+  "answer": "1",
+  "explanation": "like 后接动词-ing，both 放在主语后。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's learn 朋友间的共同活动与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What do you and Tom both like? —______",
+  "options": [
+   "We both like basketball.",
+   "We both likes basketball.",
+   "We like both basketball.",
+   "Both we like basketball."
+  ],
+  "answer": "0",
+  "explanation": "We both like... 表达共同爱好，both 在主语后。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's learn 朋友间的共同活动与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "She can ______ very well.",
+  "options": [
+   "plays football",
+   "playing football",
+   "play football",
+   "to play football"
+  ],
+  "answer": "2",
+  "explanation": "can 后接动词原形，不加 s。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's learn 朋友间的共同活动与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Lily and I ______ good friends. We both like music.",
+  "options": [
+   "am",
+   "is",
+   "are",
+   "be"
+  ],
+  "answer": "2",
+  "explanation": "主语是复数，be 动词用 are，both 放在 are 后。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's learn 朋友间的共同活动与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He can swims.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "can 后接动词原形，swim 不加 s。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's learn 朋友间的共同活动与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We both like playing basketball.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "both 在主语后，like 后接动词-ing 正确。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's learn 朋友间的共同活动与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I like ______ (play) football.",
+  "options": null,
+  "answer": "playing",
+  "explanation": "like doing 表示喜欢做某事，play 变 playing。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's learn 朋友间的共同活动与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：He can ______ (打) basketball.",
+  "options": null,
+  "answer": "play",
+  "explanation": "can 后接动词原形，打篮球用 play。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's learn 朋友间的共同活动与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She can ______ (sing) well.",
+  "options": null,
+  "answer": "sing",
+  "explanation": "can 后接动词原形，sing 不加 s。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's learn 朋友间的共同活动与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：We ______ like music. (我们俩都喜欢音乐。)",
+  "options": null,
+  "answer": "both",
+  "explanation": "both 表示“两者都”，放在主语后。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's learn 朋友间的共同活动与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：both / like / We / playing / football",
+  "options": null,
+  "answer": "We both like playing football.",
+  "explanation": "both 放在主语后，like 后接动词-ing。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's learn 朋友间的共同活动与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想说“她篮球打得很好”，用 can 写一句话。",
+  "options": null,
+  "answer": "She can play basketball very well.",
+  "explanation": "can 后接动词原形 play，表达能力。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part B Let's learn 朋友间的共同活动与爱好",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子介绍你的朋友。",
+  "options": [
+   "She is my friends.",
+   "She is my friend.",
+   "She are my friend.",
+   "She is friend."
+  ],
+  "answer": "1",
+  "explanation": "介绍一个朋友用单数 friend，主语 She 后接 is。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part C Story time 与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Are you good friends? —______",
+  "options": [
+   "Yes, I am.",
+   "Yes, we are.",
+   "Yes, they are.",
+   "No, I don't."
+  ],
+  "answer": "1",
+  "explanation": "问句主语是 you，回答用 we are。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part C Story time 与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "故事中，朋友遇到困难时，我们应该______。",
+  "options": [
+   "help each other",
+   "laugh at them",
+   "run away",
+   "say nothing"
+  ],
+  "answer": "0",
+  "explanation": "故事告诉我们朋友之间要互相帮助。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part C Story time 与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 friendly 意思最接近的词。",
+  "options": [
+   "kind",
+   "shy",
+   "quiet",
+   "strict"
+  ],
+  "answer": "0",
+  "explanation": "friendly 和 kind 都表示友善、友好。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part C Story time 与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We are good friends.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "We 是复数，用 friends 表达我们是好朋友。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part C Story time 与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He is my friends.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "He 是单数，应说 He is my friend.",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part C Story time 与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We are good ______ (friend).",
+  "options": null,
+  "answer": "friends",
+  "explanation": "We are 表示复数，friend 要加 s。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part C Story time 与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：友善的 f______",
+  "options": null,
+  "answer": "friendly",
+  "explanation": "friendly 意为友善的，是本单元性格词汇。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part C Story time 与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：她是我的朋友。She is my ______.",
+  "options": null,
+  "answer": "friend",
+  "explanation": "介绍一个朋友用单数 friend。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part C Story time 与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She is ______ (friend) and kind.",
+  "options": null,
+  "answer": "friendly",
+  "explanation": "此处需要形容词 friendly 修饰性格。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part C Story time 与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：are / good / We / friends / .",
+  "options": null,
+  "answer": "We are good friends.",
+  "explanation": "按主语 We + are + good friends 的顺序排列。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part C Story time 与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：朋友帮你捡起书，你想表达“我们是好朋友”，用英语怎么说？",
+  "options": null,
+  "answer": "We are good friends.",
+  "explanation": "用 We are good friends. 表达友谊。",
+  "unit": "Unit 1 Different friends",
+  "lesson": "Unit 1 Part C Story time 与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出拼写正确的单词：我很害怕。",
+  "options": [
+   "afriad",
+   "afraid",
+   "afraed",
+   "afrid"
+  ],
+  "answer": "1",
+  "explanation": "afraid 的正确拼写是 a-f-r-a-i-d。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How do you feel? —______ happy.",
+  "options": [
+   "I have",
+   "I'm",
+   "I has",
+   "I am have"
+  ],
+  "answer": "1",
+  "explanation": "情绪词前用 be 动词，I'm happy 表示我很开心。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I'm ______. I want to sleep.",
+  "options": [
+   "happy",
+   "angry",
+   "tired",
+   "afraid"
+  ],
+  "answer": "2",
+  "explanation": "想睡觉说明很累，tired 意为疲劳的。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—I'm sad. —______",
+  "options": [
+   "How do you feel?",
+   "I'm sorry to hear that.",
+   "I'm happy.",
+   "Thank you."
+  ],
+  "answer": "1",
+  "explanation": "听到别人难过，应表示同情与安慰。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I'm happy today.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "happy 前用 be 动词 I'm，句子正确。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I have afraid of the dog.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "afraid 前应用 be 动词，应为 I'm afraid of the dog.",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：生气的 a______",
+  "options": null,
+  "answer": "angry",
+  "explanation": "angry 意为生气的，注意拼写。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I'm ______ (happy) today.",
+  "options": null,
+  "answer": "happy",
+  "explanation": "be 动词后接形容词 happy 作表语。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我很累。I'm ______.",
+  "options": null,
+  "answer": "tired",
+  "explanation": "tired 意为疲劳的，I'm tired 表示我很累。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全问句：—How do you ______? —I'm sad.",
+  "options": null,
+  "answer": "feel",
+  "explanation": "How do you feel? 用于询问他人感受。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 How do you feel? 你很高兴，请用英文回答。",
+  "options": null,
+  "answer": "I'm happy.",
+  "explanation": "用 I'm + 情绪词回答自己的感受。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我很害怕。",
+  "options": null,
+  "answer": "I'm afraid.",
+  "explanation": "afraid 前用 be 动词，注意拼写。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Why do you feel happy? —______ I have a new toy.",
+  "options": [
+   "Because",
+   "So",
+   "But",
+   "And"
+  ],
+  "answer": "0",
+  "explanation": "Why问原因，用Because回答。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 对话与情景运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I feel ______ because I can't find my cat.",
+  "options": [
+   "sad",
+   "sadness",
+   "sadly",
+   "a sad"
+  ],
+  "answer": "0",
+  "explanation": "feel后接形容词，sad是形容词。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 对话与情景运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Why do you feel tired? —______",
+  "options": [
+   "Because I am ill.",
+   "Because I have a new book.",
+   "I feel tired.",
+   "Yes, I do."
+  ],
+  "answer": "0",
+  "explanation": "问感受原因，答语用Because说明原因。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 对话与情景运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Why do you feel happy? —Because I ______ a new friend.",
+  "options": [
+   "have",
+   "has",
+   "am",
+   "is"
+  ],
+  "answer": "0",
+  "explanation": "主语I后用have，不用has。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 对话与情景运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I feel happy because I have a new toy.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "feel后接形容词happy，Because说明原因，句子正确。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 对话与情景运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I feel a cold because it is rainy.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "feel后接形容词，不接名词a cold，句子错误。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 对话与情景运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I feel ______ (happy) because I can play with my dog.",
+  "options": null,
+  "answer": "happy",
+  "explanation": "feel后接形容词，happy表示高兴。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 对话与情景运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全单词：—Why do you feel s______? —Because I lost my pen.",
+  "options": null,
+  "answer": "sad",
+  "explanation": "根据Because I lost my pen可知感受是sad。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 对话与情景运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—Why do you feel tired? —______ I ran a lot.（因为）",
+  "options": null,
+  "answer": "Because",
+  "explanation": "回答Why问句用Because引导原因。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 对话与情景运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "缩写形式填空：I ______ happy because I have a new bag.（I am的缩写）",
+  "options": null,
+  "answer": "'m|’m",
+  "explanation": "I am在口语中常缩写为I'm。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 对话与情景运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你的朋友问“Why do you feel happy?”，请用Because回答。",
+  "options": null,
+  "answer": "Because I have a new toy.",
+  "explanation": "用Because加原因回答Why问句。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 对话与情景运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：feel / Why / you / do / sad / ?",
+  "options": null,
+  "answer": "Why do you feel sad?",
+  "explanation": "Why引导特殊疑问句，do后接主语you和动词feel。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part A 对话与情景运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与句意相符的图片描述：Tom is going to the zoo. He is very ______.",
+  "options": [
+   "bored",
+   "worried",
+   "excited",
+   "surprised"
+  ],
+  "answer": "2",
+  "explanation": "去动物园是令人兴奋的事，用 excited 表示人的感受。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "The film is very ______. We all like it.",
+  "options": [
+   "excited",
+   "exciting",
+   "bored",
+   "worried"
+  ],
+  "answer": "1",
+  "explanation": "修饰事物用 exciting，表示令人兴奋的。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How ______ Amy feel? —She feels worried.",
+  "options": [
+   "do",
+   "does",
+   "is",
+   "are"
+  ],
+  "answer": "1",
+  "explanation": "主语 Amy 是第三人称单数，助动词用 does。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Lily and Lucy are at the party. ______ feel happy.",
+  "options": [
+   "She",
+   "He",
+   "They",
+   "It"
+  ],
+  "answer": "2",
+  "explanation": "Lily 和 Lucy 是多人，用 They 指代。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：My brother feels bored because the book is not interesting.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "书没意思，感到无聊用 bored，表述正确。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She feel excited about the trip.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语 She 是第三人称单数，feel 应加 s 变为 feels。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全单词：担 心 的 w______",
+  "options": null,
+  "answer": "orried",
+  "explanation": "worried 意为担心的，注意与 bored 拼写区分。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The game is ______ (excite).",
+  "options": null,
+  "answer": "exciting",
+  "explanation": "修饰事物 game 用 exciting。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He ______ (feel) surprised at the news.",
+  "options": null,
+  "answer": "feels",
+  "explanation": "主语 He 是第三人称单数，feel 加 s。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：他们感到无聊。They ______ bored.",
+  "options": null,
+  "answer": "feel",
+  "explanation": "主语 They 是复数，动词用原形 feel。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：feels / She / worried / .",
+  "options": null,
+  "answer": "She feels worried.",
+  "explanation": "主语 She 后接第三人称单数 feels，再加形容词 worried。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你的朋友说“I'm bored.”，请用 He/She feels ... 描述他的感受。",
+  "options": null,
+  "answer": "He feels bored. / She feels bored.",
+  "explanation": "用 He/She feels + 形容词描述他人感受。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想关心同学为什么难过，应该怎么问？",
+  "options": [
+   "What's wrong?",
+   "How old are you?",
+   "What's your name?",
+   "How are you today?"
+  ],
+  "answer": "0",
+  "explanation": "What's wrong?用来关心他人情绪。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 对话与情感表达",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "朋友说“I'm sad.”，你想安慰他，应该说：",
+  "options": [
+   "Don't be sad.",
+   "Don't sad.",
+   "You are sad.",
+   "Be not sad."
+  ],
+  "answer": "0",
+  "explanation": "安慰他人用Don't be sad.，Don't后接动词原形be。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 对话与情感表达",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "同桌考试没考好，你想给他建议，应该说：",
+  "options": [
+   "You should study hard.",
+   "You should to study hard.",
+   "You should studying hard.",
+   "You should studies hard."
+  ],
+  "answer": "0",
+  "explanation": "You should后接动词原形study。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 对话与情感表达",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想邀请朋友一起踢足球，应该说：",
+  "options": [
+   "Let's play football.",
+   "Let's playing football.",
+   "Let play football.",
+   "Let's to play football."
+  ],
+  "answer": "0",
+  "explanation": "Let's后接动词原形，表示共同行动。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 对话与情感表达",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Don't be sad.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "Don't后接动词原形be，句子正确。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 对话与情感表达",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Don't crying.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "Don't后应接动词原形cry，不能用crying。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 对话与情感表达",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：别难过。Don't ______ sad.",
+  "options": null,
+  "answer": "be",
+  "explanation": "Don't后接动词原形be。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 对话与情感表达",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：You should ______ (listen) to me.",
+  "options": null,
+  "answer": "listen",
+  "explanation": "should后接动词原形listen。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 对话与情感表达",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：让我们一起唱歌吧。Let's ______ a song.",
+  "options": null,
+  "answer": "sing",
+  "explanation": "Let's后接动词原形sing。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 对话与情感表达",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：你怎么了？What's ______?",
+  "options": null,
+  "answer": "wrong",
+  "explanation": "What's wrong?用于关心他人情绪。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 对话与情感表达",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "你的朋友说“I'm sad.”，请用英语安慰他并给出一个建议。",
+  "options": null,
+  "answer": "Don't be sad. You should talk to your friends.",
+  "explanation": "用Don't be sad.安慰，用You should...给建议。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 对话与情感表达",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：should, you, hard, study (.)",
+  "options": null,
+  "answer": "You should study hard.",
+  "explanation": "You should后接动词原形study，构成建议句。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 Part B 对话与情感表达",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出画线部分发音不同的一项：",
+  "options": [
+   "happy",
+   "sad",
+   "angry",
+   "name"
+  ],
+  "answer": "3",
+  "explanation": "name 中 a 发 /eɪ/，其余三个词中 a 发 /æ/。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 语音与综合复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How do you feel? —I ______ happy.",
+  "options": [
+   "am",
+   "is",
+   "are",
+   "be"
+  ],
+  "answer": "0",
+  "explanation": "主语 I 后用 be 动词 am。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 语音与综合复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How does Amy feel? —She ______ tired.",
+  "options": [
+   "am",
+   "is",
+   "are",
+   "be"
+  ],
+  "answer": "1",
+  "explanation": "主语 She 是第三人称单数，用 is。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 语音与综合复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问朋友感觉怎么样，应说：",
+  "options": [
+   "How old are you?",
+   "How do you feel?",
+   "What's your name?",
+   "How are you?"
+  ],
+  "answer": "1",
+  "explanation": "询问感受用 How do you feel?",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 语音与综合复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I am happy today.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "主语 I 与 am 搭配正确，表达感受。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 语音与综合复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She are sad.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语 She 后应用 is，不能用 are。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 语音与综合复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：高兴的 h______",
+  "options": null,
+  "answer": "appy",
+  "explanation": "happy 意为“高兴的”，注意拼写。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 语音与综合复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Tom ______ (feel) tired today.",
+  "options": null,
+  "answer": "feels",
+  "explanation": "主语 Tom 是第三人称单数，动词加 s。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 语音与综合复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我很难过。I am ______.",
+  "options": null,
+  "answer": "sad",
+  "explanation": "sad 意为“难过的”，与 am 搭配。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 语音与综合复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：They ______ (be) angry.",
+  "options": null,
+  "answer": "are",
+  "explanation": "主语 They 是复数，be 动词用 are。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 语音与综合复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 How do you feel? 请用完整句子回答你很高兴。",
+  "options": null,
+  "answer": "I am happy.|I'm happy.",
+  "explanation": "回答感受用 I am happy.",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 语音与综合复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：她今天很累。",
+  "options": null,
+  "answer": "She is tired today.|She's tired today.",
+  "explanation": "主语 She 用 is，tired 表示“累的”。",
+  "unit": "Unit 2 My feelings",
+  "lesson": "Unit 2 语音与综合复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What do you do on the weekend? —I ______ play football with my friends.",
+  "options": [
+   "often",
+   "usually",
+   "sometimes",
+   "never"
+  ],
+  "answer": "0",
+  "explanation": "often表示经常，符合周末常踢足球的语境。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's talk 对话与核心句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I ______ do my homework after school. I do it every day.",
+  "options": [
+   "sometimes",
+   "usually",
+   "often",
+   "never"
+  ],
+  "answer": "1",
+  "explanation": "usually表示通常，程度比often高，符合每天做作业。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's talk 对话与核心句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "She often ______ on Sundays.",
+  "options": [
+   "play the piano",
+   "plays the piano",
+   "plays piano",
+   "play piano"
+  ],
+  "answer": "1",
+  "explanation": "主语She为第三人称单数，动词加s；乐器前加the。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's talk 对话与核心句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What does your father do on the weekend? —He often ______.",
+  "options": [
+   "do housework",
+   "does housework",
+   "do homework",
+   "does homework"
+  ],
+  "answer": "1",
+  "explanation": "第三人称单数用does；housework指家务，符合父亲周末活动。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's talk 对话与核心句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I usually play basketball on the weekend.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "球类前不加the，usually位置正确，句子正确。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's talk 对话与核心句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He often play the pipa after school.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语He为第三人称单数，play应改为plays。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's talk 对话与核心句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My sister often ______ (do) homework in the evening.",
+  "options": null,
+  "answer": "does",
+  "explanation": "主语My sister为第三人称单数，do变为does。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's talk 对话与核心句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：I ______（通常）get up at six thirty.",
+  "options": null,
+  "answer": "usually",
+  "explanation": "usually表示通常，频率高于often。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's talk 对话与核心句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I often ______ ______（做家务）on Saturdays.",
+  "options": null,
+  "answer": "do housework",
+  "explanation": "做家务是do housework，与do homework区分。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's talk 对话与核心句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：They sometimes ______ (play) ping-pong after school.",
+  "options": null,
+  "answer": "play",
+  "explanation": "主语They为复数，动词用原形play。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's talk 对话与核心句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：do, what, you, on, the, weekend, do (?)",
+  "options": null,
+  "answer": "What do you do on the weekend?",
+  "explanation": "特殊疑问句What do you do on the weekend?询问周末活动。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's talk 对话与核心句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我有时在周末弹钢琴。",
+  "options": null,
+  "answer": "I sometimes play the piano on the weekend.",
+  "explanation": "sometimes表示有时；乐器piano前加the。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's talk 对话与核心句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出拼写正确的短语：",
+  "options": [
+   "do homeworks",
+   "do housework",
+   "do houseworks",
+   "do homeworkes"
+  ],
+  "answer": "1",
+  "explanation": "housework 是不可数名词，不加 s。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's learn 活动词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I often ______ football after school.",
+  "options": [
+   "play",
+   "go",
+   "do",
+   "read"
+  ],
+  "answer": "0",
+  "explanation": "球类运动前用 play，play football 是固定搭配。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's learn 活动词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My mother and I ______ shopping on Sundays.",
+  "options": [
+   "play",
+   "do",
+   "go",
+   "watch"
+  ],
+  "answer": "2",
+  "explanation": "go shopping 表示去购物，go 后接动名词。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's learn 活动词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I ______ TV in the evening.",
+  "options": [
+   "watch the",
+   "watch",
+   "look",
+   "see"
+  ],
+  "answer": "1",
+  "explanation": "watch TV 是固定搭配，TV 前不加 the。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's learn 活动词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I do homework at home.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "do homework 拼写正确，表示做作业。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's learn 活动词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She go swimming every week.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语 She 是第三人称单数，go 应改为 goes。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's learn 活动词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我经常做家务。I often do ______.",
+  "options": null,
+  "answer": "housework",
+  "explanation": "housework 意为家务，是不可数名词。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's learn 活动词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I like ______ (swim) in summer.",
+  "options": null,
+  "answer": "swimming",
+  "explanation": "like 后接动名词，swim 双写 m 加 ing。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's learn 活动词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我每天读书。I ______ books every day.",
+  "options": null,
+  "answer": "read",
+  "explanation": "read books 表示读书，books 用复数。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's learn 活动词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He ______ (do) homework after school.",
+  "options": null,
+  "answer": "does",
+  "explanation": "主语 He 是第三人称单数，do 变为 does。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's learn 活动词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：sports, play, I, after school (.)",
+  "options": null,
+  "answer": "I play sports after school.",
+  "explanation": "play sports 是固定搭配，表示做运动。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's learn 活动词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你周末做什么，请用 go shopping 回答。",
+  "options": null,
+  "answer": "I go shopping on the weekend.",
+  "explanation": "go shopping 表示去购物，on the weekend 表示在周末。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part A Let's learn 活动词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ does she play ping-pong? —She often plays it.",
+  "options": [
+   "What",
+   "How often",
+   "Where",
+   "Who"
+  ],
+  "answer": "1",
+  "explanation": "答语often表示频率，所以用How often提问。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What does your father do after dinner? —He often ______ TV.",
+  "options": [
+   "watch",
+   "watches",
+   "watching",
+   "to watch"
+  ],
+  "answer": "1",
+  "explanation": "主语He是第三人称单数，often后实义动词加s。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Does Amy often read books? —______",
+  "options": [
+   "Yes, she does.",
+   "Yes, she do.",
+   "Yes, she is.",
+   "Yes, she often."
+  ],
+  "answer": "0",
+  "explanation": "Does提问用does回答，Amy用she代替。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：What does he often do on Saturdays?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "does后动词用原形do，句子正确。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She often watch TV at home.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语She是第三人称单数，watch应加es。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：What ______ (do) your sister do on Sundays?",
+  "options": null,
+  "answer": "does",
+  "explanation": "主语your sister是第三人称单数，助动词用does。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He often ______ (play) football after school.",
+  "options": null,
+  "answer": "plays",
+  "explanation": "主语He是第三人称单数，often后动词加s。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—______ ______ do you go to the park? —Twice a week.",
+  "options": null,
+  "answer": "How often",
+  "explanation": "问频率用How often。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：—Does she ______ (like) music? —Yes, she does.",
+  "options": null,
+  "answer": "like",
+  "explanation": "does后动词用原形，不加s。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你“What does your mother do on weekends?”，请用often回答她经常做的一件事。",
+  "options": null,
+  "answer": "She often cooks dinner at home.",
+  "explanation": "主语She三单，often在实义动词前，动词加s。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：often / he / does / what / do / ?",
+  "options": null,
+  "answer": "What does he often do?",
+  "explanation": "What does he often do? 助动词does后动词用原形。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出频度副词按频率从高到低排列正确的一项。",
+  "options": [
+   "always, usually, often, sometimes",
+   "always, often, usually, sometimes",
+   "usually, always, often, sometimes",
+   "sometimes, often, usually, always"
+  ],
+  "answer": "0",
+  "explanation": "频度从高到低：always>usually>often>sometimes。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I ______ play football on Saturdays. 我想表达“我通常踢足球”，应选：",
+  "options": [
+   "always",
+   "usually",
+   "sometimes",
+   "never"
+  ],
+  "answer": "1",
+  "explanation": "usually 表示“通常”，符合句意。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "She ______ books after school. 选词填空：",
+  "options": [
+   "read",
+   "reads",
+   "reading",
+   "to read"
+  ],
+  "answer": "1",
+  "explanation": "主语 She 是第三人称单数，动词加 s。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "He ______ often late for school. 选词填空：",
+  "options": [
+   "is",
+   "are",
+   "am",
+   "be"
+  ],
+  "answer": "0",
+  "explanation": "主语 He 用 is，频度副词 often 放 be 动词后。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I always am happy at school.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "频度副词应放在 be 动词之后：I am always happy。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Sometimes I go to the park with my dad.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "sometimes 可放句首，句子正确。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He ______ (play) ping-pong on Sundays.",
+  "options": null,
+  "answer": "plays",
+  "explanation": "第三人称单数 play 变 plays。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：I ______ (总是) get up at six.",
+  "options": null,
+  "answer": "always",
+  "explanation": "always 表示“总是”，放实义动词前。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My sister ______ (often) reads books. 把 often 放到正确位置，写出 often 后的动词形式。",
+  "options": null,
+  "answer": "reads",
+  "explanation": "主语 My sister 是第三人称单数，动词用 reads。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子，注意大小写和标点：______ do you play basketball? — I usually play on Fridays.",
+  "options": null,
+  "answer": "When|when",
+  "explanation": "询问时间用 When，句首大写。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：often / I / on / play / Sundays / football",
+  "options": null,
+  "answer": "I often play football on Sundays.",
+  "explanation": "频度副词 often 放实义动词 play 前。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "阅读短文并回答：Tom always gets up at 6:30. He usually plays football after school. He sometimes watches TV. 问题：What does Tom usually do after school?",
+  "options": null,
+  "answer": "He usually plays football after school.",
+  "explanation": "抓关键词 usually 判断活动频率。",
+  "unit": "Unit 3 Work and play",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 healthy 词性相同的单词。",
+  "options": [
+   "health",
+   "habit",
+   "early",
+   "bed"
+  ],
+  "answer": "2",
+  "explanation": "healthy 是形容词，early 也是形容词。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 词汇与对话（健康习惯）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— What time do you get up? — ______",
+  "options": [
+   "I get up at 6:30.",
+   "I usually get up.",
+   "Yes, I do.",
+   "At 6:30."
+  ],
+  "answer": "0",
+  "explanation": "What time 询问具体时间，回答需用 at + 时间。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 词汇与对话（健康习惯）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "She ______ goes to bed early.",
+  "options": [
+   "usual",
+   "usually",
+   "always",
+   "often"
+  ],
+  "answer": "1",
+  "explanation": "频度副词 usually 修饰动词 goes，表示通常。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 词汇与对话（健康习惯）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的句子。",
+  "options": [
+   "He go to school at 7:30.",
+   "He goes to school at 7:30.",
+   "He going to school at 7:30.",
+   "He went to school at 7:30."
+  ],
+  "answer": "1",
+  "explanation": "一般现在时第三人称单数动词加 s，go 变为 goes。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 词汇与对话（健康习惯）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I usually go to bed at 9:00.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "usually 位置正确，句子表达合理。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 词汇与对话（健康习惯）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She always eat breakfast at 7:00.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语 She 是第三人称单数，eat 应加 s 变为 eats。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 词汇与对话（健康习惯）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全单词：健康的 h______",
+  "options": null,
+  "answer": "healthy",
+  "explanation": "healthy 意为健康的，是形容词。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 词汇与对话（健康习惯）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He ______ (go) to bed early every day.",
+  "options": null,
+  "answer": "goes",
+  "explanation": "主语 He 是第三人称单数，动词 go 加 es。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 词汇与对话（健康习惯）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据句意填频度副词：I ______ (总是) get up at 6:30.",
+  "options": null,
+  "answer": "always",
+  "explanation": "always 意为总是，表示频度。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 词汇与对话（健康习惯）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全对话：— What time do you go to school? — ______ 7:30.",
+  "options": null,
+  "answer": "At",
+  "explanation": "回答具体时间用介词 at，句首大写。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 词汇与对话（健康习惯）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：usually, I, to, bed, go, early (.)",
+  "options": null,
+  "answer": "I usually go to bed early.",
+  "explanation": "频度副词 usually 放在主语后、动词前。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 词汇与对话（健康习惯）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：你通常几点起床？",
+  "options": null,
+  "answer": "What time do you usually get up?",
+  "explanation": "What time 询问时间，usually 放在实义动词前。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 词汇与对话（健康习惯）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出画线部分发音与其他三个不同的一项。",
+  "options": [
+   "br<u>ea</u>d",
+   "h<u>ea</u>d",
+   "r<u>ea</u>d",
+   "w<u>ea</u>ther"
+  ],
+  "answer": "2",
+  "explanation": "read中ea读/iː/，其余读/e/。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 语音与句型（频度表达）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How often do you play football? —______",
+  "options": [
+   "Twice a week.",
+   "Two times a week.",
+   "At 4:00.",
+   "On Sunday."
+  ],
+  "answer": "0",
+  "explanation": "How often问频率，用twice a week回答。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 语音与句型（频度表达）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How often does Amy read books? —She ______ every day.",
+  "options": [
+   "read",
+   "reads",
+   "reading",
+   "to read"
+  ],
+  "answer": "1",
+  "explanation": "主语She为第三人称单数，动词加s。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 语音与句型（频度表达）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出语序正确的一句。",
+  "options": [
+   "He always is late for school.",
+   "He is always late for school.",
+   "Always he is late for school.",
+   "He is late always for school."
+  ],
+  "answer": "1",
+  "explanation": "频度副词always放在be动词之后。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 语音与句型（频度表达）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I go to the library twice a week.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "twice a week正确表达频率。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 语音与句型（频度表达）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She often go swimming on Saturdays.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语She后动词应用goes。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 语音与句型（频度表达）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：tw______ a week（一周两次）",
+  "options": null,
+  "answer": "ice",
+  "explanation": "twice表示“两次”。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 语音与句型（频度表达）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He ______ (play) ping-pong every day.",
+  "options": null,
+  "answer": "plays",
+  "explanation": "第三人称单数动词加s。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 语音与句型（频度表达）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—How often do you brush your teeth? —______（每天）.",
+  "options": null,
+  "answer": "Every day|every day",
+  "explanation": "every day表示“每天”。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 语音与句型（频度表达）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：—How often ______ (do) she wash her face? —Twice a day.",
+  "options": null,
+  "answer": "does",
+  "explanation": "主语she为第三人称单数，用does。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 语音与句型（频度表达）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：often / does / How / he / exercise / ?",
+  "options": null,
+  "answer": "How often does he exercise?",
+  "explanation": "How often提问频率，does用于第三人称单数。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 语音与句型（频度表达）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想问同桌多久吃一次水果，请写出问句并回答（一周三次）。",
+  "options": null,
+  "answer": "How often do you eat fruit? I eat fruit three times a week.",
+  "explanation": "How often问频率，three times a week答频率。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part A 语音与句型（频度表达）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "You should ______ every day to keep healthy.",
+  "options": [
+   "exercise",
+   "exercises",
+   "exercising",
+   "to exercise"
+  ],
+  "answer": "0",
+  "explanation": "should后接动词原形，exercise为动词原形。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 词汇与对话（保持健康）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Don't eat too ______ junk food. It's bad for you.",
+  "options": [
+   "many",
+   "much",
+   "some",
+   "a lot"
+  ],
+  "answer": "1",
+  "explanation": "junk food是不可数名词，用too much修饰。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 词汇与对话（保持健康）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— I have a toothache. — You shouldn't ______ too many candies.",
+  "options": [
+   "eat",
+   "eats",
+   "eating",
+   "to eat"
+  ],
+  "answer": "0",
+  "explanation": "shouldn't后接动词原形，eat为原形。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 词汇与对话（保持健康）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Which is a healthy habit?",
+  "options": [
+   "Go to bed late.",
+   "Eat too much junk food.",
+   "Drink more water.",
+   "Watch TV all day."
+  ],
+  "answer": "2",
+  "explanation": "多喝水是健康习惯，其余为不健康习惯。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 词汇与对话（保持健康）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "You should sleep early every night.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "早睡是健康习惯，should用于提建议。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 词汇与对话（保持健康）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "We should eat too many hamburgers.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "hamburger是可数名词，但too many表示过多，不健康。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 词汇与对话（保持健康）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全单词：锻炼 ______",
+  "options": null,
+  "answer": "exercise",
+  "explanation": "exercise意为“锻炼”，是本课核心词汇。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 词汇与对话（保持健康）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：You should ______ (sleep) early.",
+  "options": null,
+  "answer": "sleep",
+  "explanation": "should后接动词原形，sleep为原形。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 词汇与对话（保持健康）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：Don't eat too ______ junk food.",
+  "options": null,
+  "answer": "much",
+  "explanation": "junk food不可数，用too much修饰。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 词汇与对话（保持健康）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全句子：你应该多喝水。 You ______ drink more water.",
+  "options": null,
+  "answer": "should",
+  "explanation": "should表示“应该”，用于提建议。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 词汇与对话（保持健康）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：朋友说“I'm tired.”，请用should给他一条建议。",
+  "options": null,
+  "answer": "You should sleep early.",
+  "explanation": "用You should...句型给出健康建议。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 词汇与对话（保持健康）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：should, you, too, eat, much, not, junk food (.)",
+  "options": null,
+  "answer": "You should not eat too much junk food.",
+  "explanation": "should not后接动词原形，too much修饰不可数名词。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 词汇与对话（保持健康）",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读句子，选出正确的单词：I eat fruit ______ vegetables every day.",
+  "options": [
+   "and",
+   "but",
+   "or",
+   "so"
+  ],
+  "answer": "0",
+  "explanation": "and 连接并列内容，表示“和”。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 读写与综合运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与健康习惯相符的句子：",
+  "options": [
+   "I go to bed late every night.",
+   "I drink water and eat fruit every day.",
+   "I eat candy and drink cola every day.",
+   "I watch TV for three hours every day."
+  ],
+  "answer": "1",
+  "explanation": "喝水吃水果是健康习惯，其余不健康。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 读写与综合运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想给同学提健康建议，应该说：",
+  "options": [
+   "You should eat more candy.",
+   "You should go to bed late.",
+   "You should watch more TV.",
+   "You should do more exercise."
+  ],
+  "answer": "3",
+  "explanation": "多做运动是健康建议，其余不健康。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 读写与综合运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I like apples and bananas.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "and 连接并列名词，句子正确。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 读写与综合运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I should to drink more water.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "should 后接动词原形，不加 to。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 读写与综合运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I ______ (应该) eat more vegetables.",
+  "options": null,
+  "answer": "should",
+  "explanation": "should 表示“应该”，后接动词原形。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 读写与综合运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I eat fruit ______ (和) vegetables every day.",
+  "options": null,
+  "answer": "and",
+  "explanation": "and 连接并列内容，表示“和”。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 读写与综合运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I like milk, ______ (但是) I don't like cola.",
+  "options": null,
+  "answer": "but",
+  "explanation": "but 表示转折，连接并列内容。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 读写与综合运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I ______ (喝) water every day.",
+  "options": null,
+  "answer": "drink",
+  "explanation": "drink 表示“喝”，主语 I 用动词原形。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 读写与综合运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：should / you / more / eat / fruit",
+  "options": null,
+  "answer": "You should eat more fruit.",
+  "explanation": "should 后接动词原形，句首大写，句末加句号。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 读写与综合运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用英语写一句你的健康习惯，用 and 连接两个内容。",
+  "options": null,
+  "answer": "I eat fruit and vegetables every day.",
+  "explanation": "用 and 连接并列内容，句子完整正确。",
+  "unit": "Unit 4 Healthy habits",
+  "lesson": "Unit 4 Part B 读写与综合运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与图片或中文意思相符的单词：米饭",
+  "options": [
+   "bread",
+   "rice",
+   "soup",
+   "noodles"
+  ],
+  "answer": "1",
+  "explanation": "rice 意为“米饭”，是本课食物单词。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's learn 食物词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I'd like some ______. 我想吃一些鸡蛋。",
+  "options": [
+   "egg",
+   "an egg",
+   "eggs",
+   "a eggs"
+  ],
+  "answer": "2",
+  "explanation": "some 后接可数名词复数，egg 的复数是 eggs。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's learn 食物词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "下列哪个表达是正确的？",
+  "options": [
+   "a rice",
+   "a soup",
+   "some rice",
+   "an noodles"
+  ],
+  "answer": "2",
+  "explanation": "rice 是不可数名词，前不加 a/an，用 some rice。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's learn 食物词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What would you like? —______",
+  "options": [
+   "I'd like some noodles.",
+   "I like noodles.",
+   "Yes, I do.",
+   "It's noodles."
+  ],
+  "answer": "0",
+  "explanation": "问想吃什么，用 I'd like some... 回答。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's learn 食物词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I'd like some soup.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "soup 是不可数名词，some soup 用法正确。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's learn 食物词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I'd like a rice.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "rice 是不可数名词，前面不能加 a。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's learn 食物词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：面包 b______",
+  "options": null,
+  "answer": "bread",
+  "explanation": "bread 意为“面包”，注意拼写。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's learn 食物词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I'd like some ______ (egg).",
+  "options": null,
+  "answer": "eggs",
+  "explanation": "some 后接可数名词复数，egg 变 eggs。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's learn 食物词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I'd like some ______ (noodle).",
+  "options": null,
+  "answer": "noodles",
+  "explanation": "noodle 常用复数 noodles，some 后接复数。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's learn 食物词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我想要一些汤。I'd like some ______.",
+  "options": null,
+  "answer": "soup",
+  "explanation": "soup 意为“汤”，是不可数名词。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's learn 食物词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：like, I'd, some, rice (.)",
+  "options": null,
+  "answer": "I'd like some rice.",
+  "explanation": "I'd like some... 表达想吃的食物，rice 不可数。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's learn 食物词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想吃面条，用英语怎么回答 What would you like?",
+  "options": null,
+  "answer": "I'd like some noodles.",
+  "explanation": "用 I'd like some... 回答，noodles 用复数。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's learn 食物词汇",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问同学想吃什么，应该问：",
+  "options": [
+   "What would you like to drink?",
+   "What would you like to eat?",
+   "Would you like some noodles?",
+   "What do you like?"
+  ],
+  "answer": "1",
+  "explanation": "问吃什么用 What would you like to eat?",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's talk 点餐对话",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What would you like to drink? —______",
+  "options": [
+   "I'd like some noodles, please.",
+   "I'd like some milk, please.",
+   "Yes, please.",
+   "No, thanks."
+  ],
+  "answer": "1",
+  "explanation": "drink 问喝什么，应答 milk 等饮品。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's talk 点餐对话",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Would you like some bread? —______",
+  "options": [
+   "Yes, I would.",
+   "Yes, please.",
+   "No, I don't.",
+   "Yes, I like."
+  ],
+  "answer": "1",
+  "explanation": "Would you like some...? 肯定答 Yes, please.",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's talk 点餐对话",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Would you like some juice? —______",
+  "options": [
+   "No, thanks.",
+   "No, I don't.",
+   "Yes, please.",
+   "No, please."
+  ],
+  "answer": "0",
+  "explanation": "Would you like some...? 否定答 No, thanks.",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's talk 点餐对话",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：—What would you like to eat? —I'd like some milk, please.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "eat 问吃什么，milk 是饮品，应答不对。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's talk 点餐对话",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：—Would you like some tea? —Yes, please.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "Would you like some...? 肯定答 Yes, please.",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's talk 点餐对话",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我想要一些面条。I'd like some ______, please.",
+  "options": null,
+  "answer": "noodles",
+  "explanation": "面条 noodles 常用复数形式。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's talk 点餐对话",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：What would you like to ______ (drink)?",
+  "options": null,
+  "answer": "drink",
+  "explanation": "would like to 后接动词原形。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's talk 点餐对话",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：你想要一些面包吗？Would you like ______ bread?",
+  "options": null,
+  "answer": "some",
+  "explanation": "疑问句表示邀请或建议用 some。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's talk 点餐对话",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：请给我一些水。Some water, ______.",
+  "options": null,
+  "answer": "please",
+  "explanation": "please 放在句末表示礼貌。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's talk 点餐对话",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想吃面条，请用英文回答 What would you like to eat?",
+  "options": null,
+  "answer": "I'd like some noodles, please.",
+  "explanation": "问吃什么，用 I'd like some... 完整应答。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's talk 点餐对话",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：like, would, what, you, to, drink (?)",
+  "options": null,
+  "answer": "What would you like to drink?",
+  "explanation": "问喝什么的句型是 What would you like to drink?",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part A Let's talk 点餐对话",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的单词补全句子：The lemon is ______.",
+  "options": [
+   "sweet",
+   "sour",
+   "salty",
+   "fresh"
+  ],
+  "answer": "1",
+  "explanation": "柠檬的味道是酸的，sour 表示“酸的”。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's learn 味道与描述",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：______ sweet.",
+  "options": [
+   "It's",
+   "They's",
+   "It are",
+   "They is"
+  ],
+  "answer": "0",
+  "explanation": "单数或不可数食物用 It's sweet. 表达。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's learn 味道与描述",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：The grapes ______ sweet.",
+  "options": [
+   "is",
+   "am",
+   "are",
+   "be"
+  ],
+  "answer": "2",
+  "explanation": "grapes 是复数，be 动词用 are。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's learn 味道与描述",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "The soup is ______ hot. I can't drink it now.",
+  "options": [
+   "too",
+   "to",
+   "two",
+   "very much"
+  ],
+  "answer": "0",
+  "explanation": "too 表示“太”，too hot 意为“太烫了”。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's learn 味道与描述",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The apples are sweet.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "apples 是复数，用 are sweet，主谓一致正确。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's learn 味道与描述",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It's too hot. 这句话只能表示“它太辣了”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "hot 既可指辣也可指烫，要结合语境理解。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's learn 味道与描述",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：酸的 s______",
+  "options": null,
+  "answer": "sour",
+  "explanation": "sour 表示“酸的”，注意拼写。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's learn 味道与描述",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The fish ______ (be) fresh.",
+  "options": null,
+  "answer": "is",
+  "explanation": "fish 在此指鱼肉，视为不可数，be 动词用 is。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's learn 味道与描述",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：这汤太烫了。The soup is ______ hot.",
+  "options": null,
+  "answer": "too",
+  "explanation": "too 表示“太”，too hot 意为“太烫”。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's learn 味道与描述",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用 taste 或 be 的适当形式填空：The cake ______ sweet.",
+  "options": null,
+  "answer": "tastes|is",
+  "explanation": "描述食物味道可用 tastes 或 is，注意主谓一致。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's learn 味道与描述",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / The / hot / soup / too",
+  "options": null,
+  "answer": "The soup is too hot.",
+  "explanation": "按主语+be+too+形容词的顺序连成句子。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's learn 味道与描述",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想说“它们很新鲜”，用英语怎么说？",
+  "options": null,
+  "answer": "They're fresh.",
+  "explanation": "复数事物用 They're fresh. 表达，注意单复数一致。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's learn 味道与描述",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— What's your favourite food? — ______",
+  "options": [
+   "I like apples.",
+   "My favourite food is fish.",
+   "They're delicious.",
+   "Yes, I do."
+  ],
+  "answer": "1",
+  "explanation": "询问最喜欢的食物，用My favourite food is...回答。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's talk 喜好与建议",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I like ice cream, ______ I don't like cake.",
+  "options": [
+   "and",
+   "so",
+   "but",
+   "or"
+  ],
+  "answer": "2",
+  "explanation": "前后喜好相反，用but连接。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's talk 喜好与建议",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— ______ are delicious. — Thank you.",
+  "options": [
+   "It",
+   "They",
+   "This",
+   "That"
+  ],
+  "answer": "1",
+  "explanation": "指代复数食物用They，后接are。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's talk 喜好与建议",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— I like beef. What about you? — ______",
+  "options": [
+   "I like chicken.",
+   "Yes, I do.",
+   "It's delicious.",
+   "Me too."
+  ],
+  "answer": "0",
+  "explanation": "What about you?是反问对方喜好，需回答自己的喜好。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's talk 喜好与建议",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：My favourite food is noodles.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "noodles是复数，但favourite food后接名词复数表示一类食物，句子正确。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's talk 喜好与建议",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It's delicious. 可以用来赞美多个苹果。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "多个苹果是复数，应说They're delicious。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's talk 喜好与建议",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：最喜欢的（f______）",
+  "options": null,
+  "answer": "favourite",
+  "explanation": "favourite的拼写是f-a-v-o-u-r-i-t-e。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's talk 喜好与建议",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I like ______ (banana).",
+  "options": null,
+  "answer": "bananas",
+  "explanation": "表示喜欢一类食物，可数名词用复数。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's talk 喜好与建议",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我最喜欢的食物是鱼肉。 My ______ food is fish.",
+  "options": null,
+  "answer": "favourite",
+  "explanation": "favourite意为“最喜欢的”，修饰food。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's talk 喜好与建议",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The apples ______ (be) delicious.",
+  "options": null,
+  "answer": "are",
+  "explanation": "主语apples是复数，be动词用are。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's talk 喜好与建议",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：favourite, your, what's, food (?)",
+  "options": null,
+  "answer": "What's your favourite food?",
+  "explanation": "特殊疑问句，What's开头，后接your favourite food。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's talk 喜好与建议",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我喜欢牛奶，但我不喜欢果汁。",
+  "options": null,
+  "answer": "I like milk, but I don't like juice.",
+  "explanation": "用I like... but I don't like...表达喜好对比。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Part B Let's talk 喜好与建议",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读短文，选出正确的句子。\nI'm Amy. I like noodles and fish. I don't like beef.",
+  "options": [
+   "Amy likes beef and fish.",
+   "Amy likes noodles and beef.",
+   "Amy likes noodles and fish.",
+   "Amy doesn't like noodles."
+  ],
+  "answer": "2",
+  "explanation": "短文说 Amy 喜欢 noodles 和 fish，不喜欢 beef。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Read and write 阅读与书写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Why do you like salad?\n—______ it's healthy.",
+  "options": [
+   "And",
+   "But",
+   "Because",
+   "So"
+  ],
+  "answer": "2",
+  "explanation": "Why 提问用 Because 回答原因。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Read and write 阅读与书写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I like rice ______ chicken.",
+  "options": [
+   "and",
+   "but",
+   "because",
+   "or"
+  ],
+  "answer": "0",
+  "explanation": "and 连接并列的食物名词。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Read and write 阅读与书写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "书写句子时，哪一项是正确的？",
+  "options": [
+   "i like milk.",
+   "I like milk",
+   "I like milk.",
+   "I Like Milk."
+  ],
+  "answer": "2",
+  "explanation": "句子首字母大写，句末加标点。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Read and write 阅读与书写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Why do you like fish? Because it's sweet and healthy.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "fish 不是 sweet，细节词与常理不符。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Read and write 阅读与书写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：面包 ______",
+  "options": null,
+  "answer": "bread",
+  "explanation": "bread 意为面包。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Read and write 阅读与书写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I like ______ (noodle).",
+  "options": null,
+  "answer": "noodles",
+  "explanation": "noodles 常用复数形式。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Read and write 阅读与书写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：I like rice ______ fish.（和）",
+  "options": null,
+  "answer": "and",
+  "explanation": "and 连接并列食物名词。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Read and write 阅读与书写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：______ do you like apples? Because they're sweet.",
+  "options": null,
+  "answer": "Why",
+  "explanation": "Why 提问原因，答语用 Because。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Read and write 阅读与书写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：like, I, and, bread, milk (.)",
+  "options": null,
+  "answer": "I like bread and milk.",
+  "explanation": "and 连接并列食物，首字母大写，句末加句号。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Read and write 阅读与书写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：你为什么喜欢沙拉？因为它很健康。",
+  "options": null,
+  "answer": "Why do you like salad? Because it's healthy.",
+  "explanation": "Why 问原因，Because 回答，注意标点。",
+  "unit": "Unit 5 Food we eat",
+  "lesson": "Unit 5 Read and write 阅读与书写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“森林”对应的英文单词。",
+  "options": [
+   "river",
+   "forest",
+   "lake",
+   "mountain"
+  ],
+  "answer": "1",
+  "explanation": "forest 意为“森林”，是本课自然词汇。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "There ______ a lake in the park.",
+  "options": [
+   "is",
+   "are",
+   "am",
+   "be"
+  ],
+  "answer": "0",
+  "explanation": "lake 是单数，There is 后接单数名词。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I can see many ______ in the picture.",
+  "options": [
+   "mountain",
+   "mountains",
+   "a mountain",
+   "mountaines"
+  ],
+  "answer": "1",
+  "explanation": "many 后接复数，mountain 的复数是 mountains。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Where is the bird? —It's ______ the forest.",
+  "options": [
+   "on",
+   "at",
+   "in",
+   "to"
+  ],
+  "answer": "2",
+  "explanation": "in the forest 表示“在森林里”，是本课地点搭配。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There are a river near my home.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "river 是单数，应用 There is a river。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There is a lake in the nature park.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "lake 是单数，There is a lake 表达正确。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：河流 ______",
+  "options": null,
+  "answer": "river",
+  "explanation": "river 意为“河流”，是本课自然词汇。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There are many ______ (mountain) in the picture.",
+  "options": null,
+  "answer": "mountains",
+  "explanation": "many 后接可数名词复数 mountains。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：森林里有一只鸟。There is a bird ______ the ______.",
+  "options": null,
+  "answer": "in|forest",
+  "explanation": "in the forest 表示“在森林里”。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用 is 或 are 填空：There ______ a lake and two rivers in the park.",
+  "options": null,
+  "answer": "is",
+  "explanation": "There be 就近原则，a lake 是单数，用 is。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is, a, there, lake, the, in, park (.)",
+  "options": null,
+  "answer": "There is a lake in the park.",
+  "explanation": "There is 后接单数 a lake，地点 in the park 放句末。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据中文写句子：我家附近有一条河。",
+  "options": null,
+  "answer": "There is a river near my home.",
+  "explanation": "用 There is a river 描述单数自然景物，near my home 表地点。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What's in the nature park?\n—______ a lake in the park.",
+  "options": [
+   "There is",
+   "There are",
+   "Is there",
+   "Are there"
+  ],
+  "answer": "0",
+  "explanation": "a lake 是单数，用 There is。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 对话与运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Is there a forest in the nature park?\n—______",
+  "options": [
+   "Yes, there are.",
+   "No, there isn't.",
+   "Yes, it is.",
+   "No, there aren't."
+  ],
+  "answer": "1",
+  "explanation": "Is there 的否定简答是 No, there isn't.",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 对话与运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Are there any birds in the park?\n—Yes, ______.",
+  "options": [
+   "there is",
+   "there are",
+   "there isn't",
+   "it is"
+  ],
+  "answer": "1",
+  "explanation": "Are there 的肯定简答是 Yes, there are.",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 对话与运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问自然公园里有什么，应该说：",
+  "options": [
+   "What's in the nature park?",
+   "Where is the nature park?",
+   "Is there a nature park?",
+   "How is the nature park?"
+  ],
+  "answer": "0",
+  "explanation": "询问公园里有什么用 What's in the nature park?",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 对话与运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There are a river in the nature park.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "a river 是单数，应用 There is。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 对话与运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：—Is there a lake? —Yes, there is.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "Is there 的肯定简答是 Yes, there is.",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 对话与运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There ______ (be) many trees in the park.",
+  "options": null,
+  "answer": "are",
+  "explanation": "many trees 是复数，be 动词用 are。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 对话与运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：公园里有一个湖。There ______ a lake in the park.",
+  "options": null,
+  "answer": "is",
+  "explanation": "a lake 是单数，用 is。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 对话与运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：森林 f______",
+  "options": null,
+  "answer": "orest",
+  "explanation": "forest 意为“森林”。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 对话与运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：河 r______",
+  "options": null,
+  "answer": "iver",
+  "explanation": "river 意为“河”。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 对话与运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / there / a / park / in / the / lake (.)",
+  "options": null,
+  "answer": "There is a lake in the park.",
+  "explanation": "There is 后接单数名词，地点放句末。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 对话与运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想知道自然公园里有什么，用英语怎么问？",
+  "options": null,
+  "answer": "What's in the nature park?",
+  "explanation": "询问公园里有什么用 What's in the nature park?",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part A 对话与运用",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与图片意思相符的单词：一座桥",
+  "options": [
+   "bridge",
+   "building",
+   "village",
+   "flower"
+  ],
+  "answer": "0",
+  "explanation": "bridge 意为“桥”，building 意为“建筑物”。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出拼写正确的一项：",
+  "options": [
+   "bilding",
+   "buiding",
+   "building",
+   "buildin"
+  ],
+  "answer": "2",
+  "explanation": "building 的拼写是 b-u-i-l-d-i-n-g。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Are there any trees in the village? —______",
+  "options": [
+   "Yes, there are.",
+   "Yes, there is.",
+   "No, there isn't.",
+   "Yes, it is."
+  ],
+  "answer": "0",
+  "explanation": "Are there any...? 的肯定回答是 Yes, there are.",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "There are ______ flowers in the park.",
+  "options": [
+   "any",
+   "some",
+   "a",
+   "an"
+  ],
+  "answer": "1",
+  "explanation": "肯定句中用 some，不用 any。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Are there any bridges in the village?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "疑问句中用 any，句子正确。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There are some trees near the bridge.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "肯定句中用 some，句子正确。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：村庄 v______",
+  "options": null,
+  "answer": "illage",
+  "explanation": "village 意为“村庄”，注意 -age 的读音。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There are many ______ (tree) in the park.",
+  "options": null,
+  "answer": "trees",
+  "explanation": "many 后接可数名词复数 trees。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用 some 或 any 填空：Are there ______ flowers in the village?",
+  "options": null,
+  "answer": "any",
+  "explanation": "疑问句中用 any。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：There are many ______ (建筑物) in the city.",
+  "options": null,
+  "answer": "buildings",
+  "explanation": "building 的复数是 buildings。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "看图回答：Are there any bridges in the village?（图中有两座桥）",
+  "options": null,
+  "answer": "Yes, there are. There are two bridges in the village.",
+  "explanation": "用 Are there any...? 提问，肯定回答用 Yes, there are.",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：many, there, are, flowers, the, in, park",
+  "options": null,
+  "answer": "There are many flowers in the park.",
+  "explanation": "There are many... 用于描述数量。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How many birds are there in the tree? —______",
+  "options": [
+   "There are five birds.",
+   "There is five birds.",
+   "There are five bird.",
+   "It is five birds."
+  ],
+  "answer": "0",
+  "explanation": "How many问数量，用There are加名词复数回答。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 对话与读写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "There ______ a river and two bridges in the park.",
+  "options": [
+   "are",
+   "is",
+   "have",
+   "has"
+  ],
+  "answer": "1",
+  "explanation": "there be就近原则，靠近的a river是单数，用is。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 对话与读写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How many ______ are there on the farm? —There are ten.",
+  "options": [
+   "sheep",
+   "sheeps",
+   "a sheep",
+   "sheepes"
+  ],
+  "answer": "0",
+  "explanation": "sheep的复数形式不变，仍是sheep。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 对话与读写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问对方公园里有多少棵树，应该说：",
+  "options": [
+   "How many tree are there in the park?",
+   "How many trees is there in the park?",
+   "How many trees are there in the park?",
+   "How much trees are there in the park?"
+  ],
+  "answer": "2",
+  "explanation": "How many后接可数名词复数，there are与复数搭配。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 对话与读写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There are two ducks and a boat on the lake.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "two ducks是复数，there are搭配正确。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 对话与读写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：How many flower are there in the garden?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "How many后应用名词复数flowers。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 对话与读写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There are three ______ (bird) in the sky.",
+  "options": null,
+  "answer": "birds",
+  "explanation": "three后接可数名词复数形式birds。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 对话与读写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：How many ______ (树) are there?",
+  "options": null,
+  "answer": "trees",
+  "explanation": "How many后接复数trees。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 对话与读写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用be动词的适当形式填空：There ______ a lake and some flowers in the park.",
+  "options": null,
+  "answer": "is",
+  "explanation": "就近原则，a lake是单数，用is。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 对话与读写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：There are many ______ (山) in the nature park.",
+  "options": null,
+  "answer": "mountains",
+  "explanation": "many后接复数mountains。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 对话与读写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：are / there / how / many / trees / the / in / park / ?",
+  "options": null,
+  "answer": "How many trees are there in the park?",
+  "explanation": "How many提问数量，句首大写，句末问号。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 对话与读写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据答句写问句：—______ —There are four boats on the river.",
+  "options": null,
+  "answer": "How many boats are there on the river?",
+  "explanation": "答句是数量，用How many boats are there提问。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 Part B 对话与读写",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 other 中 th 发音相同的一项。",
+  "options": [
+   "there",
+   "their",
+   "three",
+   "think"
+  ],
+  "answer": "0",
+  "explanation": "other 中 th 读 /ð/，there 中 th 也读 /ð/。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 语音与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "There ______ two birds in the tree.",
+  "options": [
+   "is",
+   "are",
+   "am",
+   "be"
+  ],
+  "answer": "1",
+  "explanation": "two birds 是复数，there be 句型用 are。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 语音与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "______ a river near the forest.",
+  "options": [
+   "There is",
+   "There are",
+   "There have",
+   "There has"
+  ],
+  "answer": "0",
+  "explanation": "a river 是单数，用 There is 表示“有”。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 语音与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "The cat is ______ the box. 猫在盒子旁边。",
+  "options": [
+   "in",
+   "on",
+   "near",
+   "under"
+  ],
+  "answer": "2",
+  "explanation": "near 表示“在……附近”，符合“旁边”的意思。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 语音与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There are some flowers on the grass.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "flowers 是复数，用 There are，on the grass 表示在草地上。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 语音与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Their is a lake in the park.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "表示“有”应用 There is，Their 是“他们的”。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 语音与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：There are many ______（树）in the park.",
+  "options": null,
+  "answer": "trees",
+  "explanation": "many 后接可数名词复数，tree 的复数是 trees。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 语音与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There ______（be）a bird in the sky.",
+  "options": null,
+  "answer": "is",
+  "explanation": "a bird 是单数，be 动词用 is。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 语音与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：The book is ______（他们的）.",
+  "options": null,
+  "answer": "theirs",
+  "explanation": "表示“他们的”东西用名词性物主代词 theirs。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 语音与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：The flowers are ______（在……上）the hill.",
+  "options": null,
+  "answer": "on",
+  "explanation": "表示“在……上面”用介词 on。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 语音与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用 there be 句型回答：What is near the river?（提示：many trees）",
+  "options": null,
+  "answer": "There are many trees near the river.",
+  "explanation": "问句用 there be 提问，回答也用 There are 加复数名词。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 语音与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：公园里有一个湖和许多花。",
+  "options": null,
+  "answer": "There is a lake and many flowers in the park.",
+  "explanation": "there be 句型就近原则，a lake 是单数，用 There is。",
+  "unit": "Unit 6 Nature and us",
+  "lesson": "Unit 6 语音与单元复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "新年到了，你想对同学说一句祝福语，应该说：",
+  "options": [
+   "Happy new year!",
+   "happy New Year!",
+   "Happy New Year!",
+   "Happy new year"
+  ],
+  "answer": "2",
+  "explanation": "新年祝福语中每个单词首字母要大写。",
+  "unit": "Revision New Year's party",
+  "lesson": "Revision New Year's party 复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "我们班要举办一个新年聚会，应该说：",
+  "options": [
+   "a New Year party",
+   "a New Year's party",
+   "a New Years' party",
+   "a new year's party"
+  ],
+  "answer": "1",
+  "explanation": "New Year's party 中要用 's 所有格。",
+  "unit": "Revision New Year's party",
+  "lesson": "Revision New Year's party 复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What can you do? —______",
+  "options": [
+   "I can sing and dance.",
+   "I can to sing and dance.",
+   "I can singing and dancing.",
+   "I can sings and dances."
+  ],
+  "answer": "0",
+  "explanation": "can 后接动词原形，不能加 to 或 -ing。",
+  "unit": "Revision New Year's party",
+  "lesson": "Revision New Year's party 复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想邀请朋友来参加聚会，问：—Would you like to come? —______",
+  "options": [
+   "Yes, I'd love to.",
+   "Yes, I would like.",
+   "Yes, I love.",
+   "Yes, I'd love."
+  ],
+  "answer": "0",
+  "explanation": "肯定回答用 Yes, I'd love to.，注意缩写。",
+  "unit": "Revision New Year's party",
+  "lesson": "Revision New Year's party 复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Let's sing together.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "Let's 后接动词原形，句子正确。",
+  "unit": "Revision New Year's party",
+  "lesson": "Revision New Year's party 复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I can to dance at the party.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "can 后接动词原形，不能加 to。",
+  "unit": "Revision New Year's party",
+  "lesson": "Revision New Year's party 复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：新年快乐！H______ New Year!",
+  "options": null,
+  "answer": "Happy",
+  "explanation": "新年祝福语 Happy New Year! 首字母大写。",
+  "unit": "Revision New Year's party",
+  "lesson": "Revision New Year's party 复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We have a New Year's ______ (party) at school.",
+  "options": null,
+  "answer": "party",
+  "explanation": "a New Year's party 中 party 用单数形式。",
+  "unit": "Revision New Year's party",
+  "lesson": "Revision New Year's party 复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：让我们一起唱歌吧！Let's ______ together.",
+  "options": null,
+  "answer": "sing",
+  "explanation": "Let's 后接动词原形 sing。",
+  "unit": "Revision New Year's party",
+  "lesson": "Revision New Year's party 复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全答语：—What can you do? —I can ______ and dance.",
+  "options": null,
+  "answer": "sing",
+  "explanation": "can 后接动词原形，与 dance 并列用 sing。",
+  "unit": "Revision New Year's party",
+  "lesson": "Revision New Year's party 复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：朋友问你 What can you do? 请用 I can... 回答。",
+  "options": null,
+  "answer": "I can sing and dance.",
+  "explanation": "问句 What can you do? 用 I can 加动词原形回答。",
+  "unit": "Revision New Year's party",
+  "lesson": "Revision New Year's party 复习",
+  "term": "A"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：you / Would / to / like / come (?)",
+  "options": null,
+  "answer": "Would you like to come?",
+  "explanation": "Would you like to come? 是邀请别人的常用问句。",
+  "unit": "Revision New Year's party",
+  "lesson": "Revision New Year's party 复习",
+  "term": "A"
+ }
+]
