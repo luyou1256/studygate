@@ -3,6 +3,21 @@
  "released": "2026-12-28",
  "notes": "",
  "files": {
+  "README.md": {
+   "sha256": "d1598fd839109ff5f448fc79d35311e467b990dcb0c6daf93293e8136497db9f",
+   "size": 31566,
+   "repo": "releases/v1.7.4/files/README.md"
+  },
+  "docs/CHANGELOG.md": {
+   "sha256": "52c9fca88f90b4d40d68a2de2a6f9bd7a4ca77699e49921701cf58506cb50f95",
+   "size": 69257,
+   "repo": "releases/v1.7.4/files/docs/CHANGELOG.md"
+  },
+  "docs/PROJECT-GUIDE.md": {
+   "sha256": "d4691509648b73d96916cb3fa83ee3f5063245f8c7120d729d834e5b15251efe",
+   "size": 26619,
+   "repo": "releases/v1.7.4/files/docs/PROJECT-GUIDE.md"
+  },
   "package.json": {
    "sha256": "c618dc99f9d0ce2c84f1e74f51274adef350c58e9c326488a83a3861cc368b6f",
    "size": 434,
@@ -917,6 +932,11 @@
    "sha256": "ccfb5d9f59bda18a113b5a305a645339bb6af1c6d7b909cb0242ef8534fc81c1",
    "size": 827,
    "repo": "releases/v1.7.4/files/src/warn.js"
+  },
+  "安装与验证指南.md": {
+   "sha256": "8ab8bf65ce18c4d048347719902809c7f0838c82025f666e3672f6a966319426",
+   "size": 17585,
+   "repo": "releases/v1.7.4/files/安装与验证指南.md"
   }
  },
  "full": {
