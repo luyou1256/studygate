@@ -1,0 +1,4432 @@
+[
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的课堂规则表达。",
+  "options": [
+   "listen careful",
+   "listen carefully",
+   "listen to carefully",
+   "carefully listen"
+  ],
+  "answer": "1",
+  "explanation": "listen carefully 是固定搭配，意为“认真听”。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's talk 与 Let's learn（课堂规则词汇与对话）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "课堂上你想发言，应该说：",
+  "options": [
+   "Raise your hands.",
+   "Raise your hand.",
+   "Raise hands.",
+   "Raise hand."
+  ],
+  "answer": "1",
+  "explanation": "raise your hand 中 hand 用单数，表示“举手”。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's talk 与 Let's learn（课堂规则词汇与对话）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "“请不要在课堂上说话。”用英语怎么说？",
+  "options": [
+   "Please talk in class.",
+   "Don't talk in class.",
+   "Don't listen in class.",
+   "Please don't talk class."
+  ],
+  "answer": "1",
+  "explanation": "Don't ... 表示“不要……”，talk in class 表示“在课堂上说话”。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's talk 与 Let's learn（课堂规则词汇与对话）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "同学正在回答问题时，你应该：",
+  "options": [
+   "listen to carefully",
+   "listen carefully",
+   "listen to he",
+   "listen him carefully"
+  ],
+  "answer": "1",
+  "explanation": "listen carefully 表示“认真听”，listen to 后要接听的对象。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's talk 与 Let's learn（课堂规则词汇与对话）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We should listen carefully in class.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "We should ... 表示“我们应该……”，句子正确。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's talk 与 Let's learn（课堂规则词汇与对话）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Please raise your hands in class.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "raise your hand 中 hand 用单数，hands 错误。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's talk 与 Let's learn（课堂规则词汇与对话）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：课堂规则 c______ rules",
+  "options": null,
+  "answer": "class",
+  "explanation": "class rules 意为“课堂规则”。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's talk 与 Let's learn（课堂规则词汇与对话）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：认真听 l______ carefully",
+  "options": null,
+  "answer": "listen",
+  "explanation": "listen carefully 意为“认真听”。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's talk 与 Let's learn（课堂规则词汇与对话）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Please ______ (raise) your hand.",
+  "options": null,
+  "answer": "raise",
+  "explanation": "Please 后接动词原形，故填 raise。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's talk 与 Let's learn（课堂规则词汇与对话）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我们应该认真听。We ______ listen carefully.",
+  "options": null,
+  "answer": "should",
+  "explanation": "We should ... 表示“我们应该……”。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's talk 与 Let's learn（课堂规则词汇与对话）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：hand, your, raise, please (.)",
+  "options": null,
+  "answer": "Please raise your hand.",
+  "explanation": "祈使句 Please 开头，raise your hand 表示“举手”。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's talk 与 Let's learn（课堂规则词汇与对话）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学在课堂上大声说话，你用 Don't ... 提醒他，怎么说？",
+  "options": null,
+  "answer": "Don't talk in class, please.",
+  "explanation": "Don't ... 表示“不要……”，提醒同学不要说话。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's talk 与 Let's learn（课堂规则词汇与对话）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出画线部分发音与其他三个不同的一项：",
+  "options": [
+   "teacher",
+   "water",
+   "dinner",
+   "her"
+  ],
+  "answer": "3",
+  "explanation": "her 中 er 发 /ɜː/，其余词尾 er 发 /ə/。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's spell 与 Part B Let's talk（字母组合发音与规则问答）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What are the class rules? —______",
+  "options": [
+   "We must listen in class.",
+   "We can't listen in class.",
+   "We must run in class.",
+   "We can't be quiet in class."
+  ],
+  "answer": "0",
+  "explanation": "课堂规则应回答 We must listen in class.，符合 must 表肯定。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's spell 与 Part B Let's talk（字母组合发音与规则问答）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "We ______ talk in the library. It's a rule.",
+  "options": [
+   "must",
+   "can",
+   "can't",
+   "are"
+  ],
+  "answer": "2",
+  "explanation": "图书馆不能说话，用 can't 表否定规则。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's spell 与 Part B Let's talk（字母组合发音与规则问答）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读句子，选出 can't 的正确读法：",
+  "options": [
+   "/kænt/",
+   "/kɑːnt/",
+   "/kæn/",
+   "/kæntə/"
+  ],
+  "answer": "2",
+  "explanation": "can't 中 t 不发音，读作 /kæn/。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's spell 与 Part B Let's talk（字母组合发音与规则问答）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We must be quiet in class.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "must 表肯定，be quiet in class 是课堂规则，表述正确。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's spell 与 Part B Let's talk（字母组合发音与规则问答）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We can't listen to the teacher.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "can't 表否定，与课堂规则相反，句子错误。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's spell 与 Part B Let's talk（字母组合发音与规则问答）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：老师 t______",
+  "options": null,
+  "answer": "teacher",
+  "explanation": "teacher 词尾 er 发 /ə/，意为老师。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's spell 与 Part B Let's talk（字母组合发音与规则问答）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：水 w______",
+  "options": null,
+  "answer": "water",
+  "explanation": "water 词尾 er 发 /ə/，意为水。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's spell 与 Part B Let's talk（字母组合发音与规则问答）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We must ______ (be) quiet in class.",
+  "options": null,
+  "answer": "be",
+  "explanation": "must 后接动词原形 be。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's spell 与 Part B Let's talk（字母组合发音与规则问答）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我们必须在课堂上听讲。We ______ listen in class.",
+  "options": null,
+  "answer": "must",
+  "explanation": "must 表肯定规则，后接动词原形。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's spell 与 Part B Let's talk（字母组合发音与规则问答）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 What are the class rules? 请用 We must ... 回答一条课堂规则。",
+  "options": null,
+  "answer": "We must listen to the teacher in class.",
+  "explanation": "用 We must 加动词原形回答课堂规则。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's spell 与 Part B Let's talk（字母组合发音与规则问答）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我们不能在课堂上吃东西。",
+  "options": null,
+  "answer": "We can't eat in class.",
+  "explanation": "can't 表否定，eat in class 为课堂行为。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part A Let's spell 与 Part B Let's talk（字母组合发音与规则问答）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的短语：关灯",
+  "options": [
+   "turn on the light",
+   "turn off the light",
+   "clean the light",
+   "open the light"
+  ],
+  "answer": "1",
+  "explanation": "关灯是turn off the light，turn on是开灯。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part B Let's learn 与 Let's do（更多课堂规则与动作指令）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：不要迟到。",
+  "options": [
+   "Don't be late.",
+   "Don't late.",
+   "Not be late.",
+   "No be late."
+  ],
+  "answer": "0",
+  "explanation": "否定祈使句用Don't + 动词原形，be late是固定搭配。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part B Let's learn 与 Let's do（更多课堂规则与动作指令）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想让同学擦黑板，应该说：",
+  "options": [
+   "Clean the blackboard.",
+   "Clean blackboard.",
+   "Clean a blackboard.",
+   "Clean the board black."
+  ],
+  "answer": "0",
+  "explanation": "擦黑板是clean the blackboard，blackboard前要加the。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part B Let's learn 与 Let's do（更多课堂规则与动作指令）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "老师发出指令“Turn on the light.”，意思是：",
+  "options": [
+   "关灯",
+   "开灯",
+   "擦黑板",
+   "不要迟到"
+  ],
+  "answer": "1",
+  "explanation": "turn on the light意为开灯，turn off是关灯。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part B Let's learn 与 Let's do（更多课堂规则与动作指令）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Don't be late for class.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "Don't be late for class.是正确表达，意为上课不要迟到。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part B Let's learn 与 Let's do（更多课堂规则与动作指令）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Please turn off the light. 意思是请开灯。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "turn off the light是关灯，不是开灯。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part B Let's learn 与 Let's do（更多课堂规则与动作指令）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全短语：关灯 ______ the light",
+  "options": null,
+  "answer": "turn off",
+  "explanation": "关灯用turn off the light。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part B Let's learn 与 Let's do（更多课堂规则与动作指令）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全短语：擦黑板 ______ the blackboard",
+  "options": null,
+  "answer": "clean",
+  "explanation": "擦黑板是clean the blackboard。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part B Let's learn 与 Let's do（更多课堂规则与动作指令）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Don't ______ (be) late.",
+  "options": null,
+  "answer": "be",
+  "explanation": "否定祈使句Don't后接动词原形be。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part B Let's learn 与 Let's do（更多课堂规则与动作指令）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：不要迟到。______ late.",
+  "options": null,
+  "answer": "Don't be",
+  "explanation": "不要迟到是Don't be late.。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part B Let's learn 与 Let's do（更多课堂规则与动作指令）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想让同学关灯，用英语怎么说？",
+  "options": null,
+  "answer": "Turn off the light, please.",
+  "explanation": "关灯是turn off the light，加please更礼貌。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part B Let's learn 与 Let's do（更多课堂规则与动作指令）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：请擦黑板。",
+  "options": null,
+  "answer": "Clean the blackboard, please.",
+  "explanation": "擦黑板是clean the blackboard，blackboard前加the。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Part B Let's learn 与 Let's do（更多课堂规则与动作指令）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读短文：In class, we should listen to the teacher. We shouldn't talk in class. 哪个说法正确？",
+  "options": [
+   "We should talk in class.",
+   "We shouldn't listen to the teacher.",
+   "We should listen to the teacher.",
+   "We shouldn't be quiet in class."
+  ],
+  "answer": "2",
+  "explanation": "短文说我们应该听老师，不应该在课上说话。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Read and write 与 Story time（规则阅读与故事理解）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想提醒同学不要在教室里跑，应该说：",
+  "options": [
+   "We should run in the classroom.",
+   "We shouldn't run in the classroom.",
+   "We should talk in the classroom.",
+   "We shouldn't listen in the classroom."
+  ],
+  "answer": "1",
+  "explanation": "提醒不要做某事用 We shouldn't ...。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Read and write 与 Story time（规则阅读与故事理解）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— Should we be quiet in the library? — ______",
+  "options": [
+   "Yes, we should.",
+   "No, we should.",
+   "Yes, we shouldn't.",
+   "No, we don't."
+  ],
+  "answer": "0",
+  "explanation": "should 提问用 should 回答，肯定回答是 Yes, we should.",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Read and write 与 Story time（规则阅读与故事理解）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Story time 中，Tom 在课堂上大声说话，老师对他说：",
+  "options": [
+   "You should talk loudly.",
+   "You shouldn't talk in class.",
+   "You should run in class.",
+   "You shouldn't listen to me."
+  ],
+  "answer": "1",
+  "explanation": "课堂上大声说话违反规则，应说不要说话。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Read and write 与 Story time（规则阅读与故事理解）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We should be quiet in class.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "课堂上保持安静是课堂规则，表述正确。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Read and write 与 Story time（规则阅读与故事理解）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We shouldn't listen to the teacher in class.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "课堂上应该听老师，句子意思与规则相反。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Read and write 与 Story time（规则阅读与故事理解）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我们应该在课堂上听老师。We ______ listen to the teacher in class.",
+  "options": null,
+  "answer": "should",
+  "explanation": "表示“应该”用 should。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Read and write 与 Story time（规则阅读与故事理解）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我们不应该在教室里跑。We ______ run in the classroom.",
+  "options": null,
+  "answer": "shouldn't",
+  "explanation": "表示“不应该”用 shouldn't。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Read and write 与 Story time（规则阅读与故事理解）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据图片和上下文猜词：Don't talk in class. Please be ______. (安静的)",
+  "options": null,
+  "answer": "quiet",
+  "explanation": "be quiet 表示保持安静。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Read and write 与 Story time（规则阅读与故事理解）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We should ______ (listen) to the teacher.",
+  "options": null,
+  "answer": "listen",
+  "explanation": "should 后接动词原形。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Read and write 与 Story time（规则阅读与故事理解）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：should / We / in class / talk / not / .",
+  "options": null,
+  "answer": "We should not talk in class.",
+  "explanation": "should not 后接动词原形，句首大写，句末加句号。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Read and write 与 Story time（规则阅读与故事理解）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我们不应该在图书馆里吃东西。",
+  "options": null,
+  "answer": "We shouldn't eat in the library.",
+  "explanation": "“不应该”用 shouldn't，地点用 in the library。",
+  "unit": "Unit 1 Class rules",
+  "lesson": "Unit 1 Read and write 与 Story time（规则阅读与故事理解）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的句子表达“不要跑”。",
+  "options": [
+   "Don't run.",
+   "Don't running.",
+   "Please don't run.",
+   "Don't to run."
+  ],
+  "answer": "0",
+  "explanation": "Don't 后接动词原形，run 为原形。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's talk 家庭规则对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "妈妈想让你“请安静”，最礼貌的说法是：",
+  "options": [
+   "Don't be quiet.",
+   "Be quiet, please.",
+   "Please don't quiet.",
+   "Quiet please don't."
+  ],
+  "answer": "1",
+  "explanation": "Please 表示礼貌请求，Be quiet, please. 最合适。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's talk 家庭规则对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问“我可以看电视吗？”，应说：",
+  "options": [
+   "Can I watch TV?",
+   "Don't watch TV.",
+   "I can watch TV?",
+   "Please watch TV."
+  ],
+  "answer": "0",
+  "explanation": "can 表示允许，Can I...? 用于请求许可。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's talk 家庭规则对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "“Don't eat in class.” 的意思是：",
+  "options": [
+   "不要在课堂上吃东西。",
+   "请在课堂上吃东西。",
+   "我可以在课堂上吃东西。",
+   "不要在课堂上说话。"
+  ],
+  "answer": "0",
+  "explanation": "Don't 表示禁止，eat in class 意为在课堂上吃东西。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's talk 家庭规则对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Don't run in the classroom.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "Don't 后接动词原形 run，句子正确。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's talk 家庭规则对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Please don't be late.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "Please 与 don't 连用表示礼貌禁止，句子正确。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's talk 家庭规则对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：不要大声说话。Don't ______ loudly.",
+  "options": null,
+  "answer": "talk",
+  "explanation": "Don't 后接动词原形，talk 意为说话。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's talk 家庭规则对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Don't ______ (run) in the hall.",
+  "options": null,
+  "answer": "run",
+  "explanation": "Don't 后接动词原形，run 不变。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's talk 家庭规则对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：家规 family ______",
+  "options": null,
+  "answer": "rules",
+  "explanation": "family rules 意为家规，rules 用复数。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's talk 家庭规则对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：Can I ______ TV, Mum?",
+  "options": null,
+  "answer": "watch",
+  "explanation": "watch TV 意为看电视，can 后接动词原形。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's talk 家庭规则对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：don't / in / run / the / classroom",
+  "options": null,
+  "answer": "Don't run in the classroom.",
+  "explanation": "Don't 开头，后接动词原形，地点状语放句末。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's talk 家庭规则对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：妈妈提醒你“不要迟到”，用英语怎么说？",
+  "options": null,
+  "answer": "Don't be late. / Please don't be late.",
+  "explanation": "Don't be late. 表示不要迟到，加 Please 更礼貌。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's talk 家庭规则对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“洗碗”对应的英文短语。",
+  "options": [
+   "wash dishes",
+   "clean room",
+   "make the bed",
+   "feed the dog"
+  ],
+  "answer": "0",
+  "explanation": "wash dishes 意为“洗碗”，是本课家规短语。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's learn 家规词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I can ______ my room. 选出正确的一项。",
+  "options": [
+   "wash",
+   "feed",
+   "clean",
+   "read"
+  ],
+  "answer": "2",
+  "explanation": "clean room 表示“打扫房间”，动词用 clean。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's learn 家规词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出搭配正确的短语。",
+  "options": [
+   "do books",
+   "read homework",
+   "do homework",
+   "make homework"
+  ],
+  "answer": "2",
+  "explanation": "do homework 是固定搭配，表示“做作业”。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's learn 家规词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Can you feed the dog? —Yes, I can. 这句话中“喂狗”的英文是：",
+  "options": [
+   "feed dog",
+   "feed the dog",
+   "wash the dog",
+   "clean the dog"
+  ],
+  "answer": "1",
+  "explanation": "feed the dog 表示“喂狗”，the 不能省略。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's learn 家规词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I can make bed.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "make the bed 中 the 不能省略，应说 I can make the bed.",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's learn 家规词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I can do homework and read books.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "do homework 与 read books 搭配正确，句子通顺。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's learn 家规词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：打扫房间 c______ room",
+  "options": null,
+  "answer": "clean",
+  "explanation": "clean 意为“打扫”，注意拼写 c-l-e-a-n。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's learn 家规词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：洗碗 w______ dishes",
+  "options": null,
+  "answer": "wash",
+  "explanation": "wash 意为“洗”，注意拼写 w-a-s-h。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's learn 家规词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：喂狗 f______ the dog",
+  "options": null,
+  "answer": "feed",
+  "explanation": "feed 意为“喂”，注意拼写 f-e-e-d。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's learn 家规词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I can ______ (make) the bed.",
+  "options": null,
+  "answer": "make",
+  "explanation": "can 后接动词原形，故填 make。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's learn 家规词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用 I can... 写一句话，说说你能做的家务（至少两项）。",
+  "options": null,
+  "answer": "I can wash dishes and clean my room.",
+  "explanation": "用 I can 加动词原形描述家务，如 wash dishes、clean room。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's learn 家规词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：the, can, I, feed, dog",
+  "options": null,
+  "answer": "I can feed the dog.",
+  "explanation": "I can 后接动词原形，feed the dog 中 the 保留。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part A Let's learn 家规词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问妈妈“我可以看电视吗？”，应该怎么说？",
+  "options": [
+   "What can I do?",
+   "Can I watch TV?",
+   "Must I watch TV?",
+   "You can watch TV."
+  ],
+  "answer": "1",
+  "explanation": "Can I...? 用来礼貌地询问许可。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's talk 询问与回答家规",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Can I play football now? —______ It's time for homework.",
+  "options": [
+   "Yes, you can.",
+   "No, you can't.",
+   "Yes, I can.",
+   "No, I can't."
+  ],
+  "answer": "1",
+  "explanation": "不能允许时用 No, you can't. 回答。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's talk 询问与回答家规",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What can I do? —______ You must do your homework first.",
+  "options": [
+   "You can't read a book.",
+   "You can read a book after homework.",
+   "Yes, you can.",
+   "No, you can't."
+  ],
+  "answer": "1",
+  "explanation": "What can I do? 用 You can... 回答可以做的事。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's talk 询问与回答家规",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "“You must go to bed early.” 中 must 的意思是：",
+  "options": [
+   "可以",
+   "必须",
+   "不能",
+   "想要"
+  ],
+  "answer": "1",
+  "explanation": "must 表示必须遵守的规则。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's talk 询问与回答家规",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：—Can I have some juice? —Yes, you can.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "允许别人做某事时用 Yes, you can. 回答。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's talk 询问与回答家规",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：—Can I watch TV? —Yes, I can.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "回答 Can I...? 时，要把 I 换成 you。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's talk 询问与回答家规",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我可以吃一个苹果吗？Can I ______ an apple?",
+  "options": null,
+  "answer": "eat|have",
+  "explanation": "Can I 后接动词原形，eat/have 表示吃。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's talk 询问与回答家规",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全单词：—Can I go out? —No, you c______.",
+  "options": null,
+  "answer": "an't",
+  "explanation": "否定回答 No, you can't. 中 can't 表示不能。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's talk 询问与回答家规",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：You ______ (must) keep your room clean.",
+  "options": null,
+  "answer": "must",
+  "explanation": "must 后接动词原形，表示必须遵守规则。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's talk 询问与回答家规",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我必须先做作业。I ______ do my homework first.",
+  "options": null,
+  "answer": "must",
+  "explanation": "must 表示必须，后接动词原形。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's talk 询问与回答家规",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：can / I / TV / watch / ?",
+  "options": null,
+  "answer": "Can I watch TV?",
+  "explanation": "Can I...? 是询问许可的句型。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's talk 询问与回答家规",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想问妈妈现在可以做什么，请写出英文问句。",
+  "options": null,
+  "answer": "What can I do?",
+  "explanation": "What can I do? 用来询问可以做什么。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's talk 询问与回答家规",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 must 意思最接近的词。",
+  "options": [
+   "can",
+   "should",
+   "have to",
+   "like"
+  ],
+  "answer": "2",
+  "explanation": "must 表示必须，与 have to 意思最接近。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's learn 规则表达与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— Mum, can I watch TV now? — No, you ______ do your homework first.",
+  "options": [
+   "can",
+   "must",
+   "shouldn't",
+   "may"
+  ],
+  "answer": "1",
+  "explanation": "表示必须做作业，用 must 语气最强。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's learn 规则表达与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的句子。",
+  "options": [
+   "You must to go to bed early.",
+   "You must goes to bed early.",
+   "You must go to bed early.",
+   "You must going to bed early."
+  ],
+  "answer": "2",
+  "explanation": "must 后接动词原形，不加 to 或 ing。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's learn 规则表达与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想告诉同学“你应该早点睡觉”，应该说：",
+  "options": [
+   "You can sleep early.",
+   "You should sleep early.",
+   "You must sleep early.",
+   "You like sleep early."
+  ],
+  "answer": "1",
+  "explanation": "表示建议用 You should... 句型。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's learn 规则表达与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：You mustn't run in the classroom.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "mustn't 表示禁止，句子表达正确。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's learn 规则表达与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：You should to clean your room.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "should 后接动词原形，不能加 to。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's learn 规则表达与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：You must ______ (do) your homework first.",
+  "options": null,
+  "answer": "do",
+  "explanation": "must 后接动词原形。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's learn 规则表达与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：你应该早点回家。You ______ go home early.",
+  "options": null,
+  "answer": "should",
+  "explanation": "表示建议用 should。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's learn 规则表达与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：你必须按时睡觉。You must go to bed ______ time.",
+  "options": null,
+  "answer": "on",
+  "explanation": "on time 表示按时。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's learn 规则表达与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我们不应该在街上跑。We ______ run in the street.",
+  "options": null,
+  "answer": "shouldn't|should not",
+  "explanation": "表示不应该用 shouldn't。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's learn 规则表达与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：must, you, your, clean, room",
+  "options": null,
+  "answer": "You must clean your room.",
+  "explanation": "must 后接动词原形，句首大写，句末加句号。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's learn 规则表达与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：你应该帮助你的妈妈。",
+  "options": null,
+  "answer": "You should help your mum.",
+  "explanation": "表示建议用 You should... 句型。",
+  "unit": "Unit 2 Family rules",
+  "lesson": "Unit 2 Part B Let's learn 规则表达与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What time is it? —______",
+  "options": [
+   "It's seven o'clock.",
+   "Time for seven.",
+   "It's seven o'clock time.",
+   "It's seven clock."
+  ],
+  "answer": "0",
+  "explanation": "询问时间用 What time is it?，答语 It's ... o'clock. 中 It's 不可省略。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's talk 对话与时间表达",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's six o'clock. It's time ______ breakfast.",
+  "options": [
+   "to",
+   "for",
+   "at",
+   "in"
+  ],
+  "answer": "1",
+  "explanation": "It's time for + 名词，breakfast 是名词，用 for。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's talk 对话与时间表达",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's time ______ go to school.",
+  "options": [
+   "for",
+   "to",
+   "at",
+   "of"
+  ],
+  "answer": "1",
+  "explanation": "It's time to + 动词原形，go 是动词，用 to。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's talk 对话与时间表达",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What time is it? —It's ______.",
+  "options": [
+   "eight o'clock",
+   "eight o'clock thirty",
+   "eight thirty o'clock",
+   "eight clock"
+  ],
+  "answer": "0",
+  "explanation": "o'clock 只用于整点，不能与分钟数连用。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's talk 对话与时间表达",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It's time for lunch.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "lunch 是名词，It's time for + 名词 结构正确。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's talk 对话与时间表达",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：—What time is it? —Time for nine o'clock.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "答语中 It's 不可省略，应说 It's nine o'clock.",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's talk 对话与时间表达",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：现在七点了。It's seven ______.",
+  "options": null,
+  "answer": "o'clock",
+  "explanation": "整点时间用 o'clock 表示。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's talk 对话与时间表达",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：It's time ______ (go) to bed.",
+  "options": null,
+  "answer": "to go",
+  "explanation": "It's time to + 动词原形，go 前加 to。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's talk 对话与时间表达",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：该吃晚饭了。It's time ______ dinner.",
+  "options": null,
+  "answer": "for",
+  "explanation": "dinner 是名词，用 It's time for + 名词。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's talk 对话与时间表达",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全答语：—What time is it? —______ eight o'clock.",
+  "options": null,
+  "answer": "It's|It is",
+  "explanation": "答语中 It's 不可省略。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's talk 对话与时间表达",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：别人问你 What time is it?，现在是九点整，请用完整句子回答。",
+  "options": null,
+  "answer": "It's nine o'clock.",
+  "explanation": "整点回答用 It's + 数字 + o'clock.",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's talk 对话与时间表达",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：time, It's, for, school (.)",
+  "options": null,
+  "answer": "It's time for school.",
+  "explanation": "It's time for + 名词，school 是名词。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's talk 对话与时间表达",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“起床”对应的英文词组。",
+  "options": [
+   "get up",
+   "go to school",
+   "have lunch",
+   "go to bed"
+  ],
+  "answer": "0",
+  "explanation": "get up 意为“起床”，是本课作息词组。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's learn 时间词汇与作息",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's time ______ breakfast. 选出正确的一项。",
+  "options": [
+   "to",
+   "for",
+   "at",
+   "in"
+  ],
+  "answer": "1",
+  "explanation": "It's time for 后接名词 breakfast。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's learn 时间词汇与作息",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's time ______ go to school. 选出正确的一项。",
+  "options": [
+   "for",
+   "to",
+   "at",
+   "on"
+  ],
+  "answer": "1",
+  "explanation": "It's time to 后接动词原形 go。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's learn 时间词汇与作息",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What time is it? —It's seven ______. 选出正确的一项。",
+  "options": [
+   "o'clock",
+   "clock",
+   "hour",
+   "time"
+  ],
+  "answer": "0",
+  "explanation": "整点时间用数字加 o'clock 表示。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's learn 时间词汇与作息",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It's time for dinner.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "dinner 是名词，for 后接名词正确。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's learn 时间词汇与作息",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It's time to breakfast.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "breakfast 是名词，应用 It's time for breakfast。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's learn 时间词汇与作息",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：早餐 b______",
+  "options": null,
+  "answer": "breakfast",
+  "explanation": "breakfast 意为“早餐”，注意拼写。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's learn 时间词汇与作息",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：午餐 l______",
+  "options": null,
+  "answer": "lunch",
+  "explanation": "lunch 意为“午餐”，注意拼写。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's learn 时间词汇与作息",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：It's time to ______ (get) up.",
+  "options": null,
+  "answer": "get",
+  "explanation": "It's time to 后接动词原形 get。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's learn 时间词汇与作息",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：该吃晚饭了。It's time for ______.",
+  "options": null,
+  "answer": "dinner",
+  "explanation": "dinner 意为“晚饭”，for 后接名词。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's learn 时间词汇与作息",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：早上七点，妈妈叫你起床，用 It's time to 说一句话。",
+  "options": null,
+  "answer": "It's time to get up.",
+  "explanation": "It's time to 后接动词原形 get up。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part A Let's learn 时间词汇与作息",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— What time do you get up? — I get up ______ seven o'clock.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "answer": "2",
+  "explanation": "具体时间点前用介词 at。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's talk 询问与回答作息时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— What time do you go to school? — ______.",
+  "options": [
+   "It's seven o'clock.",
+   "I go to school at seven o'clock.",
+   "At seven o'clock.",
+   "I go to school seven o'clock."
+  ],
+  "answer": "1",
+  "explanation": "问作息时间要用 I ... at + 时间回答。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's talk 询问与回答作息时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— What time does Amy go to bed? — She ______ to bed at nine o'clock.",
+  "options": [
+   "go",
+   "goes",
+   "going",
+   "is go"
+  ],
+  "answer": "1",
+  "explanation": "主语 She 是第三人称单数，动词加 s。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's talk 询问与回答作息时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I go to school at seven o'clock.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "答语中时间前有 at，表达正确。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's talk 询问与回答作息时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：— What time do you get up? — I get up seven o'clock.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "时间前漏了介词 at，应为 at seven o'clock。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's talk 询问与回答作息时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She ______ (go) to school at seven o'clock.",
+  "options": null,
+  "answer": "goes",
+  "explanation": "主语 She 为第三人称单数，动词加 s。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's talk 询问与回答作息时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我七点起床。I get up ______ seven o'clock.",
+  "options": null,
+  "answer": "at",
+  "explanation": "具体时间点前用介词 at。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's talk 询问与回答作息时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：What time ______ (do) you go home?",
+  "options": null,
+  "answer": "do",
+  "explanation": "主语 you 用助动词 do 提问。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's talk 询问与回答作息时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：他八点去上学。He ______ to school at eight o'clock.",
+  "options": null,
+  "answer": "goes",
+  "explanation": "主语 He 为第三人称单数，动词加 s。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's talk 询问与回答作息时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 What time do you go to school? 请用完整句子回答（假设七点半）。",
+  "options": null,
+  "answer": "I go to school at seven thirty.",
+  "explanation": "用 I ... at + 时间回答作息时间。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's talk 询问与回答作息时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：time / do / what / get / you / up (?)",
+  "options": null,
+  "answer": "What time do you get up?",
+  "explanation": "What time do you...? 用于询问作息时间。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's talk 询问与回答作息时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“英语课”对应的英文词组。",
+  "options": [
+   "English class",
+   "English time",
+   "English lesson",
+   "English school"
+  ],
+  "answer": "0",
+  "explanation": "“英语课”的固定词组是 English class。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's learn 课程与活动时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出拼写正确的词组。",
+  "options": [
+   "pe class",
+   "PE class",
+   "Pe class",
+   "pE class"
+  ],
+  "answer": "1",
+  "explanation": "PE 两个字母都要大写，写作 PE class。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's learn 课程与活动时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's time ______ music class. 选出正确的一项。",
+  "options": [
+   "to",
+   "for",
+   "at",
+   "in"
+  ],
+  "answer": "1",
+  "explanation": "It's time for + 课程名，表示“到上……课的时间了”。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's learn 课程与活动时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What time is the PE class? —It's ______ 3:00. 选出正确的一项。",
+  "options": [
+   "for",
+   "to",
+   "at",
+   "on"
+  ],
+  "answer": "2",
+  "explanation": "表示上课时间用 at + 时间点。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's learn 课程与活动时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It's time for English class.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "It's time for + 课程名，句子正确。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's learn 课程与活动时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It's time to music class.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "课程名词前应用 for，不用 to。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's learn 课程与活动时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：音乐课 m______ class",
+  "options": null,
+  "answer": "music",
+  "explanation": "“音乐课”是 music class。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's learn 课程与活动时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：体育课 ______ class",
+  "options": null,
+  "answer": "PE",
+  "explanation": "“体育课”是 PE class，PE 要大写。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's learn 课程与活动时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：It's time for ______ (English) class.",
+  "options": null,
+  "answer": "English",
+  "explanation": "English class 是“英语课”，English 首字母大写。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's learn 课程与活动时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：It's time ______ PE class.",
+  "options": null,
+  "answer": "for",
+  "explanation": "It's time for + 课程名。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's learn 课程与活动时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：time, It's, for, music, class (.)",
+  "options": null,
+  "answer": "It's time for music class.",
+  "explanation": "按 It's time for + 课程名的顺序连成句子。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's learn 课程与活动时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问 What time is the English class? 请用 9:00 回答。",
+  "options": null,
+  "answer": "It's at 9:00.",
+  "explanation": "表示上课时间用 at + 时间点。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Part B Let's learn 课程与活动时间",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读句子，选出正确的一项：I get up at 6:30 ______ the morning.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "answer": "0",
+  "explanation": "表示在上午用 in the morning。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Read and write 时间短文与书写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读短文，选出正确的一项：It's 7 o'clock. It's time for ______.",
+  "options": [
+   "breakfast",
+   "school",
+   "bed",
+   "lunch"
+  ],
+  "answer": "0",
+  "explanation": "7点通常是吃早餐的时间，用 for breakfast。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Read and write 时间短文与书写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出书写正确的一项：",
+  "options": [
+   "it's time for school.",
+   "It's time for school.",
+   "It's time for school",
+   "It's time for School."
+  ],
+  "answer": "1",
+  "explanation": "句首字母大写，句末加句号，school 小写。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Read and write 时间短文与书写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读句子，选出正确的一项：I go to school at 7:30. I have lunch at 12:00. ______ comes first.",
+  "options": [
+   "Lunch",
+   "School",
+   "Breakfast",
+   "Dinner"
+  ],
+  "answer": "1",
+  "explanation": "7:30 上学在 12:00 吃午饭之前。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Read and write 时间短文与书写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I get up at 6:30 o'clock.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "6:30 后不加 o'clock，o'clock 只用于整点。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Read and write 时间短文与书写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：现在是七点整。It's seven ______.",
+  "options": null,
+  "answer": "o'clock",
+  "explanation": "整点时间用 o'clock，注意撇号位置。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Read and write 时间短文与书写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：该上学了。It's time ______ school.",
+  "options": null,
+  "answer": "for",
+  "explanation": "It's time for + 名词，表示该做某事了。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Read and write 时间短文与书写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (go) to school at 7:30.",
+  "options": null,
+  "answer": "go",
+  "explanation": "主语 I 用动词原形 go。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Read and write 时间短文与书写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我六点半起床。I get up at ______.",
+  "options": null,
+  "answer": "6:30|six thirty",
+  "explanation": "六点半可写作 6:30 或 six thirty。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Read and write 时间短文与书写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据短文回答：I get up at 6:30. I have breakfast at 7:00. I go to school at 7:30. 问：What time do I go to school?",
+  "options": null,
+  "answer": "I go to school at 7:30.",
+  "explanation": "短文中明确说 7:30 去上学。",
+  "unit": "Unit 3 Time for school",
+  "lesson": "Unit 3 Read and write 时间短文与书写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想买一个书包，店员对你说“Can I help you?”，你应回答：",
+  "options": [
+   "Yes, I can.",
+   "I'd like a schoolbag.",
+   "How much is it?",
+   "Here you are."
+  ],
+  "answer": "1",
+  "explanation": "Can I help you? 是询问是否需要帮助，回答用 I'd like... 表达想买的东西。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's talk 购物对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想买两条短裤，该怎么说？",
+  "options": [
+   "I'd like a pair of shorts.",
+   "I'd like two pair of shorts.",
+   "I'd like two pairs of shorts.",
+   "I'd like two shorts."
+  ],
+  "answer": "2",
+  "explanation": "shorts 常成对出现，两条用 two pairs of shorts。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's talk 购物对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问一双鞋多少钱，应说：",
+  "options": [
+   "How much is it?",
+   "How much are they?",
+   "How many are they?",
+   "How much is they?"
+  ],
+  "answer": "1",
+  "explanation": "shoes 是复数，提问价格用 How much are they?",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's talk 购物对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How much is the cap? —______",
+  "options": [
+   "They're ten yuan.",
+   "It's ten yuan.",
+   "It are ten yuan.",
+   "They is ten yuan."
+  ],
+  "answer": "1",
+  "explanation": "cap 是单数，回答用 It's ten yuan.",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's talk 购物对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I'd like a pair of shoes.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "I'd like 后接名词短语，a pair of shoes 表达正确。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's talk 购物对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：How much are the dress?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "dress 是单数，应说 How much is the dress?",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's talk 购物对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我想买一条连衣裙。I'd like a ______.",
+  "options": null,
+  "answer": "dress",
+  "explanation": "连衣裙的英文是 dress。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's talk 购物对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：How much ______ (be) the socks?",
+  "options": null,
+  "answer": "are",
+  "explanation": "socks 是复数，be 动词用 are。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's talk 购物对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：这双鞋多少钱？How much ______ the shoes?",
+  "options": null,
+  "answer": "are",
+  "explanation": "shoes 是复数，提问价格用 are。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's talk 购物对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全对话：—Can I help you? —Yes, I'd ______ a cap.",
+  "options": null,
+  "answer": "like",
+  "explanation": "I'd like... 是表达想买某物的固定句型。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's talk 购物对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：店员问“Can I help you?”，你想买一顶帽子，请用英文回答。",
+  "options": null,
+  "answer": "Yes, I'd like a cap.",
+  "explanation": "用 I'd like a cap. 表达想买帽子，礼貌回答店员。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's talk 购物对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：much, how, is, it (?)",
+  "options": null,
+  "answer": "How much is it?",
+  "explanation": "询问单数物品价格用 How much is it?",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's talk 购物对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“毛衣”对应的单词。",
+  "options": [
+   "coat",
+   "sweater",
+   "shirt",
+   "T-shirt"
+  ],
+  "answer": "1",
+  "explanation": "sweater 意为“毛衣”，是本课服装词汇。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's learn 服装词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "These ______ my new trousers.",
+  "options": [
+   "is",
+   "am",
+   "are",
+   "be"
+  ],
+  "answer": "2",
+  "explanation": "trousers 常用复数，These 后接 are。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's learn 服装词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I want ______ shorts.",
+  "options": [
+   "a",
+   "an",
+   "a pair of",
+   "pair of"
+  ],
+  "answer": "2",
+  "explanation": "shorts 常用复数，与 a pair of 搭配。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's learn 服装词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想告诉别人“那些是衬衫”，应说：",
+  "options": [
+   "These are shirts.",
+   "Those are shirts.",
+   "This is a shirt.",
+   "That is a shirt."
+  ],
+  "answer": "1",
+  "explanation": "Those are... 用于描述远处的复数衣物。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's learn 服装词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：These are my new coat.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "coat 是单数，These are 后应接复数名词。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's learn 服装词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I like these clothes.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "clothes 意为“衣服”，常用复数形式。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's learn 服装词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：毛衣 s______",
+  "options": null,
+  "answer": "sweater",
+  "explanation": "sweater 是本课要求拼写的服装词汇。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's learn 服装词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：These ______ (be) my shorts.",
+  "options": null,
+  "answer": "are",
+  "explanation": "shorts 为复数，These 后接 are。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's learn 服装词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全短语：一条裤子 a ______ of trousers",
+  "options": null,
+  "answer": "pair",
+  "explanation": "a pair of 与复数名词 trousers 搭配。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's learn 服装词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：衣服 cl______",
+  "options": null,
+  "answer": "clothes",
+  "explanation": "clothes 意为“衣服”，注意不要写成 cloth。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's learn 服装词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：are, Those, sweaters, my (.)",
+  "options": null,
+  "answer": "Those are my sweaters.",
+  "explanation": "Those are... 用于描述远处的复数衣物。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's learn 服装词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想问“这些是衬衫吗？”，用英语怎么说？",
+  "options": null,
+  "answer": "Are these shirts?",
+  "explanation": "These are... 的一般疑问句为 Are these...?",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part A Let's learn 服装词汇",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问“这件T恤多少钱？”，应该说：",
+  "options": [
+   "How much is this T-shirt?",
+   "How much are this T-shirt?",
+   "How many is this T-shirt?",
+   "How much this T-shirt is?"
+  ],
+  "answer": "0",
+  "explanation": "询问单数物品价格用How much is this...?",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's talk 询价与付款",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问“那些鞋子多少钱？”，应该说：",
+  "options": [
+   "How much is those shoes?",
+   "How much are those shoes?",
+   "How much are these shoes?",
+   "How many are those shoes?"
+  ],
+  "answer": "1",
+  "explanation": "复数物品用How much are those...?",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's talk 询价与付款",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想试穿一件外套，应该对售货员说：",
+  "options": [
+   "Can I try it on?",
+   "Can I try on it?",
+   "Can I try them on?",
+   "Can I try on them?"
+  ],
+  "answer": "0",
+  "explanation": "try on的宾语是代词时放在中间，单数用it。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's talk 询价与付款",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "售货员把东西递给你时说“Here you are.”，你应该回答：",
+  "options": [
+   "Thank you.",
+   "Here you are.",
+   "You're welcome.",
+   "Yes, please."
+  ],
+  "answer": "0",
+  "explanation": "别人递东西给你，应说Thank you.表示感谢。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's talk 询价与付款",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It's twenty yuan.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "yuan前不加s，表示价格正确。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's talk 询价与付款",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：How much is these socks?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "these是复数，应搭配are，不能用is。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's talk 询价与付款",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：这条裙子多少钱？— ______ much is this skirt?",
+  "options": null,
+  "answer": "How",
+  "explanation": "询问价格用How much。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's talk 询价与付款",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：It's ten ______ (yuan).",
+  "options": null,
+  "answer": "yuan",
+  "explanation": "yuan前不加s，保持原形。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's talk 询价与付款",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：那些裤子多少钱？— How much ______ those pants?",
+  "options": null,
+  "answer": "are",
+  "explanation": "those pants是复数，be动词用are。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's talk 询价与付款",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全对话：— Here you are. — ______ you.",
+  "options": null,
+  "answer": "Thank",
+  "explanation": "接受物品后说Thank you.表示感谢。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's talk 询价与付款",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想试穿这件衬衫，请用英文问售货员。",
+  "options": null,
+  "answer": "Can I try it on?",
+  "explanation": "试穿单数衣物用Can I try it on?",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's talk 询价与付款",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：much, is, how, this, cap (?)",
+  "options": null,
+  "answer": "How much is this cap?",
+  "explanation": "询问单数物品价格，How much is this...?",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's talk 询价与付款",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 cheap 意思相反的词。",
+  "options": [
+   "expensive",
+   "size",
+   "yuan",
+   "take"
+  ],
+  "answer": "0",
+  "explanation": "cheap 是“便宜的”，反义词是 expensive“贵的”。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's learn 价格与购物用语",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ is this T-shirt? —It's 50 yuan.",
+  "options": [
+   "How many",
+   "How much",
+   "What size",
+   "What colour"
+  ],
+  "answer": "1",
+  "explanation": "询问价格用 How much，答语是钱数。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's learn 价格与购物用语",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What size are your shoes? —______",
+  "options": [
+   "Size 36.",
+   "36 yuan.",
+   "They're cheap.",
+   "Yes, please."
+  ],
+  "answer": "0",
+  "explanation": "What size 询问尺码，答语用 Size 加数字。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's learn 价格与购物用语",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "The coat is 500 yuan. It's ______ expensive.",
+  "options": [
+   "too",
+   "many",
+   "much",
+   "very much"
+  ],
+  "answer": "0",
+  "explanation": "too expensive 表示“太贵了”，too 修饰形容词。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's learn 价格与购物用语",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：How many yuan is the skirt?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "询问价格应用 How much，不用 How many。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's learn 价格与购物用语",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The shirt is too expensive. I'll take it.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "太贵了通常不买，I'll take it 表示决定购买，前后矛盾。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's learn 价格与购物用语",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：便宜的 ch______",
+  "options": null,
+  "answer": "eap",
+  "explanation": "cheap 意为“便宜的”，注意字母组合 ea。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's learn 价格与购物用语",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：These shoes are too ______ (expense).",
+  "options": null,
+  "answer": "expensive",
+  "explanation": "too 后接形容词 expensive，表示“太贵”。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's learn 价格与购物用语",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "—What ______ are your shoes? —Size 37.",
+  "options": null,
+  "answer": "size",
+  "explanation": "询问尺码用 What size，答语是 Size 加数字。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's learn 价格与购物用语",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：这顶帽子20元。The cap is 20 ______.",
+  "options": null,
+  "answer": "yuan",
+  "explanation": "人民币单位“元”用 yuan，数字后加 yuan。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's learn 价格与购物用语",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / too / this / expensive / skirt (.)",
+  "options": null,
+  "answer": "This skirt is too expensive.",
+  "explanation": "主语 This skirt 后接 is too expensive，语序正确。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's learn 价格与购物用语",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想买这双鞋，用英语怎么说？",
+  "options": null,
+  "answer": "I'll take them.",
+  "explanation": "决定购买用 I'll take it/them，鞋是复数用 them。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Part B Let's learn 价格与购物用语",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读短文：I want a cap. It is 20 yuan. How much is the cap?",
+  "options": [
+   "12 yuan",
+   "20 yuan",
+   "2 yuan",
+   "22 yuan"
+  ],
+  "answer": "1",
+  "explanation": "短文直接说cap是20 yuan。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Read and write 购物短文",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读短文：The shoes are 50 yuan. They are nice. What are 50 yuan?",
+  "options": [
+   "The cap",
+   "The shoes",
+   "The shirt",
+   "The bag"
+  ],
+  "answer": "1",
+  "explanation": "They指代shoes，价格是50 yuan。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Read and write 购物短文",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读短文：I like this T-shirt. It is 30 yuan. 句中It指什么？",
+  "options": [
+   "the T-shirt",
+   "the shop",
+   "the price",
+   "the boy"
+  ],
+  "answer": "0",
+  "explanation": "It指代前面提到的this T-shirt。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Read and write 购物短文",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读短文：I want a pair of socks. They are 8 yuan. 哪句正确？",
+  "options": [
+   "The socks are 8 yuan.",
+   "The socks are 18 yuan.",
+   "The sock is 8 yuan.",
+   "The socks are 80 yuan."
+  ],
+  "answer": "0",
+  "explanation": "a pair of socks用they指代，价格8 yuan。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Read and write 购物短文",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "读短文：The bag is 25 yuan. 判断：The bag is twenty-five yuan.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "25 yuan读作twenty-five yuan，表述正确。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Read and write 购物短文",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "读短文：The shorts are 40 yuan. 判断：The shorts is 40 yuan.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "shorts是复数，谓语应用are。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Read and write 购物短文",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：这个帽子多少钱？How much is the ______?",
+  "options": null,
+  "answer": "cap",
+  "explanation": "帽子是cap，单数用is。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Read and write 购物短文",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：These ______ (shoe) are 60 yuan.",
+  "options": null,
+  "answer": "shoes",
+  "explanation": "These后接复数shoes。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Read and write 购物短文",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我想要一条短裤。I want a pair of ______.",
+  "options": null,
+  "answer": "shorts",
+  "explanation": "短裤常用a pair of shorts。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Read and write 购物短文",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "规范书写句子：i like this shirt 改为正确写法。______",
+  "options": null,
+  "answer": "I like this shirt.",
+  "explanation": "句首字母大写，句末加句号。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Read and write 购物短文",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：much / how / is / the / skirt / ?",
+  "options": null,
+  "answer": "How much is the skirt?",
+  "explanation": "问价格用How much is...?，句首大写。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Read and write 购物短文",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：这些袜子是15元。",
+  "options": null,
+  "answer": "These socks are 15 yuan.",
+  "explanation": "socks是复数，用These和are。",
+  "unit": "Unit 4 Going shopping",
+  "lesson": "Unit 4 Read and write 购物短文",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与图片/情景相符的单词：农场里产奶的动物是______。",
+  "options": [
+   "hen",
+   "cow",
+   "duck",
+   "sheep"
+  ],
+  "answer": "1",
+  "explanation": "cow是奶牛，农场里产奶的动物是cow。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A 词汇与对话（农场动物与农场设施）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What are these? —______",
+  "options": [
+   "It's a horse.",
+   "They're sheep.",
+   "They're sheeps.",
+   "It's sheep."
+  ],
+  "answer": "1",
+  "explanation": "these是复数，答语用They're，sheep单复数同形。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A 词汇与对话（农场动物与农场设施）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Look at ______ ducks over there.",
+  "options": [
+   "this",
+   "that",
+   "these",
+   "those"
+  ],
+  "answer": "3",
+  "explanation": "over there表示远处，复数用those。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A 词汇与对话（农场动物与农场设施）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Are these hens? —Yes, ______.",
+  "options": [
+   "they are",
+   "it is",
+   "these are",
+   "those are"
+  ],
+  "answer": "0",
+  "explanation": "Are these问句的肯定答语用Yes, they are。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A 词汇与对话（农场动物与农场设施）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There are many sheeps on the farm.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "sheep单复数同形，不能说sheeps。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A 词汇与对话（农场动物与农场设施）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：What are those? They're cows.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "those是复数，答语用They're加复数名词，句子正确。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A 词汇与对话（农场动物与农场设施）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：母鸡 h______",
+  "options": null,
+  "answer": "hen",
+  "explanation": "母鸡的英文单词是hen，注意字母组合en。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A 词汇与对话（农场动物与农场设施）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I see five ______ (sheep) in the field.",
+  "options": null,
+  "answer": "sheep",
+  "explanation": "sheep单复数同形，five后仍用sheep。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A 词汇与对话（农场动物与农场设施）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：这些是鸭子。These ______ ducks.",
+  "options": null,
+  "answer": "are",
+  "explanation": "These是复数，be动词用are。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A 词汇与对话（农场动物与农场设施）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：农场 f______",
+  "options": null,
+  "answer": "farm",
+  "explanation": "农场的英文单词是farm。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A 词汇与对话（农场动物与农场设施）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想问远处那些是什么动物，用英语怎么问？",
+  "options": null,
+  "answer": "What are those?",
+  "explanation": "问远处复数动物用What are those?",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A 词汇与对话（农场动物与农场设施）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：are / these / What / ?",
+  "options": null,
+  "answer": "What are these?",
+  "explanation": "特殊疑问句语序为What are these?",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A 词汇与对话（农场动物与农场设施）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "看图选词：图片中有三只绵羊，应该选哪个？",
+  "options": [
+   "sheep",
+   "sheeps",
+   "a sheep",
+   "some sheep"
+  ],
+  "answer": "0",
+  "explanation": "sheep 单复数同形，不加 s。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A Let's learn & Let's chant",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 hen 特征相符的动物。",
+  "options": [
+   "会游泳的 duck",
+   "会下蛋的母鸡",
+   "会产奶的 cow",
+   "会跑的 sheep"
+  ],
+  "answer": "1",
+  "explanation": "hen 是母鸡，会下蛋，注意与 duck 区分。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A Let's learn & Let's chant",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There are some sheep on the farm.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "sheep 复数不加 s，some sheep 正确。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A Let's learn & Let's chant",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I see a cows on the farm.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "a 后接单数名词，应为 a cow。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A Let's learn & Let's chant",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：They are ______ (cow).",
+  "options": null,
+  "answer": "cows",
+  "explanation": "They are 后名词用复数 cows。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A Let's learn & Let's chant",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：它们是一些绵羊。They are some ______.",
+  "options": null,
+  "answer": "sheep",
+  "explanation": "sheep 复数不加 s，双写 e。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A Let's learn & Let's chant",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用 a 或 some 填空：I see ______ ducks.",
+  "options": null,
+  "answer": "some",
+  "explanation": "多个动物前用 some，不用 a。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A Let's learn & Let's chant",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：are / They / sheep / .",
+  "options": null,
+  "answer": "They are sheep.",
+  "explanation": "They are 后接复数名词 sheep。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A Let's learn & Let's chant",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据中文写句子：农场上有一些奶牛。",
+  "options": null,
+  "answer": "There are some cows on the farm.",
+  "explanation": "some cows 表示一些奶牛，注意复数。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part A Let's learn & Let's chant",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的动词：I want to ______ the cows on the farm.",
+  "options": [
+   "feed",
+   "pick",
+   "water",
+   "milk"
+  ],
+  "answer": "0",
+  "explanation": "feed 意为“喂”，feed the cows 表示喂牛。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B 词汇与对话（农场活动与方位）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的答语：—What are you doing? —______",
+  "options": [
+   "I'm feeding the hens.",
+   "I feed the hens.",
+   "I'm feed the hens.",
+   "I feeding the hens."
+  ],
+  "answer": "0",
+  "explanation": "问句用现在进行时，答语应为 I'm feeding the hens.",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B 词汇与对话（农场活动与方位）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的介词：There are many sheep ______ the field.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "answer": "0",
+  "explanation": "in the field 表示“在田地里”。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B 词汇与对话（农场活动与方位）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：—How many ducks are there? —______",
+  "options": [
+   "There are five ducks.",
+   "It's five ducks.",
+   "They are five ducks.",
+   "Yes, there are five ducks."
+  ],
+  "answer": "0",
+  "explanation": "How many 提问数量，用 There are... 回答。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B 词汇与对话（农场活动与方位）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I'm milking the cow. 意思是“我正在给奶牛挤奶。”",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "milk 作动词意为“挤奶”，milking the cow 即给奶牛挤奶。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B 词汇与对话（农场活动与方位）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There are many cows in the farm.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "表示“在农场”应用 on the farm，不用 in the farm。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B 词汇与对话（农场活动与方位）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Look! She is ______ (feed) the hens.",
+  "options": null,
+  "answer": "feeding",
+  "explanation": "feed 加 -ing 时直接加 ing，变为 feeding。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B 词汇与对话（农场活动与方位）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He is ______ (pick) apples now.",
+  "options": null,
+  "answer": "picking",
+  "explanation": "pick 加 -ing 时直接加 ing，变为 picking。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B 词汇与对话（农场活动与方位）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：挤奶 m______",
+  "options": null,
+  "answer": "ilk",
+  "explanation": "milk 作动词意为“挤奶”，补全为 milk。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B 词汇与对话（农场活动与方位）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—What are you doing? —I'm ______ the flowers.（我正在浇花。）",
+  "options": null,
+  "answer": "watering",
+  "explanation": "water 作动词意为“浇水”，现在进行时为 watering。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B 词汇与对话（农场活动与方位）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想问对方正在做什么，用英语怎么问？",
+  "options": null,
+  "answer": "What are you doing?",
+  "explanation": "询问对方正在做什么用 What are you doing?",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B 词汇与对话（农场活动与方位）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：are, there, how, pigs, many (?)",
+  "options": null,
+  "answer": "How many pigs are there?",
+  "explanation": "How many 提问数量，后接名词和 are there。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B 词汇与对话（农场活动与方位）",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项补全句子：There ______ many cows on the farm.",
+  "options": [
+   "is",
+   "are",
+   "am",
+   "be"
+  ],
+  "answer": "1",
+  "explanation": "cows是复数，所以用There are。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B Let's learn & Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项补全句子：______ are my sheep. ______ are your sheep.",
+  "options": [
+   "These; Those",
+   "Those; These",
+   "This; That",
+   "That; This"
+  ],
+  "answer": "0",
+  "explanation": "近处用these，远处用those。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B Let's learn & Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想告诉朋友农场上有十只鸭子，应该说：",
+  "options": [
+   "There is ten ducks on the farm.",
+   "There are ten ducks on the farm.",
+   "There are ten duck on the farm.",
+   "There is ten duck on the farm."
+  ],
+  "answer": "1",
+  "explanation": "ducks是复数，用There are。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B Let's learn & Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读句子，选择正确的选项：Look at ______ horses over there.",
+  "options": [
+   "this",
+   "that",
+   "these",
+   "those"
+  ],
+  "answer": "3",
+  "explanation": "over there表示远处，horses是复数，用those。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B Let's learn & Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There is a hen on the farm.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "a hen是单数，用There is正确。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B Let's learn & Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There are a sheep on the farm.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "a sheep是单数，应该用There is。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B Let's learn & Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There are many ______ (cow) on the farm.",
+  "options": null,
+  "answer": "cows",
+  "explanation": "many后接可数名词复数，cow的复数是cows。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B Let's learn & Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全句子：______ are my ducks.（这些）",
+  "options": null,
+  "answer": "These|these",
+  "explanation": "“这些”是these，句首首字母大写。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B Let's learn & Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全句子：______ are your hens.（那些）",
+  "options": null,
+  "answer": "Those|those",
+  "explanation": "“那些”是those，句首首字母大写。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B Let's learn & Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：There ______ a horse on the farm.",
+  "options": null,
+  "answer": "is",
+  "explanation": "a horse是单数，用There is。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B Let's learn & Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：are, there, ten, sheep, on, the, farm (.)",
+  "options": null,
+  "answer": "There are ten sheep on the farm.",
+  "explanation": "There are + 数量 + 动物 + on the farm，句首大写，句末加句号。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B Let's learn & Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：农场上有五只鸭子。",
+  "options": null,
+  "answer": "There are five ducks on the farm.",
+  "explanation": "用There are + 数量 + 动物复数 + on the farm。",
+  "unit": "Unit 5 Farms and US",
+  "lesson": "Unit 5 Part B Let's learn & Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读一读，选出不同类的一项。",
+  "options": [
+   "cow",
+   "horse",
+   "sheep",
+   "farm"
+  ],
+  "answer": "3",
+  "explanation": "farm是农场，其他三个是农场动物。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What are these? —______ sheep.",
+  "options": [
+   "They're",
+   "It's",
+   "This is",
+   "That is"
+  ],
+  "answer": "0",
+  "explanation": "问复数动物用They're回答。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Are these cows? —No, ______.",
+  "options": [
+   "they are",
+   "they aren't",
+   "it isn't",
+   "these aren't"
+  ],
+  "answer": "1",
+  "explanation": "Are these...?的否定简答用No, they aren't.",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Look at ______ horses over there. They are big.",
+  "options": [
+   "this",
+   "these",
+   "those",
+   "that"
+  ],
+  "answer": "2",
+  "explanation": "over there表示远处，用those。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：These are sheep.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "sheep单复数同形，复数不加s。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：—Are these hens? —Yes, they are cows.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "问hens应回答Yes, they are hens.",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：奶牛 c______",
+  "options": null,
+  "answer": "cow",
+  "explanation": "奶牛是cow。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Look at these ______ (sheep).",
+  "options": null,
+  "answer": "sheep",
+  "explanation": "sheep单复数同形，不加s。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：那些是马。______ are horses.",
+  "options": null,
+  "answer": "Those|those",
+  "explanation": "远处用those，句首大写。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想问这些是什么动物，用英语怎么问？",
+  "options": null,
+  "answer": "What are these?",
+  "explanation": "询问近处复数动物用What are these?",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：are / these / hens / ?",
+  "options": null,
+  "answer": "Are these hens?",
+  "explanation": "一般疑问句把Are放在句首。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— How many ______ do you have? — I have five.",
+  "options": [
+   "horse",
+   "horses",
+   "a horse",
+   "the horse"
+  ],
+  "answer": "1",
+  "explanation": "How many 后接可数名词复数，horse 的复数是 horses。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 语音与句型",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— How many cows are there? — ______ ten.",
+  "options": [
+   "It is",
+   "There is",
+   "They are",
+   "This is"
+  ],
+  "answer": "2",
+  "explanation": "回答数量用 They are... 描述动物数量。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 语音与句型",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问农场上有多少只羊，应该说：",
+  "options": [
+   "How many sheep are there?",
+   "How many sheeps are there?",
+   "How much sheep are there?",
+   "How many sheep is there?"
+  ],
+  "answer": "0",
+  "explanation": "How many 后接复数 sheep，且用 are there 提问。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 语音与句型",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：How many fork do you have?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "How many 后应接复数 forks，原句 fork 未变复数。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 语音与句型",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：They are big and fat.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "They are... 可用来描述动物的数量与特征，句子正确。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 语音与句型",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：马 h______",
+  "options": null,
+  "answer": "horse",
+  "explanation": "horse 意为“马”，含 or 发 /ɔː/。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 语音与句型",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：How many ______ (cow) are there?",
+  "options": null,
+  "answer": "cows",
+  "explanation": "How many 后接可数名词复数，cow 变 cows。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 语音与句型",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：— How many ______ (叉子) do you have? — Three.",
+  "options": null,
+  "answer": "forks",
+  "explanation": "fork 意为“叉子”，How many 后接复数 forks。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 语音与句型",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：— How many ______ (sheep) are there? — Five.",
+  "options": null,
+  "answer": "sheep",
+  "explanation": "sheep 的复数形式不变，仍为 sheep。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 语音与句型",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：many, how, horses, are, there (?)",
+  "options": null,
+  "answer": "How many horses are there?",
+  "explanation": "How many 后接复数 horses，构成询问数量的问句。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 语音与句型",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：它们又大又肥。",
+  "options": null,
+  "answer": "They are big and fat.",
+  "explanation": "用 They are... 描述动物特征，big and fat 意为“又大又肥”。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part A 语音与句型",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What are those? —______ tomatoes.",
+  "options": [
+   "They're",
+   "It's",
+   "These are",
+   "Those are"
+  ],
+  "answer": "0",
+  "explanation": "问句用What are those，答句用They're...",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I see some ______ on the farm.",
+  "options": [
+   "potato",
+   "potatos",
+   "potatoes",
+   "a potato"
+  ],
+  "answer": "2",
+  "explanation": "potato的复数形式是potatoes，加-es。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ are these? —They're carrots.",
+  "options": [
+   "What",
+   "Where",
+   "Who",
+   "How"
+  ],
+  "answer": "0",
+  "explanation": "询问这些是什么用What are these?",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Look! ______ are green beans over there.",
+  "options": [
+   "This",
+   "These",
+   "Those",
+   "It"
+  ],
+  "answer": "2",
+  "explanation": "over there表示远处，用those指代复数。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Tomatoes and potatoes are vegetables.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "tomato和potato都是蔬菜。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：These are carrot.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "carrot是可数名词，these后应用复数carrots。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：西红柿 ______",
+  "options": null,
+  "answer": "tomato",
+  "explanation": "西红柿的英文是tomato。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I like ______ (potato).",
+  "options": null,
+  "answer": "potatoes",
+  "explanation": "表示喜欢某类食物时，potato常用复数potatoes。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：那些是胡萝卜。 ______ are carrots.",
+  "options": null,
+  "answer": "Those",
+  "explanation": "那些是those，句首大写。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Look at these ______ (tomato).",
+  "options": null,
+  "answer": "tomatoes",
+  "explanation": "these后接可数名词复数，tomato变tomatoes。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想问远处那些是什么，用英语怎么问？",
+  "options": null,
+  "answer": "What are those?",
+  "explanation": "询问远处复数物品用What are those?",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：are, those, green beans (.)",
+  "options": null,
+  "answer": "Those are green beans.",
+  "explanation": "those are后接复数名词green beans。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Are those tomatoes? —______",
+  "options": [
+   "Yes, they are.",
+   "Yes, it is.",
+   "No, they are.",
+   "Yes, those are."
+  ],
+  "answer": "0",
+  "explanation": "Are those...?的肯定简答用Yes, they are.",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 语音与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "There ______ some sheep on the farm.",
+  "options": [
+   "is",
+   "are",
+   "am",
+   "be"
+  ],
+  "answer": "1",
+  "explanation": "sheep为复数，There are后接复数名词。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 语音与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Are those carrots? —No, ______.",
+  "options": [
+   "they aren't",
+   "they are",
+   "it isn't",
+   "those aren't"
+  ],
+  "answer": "0",
+  "explanation": "Are those...?的否定简答用No, they aren't.",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 语音与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There are five cows on the farm.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "There are后接复数名词cows，句子正确。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 语音与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Are those potato?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "those后应接复数potatoes，句子错误。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 语音与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There are three ______ (sheep) on the farm.",
+  "options": null,
+  "answer": "sheep",
+  "explanation": "sheep单复数同形，不加s。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 语音与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：—Are those hens? —Yes, ______ are.",
+  "options": null,
+  "answer": "they",
+  "explanation": "Are those...?的简答用they指代those。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 语音与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：农场上有许多蔬菜。There are many ______ on the farm.",
+  "options": null,
+  "answer": "vegetables",
+  "explanation": "蔬菜是vegetables，用复数形式。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 语音与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：those, are, What, ?",
+  "options": null,
+  "answer": "What are those?",
+  "explanation": "特殊疑问句What are those?，首字母大写，句末加问号。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 语音与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：农场上有十只鸭子。",
+  "options": null,
+  "answer": "There are ten ducks on the farm.",
+  "explanation": "用There are描述数量，ducks用复数。",
+  "unit": "Unit 6 On the farm",
+  "lesson": "Unit 6 Part B 语音与读写",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子。",
+  "options": [
+   "I am going to swim on Saturday.",
+   "I am going to swimming on Saturday.",
+   "I am going to swims on Saturday.",
+   "I going to swim on Saturday."
+  ],
+  "answer": "0",
+  "explanation": "be going to后接动词原形，星期前用on。",
+  "unit": "Revision A great weekend plan",
+  "lesson": "Revision A great weekend plan 复习",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What are you going to do this weekend? —______",
+  "options": [
+   "I go to visit my grandparents.",
+   "I'm going to visit my grandparents.",
+   "I'm visit my grandparents.",
+   "I going to visit my grandparents."
+  ],
+  "answer": "1",
+  "explanation": "问句用be going to，回答用I'm going to加动词原形。",
+  "unit": "Revision A great weekend plan",
+  "lesson": "Revision A great weekend plan 复习",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "We have a football game ______ Sunday morning.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "for"
+  ],
+  "answer": "2",
+  "explanation": "具体某天的上午用介词on。",
+  "unit": "Revision A great weekend plan",
+  "lesson": "Revision A great weekend plan 复习",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My family is going to have a picnic ______ 9:00 ______ Sunday.",
+  "options": [
+   "on; at",
+   "at; on",
+   "in; on",
+   "at; in"
+  ],
+  "answer": "1",
+  "explanation": "具体时刻前用at，星期前用on。",
+  "unit": "Revision A great weekend plan",
+  "lesson": "Revision A great weekend plan 复习",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She is going to play football next weekend.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "be going to后接动词原形，next weekend搭配正确。",
+  "unit": "Revision A great weekend plan",
+  "lesson": "Revision A great weekend plan 复习",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：What are you going to do on next weekend?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "next weekend前不加介词on。",
+  "unit": "Revision A great weekend plan",
+  "lesson": "Revision A great weekend plan 复习",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I am going to ______ (visit) my grandparents this weekend.",
+  "options": null,
+  "answer": "visit",
+  "explanation": "be going to后接动词原形。",
+  "unit": "Revision A great weekend plan",
+  "lesson": "Revision A great weekend plan 复习",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我打算星期六去游泳。I'm going to ______ ______ on Saturday.",
+  "options": null,
+  "answer": "go swimming",
+  "explanation": "go swimming是“去游泳”的固定短语。",
+  "unit": "Revision A great weekend plan",
+  "lesson": "Revision A great weekend plan 复习",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "填介词：We are going to play football ______ Saturday afternoon.",
+  "options": null,
+  "answer": "on",
+  "explanation": "星期六下午前用介词on。",
+  "unit": "Revision A great weekend plan",
+  "lesson": "Revision A great weekend plan 复习",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "填介词：The film starts ______ 7:00.",
+  "options": null,
+  "answer": "at",
+  "explanation": "具体时刻前用介词at。",
+  "unit": "Revision A great weekend plan",
+  "lesson": "Revision A great weekend plan 复习",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据问句写出答语：—What are you going to do next weekend?",
+  "options": null,
+  "answer": "I'm going to visit my grandparents.",
+  "explanation": "问句用be going to，答语用I'm going to加动词原形。",
+  "unit": "Revision A great weekend plan",
+  "lesson": "Revision A great weekend plan 复习",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：going / are / what / you / to / do / ?",
+  "options": null,
+  "answer": "What are you going to do?",
+  "explanation": "特殊疑问句语序为What加are加主语加going to do。",
+  "unit": "Revision A great weekend plan",
+  "lesson": "Revision A great weekend plan 复习",
+  "term": "B"
+ }
+]

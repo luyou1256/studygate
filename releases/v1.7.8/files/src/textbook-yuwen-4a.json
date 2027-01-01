@@ -1,0 +1,5591 @@
+[
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下列加点字的读音完全正确的一项是（　）",
+  "options": [
+   "观潮（cáo）",
+   "鼎沸（dǐng fèi）",
+   "横贯（héng guàn）",
+   "人山人海（rén shān rén hǎi）"
+  ],
+  "answer": "1",
+  "explanation": "“潮”读cháo，不读cáo；“鼎沸”读dǐng fèi，正确。",
+  "unit": "第一单元",
+  "lesson": "1 观潮",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“鼎沸”在课文中的意思是（　）",
+  "options": [
+   "水烧开了",
+   "人声喧闹",
+   "潮水翻滚",
+   "天气很热"
+  ],
+  "answer": "1",
+  "explanation": "“鼎沸”指人声喧闹，不是水沸腾。",
+  "unit": "第一单元",
+  "lesson": "1 观潮",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下列词语书写完全正确的一项是（　）",
+  "options": [
+   "横贯",
+   "横惯",
+   "横灌",
+   "横冠"
+  ],
+  "answer": "0",
+  "explanation": "“横贯”的“贯”不能写成“惯”。",
+  "unit": "第一单元",
+  "lesson": "1 观潮",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文按什么顺序写钱塘江大潮？（　）",
+  "options": [
+   "潮来时、潮来前、潮头过后",
+   "潮来前、潮来时、潮头过后",
+   "潮头过后、潮来时、潮来前",
+   "潮来前、潮头过后、潮来时"
+  ],
+  "answer": "1",
+  "explanation": "课文按潮来前、潮来时、潮头过后的顺序写。",
+  "unit": "第一单元",
+  "lesson": "1 观潮",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“潮”是翘舌音，读cháo，不读cáo。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“潮”读cháo，是翘舌音。",
+  "unit": "第一单元",
+  "lesson": "1 观潮",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“人山人海”在课文中是写潮水很多。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“人山人海”写观潮的人多，不是写潮水。",
+  "unit": "第一单元",
+  "lesson": "1 观潮",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：guān cháo（______）",
+  "options": null,
+  "answer": "观潮",
+  "explanation": "“观潮”是本课要求会写的词语。",
+  "unit": "第一单元",
+  "lesson": "1 观潮",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：kuān kuò（______）",
+  "options": null,
+  "answer": "宽阔",
+  "explanation": "“宽阔”是本课要求会写的词语。",
+  "unit": "第一单元",
+  "lesson": "1 观潮",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：yī jiù（______）",
+  "options": null,
+  "answer": "依旧",
+  "explanation": "“依旧”是本课要求会写的词语。",
+  "unit": "第一单元",
+  "lesson": "1 观潮",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文内容填空：那条白线很快地向我们移来，逐渐拉长，变粗，横贯______。",
+  "options": null,
+  "answer": "江面",
+  "explanation": "课文原句是“横贯江面”。",
+  "unit": "第一单元",
+  "lesson": "1 观潮",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文把潮水比作“一条白线”“白色城墙”，这样写有什么好处？",
+  "options": null,
+  "answer": "写出了潮水由远及近、由小到大的变化，让读者感受到潮水的壮观。",
+  "explanation": "比喻写出了潮水变化，突出壮观。",
+  "unit": "第一单元",
+  "lesson": "1 观潮",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“人山人海”写一句话，写一写你见过的热闹场面。",
+  "options": null,
+  "answer": "国庆节的广场上人山人海，大家一边看升旗一边欢呼。",
+  "explanation": "“人山人海”形容人很多，用词恰当。",
+  "unit": "第一单元",
+  "lesson": "1 观潮",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“半明半昧”中“昧”的读音和意思是（　　）",
+  "options": [
+   "mèi，昏暗",
+   "mèi，明亮",
+   "wèi，昏暗",
+   "mèi，模糊不清"
+  ],
+  "answer": "0",
+  "explanation": "“昧”读mèi，意思是昏暗，与“明”相对。",
+  "unit": "第一单元",
+  "lesson": "2 繁星",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下列词语中，书写完全正确的一项是（　　）",
+  "options": [
+   "摇摇欲堕",
+   "摇摇欲坠",
+   "摇摇欲队",
+   "遥遥欲坠"
+  ],
+  "answer": "1",
+  "explanation": "“坠”是落下，不能写成“堕”，正确写法是“摇摇欲坠”。",
+  "unit": "第一单元",
+  "lesson": "2 繁星",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“静寂”的“寂”字，部首是（　　）",
+  "options": [
+   "宀（宝盖头）",
+   "亠",
+   "广",
+   "彳"
+  ],
+  "answer": "0",
+  "explanation": "“寂”是宝盖头，不是“寄”的“宀”下加“奇”。",
+  "unit": "第一单元",
+  "lesson": "2 繁星",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文中“我仿佛看见”一句，下列说法正确的一项是（　　）",
+  "options": [
+   "是作者真实看到的景象",
+   "是作者的联想和想象",
+   "是作者听别人说的",
+   "是作者做梦梦到的"
+  ],
+  "answer": "1",
+  "explanation": "“仿佛看见”表示联想和想象，不是真实看到的。",
+  "unit": "第一单元",
+  "lesson": "2 繁星",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“半明半昧”的“昧”读mèi，意思是昏暗。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“昧”读mèi，意为昏暗，表述正确。",
+  "unit": "第一单元",
+  "lesson": "2 繁星",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“摇摇欲坠”的“坠”可以写成“堕”，意思一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“坠”是落下，不能写成“堕”，表述错误。",
+  "unit": "第一单元",
+  "lesson": "2 繁星",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：jìng jì（______）",
+  "options": null,
+  "answer": "静寂",
+  "explanation": "“静寂”的“寂”是宝盖头，注意不要写成“寄”。",
+  "unit": "第一单元",
+  "lesson": "2 繁星",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：yáo yáo yù zhuì（______）",
+  "options": null,
+  "answer": "摇摇欲坠",
+  "explanation": "“坠”是落下，不能写成“堕”。",
+  "unit": "第一单元",
+  "lesson": "2 繁星",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：bàn míng bàn mèi（______）",
+  "options": null,
+  "answer": "半明半昧",
+  "explanation": "“昧”读mèi，意为昏暗。",
+  "unit": "第一单元",
+  "lesson": "2 繁星",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "课文中，作者三次看星的时间、地点和感受各不相同：第一次是在家乡庭院，第二次是在______，第三次是在海上。",
+  "options": null,
+  "answer": "南京|南京菜园|菜园",
+  "explanation": "课文按时间顺序写了三次看星的不同经历。",
+  "unit": "第一单元",
+  "lesson": "2 繁星",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文中把星星比作“萤火虫”，这样写有什么好处？",
+  "options": null,
+  "answer": "把星星比作萤火虫，写出了星星多而亮的特点，形象生动，让人感受到星空的美丽。",
+  "explanation": "比喻能突出星星多而亮的特点。",
+  "unit": "第一单元",
+  "lesson": "2 繁星",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“我仿佛看见……”写一句话。",
+  "options": null,
+  "answer": "我仿佛看见一群萤火虫在夜空中飞舞，一闪一闪的，真好看。",
+  "explanation": "“仿佛看见”表示联想，句子要写出想象的内容。",
+  "unit": "第一单元",
+  "lesson": "2 繁星",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面词语中加点字的读音正确的一项是（　　）",
+  "options": [
+   "归巢（cáo）",
+   "芦苇（wéi）",
+   "归巢（cháo）",
+   "芦苇（wěi）"
+  ],
+  "answer": "2",
+  "explanation": "“巢”读cháo，“苇”读wěi，注意不要读错声母和韵母。",
+  "unit": "第一单元",
+  "lesson": "3* 现代诗二首（秋晚的江上、花牛歌）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“芦苇”的“苇”字是什么偏旁？",
+  "options": [
+   "木字旁",
+   "草字头",
+   "竹字头",
+   "提手旁"
+  ],
+  "answer": "1",
+  "explanation": "“苇”是草字头，与植物有关。",
+  "unit": "第一单元",
+  "lesson": "3* 现代诗二首（秋晚的江上、花牛歌）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "《秋晚的江上》主要描写的是什么时候的景象？",
+  "options": [
+   "清晨江上日出",
+   "黄昏江上归鸟",
+   "夜晚江上渔火",
+   "中午江上风浪"
+  ],
+  "answer": "1",
+  "explanation": "课文写的是黄昏时江上归鸟的景象。",
+  "unit": "第一单元",
+  "lesson": "3* 现代诗二首（秋晚的江上、花牛歌）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“驮着斜阳”这句话把鸟儿当作人来写，运用了什么修辞手法？",
+  "options": [
+   "比喻",
+   "拟人",
+   "夸张",
+   "排比"
+  ],
+  "answer": "1",
+  "explanation": "“驮”是人的动作，把鸟儿当人来写，是拟人。",
+  "unit": "第一单元",
+  "lesson": "3* 现代诗二首（秋晚的江上、花牛歌）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“归巢”的“巢”应该读作cáo。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“巢”读cháo，不读cáo。",
+  "unit": "第一单元",
+  "lesson": "3* 现代诗二首（秋晚的江上、花牛歌）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "《花牛歌》中反复出现“花牛”，四节句式相似。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "《花牛歌》四节句式相似，反复出现“花牛”。",
+  "unit": "第一单元",
+  "lesson": "3* 现代诗二首（秋晚的江上、花牛歌）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：guī cháo（______）",
+  "options": null,
+  "answer": "归巢",
+  "explanation": "“归巢”指鸟儿回到窝里，注意“巢”读cháo。",
+  "unit": "第一单元",
+  "lesson": "3* 现代诗二首（秋晚的江上、花牛歌）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：lú wěi（______）",
+  "options": null,
+  "answer": "芦苇",
+  "explanation": "“芦苇”的“苇”是草字头，读wěi。",
+  "unit": "第一单元",
+  "lesson": "3* 现代诗二首（秋晚的江上、花牛歌）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“剪秋罗”是一种______的名字。",
+  "options": null,
+  "answer": "花",
+  "explanation": "“剪秋罗”是花名，不是剪秋天的罗。",
+  "unit": "第一单元",
+  "lesson": "3* 现代诗二首（秋晚的江上、花牛歌）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "《花牛歌》中反复出现的词语是“______”。",
+  "options": null,
+  "answer": "花牛",
+  "explanation": "《花牛歌》四节中反复出现“花牛”。",
+  "unit": "第一单元",
+  "lesson": "3* 现代诗二首（秋晚的江上、花牛歌）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "《秋晚的江上》描写了怎样的画面？请简要回答。",
+  "options": null,
+  "answer": "描写了黄昏时江上归鸟驮着斜阳飞回巢的景象。",
+  "explanation": "课文写黄昏时江上归鸟的景象。",
+  "unit": "第一单元",
+  "lesson": "3* 现代诗二首（秋晚的江上、花牛歌）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "照样子写句子：鸟儿驮着斜阳飞回巢。请用“驮着”写一句话。",
+  "options": null,
+  "answer": "小马驮着粮食走在山路上。",
+  "explanation": "“驮着”表示背着东西，仿写要通顺合理。",
+  "unit": "第一单元",
+  "lesson": "3* 现代诗二首（秋晚的江上、花牛歌）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“人声鼎沸”这个词最适合用来形容下面哪种情况？",
+  "options": [
+   "集市上人们大声叫卖、说笑，十分喧闹",
+   "锅里的水烧开了，咕嘟咕嘟冒泡",
+   "教室里同学们安静地看书",
+   "清晨的山林里只有鸟叫声"
+  ],
+  "answer": "0",
+  "explanation": "“人声鼎沸”形容人声喧闹，不是水开的声音。",
+  "unit": "第一单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“震耳欲聋”中的“欲”是什么意思？",
+  "options": [
+   "想要",
+   "将要",
+   "欲望",
+   "需要"
+  ],
+  "answer": "1",
+  "explanation": "“欲”在这里是“将要”的意思，形容声音大得快要震聋耳朵。",
+  "unit": "第一单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪个词语和“鸦雀无声”意思相反？",
+  "options": [
+   "万籁俱寂",
+   "悄无声息",
+   "人声鼎沸",
+   "静悄悄"
+  ],
+  "answer": "2",
+  "explanation": "“鸦雀无声”形容非常安静，“人声鼎沸”形容人声喧闹，两者意思相反。",
+  "unit": "第一单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“霎时”和“顿时”都表示什么？",
+  "options": [
+   "时间很长",
+   "变化很慢",
+   "时间很短",
+   "声音很大"
+  ],
+  "answer": "2",
+  "explanation": "“霎时”“顿时”都表示时间很短，变化发生得很快。",
+  "unit": "第一单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“震耳欲聋”是说一个人的耳朵真的聋了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“震耳欲聋”是夸张地写声音很大，不是耳朵真聋。",
+  "unit": "第一单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“逐渐”和“慢慢”都表示变化是渐渐发生的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“逐渐”“慢慢”都表示变化是渐渐发生的，不是一下子完成。",
+  "unit": "第一单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：zhú jiàn（______）",
+  "options": null,
+  "answer": "逐渐",
+  "explanation": "“逐渐”表示变化是渐渐发生的，是本课要求会写的词语。",
+  "unit": "第一单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "写出“霎时”的近义词：______",
+  "options": null,
+  "answer": "顿时|刹那|瞬间",
+  "explanation": "“霎时”“顿时”都表示时间很短，是近义词。",
+  "unit": "第一单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "写出“鸦雀无声”的反义词：______",
+  "options": null,
+  "answer": "人声鼎沸",
+  "explanation": "“鸦雀无声”形容安静，“人声鼎沸”形容喧闹，意思相反。",
+  "unit": "第一单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“霎时”写一句话，写出变化很快的情景。",
+  "options": null,
+  "answer": "天空霎时乌云密布，豆大的雨点落了下来。",
+  "explanation": "“霎时”表示时间很短，句子要写出变化发生得很快。",
+  "unit": "第一单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "写景时，为什么要按一定顺序、抓住景物变化来写？请简要回答。",
+  "options": null,
+  "answer": "按顺序写能让读者清楚看到景物的样子，抓住变化能写出景物动态，使文章更有条理、更生动。",
+  "explanation": "写景要按一定顺序，抓住景物变化来写，才能条理清楚、生动形象。",
+  "unit": "第一单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下列词语中，“涨”的读音与其他三项不同的一项是（ ）",
+  "options": [
+   "涨潮",
+   "涨水",
+   "涨红了脸",
+   "河水上涨"
+  ],
+  "answer": "2",
+  "explanation": "“涨红了脸”的“涨”读zhàng，其余读zhǎng。",
+  "unit": "第二单元",
+  "lesson": "4 一个豆荚里的五粒豆",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文《一个豆荚里的五粒豆》中，被青苔裹住、最后开出豌豆花的那粒豆是（ ）",
+  "options": [
+   "第一粒",
+   "第二粒",
+   "第四粒",
+   "第五粒"
+  ],
+  "answer": "3",
+  "explanation": "第五粒豆落进青苔里，长成豌豆苗，开出了花。",
+  "unit": "第二单元",
+  "lesson": "4 一个豆荚里的五粒豆",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“豌豆苗像一个小花园”这句话运用的修辞手法是（ ）",
+  "options": [
+   "拟人",
+   "比喻",
+   "夸张",
+   "排比"
+  ],
+  "answer": "1",
+  "explanation": "把豌豆苗比作小花园，是比喻句。",
+  "unit": "第二单元",
+  "lesson": "4 一个豆荚里的五粒豆",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“豆荚”的“荚”是草字头，不要写成“夹”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“荚”是草字头，表示豆类植物的果实。",
+  "unit": "第二单元",
+  "lesson": "4 一个豆荚里的五粒豆",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "课文中的五粒豆最后都飞到了太阳里，过上了幸福的生活。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "五粒豆结局各不相同，只有第五粒豆开出了花。",
+  "unit": "第二单元",
+  "lesson": "4 一个豆荚里的五粒豆",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：wān dòu（______）",
+  "options": null,
+  "answer": "豌豆",
+  "explanation": "“豌”是豆字旁，注意不要写成“碗”。",
+  "unit": "第二单元",
+  "lesson": "4 一个豆荚里的五粒豆",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：jiāng yìng（______）",
+  "options": null,
+  "answer": "僵硬",
+  "explanation": "“僵”是单人旁，不要写成“疆”。",
+  "unit": "第二单元",
+  "lesson": "4 一个豆荚里的五粒豆",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：tái xiǎn（______）",
+  "options": null,
+  "answer": "苔藓",
+  "explanation": "“苔”是草字头，不要写成“抬”。",
+  "unit": "第二单元",
+  "lesson": "4 一个豆荚里的五粒豆",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：qiú fàn（______）",
+  "options": null,
+  "answer": "囚犯",
+  "explanation": "“囚”是全包围结构，里面是“人”。",
+  "unit": "第二单元",
+  "lesson": "4 一个豆荚里的五粒豆",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文中的五粒豆各有不同的结局，请简要写出其中两粒豆的结局。",
+  "options": null,
+  "answer": "第一粒豆被鸽子吃掉；第二粒豆落到屋顶的水沟里；第五粒豆在青苔里开花，给生病的小女孩带来快乐。",
+  "explanation": "按课文内容对应五粒豆的不同结局。",
+  "unit": "第二单元",
+  "lesson": "4 一个豆荚里的五粒豆",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读句子“豌豆苗像一个小花园”，请你也用“像”写一个比喻句。",
+  "options": null,
+  "answer": "示例：秋天的枫叶像一团团火，把山坡染得通红。",
+  "explanation": "用“像”把两种事物联系起来，构成比喻句。",
+  "unit": "第二单元",
+  "lesson": "4 一个豆荚里的五粒豆",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“系”在“系鞋带”中应读作（　）",
+  "options": [
+   "xì",
+   "jì",
+   "xī",
+   "jī"
+  ],
+  "answer": "1",
+  "explanation": "“系鞋带”的“系”表示打结，读jì。",
+  "unit": "第二单元",
+  "lesson": "5 夜间飞行的秘密",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下列词语中，没有错别字的一项是（　）",
+  "options": [
+   "蝙福",
+   "捕提",
+   "避开",
+   "锐利"
+  ],
+  "answer": "3",
+  "explanation": "“蝙蝠”“捕捉”字形易错，“避开”正确，“锐利”书写正确。",
+  "unit": "第二单元",
+  "lesson": "5 夜间飞行的秘密",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "蝙蝠在夜里飞行，靠什么探路？（　）",
+  "options": [
+   "眼睛",
+   "鼻子",
+   "嘴和耳朵",
+   "翅膀"
+  ],
+  "answer": "2",
+  "explanation": "课文写蝙蝠靠嘴和耳朵配合探路，不靠眼睛。",
+  "unit": "第二单元",
+  "lesson": "5 夜间飞行的秘密",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "科学家从蝙蝠身上得到启示，发明了（　）",
+  "options": [
+   "飞机",
+   "雷达",
+   "电灯",
+   "望远镜"
+  ],
+  "answer": "1",
+  "explanation": "科学家模仿蝙蝠探路的方法发明了雷达，这是仿生学例子。",
+  "unit": "第二单元",
+  "lesson": "5 夜间飞行的秘密",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“系铃铛”中的“系”读jì。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“系铃铛”表示打结、拴，读jì。",
+  "unit": "第二单元",
+  "lesson": "5 夜间飞行的秘密",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "蝙蝠夜里飞行时，主要靠眼睛看清道路。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "蝙蝠靠嘴和耳朵探路，不靠眼睛。",
+  "unit": "第二单元",
+  "lesson": "5 夜间飞行的秘密",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：biān fú（______）",
+  "options": null,
+  "answer": "蝙蝠",
+  "explanation": "“蝙蝠”是本课要求会写的词语，注意“蝙”“蝠”的偏旁。",
+  "unit": "第二单元",
+  "lesson": "5 夜间飞行的秘密",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：bǔ zhuō（______）",
+  "options": null,
+  "answer": "捕捉",
+  "explanation": "“捕捉”是本课要求会写的词语，注意“捕”的提手旁。",
+  "unit": "第二单元",
+  "lesson": "5 夜间飞行的秘密",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "雷达的天线就像蝙蝠的______。",
+  "options": null,
+  "answer": "嘴",
+  "explanation": "课文把雷达天线比作蝙蝠的嘴，用来发出无线电波。",
+  "unit": "第二单元",
+  "lesson": "5 夜间飞行的秘密",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "雷达的荧光屏就像蝙蝠的______。",
+  "options": null,
+  "answer": "耳朵",
+  "explanation": "荧光屏显示无线电波反射回来的情况，就像蝙蝠的耳朵。",
+  "unit": "第二单元",
+  "lesson": "5 夜间飞行的秘密",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读句子“难道蝙蝠的眼睛特别敏锐吗？”应该读出怎样的语气？为什么？",
+  "options": null,
+  "answer": "应读出疑问语气。这是设问句，用“难道……吗”提出问题，引起读者思考。",
+  "explanation": "设问句“难道……吗”要读出疑问语气。",
+  "unit": "第二单元",
+  "lesson": "5 夜间飞行的秘密",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "科学家模仿蝙蝠探路的方法发明了雷达，这说明了什么？",
+  "options": null,
+  "answer": "说明人们可以从动物身上得到启示，进行发明创造，这就是仿生学。",
+  "explanation": "“科学家模仿蝙蝠”是仿生学的例子。",
+  "unit": "第二单元",
+  "lesson": "5 夜间飞行的秘密",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下列词语中，“溜”的读音与其他三项不同的是（　）",
+  "options": [
+   "溜走",
+   "溜冰",
+   "一溜烟",
+   "顺口溜"
+  ],
+  "answer": "3",
+  "explanation": "“顺口溜”的“溜”读liù，其余三项读liū。",
+  "unit": "第二单元",
+  "lesson": "6 方帽子店",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "方帽子店里，方帽子戴在头上会（　）",
+  "options": [
+   "又舒服又好看",
+   "又紧又难受",
+   "又大又宽松",
+   "又轻又暖和"
+  ],
+  "answer": "1",
+  "explanation": "课文中方帽子戴在头上又紧又难受，所以孩子们想做圆帽子。",
+  "unit": "第二单元",
+  "lesson": "6 方帽子店",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“人山人海”“密密麻麻”都是四字词语，下面与它们结构相同的一项是（　）",
+  "options": [
+   "又大又圆",
+   "高高兴兴",
+   "自言自语",
+   "千军万马"
+  ],
+  "answer": "3",
+  "explanation": "“千军万马”与“人山人海”一样，都是含数字的四字词语。",
+  "unit": "第二单元",
+  "lesson": "6 方帽子店",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“嚷”在“大声嚷嚷”中读rāng，在“别嚷了”中读rǎng。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“嚷嚷”读rāng rang，“别嚷了”的“嚷”读rǎng。",
+  "unit": "第二单元",
+  "lesson": "6 方帽子店",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "方帽子店的主人看到圆帽子卖得好，马上也跟着做起了圆帽子。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "方帽子店主人守旧，不肯改变，最后方帽子店渐渐冷清了。",
+  "unit": "第二单元",
+  "lesson": "6 方帽子店",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：xiāng jiāo（______）",
+  "options": null,
+  "answer": "香蕉",
+  "explanation": "“蕉”是草字头，不要写成“焦”。",
+  "unit": "第二单元",
+  "lesson": "6 方帽子店",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：niǔ kòu（______）",
+  "options": null,
+  "answer": "钮扣",
+  "explanation": "“钮扣”的“钮”是金字旁，不要写成“纽”。",
+  "unit": "第二单元",
+  "lesson": "6 方帽子店",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "照样子，写词语：人山人海　密密麻麻　______",
+  "options": null,
+  "answer": "千军万马|成千上万|自言自语|又大又圆",
+  "explanation": "所填词语应是四字词语，与例子结构相近。",
+  "unit": "第二单元",
+  "lesson": "6 方帽子店",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文内容填空：孩子们想，为什么方帽子店只做方帽子，不做______帽子呢？",
+  "options": null,
+  "answer": "圆",
+  "explanation": "课文开头孩子们就提出想做圆帽子的想法。",
+  "unit": "第二单元",
+  "lesson": "6 方帽子店",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "方帽子店和圆帽子店有什么不同？请简要写一写。",
+  "options": null,
+  "answer": "方帽子店只做方帽子，不肯改变，帽子又紧又难受；圆帽子店做各式各样的圆帽子，又舒服又好看。",
+  "explanation": "抓住两家店帽子的形状和戴着的感受对比作答。",
+  "unit": "第二单元",
+  "lesson": "6 方帽子店",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "这个故事告诉我们什么道理？请用一两句话写下来。",
+  "options": null,
+  "answer": "做事不能守旧，要敢于创新，跟上时代的变化，才能把事情做好。",
+  "explanation": "从方帽子店主人的结局中体会故事的道理。",
+  "unit": "第二单元",
+  "lesson": "6 方帽子店",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下列词语中，“调”的读音与其他三项不同的是（ ）",
+  "options": [
+   "调动",
+   "调换",
+   "调整",
+   "调兵遣将"
+  ],
+  "answer": "2",
+  "explanation": "“调整”的“调”读tiáo，其余读diào。",
+  "unit": "第二单元",
+  "lesson": "7*田忌赛马",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“胸有成竹”在课文中的意思是（ ）",
+  "options": [
+   "画竹子画得很好",
+   "事先已有把握",
+   "竹子长得茂盛",
+   "做事很着急"
+  ],
+  "answer": "1",
+  "explanation": "“胸有成竹”形容事先已有把握。",
+  "unit": "第二单元",
+  "lesson": "7*田忌赛马",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "田忌赛马取胜的关键是（ ）",
+  "options": [
+   "孙膑调整了马的出场顺序",
+   "孙膑换了几匹好马",
+   "田忌的运气特别好",
+   "齐威王的马跑得慢"
+  ],
+  "answer": "0",
+  "explanation": "孙膑调整的是马的出场顺序，不是马。",
+  "unit": "第二单元",
+  "lesson": "7*田忌赛马",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“丧气”的“丧”读sàng，“丧事”的“丧”读sāng。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“丧”是多音字，表示失去读sàng，表示跟死人有关读sāng。",
+  "unit": "第二单元",
+  "lesson": "7*田忌赛马",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "孙膑给田忌换了几匹跑得更快的马，所以田忌赢了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "孙膑调整的是马的出场顺序，不是换马。",
+  "unit": "第二单元",
+  "lesson": "7*田忌赛马",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：jì dù（______）",
+  "options": null,
+  "answer": "忌妒",
+  "explanation": "“忌妒”的“忌”是易错字，注意上面是“己”。",
+  "unit": "第二单元",
+  "lesson": "7*田忌赛马",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：sàng qì（______）",
+  "options": null,
+  "answer": "丧气",
+  "explanation": "“丧气”的“丧”读sàng，不要写成“伤”。",
+  "unit": "第二单元",
+  "lesson": "7*田忌赛马",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：mó quán cā zhǎng（______）",
+  "options": null,
+  "answer": "摩拳擦掌",
+  "explanation": "“摩拳擦掌”中“摩”“拳”都是易错字。",
+  "unit": "第二单元",
+  "lesson": "7*田忌赛马",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文内容填空：下等马对上等马，上等马对______。",
+  "options": null,
+  "answer": "中等马",
+  "explanation": "孙膑安排上等马对中等马，从而取胜。",
+  "unit": "第二单元",
+  "lesson": "7*田忌赛马",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "孙膑为什么能想出调整马的出场顺序的办法？请简要回答。",
+  "options": null,
+  "answer": "因为他仔细观察了比赛，发现齐威王的马虽然强，但田忌的马只比齐威王的马差一点，调整顺序就能取胜。",
+  "explanation": "赛马取胜靠观察分析，不靠运气。",
+  "unit": "第二单元",
+  "lesson": "7*田忌赛马",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“胸有成竹”写一句话。",
+  "options": null,
+  "answer": "比赛前，小明已经胸有成竹，相信自己一定能取得好成绩。",
+  "explanation": "“胸有成竹”形容事先已有把握。",
+  "unit": "第二单元",
+  "lesson": "7*田忌赛马",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面词语中，加点字读音完全正确的一项是（　）",
+  "options": [
+   "蝙蝠（biān fú）",
+   "荧屏（yíng píng）",
+   "潜入（qiǎn rù）",
+   "系铃铛（xì líng dang）"
+  ],
+  "answer": "1",
+  "explanation": "“荧屏”读yíng píng，其余加点字读音有误。",
+  "unit": "第二单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面词语中，没有错别字的一项是（　）",
+  "options": [
+   "横七竖八",
+   "腾云架雾",
+   "呼风换雨",
+   "出乎意科"
+  ],
+  "answer": "0",
+  "explanation": "“横七竖八”书写正确，其余三项都有错别字。",
+  "unit": "第二单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“蝙蝠在夜里飞行，靠的不是眼睛，而是嘴和耳朵配合起来探路的。”这句话中“配合”的意思是（　）",
+  "options": [
+   "分工合作",
+   "互相帮助",
+   "一起完成",
+   "彼此照应"
+  ],
+  "answer": "0",
+  "explanation": "“配合”指分工合作，共同完成探路这件事。",
+  "unit": "第二单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "读句子“他低着头，一句话也不说，眼泪在眼眶里打转”，最能体会人物心情的关键词是（　）",
+  "options": [
+   "低着头",
+   "一句话",
+   "眼眶",
+   "打转"
+  ],
+  "answer": "0",
+  "explanation": "“低着头”最能表现人物难过、委屈的心情。",
+  "unit": "第二单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“提问”可以从课文内容、写法和得到的启示三个方面来提。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是本单元学习提问方法的要点，说法正确。",
+  "unit": "第二单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“日积月累”中的句子只要会背就行，不用会写。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“日积月累”要求会背会写，还要注意易错字。",
+  "unit": "第二单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：yán jiū（______）",
+  "options": null,
+  "answer": "研究",
+  "explanation": "“研究”是本课要求会写的词语，注意“究”字写法。",
+  "unit": "第二单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：zhèng míng（______）",
+  "options": null,
+  "answer": "证明",
+  "explanation": "“证明”是本课要求会写的词语，注意“证”是言字旁。",
+  "unit": "第二单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "形近字辨析：根据词义选正确字形。他（______）着雨伞跑回家。（据 撑）",
+  "options": null,
+  "answer": "撑",
+  "explanation": "“撑”是提手旁，表示用手支起，符合句意。",
+  "unit": "第二单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "日积月累填空：好问则裕，______。",
+  "options": null,
+  "answer": "自用则小",
+  "explanation": "出自“日积月累”，要求会背会写，注意“裕”字。",
+  "unit": "第二单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "仿照例句写一句话，用上“不是……而是……”：蝙蝠夜里飞行，靠的不是眼睛，而是嘴和耳朵配合起来探路的。",
+  "options": null,
+  "answer": "示例：他成绩好，靠的不是聪明，而是每天坚持认真复习。",
+  "explanation": "仿写要照例句句式，前后内容合理通顺。",
+  "unit": "第二单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "给下面的句子加上合适的标点，注意提示语在中间： “你怎么了” 妈妈问 “是不是哪里不舒服”",
+  "options": null,
+  "answer": "“你怎么了？”妈妈问，“是不是哪里不舒服？”",
+  "explanation": "提示语在中间，前后话语都用引号，问号放引号内。",
+  "unit": "第二单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“暮江吟”中的“吟”应该读作（　）。",
+  "options": [
+   "yín",
+   "yíng",
+   "jīn",
+   "yǐn"
+  ],
+  "answer": "0",
+  "explanation": "“吟”是古代诗歌体裁，读yín。",
+  "unit": "第三单元",
+  "lesson": "8 古诗三首（暮江吟、题西林壁、雪梅）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“可怜九月初三夜”中“可怜”的意思是（　）。",
+  "options": [
+   "值得同情",
+   "可爱",
+   "可惜",
+   "贫穷"
+  ],
+  "answer": "1",
+  "explanation": "诗中“可怜”意为可爱，表达诗人喜爱之情。",
+  "unit": "第三单元",
+  "lesson": "8 古诗三首（暮江吟、题西林壁、雪梅）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "《题西林壁》这首诗题写在哪里？（　）",
+  "options": [
+   "庐山的山路上",
+   "庐山西林寺的墙壁上",
+   "庐山的瀑布旁",
+   "西林寺的大门上"
+  ],
+  "answer": "1",
+  "explanation": "“题西林壁”就是题写在庐山西林寺墙壁上的诗。",
+  "unit": "第三单元",
+  "lesson": "8 古诗三首（暮江吟、题西林壁、雪梅）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "《雪梅》中“梅须逊雪三分白，雪却输梅一段香”告诉我们（　）。",
+  "options": [
+   "梅花比雪花更白",
+   "雪花比梅花更香",
+   "梅和雪各有所长，要取长补短",
+   "梅和雪都不好看"
+  ],
+  "answer": "2",
+  "explanation": "诗句用对比说明梅雪各有所长，应取长补短。",
+  "unit": "第三单元",
+  "lesson": "8 古诗三首（暮江吟、题西林壁、雪梅）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“瑟瑟”在“半江瑟瑟半江红”中是指江水被风吹得发抖。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“瑟瑟”指碧绿色，不是发抖的意思。",
+  "unit": "第三单元",
+  "lesson": "8 古诗三首（暮江吟、题西林壁、雪梅）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“不识庐山真面目”是因为诗人站在山中，看到的只是局部，视角受到限制。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "身在山中只能看到局部，所以“不识庐山真面目”。",
+  "unit": "第三单元",
+  "lesson": "8 古诗三首（暮江吟、题西林壁、雪梅）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：mù jiāng（______）",
+  "options": null,
+  "answer": "暮江",
+  "explanation": "“暮江吟”的“暮江”是本课要求会写的词语。",
+  "unit": "第三单元",
+  "lesson": "8 古诗三首（暮江吟、题西林壁、雪梅）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：tí xī lín bì（______）",
+  "options": null,
+  "answer": "题西林壁",
+  "explanation": "《题西林壁》是本课古诗题目，要求会写。",
+  "unit": "第三单元",
+  "lesson": "8 古诗三首（暮江吟、题西林壁、雪梅）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "古诗默写：一道残阳铺水中，______。",
+  "options": null,
+  "answer": "半江瑟瑟半江红",
+  "explanation": "出自白居易《暮江吟》，写江面一半碧绿一半红。",
+  "unit": "第三单元",
+  "lesson": "8 古诗三首（暮江吟、题西林壁、雪梅）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "古诗默写：不识庐山真面目，______。",
+  "options": null,
+  "answer": "只缘身在此山中",
+  "explanation": "出自苏轼《题西林壁》，说明身在山中视角受限。",
+  "unit": "第三单元",
+  "lesson": "8 古诗三首（暮江吟、题西林壁、雪梅）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用自己的话说说“不识庐山真面目，只缘身在此山中”的意思。",
+  "options": null,
+  "answer": "看不清庐山的真实面目，是因为自己就在庐山之中，看到的只是局部。",
+  "explanation": "诗句说明身在山中视角受限，看不到全貌。",
+  "unit": "第三单元",
+  "lesson": "8 古诗三首（暮江吟、题西林壁、雪梅）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "《雪梅》中梅和雪各有什么长处？这告诉我们什么道理？",
+  "options": null,
+  "answer": "雪比梅白，梅比雪香；梅雪各有所长，要取长补短。",
+  "explanation": "诗句用对比写出梅雪各有所长，要取长补短。",
+  "unit": "第三单元",
+  "lesson": "8 古诗三首（暮江吟、题西林壁、雪梅）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“均匀”的“匀”应该读哪个音？",
+  "options": [
+   "yún",
+   "yǔn",
+   "jūn",
+   "yùn"
+  ],
+  "answer": "0",
+  "explanation": "“匀”读yún，不要读成yǔn或yùn。",
+  "unit": "第三单元",
+  "lesson": "9 爬山虎的脚",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“触着墙”的“着”应该读哪个音？",
+  "options": [
+   "zhe",
+   "zháo",
+   "zhuó",
+   "zhāo"
+  ],
+  "answer": "1",
+  "explanation": "“触着墙”的“着”读zháo，表示接触到。",
+  "unit": "第三单元",
+  "lesson": "9 爬山虎的脚",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "爬山虎的脚长在什么地方？",
+  "options": [
+   "茎上长叶柄的地方的正面",
+   "茎上长叶柄的地方的反面",
+   "叶子的正面",
+   "叶子的反面"
+  ],
+  "answer": "1",
+  "explanation": "课文写脚长在茎上长叶柄的地方的反面。",
+  "unit": "第三单元",
+  "lesson": "9 爬山虎的脚",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“巴”字在“巴住墙”中写出了什么？",
+  "options": [
+   "脚的颜色很绿",
+   "脚长得很好看",
+   "脚紧贴墙的牢固",
+   "脚生长得很快"
+  ],
+  "answer": "2",
+  "explanation": "“巴”写出脚紧贴墙的牢固，不能换成“贴”。",
+  "unit": "第三单元",
+  "lesson": "9 爬山虎的脚",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“均匀”的“匀”读yún，不要写成“均称”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“匀”读yún，“均匀”不能写成“均称”。",
+  "unit": "第三单元",
+  "lesson": "9 爬山虎的脚",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "爬山虎的脚是细丝状的，顶端没有吸盘。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "课文写脚是细丝状，顶端有吸盘，能巴住墙。",
+  "unit": "第三单元",
+  "lesson": "9 爬山虎的脚",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：jūn yún（______）",
+  "options": null,
+  "answer": "均匀",
+  "explanation": "“均匀”是本课要求会写的词语。",
+  "unit": "第三单元",
+  "lesson": "9 爬山虎的脚",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：chù jiǎo（______）",
+  "options": null,
+  "answer": "触角",
+  "explanation": "“触角”是本课要求会写的词语。",
+  "unit": "第三单元",
+  "lesson": "9 爬山虎的脚",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：hén jì（______）",
+  "options": null,
+  "answer": "痕迹",
+  "explanation": "“痕迹”是本课要求会写的词语。",
+  "unit": "第三单元",
+  "lesson": "9 爬山虎的脚",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "爬山虎的脚是______状，顶端有吸盘。",
+  "options": null,
+  "answer": "细丝",
+  "explanation": "课文写脚是细丝状，顶端有吸盘。",
+  "unit": "第三单元",
+  "lesson": "9 爬山虎的脚",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文写爬山虎的脚“巴住墙”，如果把“巴”换成“贴”好不好？为什么？",
+  "options": null,
+  "answer": "不好。“巴”写出脚紧贴墙的牢固，换成“贴”就表现不出这种牢固了。",
+  "explanation": "“巴”字写出脚紧贴墙的牢固，不能换成“贴”。",
+  "unit": "第三单元",
+  "lesson": "9 爬山虎的脚",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "作者为什么能把爬山虎的脚写得这么清楚？",
+  "options": null,
+  "answer": "因为作者连续细致地观察，才写清了脚的样子和变化。",
+  "explanation": "作者连续细致观察，才写清脚的变化。",
+  "unit": "第三单元",
+  "lesson": "9 爬山虎的脚",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“住宅”的“宅”读音正确的一项是（　　）",
+  "options": [
+   "zhái",
+   "zhé",
+   "zǎi",
+   "zhéi"
+  ],
+  "answer": "0",
+  "explanation": "“宅”读zhái，注意不要读成zhé。",
+  "unit": "第三单元",
+  "lesson": "10 蟋蟀的住宅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“慎重”的“慎”偏旁正确的一项是（　　）",
+  "options": [
+   "竖心旁",
+   "三点水",
+   "木字旁",
+   "示字旁"
+  ],
+  "answer": "0",
+  "explanation": "“慎”是竖心旁，不要写成“真”。",
+  "unit": "第三单元",
+  "lesson": "10 蟋蟀的住宅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文说蟋蟀不肯“随遇而安”，意思是它（　　）",
+  "options": [
+   "随便找个地方住下",
+   "自己选择排水好的地址",
+   "住到哪里都无所谓",
+   "喜欢住在草丛里"
+  ],
+  "answer": "1",
+  "explanation": "“随遇而安”指随便适应环境，蟋蟀则自己选择排水好的地址。",
+  "unit": "第三单元",
+  "lesson": "10 蟋蟀的住宅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "蟋蟀住宅出口有一丛草掩着，这丛草的作用是（　　）",
+  "options": [
+   "挡住阳光",
+   "当作食物",
+   "隐蔽“门”",
+   "装饰住宅"
+  ],
+  "answer": "2",
+  "explanation": "课文写出口有一丛草掩着，是隐蔽的“门”。",
+  "unit": "第三单元",
+  "lesson": "10 蟋蟀的住宅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“慎重”的“慎”是竖心旁，不要写成“真”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“慎”是竖心旁，这是本课要求掌握的字形。",
+  "unit": "第三单元",
+  "lesson": "10 蟋蟀的住宅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "蟋蟀的住宅内部豪华、宽敞，还摆着许多家具。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "课文写住宅内部简朴、清洁、干燥、卫生。",
+  "unit": "第三单元",
+  "lesson": "10 蟋蟀的住宅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：zhù zhái（______）",
+  "options": null,
+  "answer": "住宅",
+  "explanation": "“住宅”是本课要求会写的词语。",
+  "unit": "第三单元",
+  "lesson": "10 蟋蟀的住宅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：shèn zhòng（______）",
+  "options": null,
+  "answer": "慎重",
+  "explanation": "“慎重”是本课要求会写的词语，注意“慎”是竖心旁。",
+  "unit": "第三单元",
+  "lesson": "10 蟋蟀的住宅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：xuǎn zé（______）",
+  "options": null,
+  "answer": "选择",
+  "explanation": "“选择”是本课要求会写的词语。",
+  "unit": "第三单元",
+  "lesson": "10 蟋蟀的住宅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文内容填空：蟋蟀的住宅出口有一丛草掩着，是隐蔽的“______”。",
+  "options": null,
+  "answer": "门",
+  "explanation": "课文写出口有一丛草掩着，是隐蔽的“门”。",
+  "unit": "第三单元",
+  "lesson": "10 蟋蟀的住宅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文把蟋蟀当人来写，请从文中找出一处这样的写法，并说说这样写的好处。",
+  "options": null,
+  "answer": "如“蟋蟀不肯随遇而安，自己选择排水好的地址”，把蟋蟀当人来写，使文章生动有趣，表达了对蟋蟀的喜爱。",
+  "explanation": "作者运用拟人手法，把蟋蟀当人来写。",
+  "unit": "第三单元",
+  "lesson": "10 蟋蟀的住宅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用自己的话说说蟋蟀的住宅内部是什么样子的。",
+  "options": null,
+  "answer": "住宅内部简朴、清洁、干燥、卫生，没有什么装饰，却很舒适。",
+  "explanation": "课文写住宅内部简朴、清洁、干燥、卫生。",
+  "unit": "第三单元",
+  "lesson": "10 蟋蟀的住宅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“立了秋，把扇丢”这句谚语说的是什么？",
+  "options": [
+   "秋天到了，天气转凉",
+   "秋天到了，扇子要收起来卖",
+   "秋天到了，要多扇扇子",
+   "秋天到了，扇子会坏掉"
+  ],
+  "answer": "0",
+  "explanation": "这是气象谚语，意思是立秋后天气转凉，用不着扇子了。",
+  "unit": "第三单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“八月里来雁门开”中的“雁门开”说的是什么？",
+  "options": [
+   "雁门关的大门打开了",
+   "大雁排成队向南飞",
+   "大雁在门口筑巢",
+   "大雁从南方飞回来"
+  ],
+  "answer": "1",
+  "explanation": "这句谚语说的是八月大雁南飞，排成队从雁门飞过。",
+  "unit": "第三单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“好问则裕，自用则小”这句话出自哪部书？",
+  "options": [
+   "《论语》",
+   "《礼记》",
+   "《尚书》",
+   "《孟子》"
+  ],
+  "answer": "2",
+  "explanation": "“好问则裕，自用则小”出自《尚书》。",
+  "unit": "第三单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面句子中，用“逐渐”最恰当的一句是（　）。",
+  "options": [
+   "他逐渐跑到了终点。",
+   "天逐渐黑了，路灯亮了起来。",
+   "我逐渐把作业写完了。",
+   "妹妹逐渐笑了一声。"
+  ],
+  "answer": "1",
+  "explanation": "“逐渐”表示变化慢，天变黑是慢慢发生的变化。",
+  "unit": "第三单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“博学之，审问之”出自《礼记》，讲的是学习的步骤。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这句话出自《礼记》，说的是学习要广博、要追问等步骤。",
+  "unit": "第三单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "观察日记只要写清楚观察到的变化，不用写时间和地点。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "观察日记要写清时间、地点和变化过程，缺一不可。",
+  "unit": "第三单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：guān chá（______）",
+  "options": null,
+  "answer": "观察",
+  "explanation": "“观察”是本单元要求会写的词语。",
+  "unit": "第三单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "补全气象谚语：立了秋，______。",
+  "options": null,
+  "answer": "把扇丢",
+  "explanation": "“立了秋，把扇丢”是气象谚语，要会背。",
+  "unit": "第三单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "补全名句：好问则裕，______。",
+  "options": null,
+  "answer": "自用则小",
+  "explanation": "“好问则裕，自用则小”出自《尚书》。",
+  "unit": "第三单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“逐渐”写一句话，写出一种慢慢发生的变化。",
+  "options": null,
+  "answer": "示例：小树苗逐渐长高了，叶子也越来越多。",
+  "explanation": "“逐渐”表示变化慢，句子要写出慢慢变化的过程。",
+  "unit": "第三单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "写一则观察日记，要写清楚哪三方面内容？",
+  "options": null,
+  "answer": "要写清观察的时间、地点和变化过程。",
+  "explanation": "观察日记要写清时间、地点和变化过程。",
+  "unit": "第三单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下列词语中，加点字读音正确的一项是（　）",
+  "options": [
+   "混沌（hún dùn）",
+   "巍峨（wēi é）",
+   "劈开（pī kāi）",
+   "精疲力竭（jīng pí lì jié）"
+  ],
+  "answer": "1",
+  "explanation": "“巍峨”读wēi é，其余“混沌”读hùn dùn，“劈开”读pī kāi，“精疲力竭”读jié。",
+  "unit": "第四单元",
+  "lesson": "11 盘古开天地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“盘古开天地”的故事顺序，排列正确的一项是（　）",
+  "options": [
+   "劈开—混沌—顶天立地—化生",
+   "混沌—劈开—顶天立地—化生",
+   "混沌—顶天立地—劈开—化生",
+   "劈开—顶天立地—混沌—化生"
+  ],
+  "answer": "1",
+  "explanation": "课文按混沌一片、劈开天地、顶天立地、化生万物的顺序写。",
+  "unit": "第四单元",
+  "lesson": "11 盘古开天地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“精疲力竭”中“竭”的意思是（　）",
+  "options": [
+   "口渴",
+   "尽、完",
+   "举起",
+   "休息"
+  ],
+  "answer": "1",
+  "explanation": "“竭”是尽、完的意思，“精疲力竭”指精神疲乏、力气用尽。",
+  "unit": "第四单元",
+  "lesson": "11 盘古开天地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“混沌”在课文中指天地分开前模糊一团的样子。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "课文开头写天地混沌一片，理解正确。",
+  "unit": "第四单元",
+  "lesson": "11 盘古开天地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“精疲力竭”的“竭”可以写成“渴”，意思一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“竭”是尽、完，不能写成“渴”，写法错误。",
+  "unit": "第四单元",
+  "lesson": "11 盘古开天地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：hùn dùn（______）",
+  "options": null,
+  "answer": "混沌",
+  "explanation": "“混沌”是本课要求会写的词语，注意“沌”的写法。",
+  "unit": "第四单元",
+  "lesson": "11 盘古开天地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：wēi é（______）",
+  "options": null,
+  "answer": "巍峨",
+  "explanation": "“巍峨”形容山高大，是本课要求会写的词语。",
+  "unit": "第四单元",
+  "lesson": "11 盘古开天地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：jīng pí lì jié（______）",
+  "options": null,
+  "answer": "精疲力竭",
+  "explanation": "“竭”是尽、完，不要写成“渴”。",
+  "unit": "第四单元",
+  "lesson": "11 盘古开天地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "盘古用斧头______开天地，又______天______地，最后化生万物。",
+  "options": null,
+  "answer": "劈|顶|立",
+  "explanation": "按课文顺序填写：劈开、顶天立地。",
+  "unit": "第四单元",
+  "lesson": "11 盘古开天地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "盘古开天地的起因、经过、结果分别是什么？请简要回答。",
+  "options": null,
+  "answer": "起因：天地混沌一片；经过：盘古劈开天地，顶天立地；结果：盘古化生万物，天地形成。",
+  "explanation": "按起因、经过、结果复述故事，条理清楚。",
+  "unit": "第四单元",
+  "lesson": "11 盘古开天地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文中哪些地方让你觉得想象神奇？请举一例说明。",
+  "options": null,
+  "answer": "如盘古倒下后，身体化成山川河流、日月星辰，想象奇特，把自然万物与盘古身体联系起来。",
+  "explanation": "神话想象奇特，能找出神奇之处并说明。",
+  "unit": "第四单元",
+  "lesson": "11 盘古开天地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“溺而不返”中“溺”的正确读音是（  ）",
+  "options": [
+   "nì",
+   "ruò",
+   "niào",
+   "nuò"
+  ],
+  "answer": "0",
+  "explanation": "“溺”读nì，意思是淹没。",
+  "unit": "第四单元",
+  "lesson": "12 精卫填海",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“女娃游于东海，溺而不返”中“少女”的意思是（  ）",
+  "options": [
+   "年轻的女子",
+   "小女儿",
+   "小姑娘",
+   "女孩子"
+  ],
+  "answer": "1",
+  "explanation": "古文中“少女”指小女儿，不是年轻女子。",
+  "unit": "第四单元",
+  "lesson": "12 精卫填海",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“故为精卫”中“故”的意思是（  ）",
+  "options": [
+   "所以",
+   "因此",
+   "故意",
+   "原来的"
+  ],
+  "answer": "1",
+  "explanation": "“故”在这里是“因此”的意思。",
+  "unit": "第四单元",
+  "lesson": "12 精卫填海",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“常衔西山之木石，以堙于东海”中“堙”的意思是（  ）",
+  "options": [
+   "填塞",
+   "淹没",
+   "挖掘",
+   "堆积"
+  ],
+  "answer": "0",
+  "explanation": "“堙”是填塞的意思，精卫衔木石填东海。",
+  "unit": "第四单元",
+  "lesson": "12 精卫填海",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“溺”应读作“nì”，不要读成“ruò”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“溺”读nì，读ruò是常见错误。",
+  "unit": "第四单元",
+  "lesson": "12 精卫填海",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“少女”在文中指年轻的女子。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "文中“少女”指小女儿，不是年轻女子。",
+  "unit": "第四单元",
+  "lesson": "12 精卫填海",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：dì wáng（______）",
+  "options": null,
+  "answer": "帝王",
+  "explanation": "“帝王”是本课要求会写的词语。",
+  "unit": "第四单元",
+  "lesson": "12 精卫填海",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：nì shuǐ（______）",
+  "options": null,
+  "answer": "溺水",
+  "explanation": "“溺水”是本课要求会写的词语。",
+  "unit": "第四单元",
+  "lesson": "12 精卫填海",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“女娃游于东海，溺而不返，故为精卫”中“故”的意思是______。",
+  "options": null,
+  "answer": "因此|所以",
+  "explanation": "“故”在句中表示因此。",
+  "unit": "第四单元",
+  "lesson": "12 精卫填海",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“常衔西山之木石，以堙于东海”中“堙”的意思是______。",
+  "options": null,
+  "answer": "填塞",
+  "explanation": "“堙”是填塞的意思。",
+  "unit": "第四单元",
+  "lesson": "12 精卫填海",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读“常衔西山之木石，以堙于东海”时，应该怎样停顿？请用“/”标出停顿。",
+  "options": null,
+  "answer": "常衔/西山之木石，以/堙于东海。",
+  "explanation": "文言文朗读要停顿正确，读出节奏。",
+  "unit": "第四单元",
+  "lesson": "12 精卫填海",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "精卫给你留下了怎样的印象？请结合课文内容简要说说。",
+  "options": null,
+  "answer": "精卫不怕困难，坚持不懈地衔木石填东海，表现出坚韧不拔的精神。",
+  "explanation": "要能概括精卫坚韧不拔的精神。",
+  "unit": "第四单元",
+  "lesson": "12 精卫填海",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下列词语中加点字的读音完全正确的一项是（　）",
+  "options": [
+   "鹫（jiù）鹰　遭（zāo）受",
+   "鹫（jiū）鹰　遭（zhāo）受",
+   "鹫（jiù）鹰　遭（zhāo）受",
+   "鹫（jiū）鹰　遭（zāo）受"
+  ],
+  "answer": "0",
+  "explanation": "“鹫”读jiù，“遭”读zāo，读准字音是本题考点。",
+  "unit": "第四单元",
+  "lesson": "13 普罗米修斯",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "关于普罗米修斯，下列说法正确的一项是（　）",
+  "options": [
+   "他是给人类造火的神。",
+   "他是从太阳神阿波罗那里盗取火种的神。",
+   "他是从宙斯那里盗取火种的神。",
+   "他是把火种藏在芦苇管里带到人间的神。"
+  ],
+  "answer": "3",
+  "explanation": "普罗米修斯是从太阳神阿波罗那里盗取火种，藏在芦苇管里带到人间的。",
+  "unit": "第四单元",
+  "lesson": "13 普罗米修斯",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文《普罗米修斯》是按怎样的顺序来写故事的？",
+  "options": [
+   "盗火—获救—受罚",
+   "受罚—盗火—获救",
+   "盗火—受罚—获救",
+   "获救—受罚—盗火"
+  ],
+  "answer": "2",
+  "explanation": "课文按“盗火—受罚—获救”的顺序叙述普罗米修斯的故事。",
+  "unit": "第四单元",
+  "lesson": "13 普罗米修斯",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“鹫鹰”的“鹫”读作jiù。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“鹫”是鸟名，读jiù，不读jiū。",
+  "unit": "第四单元",
+  "lesson": "13 普罗米修斯",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "普罗米修斯是自己造出火种，再送给人类的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "普罗米修斯是“盗火者”，火种是他从太阳神那里盗来的，不是造出来的。",
+  "unit": "第四单元",
+  "lesson": "13 普罗米修斯",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：dào huǒ（______）",
+  "options": null,
+  "answer": "盗火",
+  "explanation": "“盗”是上下结构，上面是“次”，下面是“皿”，注意不要写错。",
+  "unit": "第四单元",
+  "lesson": "13 普罗米修斯",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：chéng fá（______）",
+  "options": null,
+  "answer": "惩罚",
+  "explanation": "“惩”是上下结构，上面是“征”的变形，下面是“心”，不要写成“发”。",
+  "unit": "第四单元",
+  "lesson": "13 普罗米修斯",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：suǒ liàn（______）",
+  "options": null,
+  "answer": "锁链",
+  "explanation": "“锁”是金字旁，“链”也是金字旁，注意与“练”区分。",
+  "unit": "第四单元",
+  "lesson": "13 普罗米修斯",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文内容填空：普罗米修斯从太阳神______那里盗取了火种。",
+  "options": null,
+  "answer": "阿波罗",
+  "explanation": "课文中写普罗米修斯从太阳神阿波罗那里盗取火种。",
+  "unit": "第四单元",
+  "lesson": "13 普罗米修斯",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "普罗米修斯被锁在高加索山上，遭受了怎样的痛苦？请简要回答。",
+  "options": null,
+  "answer": "他被铁链锁在高加索山的悬崖上，风吹雨淋，鹫鹰每天啄食他的肝脏，夜晚肝脏又长出来，他日夜遭受痛苦。",
+  "explanation": "课文写他受罚时被锁悬崖、鹫鹰啄肝，体现其甘愿受苦的品质。",
+  "unit": "第四单元",
+  "lesson": "13 普罗米修斯",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读了课文，你觉得普罗米修斯是一个怎样的神？请结合课文内容说一说。",
+  "options": null,
+  "answer": "他是一个不畏强权、甘愿受苦、一心为人类造福的神。他盗取火种送给人类，即使受到宙斯的严厉惩罚也不屈服。",
+  "explanation": "从盗火和受罚两部分内容可体会他不畏强权、甘愿受苦的品质。",
+  "unit": "第四单元",
+  "lesson": "13 普罗米修斯",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文按照事情发展的顺序，正确的顺序是（　）",
+  "options": [
+   "求雨—天塌—补天",
+   "天塌—补天—求雨",
+   "补天—天塌—求雨",
+   "天塌—求雨—补天"
+  ],
+  "answer": "3",
+  "explanation": "课文先写天塌地裂，再写女娲求雨灭火，最后写炼石补天。",
+  "unit": "第四单元",
+  "lesson": "14* 女娲补天",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“冶炼”中“冶”的意思是（　）",
+  "options": [
+   "治理",
+   "熔炼金属",
+   "冶炼的地方",
+   "修饰"
+  ],
+  "answer": "1",
+  "explanation": "“冶炼”指用焙烧、熔炼等方法把矿石中的金属提取出来。",
+  "unit": "第四单元",
+  "lesson": "14* 女娲补天",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“女娲补天”中“娲”应读作wā，不要读成wō。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“娲”的正确读音是wā，读成wō是常见错误。",
+  "unit": "第四单元",
+  "lesson": "14* 女娲补天",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "课文中的女娲为了补天，向别人借来五彩石，自己并没有付出辛苦。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "女娲是自己寻找五彩石、炼石补天，付出了艰辛，体现了奉献精神。",
+  "unit": "第四单元",
+  "lesson": "14* 女娲补天",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：yě liàn（______）",
+  "options": null,
+  "answer": "冶炼",
+  "explanation": "“冶炼”的“冶”是两点水，不要写成“治”。",
+  "unit": "第四单元",
+  "lesson": "14* 女娲补天",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：tā xià（______）",
+  "options": null,
+  "answer": "塌下",
+  "explanation": "“塌”是提土旁，读tā，表示倒塌、陷下。",
+  "unit": "第四单元",
+  "lesson": "14* 女娲补天",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "照样子填一填：（　）的大火　（　）的五彩石",
+  "options": null,
+  "answer": "熊熊|熊熊燃烧",
+  "explanation": "课文中用“熊熊大火”形容火势很旺，搭配要恰当。",
+  "unit": "第四单元",
+  "lesson": "14* 女娲补天",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "女娲补天的过程可以概括为：天塌地裂—（______）—炼石补天。",
+  "options": null,
+  "answer": "求雨灭火|求雨",
+  "explanation": "课文按“天塌—求雨—补天”的顺序叙述，中间是求雨灭火。",
+  "unit": "第四单元",
+  "lesson": "14* 女娲补天",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "女娲补天是一个神话故事，请写出课文中一处神奇的想象。",
+  "options": null,
+  "answer": "女娲炼出五彩石，用它们把天上的大窟窿补好，天空又恢复了平静。",
+  "explanation": "神话故事充满神奇想象，如炼石补天、天塌地裂等情节。",
+  "unit": "第四单元",
+  "lesson": "14* 女娲补天",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读了《女娲补天》，你觉得女娲是一个怎样的神？请结合课文内容说一说。",
+  "options": null,
+  "answer": "女娲勇敢、善良、甘于奉献，她不怕危险，历尽艰辛寻找五彩石炼石补天，拯救了人类。",
+  "explanation": "从女娲求雨灭火、炼石补天的行为中可以看出她的品质。",
+  "unit": "第四单元",
+  "lesson": "14* 女娲补天",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "读神话故事时，下面说法不恰当的一项是（　　）",
+  "options": [
+   "神话里的人物往往有神奇的本领",
+   "神话故事充满奇特的想象",
+   "神话故事都是真实发生过的事",
+   "读神话能感受到古人的想象力"
+  ],
+  "answer": "2",
+  "explanation": "神话是古代人民想象出来的故事，不是真实发生过的事。",
+  "unit": "第四单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“识字加油站”中“惩”字的读音是（　　）",
+  "options": [
+   "chén",
+   "chéng",
+   "chěng",
+   "zhèng"
+  ],
+  "answer": "1",
+  "explanation": "“惩”是形声字，读chéng，不要读成chén。",
+  "unit": "第四单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“腾云驾雾”中的“驾”字，意思是驾驶、驾驭。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“驾”在这里是驾驭的意思，词语书写正确。",
+  "unit": "第四单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "神话故事中的人物形象都很普通，没有什么特别的本领。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "神话人物形象鲜明，往往有神奇的本领。",
+  "unit": "第四单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：téng yún jià wù（______）",
+  "options": null,
+  "answer": "腾云驾雾",
+  "explanation": "“腾云驾雾”是本课要求会写的词语。",
+  "unit": "第四单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：shàng tiān rù dì（______）",
+  "options": null,
+  "answer": "上天入地",
+  "explanation": "“上天入地”是本课要求会写的词语。",
+  "unit": "第四单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "补充词语：神机______算　各显______通",
+  "options": null,
+  "answer": "妙|神",
+  "explanation": "“神机妙算”“各显神通”是神话中常用的词语。",
+  "unit": "第四单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "默写古诗：云母屏风烛影深，______。",
+  "options": null,
+  "answer": "长河渐落晓星沉",
+  "explanation": "出自日积月累古诗《嫦娥》，要会背会默写。",
+  "unit": "第四单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读神话故事时，你有哪些收获？请写一写。",
+  "options": null,
+  "answer": "我感受到古人丰富的想象力，认识了本领神奇的人物，还学到了勇敢、善良的品质。",
+  "explanation": "交流平台要求能说出读神话的收获。",
+  "unit": "第四单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "仿照“他腾云驾雾，一眨眼就飞到了天边”，写一句想象奇特的句子。",
+  "options": null,
+  "answer": "他轻轻一挥手，满天的乌云就散开了，太阳露出了笑脸。",
+  "explanation": "词句段运用要求能仿写想象奇特的句子。",
+  "unit": "第四单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "《山海经》是我国古代的一部什么书？",
+  "options": [
+   "神话故事集",
+   "数学课本",
+   "历史地图册",
+   "诗歌总集"
+  ],
+  "answer": "0",
+  "explanation": "《山海经》保存了大量中国古代神话故事。",
+  "unit": "第四单元",
+  "lesson": "快乐读书吧：：很久很久以前",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面哪一组都属于外国神话？",
+  "options": [
+   "希腊神话、北欧神话",
+   "《山海经》、《淮南子》",
+   "希腊神话、《淮南子》",
+   "北欧神话、《山海经》"
+  ],
+  "answer": "0",
+  "explanation": "希腊神话和北欧神话是外国神话，《山海经》《淮南子》是中国古籍。",
+  "unit": "第四单元",
+  "lesson": "快乐读书吧：：很久很久以前",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "读神话故事时，下面哪种做法最合适？",
+  "options": [
+   "边读边想象神奇的画面",
+   "只记书名不读内容",
+   "跳过不懂的句子不读",
+   "只读人物名字"
+  ],
+  "answer": "0",
+  "explanation": "读书要边读边想象神奇的画面，才能读得更有滋味。",
+  "unit": "第四单元",
+  "lesson": "快乐读书吧：：很久很久以前",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "神话人物形象鲜明，下面说法正确的是：",
+  "options": [
+   "神话人物往往有鲜明的特点",
+   "神话人物都没有名字",
+   "神话人物都是普通人",
+   "神话人物特点都一样"
+  ],
+  "answer": "0",
+  "explanation": "神话人物形象鲜明，各有各的特点。",
+  "unit": "第四单元",
+  "lesson": "快乐读书吧：：很久很久以前",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "《淮南子》是我国古代保存神话故事的书。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "《淮南子》中保存了女娲补天等神话故事。",
+  "unit": "第四单元",
+  "lesson": "快乐读书吧：：很久很久以前",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "神话故事都是真实发生过的历史事件。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "神话是古代人民想象出来的故事，不是真实历史。",
+  "unit": "第四单元",
+  "lesson": "快乐读书吧：：很久很久以前",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：shén huà（______）",
+  "options": null,
+  "answer": "神话",
+  "explanation": "“神话”是本单元读书主题的关键词。",
+  "unit": "第四单元",
+  "lesson": "快乐读书吧：：很久很久以前",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读书卡上要记录书名和______。",
+  "options": null,
+  "answer": "感受|读书感受",
+  "explanation": "制作读书卡要记录书名和自己的感受。",
+  "unit": "第四单元",
+  "lesson": "快乐读书吧：：很久很久以前",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "我国古代神话故事集《______》里有许多神奇的故事。",
+  "options": null,
+  "answer": "山海经",
+  "explanation": "《山海经》是我国古代神话故事集。",
+  "unit": "第四单元",
+  "lesson": "快乐读书吧：：很久很久以前",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "外国神话有希腊神话和______神话。",
+  "options": null,
+  "answer": "北欧",
+  "explanation": "外国神话包括希腊神话、北欧神话等。",
+  "unit": "第四单元",
+  "lesson": "快乐读书吧：：很久很久以前",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "请你说说神话人物有什么特点，并举一个例子。",
+  "options": null,
+  "answer": "神话人物形象鲜明，各有特点。如女娲善良勇敢，为了补天不怕辛苦。",
+  "explanation": "神话人物形象鲜明，要能说出其特点。",
+  "unit": "第四单元",
+  "lesson": "快乐读书吧：：很久很久以前",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "你打算怎样养成每天坚持阅读神话故事的习惯？",
+  "options": null,
+  "answer": "每天固定时间读神话故事，读后做读书卡，记录书名和感受，坚持下去。",
+  "explanation": "要养成每天坚持阅读神话故事的习惯。",
+  "unit": "第四单元",
+  "lesson": "快乐读书吧：：很久很久以前",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“猎狗”的“猎”字，部首是（　）",
+  "options": [
+   "犭（反犬旁）",
+   "扌（提手旁）",
+   "亻（单人旁）",
+   "日（日字旁）"
+  ],
+  "answer": "0",
+  "explanation": "“猎”是反犬旁，不要写成“借”。",
+  "unit": "第五单元",
+  "lesson": "15 麻雀",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文《麻雀》的写作顺序是（　）",
+  "options": [
+   "起因—经过—结果",
+   "结果—经过—起因",
+   "经过—起因—结果",
+   "起因—结果—经过"
+  ],
+  "answer": "0",
+  "explanation": "课文按事情发展的起因、经过、结果来写。",
+  "unit": "第五单元",
+  "lesson": "15 麻雀",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“嗅、奈、拯”三个字的读音分别是xiù、nài、zhěng。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "三个字的读音都正确。",
+  "unit": "第五单元",
+  "lesson": "15 麻雀",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“身躯”的“躯”是马字旁，可以写成“身驱”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“躯”是身字旁，不能写成“驱”。",
+  "unit": "第五单元",
+  "lesson": "15 麻雀",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：shēn qū（______）",
+  "options": null,
+  "answer": "身躯",
+  "explanation": "“躯”是身字旁，指身体。",
+  "unit": "第五单元",
+  "lesson": "15 麻雀",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：bó dòu（______）",
+  "options": null,
+  "answer": "搏斗",
+  "explanation": "“搏”是提手旁，表示用力打。",
+  "unit": "第五单元",
+  "lesson": "15 麻雀",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：liè gǒu（______）",
+  "options": null,
+  "answer": "猎狗",
+  "explanation": "“猎”是反犬旁，与打猎有关。",
+  "unit": "第五单元",
+  "lesson": "15 麻雀",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文内容填空：老麻雀用自己的身躯______着小麻雀。",
+  "options": null,
+  "answer": "掩护",
+  "explanation": "老麻雀用身躯掩护小麻雀，表现它的勇敢。",
+  "unit": "第五单元",
+  "lesson": "15 麻雀",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文写老麻雀时用了哪些动作？请写出两个。",
+  "options": null,
+  "answer": "飞下来、扎煞起羽毛、尖叫、扑打等，写出两个即可。",
+  "explanation": "这些动作写出老麻雀救小麻雀的勇敢。",
+  "unit": "第五单元",
+  "lesson": "15 麻雀",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "看到老麻雀救小麻雀，“我”有什么感受？",
+  "options": null,
+  "answer": "“我”被老麻雀的勇敢感动，急忙唤回猎狗，带着它走开了。",
+  "explanation": "“我”的感受体现对老麻雀的敬佩。",
+  "unit": "第五单元",
+  "lesson": "15 麻雀",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“辫”字的偏旁是（　　）",
+  "options": [
+   "辛",
+   "纟",
+   "讠",
+   "立"
+  ],
+  "answer": "1",
+  "explanation": "“辫”是绞丝旁，指把头发编成辫子。",
+  "unit": "第五单元",
+  "lesson": "16 爬天都峰（我家的杏熟了、小木船）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“攀”字的字形结构是（　　）",
+  "options": [
+   "左右结构",
+   "上下结构",
+   "半包围结构",
+   "左中右结构"
+  ],
+  "answer": "1",
+  "explanation": "“攀”是上下结构，上面是“樊”，下面是“手”。",
+  "unit": "第五单元",
+  "lesson": "16 爬天都峰（我家的杏熟了、小木船）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文《爬天都峰》是按照什么顺序写的？（　　）",
+  "options": [
+   "爬山前—爬山中—爬上后",
+   "爬上后—爬山中—爬山前",
+   "爬山前—爬上后—爬山中",
+   "爬山中—爬山前—爬上后"
+  ],
+  "answer": "0",
+  "explanation": "课文按爬山前、爬山中、爬上后的顺序写事。",
+  "unit": "第五单元",
+  "lesson": "16 爬天都峰（我家的杏熟了、小木船）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“辫”和“辩”读音相同，意思也相同，可以互相替换。（　　）",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“辫”是绞丝旁，指辫子；“辩”是言字旁，指辩论。",
+  "unit": "第五单元",
+  "lesson": "16 爬天都峰（我家的杏熟了、小木船）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "《爬天都峰》中，“我”和老爷爷互相鼓励，最后都爬上了天都峰。（　　）",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "课文写“我”和老爷爷互相鼓励，一起爬上天都峰。",
+  "unit": "第五单元",
+  "lesson": "16 爬天都峰（我家的杏熟了、小木船）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：biàn zi（______）",
+  "options": null,
+  "answer": "辫子",
+  "explanation": "“辫子”的“辫”是绞丝旁，不要写成“辩”。",
+  "unit": "第五单元",
+  "lesson": "16 爬天都峰（我家的杏熟了、小木船）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：pān dēng（______）",
+  "options": null,
+  "answer": "攀登",
+  "explanation": "“攀登”的“攀”是上下结构，笔画较多。",
+  "unit": "第五单元",
+  "lesson": "16 爬天都峰（我家的杏熟了、小木船）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：fā chàn（______）",
+  "options": null,
+  "answer": "发颤",
+  "explanation": "“颤”读chàn，表示发抖。",
+  "unit": "第五单元",
+  "lesson": "16 爬天都峰（我家的杏熟了、小木船）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文内容填空：爬山前，“我”看到天都峰又高又陡，心里有些______。",
+  "options": null,
+  "answer": "发颤|害怕|发慌",
+  "explanation": "爬山前“我”看到天都峰又高又陡，心里发颤。",
+  "unit": "第五单元",
+  "lesson": "16 爬天都峰（我家的杏熟了、小木船）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "《爬天都峰》中，“我”和老爷爷是怎样互相鼓励的？请简要写一写。",
+  "options": null,
+  "answer": "老爷爷说“我”年纪小都敢爬，他也要爬；“我”看到老爷爷年纪大还来爬，也有了勇气，两人互相鼓励。",
+  "explanation": "课文写两人互相鼓励，增强了爬山的勇气。",
+  "unit": "第五单元",
+  "lesson": "16 爬天都峰（我家的杏熟了、小木船）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "写一件事要写清起因、经过和结果。请用一两句话说说《爬天都峰》这件事的起因。",
+  "options": null,
+  "answer": "暑假里，“我”和爸爸去爬天都峰，在山脚下遇到一位老爷爷，于是“我”和老爷爷一起爬山。",
+  "explanation": "起因是“我”和爸爸去爬天都峰，遇到老爷爷。",
+  "unit": "第五单元",
+  "lesson": "16 爬天都峰（我家的杏熟了、小木船）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“远看长城，它像一条长龙，在崇山峻岭之间蜿蜒盘旋。”这句话把长城比作长龙，主要写出了长城的什么特点？（　　）",
+  "options": [
+   "高大坚固",
+   "长而蜿蜒",
+   "气势雄伟",
+   "历史悠久"
+  ],
+  "answer": "1",
+  "explanation": "“长龙”写出长城很长，“蜿蜒盘旋”写出它弯弯曲曲。",
+  "unit": "第六单元",
+  "lesson": "17 长城",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文《长城》的观察顺序是（　　）",
+  "options": [
+   "由近到远，先局部后整体",
+   "由远到近，先整体后局部",
+   "由下到上，先局部后整体",
+   "由内到外，先整体后局部"
+  ],
+  "answer": "1",
+  "explanation": "课文先远看长城整体，再近看城墙、垛子等局部。",
+  "unit": "第六单元",
+  "lesson": "17 长城",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“崇山峻岭”的“峻”是山字旁，不能写成“俊”。（　　）",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“峻”表示山高而陡，是山字旁。",
+  "unit": "第六单元",
+  "lesson": "17 长城",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“蜿蜒盘旋”的“蜒”是虫字旁，可以写成“蜿延盘旋”。（　　）",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“蜒”是虫字旁，写成“延”是错别字。",
+  "unit": "第六单元",
+  "lesson": "17 长城",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：chóng shān jùn lǐng（______）",
+  "options": null,
+  "answer": "崇山峻岭",
+  "explanation": "“峻”是山字旁，指山高而陡。",
+  "unit": "第六单元",
+  "lesson": "17 长城",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：wān yán pán xuán（______）",
+  "options": null,
+  "answer": "蜿蜒盘旋",
+  "explanation": "“蜒”是虫字旁，形容弯弯曲曲地延伸。",
+  "unit": "第六单元",
+  "lesson": "17 长城",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "给加点字选择正确读音：垛子（______）",
+  "options": [
+   "duǒ",
+   "duō",
+   "duó",
+   "duò"
+  ],
+  "answer": "0",
+  "explanation": "“垛子”的“垛”读duǒ，不读duò。",
+  "unit": "第六单元",
+  "lesson": "17 长城",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "给加点字选择正确读音：瞭望（______）",
+  "options": [
+   "liāo",
+   "liáo",
+   "liǎo",
+   "liào"
+  ],
+  "answer": "3",
+  "explanation": "“瞭望”的“瞭”读liào，不读liáo。",
+  "unit": "第六单元",
+  "lesson": "17 长城",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读句子“远看长城，它像一条长龙，在崇山峻岭之间蜿蜒盘旋”，说说这句话把长城比作什么，写出了长城的什么特点。",
+  "options": null,
+  "answer": "把长城比作一条长龙，写出了长城很长、弯弯曲曲、蜿蜒盘旋的特点。",
+  "explanation": "比喻句要抓住本体、喻体和特点来回答。",
+  "unit": "第六单元",
+  "lesson": "17 长城",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文先写远看长城，再写近看长城。请简要说说这样写的好处。",
+  "options": null,
+  "answer": "先写整体再写局部，由远到近，条理清楚，让读者对长城有完整的印象。",
+  "explanation": "按观察顺序写，层次清楚，便于读者理解。",
+  "unit": "第六单元",
+  "lesson": "17 长城",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“长廊”的“廊”字，部首和里面部分分别是（　　）",
+  "options": [
+   "广字旁，郎",
+   "广字旁，良",
+   "厂字旁，郎",
+   "广字旁，朗"
+  ],
+  "answer": "0",
+  "explanation": "“廊”是广字旁，里面是“郎”。",
+  "unit": "第六单元",
+  "lesson": "18 颐和园",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“滑过”一词在文中写出了昆明湖的（　　）",
+  "options": [
+   "动态美",
+   "静态美",
+   "颜色美",
+   "声音美"
+  ],
+  "answer": "1",
+  "explanation": "“滑过”以动衬静，写出昆明湖的静。",
+  "unit": "第六单元",
+  "lesson": "18 颐和园",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "本文的游览顺序是（　　）",
+  "options": [
+   "长廊→万寿山→昆明湖",
+   "万寿山→长廊→昆明湖",
+   "昆明湖→长廊→万寿山",
+   "长廊→昆明湖→万寿山"
+  ],
+  "answer": "0",
+  "explanation": "课文按游览顺序，依次写长廊、万寿山、昆明湖。",
+  "unit": "第六单元",
+  "lesson": "18 颐和园",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“耸立”的“耸”应读sǒng，不读sōng。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“耸”读sǒng，是第三声。",
+  "unit": "第六单元",
+  "lesson": "18 颐和园",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“堤岸”的“堤”读tí。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“堤”应读dī，不读tí。",
+  "unit": "第六单元",
+  "lesson": "18 颐和园",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：cháng láng（______）",
+  "options": null,
+  "answer": "长廊",
+  "explanation": "“长廊”是课文中的重点词语。",
+  "unit": "第六单元",
+  "lesson": "18 颐和园",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：sǒng lì（______）",
+  "options": null,
+  "answer": "耸立",
+  "explanation": "“耸立”是课文中的重点词语。",
+  "unit": "第六单元",
+  "lesson": "18 颐和园",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：dī àn（______）",
+  "options": null,
+  "answer": "堤岸",
+  "explanation": "“堤岸”是课文中的重点词语。",
+  "unit": "第六单元",
+  "lesson": "18 颐和园",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "照样子，填上合适的词语：（______）的湖面　（______）的宫殿",
+  "options": null,
+  "answer": "平静|碧绿|安静；金碧辉煌|富丽|华丽",
+  "explanation": "根据课文内容，可填“平静”“金碧辉煌”等。",
+  "unit": "第六单元",
+  "lesson": "18 颐和园",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读句子，注意加点的词语，再照样子写一句话。例：昆明湖静得像一面镜子，绿得像一块碧玉。",
+  "options": null,
+  "answer": "示例：天空蓝得像一块宝石，白得像一团棉花。",
+  "explanation": "仿写比喻句，要写出事物的两个特点。",
+  "unit": "第六单元",
+  "lesson": "18 颐和园",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文是按怎样的顺序写颐和园的？请用“先……然后……最后……”的句式说一说。",
+  "options": null,
+  "answer": "先写长廊，然后写万寿山，最后写昆明湖。",
+  "explanation": "课文按游览顺序，用过渡句连接各部分。",
+  "unit": "第六单元",
+  "lesson": "18 颐和园",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“鸟瞰”的“瞰”读音正确的一项是（　）",
+  "options": [
+   "gǎn",
+   "kàn",
+   "hàn",
+   "kǎn"
+  ],
+  "answer": "1",
+  "explanation": "“瞰”读kàn，不读gǎn。",
+  "unit": "第六单元",
+  "lesson": "19* 秦兵马俑",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“颔首”的“颔”意思是（　）",
+  "options": [
+   "低头",
+   "点头",
+   "抬头",
+   "摇头"
+  ],
+  "answer": "1",
+  "explanation": "“颔”指下巴，“颔首”就是点头。",
+  "unit": "第六单元",
+  "lesson": "19* 秦兵马俑",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“惟妙惟肖”的“肖”读音正确的一项是（　）",
+  "options": [
+   "xiāo",
+   "xiào",
+   "xiǎo",
+   "xiáo"
+  ],
+  "answer": "1",
+  "explanation": "“肖”在这里读xiào，不读xiāo。",
+  "unit": "第六单元",
+  "lesson": "19* 秦兵马俑",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文开头总起全文的句子是（　）",
+  "options": [
+   "兵马俑规模宏大。",
+   "兵马俑类型众多。",
+   "兵马俑规模宏大、类型众多、个性鲜明。",
+   "兵马俑神态各异。"
+  ],
+  "answer": "2",
+  "explanation": "这句总起全文，后文围绕它展开。",
+  "unit": "第六单元",
+  "lesson": "19* 秦兵马俑",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“鸟瞰”的“瞰”应该读gǎn。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“瞰”读kàn，不读gǎn。",
+  "unit": "第六单元",
+  "lesson": "19* 秦兵马俑",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "课文写兵马俑时用“似乎”一词，表示作者想象的情景，不是真实看到的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“似乎”表示想象，不是真实看到的情景。",
+  "unit": "第六单元",
+  "lesson": "19* 秦兵马俑",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：guī mó（______）",
+  "options": null,
+  "answer": "规模",
+  "explanation": "“规模”是本课要求会写的词语。",
+  "unit": "第六单元",
+  "lesson": "19* 秦兵马俑",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：wéi miào wéi xiào（______）",
+  "options": null,
+  "answer": "惟妙惟肖",
+  "explanation": "“惟妙惟肖”是本课要求会写的词语。",
+  "unit": "第六单元",
+  "lesson": "19* 秦兵马俑",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“颔首”的“颔”读______。",
+  "options": [
+   "hǎn",
+   "hàn",
+   "hān",
+   "hán"
+  ],
+  "answer": "1",
+  "explanation": "“颔”读hàn，指点头。",
+  "unit": "第六单元",
+  "lesson": "19* 秦兵马俑",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "课文写兵马俑神态各异，如有的颔首低眉，有的______，有的凝视远方。",
+  "options": null,
+  "answer": "目光炯炯",
+  "explanation": "课文用“目光炯炯”写兵马俑的神态。",
+  "unit": "第六单元",
+  "lesson": "19* 秦兵马俑",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文说兵马俑“神态各异”，请举一个例子说明。",
+  "options": null,
+  "answer": "有的颔首低眉，好像在思考；有的目光炯炯，好像在凝视远方。",
+  "explanation": "“神态各异”是写兵马俑的重点，要能举例。",
+  "unit": "第六单元",
+  "lesson": "19* 秦兵马俑",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“似乎”写一句话，表达你的想象。",
+  "options": null,
+  "answer": "他站在窗前，似乎在想什么心事。",
+  "explanation": "“似乎”表示想象，不是真实看到的情景。",
+  "unit": "第六单元",
+  "lesson": "19* 秦兵马俑",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "《别董大》中“莫愁前路无知己，天下谁人不识君”表达的意思是（　）",
+  "options": [
+   "劝朋友不要担心前路没有知心朋友，天下人都认识你",
+   "劝朋友不要远行，留在原地更安全",
+   "告诉朋友前路很危险，要小心",
+   "说朋友很有名，不用再努力了"
+  ],
+  "answer": "0",
+  "explanation": "这两句诗是劝慰和鼓励朋友，表达对朋友的信心与祝福。",
+  "unit": "第六单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“窟窿”中“窿”的读音是（　）",
+  "options": [
+   "lóng",
+   "lǒng",
+   "lōng",
+   "lòng"
+  ],
+  "answer": "0",
+  "explanation": "“窿”读lóng，在“窟窿”中读轻声，但本音是lóng。",
+  "unit": "第六单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“碑”字的部首是（　）",
+  "options": [
+   "石",
+   "卑",
+   "片",
+   "白"
+  ],
+  "answer": "0",
+  "explanation": "“碑”是形声字，左边“石”是部首，表示与石头有关。",
+  "unit": "第六单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面句子中，把事物写得形象生动的一句是（　）",
+  "options": [
+   "太阳升起来了。",
+   "太阳像个大火球，慢慢升起来了。",
+   "太阳从东边升起来了。",
+   "今天太阳升起来了。"
+  ],
+  "answer": "1",
+  "explanation": "比喻句把太阳比作大火球，使描写更形象生动。",
+  "unit": "第六单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "写景时，可以按游览的顺序写，也可以按观察的顺序写。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“交流平台”归纳了写景的两种顺序：游览顺序和观察顺序。",
+  "unit": "第六单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“莫愁前路无知己”中的“莫愁”意思是“不要发愁”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“莫”是“不要”，“愁”是“发愁”，合起来就是不要发愁。",
+  "unit": "第六单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：kū long（______）",
+  "options": null,
+  "answer": "窟窿",
+  "explanation": "“窟窿”是本课要求会写的词语，注意“窿”的写法。",
+  "unit": "第六单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：shí bēi（______）",
+  "options": null,
+  "answer": "石碑",
+  "explanation": "“石碑”是本课要求会写的词语，“碑”的部首是“石”。",
+  "unit": "第六单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "默写古诗：莫愁前路无知己，______。",
+  "options": null,
+  "answer": "天下谁人不识君",
+  "explanation": "这是《别董大》中的名句，要求会背会默写。",
+  "unit": "第六单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "用“有的……有的……”把句子补充完整：下课了，同学们在操场上活动，有的______，有的______。",
+  "options": null,
+  "answer": "跳绳|踢毽子|跑步|打球",
+  "explanation": "用“有的……有的……”写排比句，写出同学们不同的活动。",
+  "unit": "第六单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“有的……有的……”写一句话，描写同学们在图书馆里的情景。",
+  "options": null,
+  "answer": "同学们在图书馆里看书，有的静静地读故事书，有的认真地做笔记。",
+  "explanation": "用“有的……有的……”写出不同同学的不同表现，构成排比。",
+  "unit": "第六单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "“莫愁前路无知己，天下谁人不识君”表达了诗人怎样的情感？请简要回答。",
+  "options": null,
+  "answer": "表达了诗人对朋友的劝慰和鼓励，告诉朋友不要担心前路没有知心人，天下人都认识你。",
+  "explanation": "这两句诗是劝慰与鼓励朋友，表达对朋友的信心和祝福。",
+  "unit": "第六单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“鹅”字的正确写法是（　　）",
+  "options": [
+   "左边“鸟”，右边“我”",
+   "左边“我”，右边“鸟”",
+   "上面“我”，下面“鸟”",
+   "左边“我”，右边“乌”"
+  ],
+  "answer": "1",
+  "explanation": "“鹅”是左右结构，左边是“我”，右边是“鸟”。",
+  "unit": "第七单元",
+  "lesson": "20 牛和鹅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“我们”怕鹅，鹅却不怕人，是因为（　　）",
+  "options": [
+   "鹅的个子比我们高",
+   "我们看鹅的角度不同",
+   "鹅会咬人，我们不会",
+   "鹅跑得比我们快"
+  ],
+  "answer": "1",
+  "explanation": "课文告诉我们，怕鹅是因为看的角度不同，换个角度看就不怕了。",
+  "unit": "第七单元",
+  "lesson": "20 牛和鹅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“鹅听见了，就竖起头来”这句话用了什么写法？（　　）",
+  "options": [
+   "比喻",
+   "拟人",
+   "夸张",
+   "排比"
+  ],
+  "answer": "1",
+  "explanation": "“竖起头来”把鹅当作人来写，是拟人写法。",
+  "unit": "第七单元",
+  "lesson": "20 牛和鹅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“掐”字读qiā，不读xiàn。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“掐”的正确读音是qiā。",
+  "unit": "第七单元",
+  "lesson": "20 牛和鹅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "批注只能写疑问，不能写感受和写法。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "批注可以写疑问、感受、写法等，写在旁边空白处。",
+  "unit": "第七单元",
+  "lesson": "20 牛和鹅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：shèn zhì（______）",
+  "options": null,
+  "answer": "甚至",
+  "explanation": "“甚至”是本课要求会写的词语。",
+  "unit": "第七单元",
+  "lesson": "20 牛和鹅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：wán qiáng（______）",
+  "options": null,
+  "answer": "顽强",
+  "explanation": "“顽强”是本课要求会写的词语。",
+  "unit": "第七单元",
+  "lesson": "20 牛和鹅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：dà gài（______）",
+  "options": null,
+  "answer": "大概",
+  "explanation": "“大概”是本课要求会写的词语。",
+  "unit": "第七单元",
+  "lesson": "20 牛和鹅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "金奎叔说：“______它，它就不敢欺负你。”",
+  "options": null,
+  "answer": "不怕",
+  "explanation": "金奎叔的话说明不怕鹅，鹅就不敢欺负你。",
+  "unit": "第七单元",
+  "lesson": "20 牛和鹅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读句子“鹅听见了，就竖起头来”，照样子写一句话，用上拟人的写法。",
+  "options": null,
+  "answer": "示例：小狗听见了，就摇着尾巴跑过来。",
+  "explanation": "把动物当作人来写，就是拟人写法。",
+  "unit": "第七单元",
+  "lesson": "20 牛和鹅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "金奎叔的话告诉我们什么道理？请简要回答。",
+  "options": null,
+  "answer": "不怕它，它就不敢欺负你；看问题的角度不同，结果也不同。",
+  "explanation": "金奎叔的话说明不怕鹅，鹅就不敢欺负你。",
+  "unit": "第七单元",
+  "lesson": "20 牛和鹅",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“窝囊”的“囊”字笔画较多，下面写法正确的一项是（　）",
+  "options": [
+   "囊：上部中间是“口”，下部是“衣”",
+   "囊：上部中间是“日”，下部是“衣”",
+   "囊：上部中间是“口”，下部是“木”",
+   "囊：上部中间是“日”，下部是“木”"
+  ],
+  "answer": "0",
+  "explanation": "“囊”上部中间是“口”，下部是“衣”，不能漏写笔画。",
+  "unit": "第七单元",
+  "lesson": "21 一只窝囊的大老虎",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下列加点字读音完全正确的一项是（　）",
+  "options": [
+   "豁（huò）出去　哄（hǒng）堂大笑",
+   "豁（huō）出去　哄（hōng）堂大笑",
+   "豁（huō）出去　哄（hòng）堂大笑",
+   "豁（huò）出去　哄（hōng）堂大笑"
+  ],
+  "answer": "1",
+  "explanation": "“豁”读huō，“哄堂大笑”的“哄”读hōng。",
+  "unit": "第七单元",
+  "lesson": "21 一只窝囊的大老虎",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文《一只窝囊的大老虎》是按怎样的顺序写的？（　）",
+  "options": [
+   "演出后—排练时—排练前",
+   "排练前—演出后—排练时",
+   "排练时—排练前—演出后",
+   "排练前—排练时—演出后"
+  ],
+  "answer": "3",
+  "explanation": "课文按“排练前—排练时—演出后”的顺序记叙。",
+  "unit": "第七单元",
+  "lesson": "21 一只窝囊的大老虎",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“我”演的老虎没有露脸，原因是（　）",
+  "options": [
+   "“我”演得不好，不敢露脸",
+   "老虎这个角色本来就不露脸",
+   "老师临时不让“我”露脸",
+   "“我”自己不愿意露脸"
+  ],
+  "answer": "1",
+  "explanation": "老虎是头套角色，本来就不露脸，不是“我”演得不好。",
+  "unit": "第七单元",
+  "lesson": "21 一只窝囊的大老虎",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“哄堂大笑”中的“哄”读hōng。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“哄堂大笑”的“哄”读hōng，表示许多人同时发声。",
+  "unit": "第七单元",
+  "lesson": "21 一只窝囊的大老虎",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "课文中的“我”因为演老虎没露脸，所以一直很得意、很开心。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“我”的心情是期待—紧张—沮丧，演出后很沮丧。",
+  "unit": "第七单元",
+  "lesson": "21 一只窝囊的大老虎",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：wō nang（______）",
+  "options": null,
+  "answer": "窝囊",
+  "explanation": "“窝囊”是本课要求会写的词语，注意“囊”字笔画。",
+  "unit": "第七单元",
+  "lesson": "21 一只窝囊的大老虎",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：hōng táng dà xiào（______）",
+  "options": null,
+  "answer": "哄堂大笑",
+  "explanation": "“哄堂大笑”是本课词语，“哄”读hōng。",
+  "unit": "第七单元",
+  "lesson": "21 一只窝囊的大老虎",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "照课文内容填空：“我”的心情变化是：期待—______—沮丧。",
+  "options": null,
+  "answer": "紧张",
+  "explanation": "课文写出“我”从期待到紧张、再到沮丧的心情变化。",
+  "unit": "第七单元",
+  "lesson": "21 一只窝囊的大老虎",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：pái liàn（______）",
+  "options": null,
+  "answer": "排练",
+  "explanation": "“排练”是本课要求会写的词语，课文中多次出现。",
+  "unit": "第七单元",
+  "lesson": "21 一只窝囊的大老虎",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文写“我”演老虎没露脸，演出后“我”的心情怎样？请结合课文内容简单说一说。",
+  "options": null,
+  "answer": "“我”演出后心情很沮丧，觉得自己演得窝囊，因为老虎没露脸，还担心别人笑话。",
+  "explanation": "课文写“我”演出后心情沮丧，这是本课的心情变化考点。",
+  "unit": "第七单元",
+  "lesson": "21 一只窝囊的大老虎",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读课文时，你可以在旁边写批注。请针对“我”的心情变化提一个问题，并写出你的感受。",
+  "options": null,
+  "answer": "问题：“我”为什么从期待变得紧张？感受：我能体会到“我”上台前的不安。",
+  "explanation": "批注可以写对“我”心情变化的疑问和感受。",
+  "unit": "第七单元",
+  "lesson": "21 一只窝囊的大老虎",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下列词语中，“螺”字写法完全正确的一项是（ ）",
+  "options": [
+   "陀螺",
+   "陀累",
+   "陀摞",
+   "陀猡"
+  ],
+  "answer": "0",
+  "explanation": "“螺”是虫字旁，不能写成“累”或其他偏旁。",
+  "unit": "第七单元",
+  "lesson": "22* 陀螺",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“溃”字的正确读音是（ ）",
+  "options": [
+   "kuì",
+   "guì",
+   "kuī",
+   "huì"
+  ],
+  "answer": "0",
+  "explanation": "“溃”读kuì，如“溃败”。",
+  "unit": "第七单元",
+  "lesson": "22* 陀螺",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“旋”在“旋转”一词中的读音是（ ）",
+  "options": [
+   "xuán",
+   "xuàn",
+   "xuǎn",
+   "xuān"
+  ],
+  "answer": "0",
+  "explanation": "“旋转”中的“旋”读xuán。",
+  "unit": "第七单元",
+  "lesson": "22* 陀螺",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文围绕“陀螺”来写，题目“陀螺”在文中的作用是（ ）",
+  "options": [
+   "点明线索",
+   "交代时间",
+   "说明地点",
+   "介绍人物"
+  ],
+  "answer": "0",
+  "explanation": "课文围绕陀螺展开，题目就是全文的线索。",
+  "unit": "第七单元",
+  "lesson": "22* 陀螺",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“人不可貌相，海水不可斗量”这句话要会背会写。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是本课要求会背会写的俗语。",
+  "unit": "第七单元",
+  "lesson": "22* 陀螺",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "小陀螺战胜大陀螺，靠的是小陀螺个头大、力气足。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "小陀螺靠的是“鸭蛋”的顽强，不是个头大。",
+  "unit": "第七单元",
+  "lesson": "22* 陀螺",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：tuó luó（______）",
+  "options": null,
+  "answer": "陀螺",
+  "explanation": "“陀螺”是本课要求会写的词语。",
+  "unit": "第七单元",
+  "lesson": "22* 陀螺",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：kuì bài（______）",
+  "options": null,
+  "answer": "溃败",
+  "explanation": "“溃败”是本课要求会写的词语。",
+  "unit": "第七单元",
+  "lesson": "22* 陀螺",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文内容填空：“我”的心情变化是：懊恼—______—兴奋—自豪。",
+  "options": null,
+  "answer": "期待",
+  "explanation": "课文按“懊恼—期待—兴奋—自豪”写“我”的心情变化。",
+  "unit": "第七单元",
+  "lesson": "22* 陀螺",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "默写俗语：人不可貌相，______。",
+  "options": null,
+  "answer": "海水不可斗量",
+  "explanation": "这是本课要求会背会写的俗语。",
+  "unit": "第七单元",
+  "lesson": "22* 陀螺",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "小陀螺为什么能战胜大陀螺？请简要回答。",
+  "options": null,
+  "answer": "因为小陀螺“鸭蛋”很顽强，不退缩，最终战胜了大陀螺。",
+  "explanation": "课文写小陀螺靠“鸭蛋”的顽强取胜。",
+  "unit": "第七单元",
+  "lesson": "22* 陀螺",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文题目是“陀螺”，请说说题目在文中的作用。",
+  "options": null,
+  "answer": "题目“陀螺”是全文的线索，课文围绕陀螺展开叙述。",
+  "explanation": "课文围绕“陀螺”写，题目就是线索。",
+  "unit": "第七单元",
+  "lesson": "22* 陀螺",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“看道边李树多子折枝，诸儿竞走取之”中“竞”的意思是（　　）",
+  "options": [
+   "比赛",
+   "争着",
+   "竟然",
+   "最后"
+  ],
+  "answer": "1",
+  "explanation": "“竞”在这里是“争着”的意思，写孩子们争着去摘李子。",
+  "unit": "第七单元",
+  "lesson": "23 王戎不取道旁李",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“尝与诸小儿游”中“尝”的意思是（　　）",
+  "options": [
+   "品尝",
+   "常常",
+   "曾经",
+   "尝试"
+  ],
+  "answer": "2",
+  "explanation": "文言文中“尝”常表示“曾经”，这里是“曾经和许多小孩一起玩”。",
+  "unit": "第七单元",
+  "lesson": "23 王戎不取道旁李",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "王戎不摘路边的李子，主要是因为（　　）",
+  "options": [
+   "李子树长在道边，他不喜欢",
+   "他善于观察，会思考，判断出李子是苦的",
+   "别的孩子已经摘完了",
+   "他走得太慢，没赶上"
+  ],
+  "answer": "1",
+  "explanation": "王戎根据“树在道边而多子”推断出“此必苦李”，说明他善于观察、会思考。",
+  "unit": "第七单元",
+  "lesson": "23 王戎不取道旁李",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“戎”字不要写成“戒”或“戍”，它的读音是róng。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“戎”读róng，字形与“戒”“戍”不同，要注意区分。",
+  "unit": "第七单元",
+  "lesson": "23 王戎不取道旁李",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“诸儿竞走取之”中的“走”是“走路”的意思。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "文言文中“走”是“跑”的意思，这里指孩子们争着跑去摘李子。",
+  "unit": "第七单元",
+  "lesson": "23 王戎不取道旁李",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：cháng yǔ（______）",
+  "options": null,
+  "answer": "尝与",
+  "explanation": "“尝与诸小儿游”中的“尝与”就是“曾经和”，注意“尝”的写法。",
+  "unit": "第七单元",
+  "lesson": "23 王戎不取道旁李",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：jìng zǒu（______）",
+  "options": null,
+  "answer": "竞走",
+  "explanation": "“诸儿竞走取之”中“竞走”指争着跑过去，“竞”不要写成“竟”。",
+  "unit": "第七单元",
+  "lesson": "23 王戎不取道旁李",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“唯戎不动”中“唯”的意思是______。",
+  "options": null,
+  "answer": "只有",
+  "explanation": "“唯”在句中是“只有”的意思，指只有王戎没有动。",
+  "unit": "第七单元",
+  "lesson": "23 王戎不取道旁李",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文内容填空：树在道边而多子，此必______。",
+  "options": null,
+  "answer": "苦李",
+  "explanation": "这是王戎的推理句，原文是“树在道边而多子，此必苦李”。",
+  "unit": "第七单元",
+  "lesson": "23 王戎不取道旁李",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读文言文时，可以按怎样的步骤来学？请简要写一写。",
+  "options": null,
+  "answer": "先看注释理解字词，再把句子连起来说意思，最后用自己的话把故事讲一讲。",
+  "explanation": "教材提示文言文可按“看注释—连句意—讲故事”的顺序学习。",
+  "unit": "第七单元",
+  "lesson": "23 王戎不取道旁李",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "王戎看到“树在道边而多子”，为什么说“此必苦李”？请简要回答。",
+  "options": null,
+  "answer": "因为李树长在路边，如果李子是甜的，早就被人摘光了；现在树上还结满果子，所以一定是苦李。",
+  "explanation": "王戎根据生活经验观察推理，得出“此必苦李”的结论。",
+  "unit": "第七单元",
+  "lesson": "23 王戎不取道旁李",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“人不可貌相，海水不可斗量”这句话的意思是（  ）",
+  "options": [
+   "人不能只看外表，海水不能用斗来量",
+   "人的相貌很重要，海水很深",
+   "看人要看外表，海水要量一量",
+   "人和海水一样，都是不可测量的"
+  ],
+  "answer": "0",
+  "explanation": "这句话比喻不能只凭外表判断一个人。",
+  "unit": "第七单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“尺有所短，寸有所长”比喻（  ）",
+  "options": [
+   "每个人都有自己的长处和短处",
+   "尺子比寸长，寸比尺短",
+   "做事要抓住机会",
+   "看人不能只看外表"
+  ],
+  "answer": "0",
+  "explanation": "这句话比喻各有长短，要取长补短。",
+  "unit": "第七单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“蒜、薯、芋、韭、芹”都是蔬菜。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这些字都表示蔬菜，说法正确。",
+  "unit": "第七单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“机不可失，时不再来”说明机会很多，不用着急。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "这句话说明要抓住机会，说法错误。",
+  "unit": "第七单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：dà suàn（______）",
+  "options": null,
+  "answer": "大蒜",
+  "explanation": "“蒜”是草字头，与植物有关。",
+  "unit": "第七单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：hóng shǔ（______）",
+  "options": null,
+  "answer": "红薯",
+  "explanation": "“薯”是草字头，表示植物。",
+  "unit": "第七单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：yù tou（______）",
+  "options": null,
+  "answer": "芋头",
+  "explanation": "“芋”是草字头，指芋头。",
+  "unit": "第七单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "默写句子：人不可貌相，______。",
+  "options": null,
+  "answer": "海水不可斗量",
+  "explanation": "这是本课要求会默写的俗语。",
+  "unit": "第七单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读句子“机不可失，时不再来”，说说这句话告诉我们什么道理。",
+  "options": null,
+  "answer": "这句话告诉我们机会难得，一旦错过就不会再来，所以要抓住机会。",
+  "explanation": "这句话强调要珍惜并抓住机会。",
+  "unit": "第七单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "从“疑问、感受、写法、启示”中任选一个角度，对句子“人不可貌相，海水不可斗量”写一条批注。",
+  "options": null,
+  "answer": "启示：看人不能只看外表，要深入了解才能判断一个人的能力。",
+  "explanation": "批注可以从启示角度写自己的理解。",
+  "unit": "第七单元",
+  "lesson": "语文园地",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“我将无我，不负人民”中“无我”的意思是？",
+  "options": [
+   "没有自己",
+   "忘我",
+   "不要自己",
+   "失去自我"
+  ],
+  "answer": "1",
+  "explanation": "“无我”指忘我，不是没有自己。",
+  "unit": "第八单元",
+  "lesson": "24 我将无我，不负人民",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“不负”的正确读音是？",
+  "options": [
+   "bù fǔ",
+   "bù fù",
+   "bú fù",
+   "bù fū"
+  ],
+  "answer": "1",
+  "explanation": "“负”读fù，不读fǔ。",
+  "unit": "第八单元",
+  "lesson": "24 我将无我，不负人民",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“我将无我，不负人民”中，“人民”是“我”的什么？",
+  "options": [
+   "服务对象",
+   "朋友",
+   "老师",
+   "家人"
+  ],
+  "answer": "0",
+  "explanation": "“人民”是“我”服务的对象。",
+  "unit": "第八单元",
+  "lesson": "24 我将无我，不负人民",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“负”在“不负人民”中的意思是？",
+  "options": [
+   "背负",
+   "辜负",
+   "负责",
+   "负数"
+  ],
+  "answer": "1",
+  "explanation": "“负”是背负、辜负的意思。",
+  "unit": "第八单元",
+  "lesson": "24 我将无我，不负人民",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“不负”的“负”读作fǔ。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“负”应读fù，不读fǔ。",
+  "unit": "第八单元",
+  "lesson": "24 我将无我，不负人民",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“我将无我，不负人民”表达了忘我工作、服务人民的态度。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这句话的含义是忘我工作，不辜负人民。",
+  "unit": "第八单元",
+  "lesson": "24 我将无我，不负人民",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：bù fù（______）",
+  "options": null,
+  "answer": "不负",
+  "explanation": "“负”是背负、辜负，不要写成“付”。",
+  "unit": "第八单元",
+  "lesson": "24 我将无我，不负人民",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：rén mín（______）",
+  "options": null,
+  "answer": "人民",
+  "explanation": "“人民”是“我”服务的对象。",
+  "unit": "第八单元",
+  "lesson": "24 我将无我，不负人民",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "“我将无我，不负人民”中，“无我”的意思是______。",
+  "options": null,
+  "answer": "忘我",
+  "explanation": "“无我”指忘我，不是没有自己。",
+  "unit": "第八单元",
+  "lesson": "24 我将无我，不负人民",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "朗读“我将无我，不负人民”时，语气要读出______、庄重的感觉。",
+  "options": null,
+  "answer": "坚定",
+  "explanation": "朗读时要读出坚定、庄重的语气。",
+  "unit": "第八单元",
+  "lesson": "24 我将无我，不负人民",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "请用自己的话说说“我将无我，不负人民”的意思。",
+  "options": null,
+  "answer": "这句话的意思是：我要做到忘我工作，不辜负人民的期望，全心全意为人民服务。",
+  "explanation": "理解句子含义要抓住“无我”和“不负”。",
+  "unit": "第八单元",
+  "lesson": "24 我将无我，不负人民",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "朗读“我将无我，不负人民”时，应该用怎样的语气？为什么？",
+  "options": null,
+  "answer": "应该用坚定、庄重的语气，因为这句话表达了为人民服务的决心和责任感。",
+  "explanation": "朗读语气要符合句子表达的情感。",
+  "unit": "第八单元",
+  "lesson": "24 我将无我，不负人民",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“崛起”中“崛”的正确读音是（　）。",
+  "options": [
+   "jué",
+   "qū",
+   "jié",
+   "jú"
+  ],
+  "answer": "0",
+  "explanation": "“崛起”读jué qǐ，“崛”不读qū。",
+  "unit": "第八单元",
+  "lesson": "25 为中华之崛起而读书",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“为中华之崛起而读书”中“为”的意思是（　）。",
+  "options": [
+   "为了，表示目的",
+   "因为，表示原因",
+   "当作，作为",
+   "替，给"
+  ],
+  "answer": "0",
+  "explanation": "这里的“为”读wèi，表示目的。",
+  "unit": "第八单元",
+  "lesson": "25 为中华之崛起而读书",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "少年周恩来立下“为中华之崛起而读书”的志向，主要是因为（　）。",
+  "options": [
+   "他想得到老师的表扬",
+   "他看到中国人受外国人欺负，体会到“中华不振”",
+   "他的父亲要求他这样做",
+   "他想长大后当一名大官"
+  ],
+  "answer": "1",
+  "explanation": "周恩来目睹中国人受欺侮，深感“中华不振”，才立下志向。",
+  "unit": "第八单元",
+  "lesson": "25 为中华之崛起而读书",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“惩处”中“惩”的正确读音是（　）。",
+  "options": [
+   "chéng",
+   "chěng",
+   "chén",
+   "chèng"
+  ],
+  "answer": "0",
+  "explanation": "“惩处”读chéng chǔ，“惩”不读chěng。",
+  "unit": "第八单元",
+  "lesson": "25 为中华之崛起而读书",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“疑惑不解”和“若有所思”意思相同，都表示心里不明白。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“疑惑不解”是心里不明白，“若有所思”是好像在思考什么。",
+  "unit": "第八单元",
+  "lesson": "25 为中华之崛起而读书",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“中华不振”是说当时中国贫穷落后，受到外国人的欺侮。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“中华不振”指当时中国处境艰难，常受外国人欺侮。",
+  "unit": "第八单元",
+  "lesson": "25 为中华之崛起而读书",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：qīng xī（______）",
+  "options": null,
+  "answer": "清晰",
+  "explanation": "“清晰”是本课要求会写的词语，注意“晰”是日字旁。",
+  "unit": "第八单元",
+  "lesson": "25 为中华之崛起而读书",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：chéng chǔ（______）",
+  "options": null,
+  "answer": "惩处",
+  "explanation": "“惩处”读chéng chǔ，是本课要求会写的词语。",
+  "unit": "第八单元",
+  "lesson": "25 为中华之崛起而读书",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“为中华之崛起而读书”中，“为”读______。",
+  "options": [
+   "wēi",
+   "wéi",
+   "wěi",
+   "wèi"
+  ],
+  "answer": "3",
+  "explanation": "这里的“为”表示目的，读wèi。",
+  "unit": "第八单元",
+  "lesson": "25 为中华之崛起而读书",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "少年周恩来立下的读书志向是“为______而读书”。",
+  "options": null,
+  "answer": "中华之崛起",
+  "explanation": "课文题目就是周恩来立下的读书志向。",
+  "unit": "第八单元",
+  "lesson": "25 为中华之崛起而读书",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "“疑惑不解”和“若有所思”都写人的神态，它们的意思有什么不同？",
+  "options": null,
+  "answer": "“疑惑不解”指心里不明白，感到困惑；“若有所思”指好像在思考什么，神情专注。",
+  "explanation": "抓住“不明白”和“在思考”的区别来回答。",
+  "unit": "第八单元",
+  "lesson": "25 为中华之崛起而读书",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "少年周恩来为什么立下“为中华之崛起而读书”的志向？请简要回答。",
+  "options": null,
+  "answer": "因为他看到中国人受外国人欺侮，体会到“中华不振”，决心读书振兴中华。",
+  "explanation": "结合课文内容，答出“中华不振”和振兴中华的愿望。",
+  "unit": "第八单元",
+  "lesson": "25 为中华之崛起而读书",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“延安，我把你追寻”中的“延安”指的是什么？",
+  "options": [
+   "一座普通的城市",
+   "革命圣地，是精神象征",
+   "一个小朋友的名字",
+   "一条河流的名称"
+  ],
+  "answer": "1",
+  "explanation": "课文把延安作为革命圣地来写，它是精神象征。",
+  "unit": "第八单元",
+  "lesson": "26* 延安，我把你追寻",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“追寻”在课文里追寻的是什么？",
+  "options": [
+   "延安的风景名胜",
+   "延安的土特产",
+   "延安精神",
+   "宝塔山的高度"
+  ],
+  "answer": "2",
+  "explanation": "题目中的“追寻”指追寻延安精神。",
+  "unit": "第八单元",
+  "lesson": "26* 延安，我把你追寻",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面词语中，“延”字写得正确的一项是？",
+  "options": [
+   "廷安",
+   "延安",
+   "延河",
+   "廷河"
+  ],
+  "answer": "1",
+  "explanation": "“延安”的“延”不要写成“廷”。",
+  "unit": "第八单元",
+  "lesson": "26* 延安，我把你追寻",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "课文把“昔日”和“今日”放在一起写，这样写的好处是？",
+  "options": [
+   "说明延安天气变化大",
+   "形成对比，突出变化和怀念之情",
+   "告诉我们延安有多大",
+   "让句子变得更长"
+  ],
+  "answer": "1",
+  "explanation": "“昔日”与“今日”对比，突出变化和怀念之情。",
+  "unit": "第八单元",
+  "lesson": "26* 延安，我把你追寻",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“宝塔山”“延河”都是延安的标志。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "宝塔山和延河是延安的标志，课文中有写到。",
+  "unit": "第八单元",
+  "lesson": "26* 延安，我把你追寻",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“延”字可以写成“廷”，两个字意思一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“延”不能写成“廷”，两字写法不同。",
+  "unit": "第八单元",
+  "lesson": "26* 延安，我把你追寻",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：bǎo tǎ（______）",
+  "options": null,
+  "answer": "宝塔",
+  "explanation": "“宝塔”是本课要求会写的词语。",
+  "unit": "第八单元",
+  "lesson": "26* 延安，我把你追寻",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：zhuī xún（______）",
+  "options": null,
+  "answer": "追寻",
+  "explanation": "“追寻”是本课要求会写的词语。",
+  "unit": "第八单元",
+  "lesson": "26* 延安，我把你追寻",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "填上合适的词语：______的宝塔山",
+  "options": null,
+  "answer": "高高|雄伟|巍峨",
+  "explanation": "宝塔山高耸，可填“高高”“雄伟”等词语。",
+  "unit": "第八单元",
+  "lesson": "26* 延安，我把你追寻",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "写出“昔日”的反义词：______",
+  "options": null,
+  "answer": "今日|现在",
+  "explanation": "“昔日”指从前，与“今日”相对。",
+  "unit": "第八单元",
+  "lesson": "26* 延安，我把你追寻",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "朗读“延安，我把你追寻”时，应该读出怎样的感情？",
+  "options": null,
+  "answer": "要读出追寻、怀念的感情，语气亲切而深情，表达对延安精神的向往。",
+  "explanation": "朗读要读出追寻、怀念的感情。",
+  "unit": "第八单元",
+  "lesson": "26* 延安，我把你追寻",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "课文写“宝塔山”“延河”，有什么作用？",
+  "options": null,
+  "answer": "宝塔山、延河是延安的标志，写它们能让人想起延安，表达对延安和延安精神的追寻与怀念。",
+  "explanation": "宝塔山、延河是延安的标志，寄托追寻怀念之情。",
+  "unit": "第八单元",
+  "lesson": "26* 延安，我把你追寻",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "《凉州词》的作者是（　　）。",
+  "options": [
+   "王昌龄",
+   "王翰",
+   "李清照",
+   "李广"
+  ],
+  "answer": "1",
+  "explanation": "《凉州词》的作者是唐代诗人王翰。",
+  "unit": "第八单元",
+  "lesson": "27 古诗三首（凉州词、出塞、夏日绝句）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“醉卧沙场君莫笑”中“沙场”的意思是（　　）。",
+  "options": [
+   "沙滩",
+   "战场",
+   "沙漠",
+   "操场"
+  ],
+  "answer": "1",
+  "explanation": "“沙场”在诗中指战场。",
+  "unit": "第八单元",
+  "lesson": "27 古诗三首（凉州词、出塞、夏日绝句）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "《出塞》中“但使龙城飞将在”的“但使”意思是（　　）。",
+  "options": [
+   "但是",
+   "只要",
+   "即使",
+   "只有"
+  ],
+  "answer": "1",
+  "explanation": "“但使”是“只要”的意思。",
+  "unit": "第八单元",
+  "lesson": "27 古诗三首（凉州词、出塞、夏日绝句）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "《夏日绝句》中“人杰”“鬼雄”赞颂的人物是（　　）。",
+  "options": [
+   "李广",
+   "项羽",
+   "王翰",
+   "王昌龄"
+  ],
+  "answer": "1",
+  "explanation": "“人杰”“鬼雄”赞颂的是宁死不屈的项羽。",
+  "unit": "第八单元",
+  "lesson": "27 古诗三首（凉州词、出塞、夏日绝句）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "《出塞》的作者是王昌龄，诗中“龙城飞将”指李广，也泛指良将。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "《出塞》作者王昌龄，“龙城飞将”指李广，也泛指良将。",
+  "unit": "第八单元",
+  "lesson": "27 古诗三首（凉州词、出塞、夏日绝句）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“醉卧沙场君莫笑”写出了将士们贪图享乐、不愿打仗的心情。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "这句诗表现的是边塞将士的豪迈悲壮，不是贪图享乐。",
+  "unit": "第八单元",
+  "lesson": "27 古诗三首（凉州词、出塞、夏日绝句）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：chū sài（______）",
+  "options": null,
+  "answer": "出塞",
+  "explanation": "“出塞”是本课要求会写的词语。",
+  "unit": "第八单元",
+  "lesson": "27 古诗三首（凉州词、出塞、夏日绝句）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：liáng zhōu（______）",
+  "options": null,
+  "answer": "凉州",
+  "explanation": "“凉州”是本课要求会写的词语。",
+  "unit": "第八单元",
+  "lesson": "27 古诗三首（凉州词、出塞、夏日绝句）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：xiàng yǔ（______）",
+  "options": null,
+  "answer": "项羽",
+  "explanation": "“项羽”是本课要求会写的词语。",
+  "unit": "第八单元",
+  "lesson": "27 古诗三首（凉州词、出塞、夏日绝句）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "按课文内容填空：但使龙城飞将在，______。",
+  "options": null,
+  "answer": "不教胡马度阴山",
+  "explanation": "这是《出塞》中的名句，要会默写。",
+  "unit": "第八单元",
+  "lesson": "27 古诗三首（凉州词、出塞、夏日绝句）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "《夏日绝句》中李清照借项羽的故事想表达什么？请简要回答。",
+  "options": null,
+  "answer": "借古讽今，赞颂项羽宁死不屈，表达对英雄气节的敬佩和对当时现实的不满。",
+  "explanation": "《夏日绝句》借项羽宁死不屈的故事，借古讽今。",
+  "unit": "第八单元",
+  "lesson": "27 古诗三首（凉州词、出塞、夏日绝句）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "“醉卧沙场君莫笑”表现了边塞将士怎样的情怀？请简要回答。",
+  "options": null,
+  "answer": "表现了边塞将士豪迈悲壮、视死如归的情怀。",
+  "explanation": "这句诗写出将士豪迈悲壮的情怀。",
+  "unit": "第八单元",
+  "lesson": "27 古诗三首（凉州词、出塞、夏日绝句）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "“为了”中的“为”应读（ ）",
+  "options": [
+   "wéi",
+   "wèi",
+   "wěi",
+   "wèi或wéi都行"
+  ],
+  "answer": "1",
+  "explanation": "表示目的时，“为了”中的“为”读wèi。",
+  "unit": "第八单元",
+  "lesson": "语文园地（识字表、写字表、词语表）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "choice",
+  "prompt": "下面句子中，加点词语使用恰当的一项是（ ）",
+  "options": [
+   "他遇到难题，心里充满疑惑，却不肯问老师。",
+   "他遇到难题，心里充满疑惑，马上主动向老师请教。",
+   "他遇到难题，心里充满赞叹，马上主动向老师请教。",
+   "他遇到难题，心里充满胸怀，马上主动向老师请教。"
+  ],
+  "answer": "1",
+  "explanation": "“疑惑”指心里不明白，遇到难题主动请教更恰当。",
+  "unit": "第八单元",
+  "lesson": "语文园地（识字表、写字表、词语表）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“惩处”中的“处”读chǔ。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "“惩处”的“处”表示处理，读chǔ。",
+  "unit": "第八单元",
+  "lesson": "语文园地（识字表、写字表、词语表）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "judge",
+  "prompt": "“崛起”可以写成“掘起”，意思一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“崛起”不能写成“掘起”，两字意思不同。",
+  "unit": "第八单元",
+  "lesson": "语文园地（识字表、写字表、词语表）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：xiōng huái（______）",
+  "options": null,
+  "answer": "胸怀",
+  "explanation": "“胸怀”是本课要求会写的词语。",
+  "unit": "第八单元",
+  "lesson": "语文园地（识字表、写字表、词语表）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：yí huò（______）",
+  "options": null,
+  "answer": "疑惑",
+  "explanation": "“疑惑”是本课要求会写的词语。",
+  "unit": "第八单元",
+  "lesson": "语文园地（识字表、写字表、词语表）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "读拼音，写词语：zàn tàn（______）",
+  "options": null,
+  "answer": "赞叹",
+  "explanation": "“赞叹”是本课要求会写的词语。",
+  "unit": "第八单元",
+  "lesson": "语文园地（识字表、写字表、词语表）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "fill",
+  "prompt": "把爱国主题的四字词语补充完整：精忠______",
+  "options": null,
+  "answer": "报国",
+  "explanation": "“精忠报国”是爱国主题的四字词语。",
+  "unit": "第八单元",
+  "lesson": "语文园地（识字表、写字表、词语表）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "用“赞叹”写一句话，表达对祖国的热爱。",
+  "options": null,
+  "answer": "看到祖国的高铁飞驰而过，我不禁赞叹：我们的祖国真了不起！",
+  "explanation": "句子要用上“赞叹”，表达对祖国的热爱。",
+  "unit": "第八单元",
+  "lesson": "语文园地（识字表、写字表、词语表）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "语文",
+  "type": "short",
+  "prompt": "读句子，说说“崛起”的意思：中华儿女正在为祖国的崛起而努力。",
+  "options": null,
+  "answer": "“崛起”指兴起、强大起来，这里指祖国变得强大。",
+  "explanation": "结合句子理解“崛起”指兴起、强大。",
+  "unit": "第八单元",
+  "lesson": "语文园地（识字表、写字表、词语表）",
+  "term": "A"
+ }
+]
