@@ -1,0 +1,413 @@
+{
+ "subject": "英语",
+ "grade": 5,
+ "term": "B",
+ "book": "小学五年级下册",
+ "edition": "人教PEP版（现行版，新教材未出）",
+ "source": "dzkbw.com/books/rjb/yingyu/peps5x/",
+ "units": [
+  {
+   "title": "Unit 1 My day?",
+   "lessons": [
+    {
+     "title": "Unit 1 Part A 词汇：日常活动短语",
+     "points": [
+      "eat breakfast/lunch/dinner 搭配三餐",
+      "do morning exercises 用复数形式",
+      "play sports 不加 the，注意 sports 复数",
+      "短语动词与时间状语连用",
+      "have...class 中 class 前加科目",
+      "易错：go to school 与 go home 不加 to"
+     ]
+    },
+    {
+     "title": "Unit 1 Part A 对话：When do you...?",
+     "points": [
+      "When do you...? 问日常作息时间",
+      "回答用 at + 具体时间点",
+      "频率副词 always/usually/often/sometimes 位置",
+      "时间表达：at 6:30 a.m. 的读法",
+      "易错：When 与 What time 的区分",
+      "第三人称单数 do 变 does"
+     ]
+    },
+    {
+     "title": "Unit 1 Part B 词汇：周末活动短语",
+     "points": [
+      "go shopping/swimming 用动名词",
+      "clean my room 物主代词不可漏",
+      "take a dancing class 中 dancing 双写",
+      "wash my clothes 注意 clothes 复数",
+      "易错：play the pipa 乐器前加 the",
+      "go for a walk 固定搭配"
+     ]
+    },
+    {
+     "title": "Unit 1 Part B 对话与语音：What do you do on the weekend?",
+     "points": [
+      "What do you do on the weekend? 问答",
+      "on the weekend 用介词 on",
+      "usually/often 后接动词原形",
+      "语音：cl/pl 字母组合发音",
+      "易错：do 与 does 在问句中的选择",
+      "介绍周末安排用第一人称"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 2 My favourite season",
+   "lessons": [
+    {
+     "title": "Unit 2 Part A Let's learn 词汇（季节）",
+     "points": [
+      "spring, summer, autumn, winter 拼写与读音",
+      "season 与 seasons 单复数区分",
+      "in spring/summer 等介词搭配",
+      "Which season do you like best? 问答",
+      "autumn 与 fall 同义替换",
+      "季节词首字母小写规则"
+     ]
+    },
+    {
+     "title": "Unit 2 Part A Let's talk 对话与句型",
+     "points": [
+      "Which season do you like best? 及其答语",
+      "I like...best. 中 best 的位置",
+      "Why? Because... 原因问答",
+      "It's warm/cold. 天气描述搭配",
+      "like 后接名词或动名词的区别",
+      "对话中季节与天气对应关系"
+     ]
+    },
+    {
+     "title": "Unit 2 Part B Let's learn 词汇与活动",
+     "points": [
+      "go on a picnic, go swimming 等短语",
+      "pick apples, make a snowman 搭配",
+      "go + 动词-ing 形式规则",
+      "fly kites 中 kites 复数",
+      "活动短语与季节的正确对应",
+      "go swimming 中双写 m 的拼写"
+     ]
+    },
+    {
+     "title": "Unit 2 Part B Let's talk 对话与表达",
+     "points": [
+      "Which season do you like best? 完整回答",
+      "Because 引导原因句的语序",
+      "I can... 表达季节活动能力",
+      "There are... 描述季节特征",
+      "like...best 与 favourite 的转换",
+      "对话中季节、天气、活动三要素"
+     ]
+    },
+    {
+     "title": "Unit 2 Read and write 阅读与写作",
+     "points": [
+      "短文中的季节、天气、活动信息提取",
+      "Robin likes... 第三人称单数动词",
+      "like 后接动名词的用法",
+      "描述季节的写作框架与顺序",
+      "季节描述中形容词的正确使用",
+      "阅读中 because 原因句理解"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 3 My school calendar",
+   "lessons": [
+    {
+     "title": "Unit 3 Part A 词汇与对话",
+     "points": [
+      "掌握 January 至 June 六个序数月份词拼写",
+      "月份首字母必须大写，不可小写",
+      "询问活动时间用 When is ...? 回答用 It's in ...",
+      "in 后接月份，on 后接具体日期，勿混用",
+      "正确朗读并理解 Let's talk 对话内容",
+      "注意 February 中 r 的拼写易漏"
+     ]
+    },
+    {
+     "title": "Unit 3 Part A Let's learn 与 Let's spell",
+     "points": [
+      "认读并书写 January—June 及缩写 Jan.—Jun.",
+      "缩写形式首字母大写并带点，如 Jan.",
+      "掌握字母组合 ch 在单词中的发音 /tʃ/",
+      "区分 ch 与 sh 发音，如 chicken 与 sheep",
+      "能根据发音规律拼读含 ch 的新词",
+      "月份词与活动短语搭配，如 in May 做运动"
+     ]
+    },
+    {
+     "title": "Unit 3 Part B 词汇与对话",
+     "points": [
+      "掌握 July 至 December 六个月份词拼写",
+      "September、November、December 拼写易错",
+      "询问节日时间用 When is ...? 答 It's in ...",
+      "理解并朗读 Part B Let's talk 对话",
+      "掌握序数词 first 与月份搭配表达日期",
+      "注意 October 中 c 与 t 的拼写顺序"
+     ]
+    },
+    {
+     "title": "Unit 3 Part B Let's learn 与 Read and write",
+     "points": [
+      "认读 July—December 及缩写 Jul.—Dec.",
+      "能读短文并提取节日与月份信息",
+      "用 We have ... in ... 描述学校活动",
+      "区分 in + 月份 与 on + 具体日期",
+      "理解 Chinese New Year 等节日英文表达",
+      "能仿写一句介绍某月活动的句子"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Recycle 1",
+   "lessons": [
+    {
+     "title": "Recycle 1 第一课时：Unit 1 词汇与句型复习",
+     "points": [
+      "掌握 eat breakfast、do morning exercises 等日常活动短语",
+      "区分 do morning exercises 与 play sports 的用法",
+      "用 When do you...? 询问并回答作息时间",
+      "正确使用 at + 时间点、in the morning/afternoon",
+      "注意频率副词 always、usually、often、sometimes 的位置",
+      "第三人称单数动词加 s，如 gets up、goes to school"
+     ]
+    },
+    {
+     "title": "Recycle 1 第二课时：Unit 2 季节与活动复习",
+     "points": [
+      "掌握 spring、summer、autumn、winter 及对应活动短语",
+      "用 Which season do you like best? 询问并回答",
+      "区分 go on a picnic 与 go swimming 等搭配",
+      "正确使用 Why? Because... 说明原因",
+      "注意 in spring、in summer 等季节前用 in",
+      "like 后接动词-ing 形式，如 like swimming"
+     ]
+    },
+    {
+     "title": "Recycle 1 第三课时：Unit 3 月份与日期复习",
+     "points": [
+      "掌握十二个月份的拼写与顺序",
+      "用 When is...? It's in... 询问并回答节日月份",
+      "区分 in + 月份 与 on + 具体日期",
+      "序数词 first、second、third 的正确拼写",
+      "用 What will you do? 表达节日计划",
+      "注意 May、June、July 等月份首字母大写"
+     ]
+    },
+    {
+     "title": "Recycle 1 第四课时：综合复习与阅读写作",
+     "points": [
+      "综合运用三个单元句型进行对话交流",
+      "读懂 Recycle 1 短文并提取关键信息",
+      "根据提示补全句子，注意时态与单复数",
+      "正确书写作息、季节、节日相关短文",
+      "注意句首大写与句末标点",
+      "区分一般现在时与 will 将来时表达"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 4 When is the art show?",
+   "lessons": [
+    {
+     "title": "Unit 4 Part A 词汇与对话（序数词 first–fifth）",
+     "points": [
+      "序数词 first, second, third, fourth, fifth 拼写与读音",
+      "序数词缩写 1st, 2nd, 3rd, 4th, 5th 的正确写法",
+      "When is ...? 询问日期，回答用 It's on + 日期",
+      "序数词前一般加 the，如 the first floor",
+      "third 与 thirteen 拼写易混，注意 th 结尾",
+      "日期表达中月份在前、序数词在后"
+     ]
+    },
+    {
+     "title": "Unit 4 Part A Let's learn 与 Let's talk（月份与日期）",
+     "points": [
+      "十二个月份名称拼写，注意 February, April 易错",
+      "月份首字母必须大写",
+      "on + 具体日期，in + 月份，介词不可混用",
+      "When is your birthday? 及其回答 It's in/on ...",
+      "序数词 sixth–twelfth 的拼写规律",
+      "日期读法：May 5th 读作 May the fifth"
+     ]
+    },
+    {
+     "title": "Unit 4 Part B 词汇与对话（生日与活动日期）",
+     "points": [
+      "序数词 thirteenth–twentieth 及整十序数词变化",
+      "twentieth, thirtieth 等 -ieth 结尾拼写",
+      "When is the art show? 问活动日期并回答",
+      "It's on April 3rd. 中 on 的使用",
+      "序数词与基数词区分：five 与 fifth",
+      "活动名称 art show, sports meet, English test 等"
+     ]
+    },
+    {
+     "title": "Unit 4 Part B Read and write 与 Let's wrap it up",
+     "points": [
+      "短文阅读抓取日期与活动信息",
+      "序数词构成规律：基数词 + th，特殊变化",
+      "整十基数词变序数词：y 变 ie 加 th",
+      "日期书写顺序与标点：April 3rd, 2024",
+      "When is ...? 与 What's the date? 的区别",
+      "朗读日期时 the 与 of 的省略"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 5 Whose dog is it?",
+   "lessons": [
+    {
+     "title": "Unit 5 Part A Let's talk 与 Let's learn（名词性物主代词）",
+     "points": [
+      "whose 询问物品归属，答语用 It's mine/yours/his/hers",
+      "名词性物主代词 mine/yours/his/hers/ours/theirs 单独使用",
+      "形容词性物主代词后必须接名词，不能单独使用",
+      "注意 its 与 it's 的区别，its 表所属",
+      "答语中 It's 后接名词性物主代词，不加名词",
+      "区分 Whose ... is this? 与 Whose ... are these? 的单复数"
+     ]
+    },
+    {
+     "title": "Unit 5 Part A Let's spell 与 Part B Let's talk（现在进行时）",
+     "points": [
+      "现在进行时结构 be + 动词-ing，be 随主语变化",
+      "动词-ing 变化规则：直接加、去 e 加、双写辅音加",
+      "What are you doing? 答语用 I'm + 动词-ing",
+      "Is he/she ...ing? 一般疑问句及肯定否定回答",
+      "注意 am/is/are 与主语人称的搭配",
+      "常见动词短语如 reading a book、playing football 的正确形式"
+     ]
+    },
+    {
+     "title": "Unit 5 Part B Let's learn 与 Read and write（动物正在做的事）",
+     "points": [
+      "描述动物动作：The dog is sleeping/running 等",
+      "现在进行时否定句：主语 + be + not + 动词-ing",
+      "特殊疑问句 What is the ... doing? 的语序",
+      "注意 climb、swim、eat、drink 等动词的-ing 形式",
+      "阅读中抓关键词判断动物正在做什么",
+      "区分一般现在时与现在进行时的使用场景"
+     ]
+    },
+    {
+     "title": "Unit 5 Let's check、Story time 与单元复习",
+     "points": [
+      "综合运用 whose 与物主代词问答物品归属",
+      "听辨 be + 动词-ing 的现在进行时句子",
+      "Story time 中理解故事情节与人物对话",
+      "物主代词与 be 动词的准确搭配",
+      "现在进行时疑问句与答语的语序",
+      "易错：漏写 be 动词或动词-ing 形式错误"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 6 Work quietly!",
+   "lessons": [
+    {
+     "title": "Unit 6 Part A 词汇与对话",
+     "points": [
+      "现在进行时 be+动词-ing，注意 be 随主语变化",
+      "动词-ing 变化：run→running，swim→swimming",
+      "What are you doing? 与 I'm... 问答配对",
+      "What is he/she doing? 答语用 He/She is...",
+      "doing morning exercises 等短语中 exercises 用复数",
+      "注意 is/are 与主语单复数一致"
+     ]
+    },
+    {
+     "title": "Unit 6 Part A Let's learn 与 Let's talk 拓展",
+     "points": [
+      "eating lunch、reading a book 等短语正确拼写",
+      "现在进行时一般疑问句 Are you...? 回答 Yes, I am.",
+      "否定句 I'm not... / He isn't... 结构",
+      "动词-ing 双写规则：get→getting，sit→sitting",
+      "注意 listen 后接 to，如 listening to music",
+      "区分 What are you doing? 与 What do you do?"
+     ]
+    },
+    {
+     "title": "Unit 6 Part B 词汇与对话",
+     "points": [
+      "quietly、loudly 等副词修饰动词的位置",
+      "Talk quietly. / Keep your desk clean. 祈使句",
+      "Take turns. 与 No eating. 等规则表达",
+      "副词 -ly 构成：quiet→quietly，loud→loudly",
+      "注意 keep 后接形容词 clean 而非 cleans",
+      "What's he doing? He's talking. 问答一致"
+     ]
+    },
+    {
+     "title": "Unit 6 Part B Read and write 与 Story time",
+     "points": [
+      "阅读中抓取现在进行时关键信息",
+      "Story time 中 Zoom 与 Zip 的对话理解",
+      "注意 be quiet 与 talk quietly 的区别",
+      "祈使句否定形式 Don't... 的正确使用",
+      "复述故事时动词-ing 形式保持一致",
+      "区分 quietly 与 quiet 的词性用法"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Recycle 2",
+   "lessons": [
+    {
+     "title": "Recycle 2 第1课时：Unit 4 词汇与句型复习",
+     "points": [
+      "序数词 first 至 fifth 的拼写与用法",
+      "When is ...? It's on ... 询问并回答日期",
+      "基数词变序数词的特殊形式：first, second, third",
+      "in May 与 on May 1st 中介词的区别",
+      "序数词前通常加 the，如 the second floor",
+      "日期表达中月份在前、序数词在后"
+     ]
+    },
+    {
+     "title": "Recycle 2 第2课时：Unit 5 词汇与对话复习",
+     "points": [
+      "现在进行时 be + 动词-ing 的结构与用法",
+      "动词-ing 形式的变化规则：去e、双写、直接加",
+      "Whose ... is it? It's mine/yours 物主代词问答",
+      "名词性物主代词 mine, yours, his, hers 的区分",
+      "现在进行时疑问句 Is he ...? 的简略回答",
+      "climbing, eating, playing, jumping 等词的拼写"
+     ]
+    },
+    {
+     "title": "Recycle 2 第3课时：Unit 6 词汇与对话复习",
+     "points": [
+      "现在进行时描述动物正在做的事",
+      "Is she ...? Yes, she is. / No, she isn't. 问答",
+      "What are they doing? They're ... 的问答",
+      "动词-ing 双写规则：running, swimming, getting",
+      "eating, drinking, sleeping 等词的拼写与运用",
+      "用现在进行时描述图片中人物的动作"
+     ]
+    },
+    {
+     "title": "Recycle 2 第4课时：综合复习与故事阅读",
+     "points": [
+      "综合运用序数词、物主代词和现在进行时",
+      "Read and write 中信息提取与判断正误",
+      "Story time 故事情节理解与人物对话",
+      "看图完成句子时注意动词-ing 形式",
+      "听力中抓取日期、人物和动作等关键信息",
+      "复习本册重点句型并规范书写句子"
+     ]
+    }
+   ]
+  }
+ ]
+}
