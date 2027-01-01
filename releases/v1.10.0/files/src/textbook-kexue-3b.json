@@ -1,0 +1,4346 @@
+[
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "早晨，小明面向太阳站立，他的后面是什么方向？",
+  "options": [
+   "东",
+   "西",
+   "南",
+   "北"
+  ],
+  "answer": "1",
+  "explanation": "早晨太阳在东，面向太阳即面向东，后面是西。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "1.根据太阳辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "正午时，太阳在南方，此时物体的影子朝哪个方向？",
+  "options": [
+   "东",
+   "南",
+   "西",
+   "北"
+  ],
+  "answer": "3",
+  "explanation": "正午太阳在南，影子与太阳方向相反，朝北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "1.根据太阳辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "傍晚放学时，小红看到太阳在西方，那么她面向太阳时，右手边是哪个方向？",
+  "options": [
+   "东",
+   "南",
+   "西",
+   "北"
+  ],
+  "answer": "3",
+  "explanation": "面向太阳即面向西，前西后东左南右北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "1.根据太阳辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "阴天看不到太阳时，下面哪种说法正确？",
+  "options": [
+   "可以根据太阳辨别方向",
+   "太阳不在天空中",
+   "不能靠太阳辨别方向",
+   "太阳从西边升起"
+  ],
+  "answer": "2",
+  "explanation": "阴天看不到太阳，不能靠太阳辨别方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "1.根据太阳辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一天中，太阳在天空中的位置会怎样变化？",
+  "options": [
+   "一直不动",
+   "从东向西移动",
+   "从西向东移动",
+   "从南向北移动"
+  ],
+  "answer": "1",
+  "explanation": "太阳东升西落，位置随时间从东向西移动。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "1.根据太阳辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "早晨太阳在东边，傍晚太阳在西边。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "太阳东升西落，早晨在东，傍晚在西。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "1.根据太阳辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "正午时，太阳在北方，影子朝南。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "正午太阳在南方，影子朝北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "1.根据太阳辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "面向太阳时，前面是南，后面是北，左边是东，右边是西。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "面向太阳（正午南）时前南后北左东右西。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "1.根据太阳辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "阴天看不到太阳，所以太阳这一天没有升起。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "阴天只是看不到太阳，太阳仍东升西落。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "1.根据太阳辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "早晨太阳从______方升起，傍晚从西方落下。",
+  "options": null,
+  "answer": "东",
+  "explanation": "太阳东升西落，早晨从东方升起。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "1.根据太阳辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "正午时太阳在南方，物体的影子朝______方。",
+  "options": null,
+  "answer": "北",
+  "explanation": "正午太阳在南，影子与太阳方向相反朝北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "1.根据太阳辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明在早晨面向太阳站立，请说出他的前、后、左、右各是什么方向。",
+  "options": null,
+  "answer": "前面是东，后面是西，左面是北，右面是南。",
+  "explanation": "早晨面向太阳即面向东，前东后西左北右南。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "1.根据太阳辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察一棵大树，发现它的枝叶南面茂密、北面稀疏，这说明什么？",
+  "options": [
+   "南面阳光充足，枝叶长得茂密",
+   "北面阳光充足，枝叶长得茂密",
+   "枝叶茂密与阳光无关",
+   "南面风吹得多，枝叶长得稀疏"
+  ],
+  "answer": "0",
+  "explanation": "树木南面阳光充足，枝叶茂密，北面稀疏。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "2.利用自然物辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "树桩的年轮宽的一侧朝向哪个方向？",
+  "options": [
+   "北面",
+   "南面",
+   "东面",
+   "西面"
+  ],
+  "answer": "1",
+  "explanation": "年轮宽的一侧生长快，朝向阳光充足的南面。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "2.利用自然物辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一块岩石的一面比较干燥，另一面比较潮湿，干燥的一面一般朝向哪个方向？",
+  "options": [
+   "北面",
+   "东面",
+   "南面",
+   "西面"
+  ],
+  "answer": "2",
+  "explanation": "岩石干燥的一面朝南，潮湿的一面朝北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "2.利用自然物辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚂蚁的洞口大多朝向哪个方向？",
+  "options": [
+   "北面",
+   "西面",
+   "东面",
+   "南面"
+  ],
+  "answer": "3",
+  "explanation": "蚂蚁洞口多朝南，可辅助辨别方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "2.利用自然物辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "利用自然物辨别方向时，下列说法正确的是？",
+  "options": [
+   "能准确测量出具体角度",
+   "只能大致判断方向",
+   "比指南针更精确",
+   "可以完全代替指南针"
+  ],
+  "answer": "1",
+  "explanation": "自然物辨向只能大致判断方向，不能精确测量。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "2.利用自然物辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "大树枝叶茂密的一侧朝向南方。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "树木南面阳光充足，枝叶茂密。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "2.利用自然物辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "树桩年轮宽的一侧是北面。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "年轮宽的一侧是南面，不是北面。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "2.利用自然物辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "岩石上干燥的一面朝向南方。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "岩石干燥的一面朝南，潮湿的一面朝北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "2.利用自然物辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "利用自然物辨别方向，可以准确判断出具体方位角度。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "自然物辨向只能大致判断方向，不能精确测量。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "2.利用自然物辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "树桩年轮宽的一侧是______面。",
+  "options": null,
+  "answer": "南",
+  "explanation": "年轮宽的一侧生长快，朝向阳光充足的南面。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "2.利用自然物辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "蚂蚁的洞口大多朝向______面。",
+  "options": null,
+  "answer": "南",
+  "explanation": "蚂蚁洞口多朝南，可辅助辨别方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "2.利用自然物辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "在野外，怎样利用一棵大树来大致辨别方向？请写出你的做法和依据。",
+  "options": null,
+  "answer": "观察大树枝叶，枝叶茂密的一侧朝南，枝叶稀疏的一侧朝北，据此大致判断南北方向。",
+  "explanation": "树木南面阳光充足，枝叶茂密，北面稀疏。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "2.利用自然物辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列物体中，能被磁铁吸引的是（　　）。",
+  "options": [
+   "铜钥匙",
+   "铝罐",
+   "铁钉",
+   "塑料尺"
+  ],
+  "answer": "2",
+  "explanation": "磁铁能吸引铁、钴、镍，铁钉是铁做的。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "3.利用磁铁辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用条形磁铁的不同部位去吸回形针，发现（　　）吸得最多。",
+  "options": [
+   "磁铁中间",
+   "磁铁两端",
+   "磁铁侧面",
+   "各处一样多"
+  ],
+  "answer": "1",
+  "explanation": "磁铁两端磁性最强，叫磁极。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "3.利用磁铁辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把一块小磁铁放在水中的泡沫上，让它自由转动，静止后磁铁会（　　）。",
+  "options": [
+   "指向东西方向",
+   "指向南北方向",
+   "指向任意方向",
+   "不停转动"
+  ],
+  "answer": "1",
+  "explanation": "磁铁能自由转动时总指南北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "3.利用磁铁辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "磁铁指南的一端叫（　　）。",
+  "options": [
+   "北极，用N表示",
+   "南极，用S表示",
+   "东极，用E表示",
+   "西极，用W表示"
+  ],
+  "answer": "1",
+  "explanation": "磁铁指南的一端叫南极，用S表示。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "3.利用磁铁辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用磁铁去吸引下列物品，不能被吸引的是（　　）。",
+  "options": [
+   "铁夹子",
+   "镍片",
+   "铜丝",
+   "钴块"
+  ],
+  "answer": "2",
+  "explanation": "磁铁不能吸引铜、铝、塑料等。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "3.利用磁铁辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁的两端磁性最强，这两端叫做磁极。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁铁两端磁性最强，叫磁极。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "3.利用磁铁辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁能吸引所有金属。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "磁铁不能吸引铜、铝等金属。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "3.利用磁铁辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁指北的一端叫北极，用N表示。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁铁指北的一端叫北极，用N表示。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "3.利用磁铁辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "把磁铁放在桌上不动，它也能自动指南北。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "磁铁要能自由转动时才会指南北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "3.利用磁铁辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "磁铁能吸引铁、钴、______等物体。",
+  "options": null,
+  "answer": "镍",
+  "explanation": "磁铁能吸引铁、钴、镍等物体。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "3.利用磁铁辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "磁铁指南的一端叫南极，用字母______表示。",
+  "options": null,
+  "answer": "S",
+  "explanation": "磁铁指南的一端叫南极，用S表示。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "3.利用磁铁辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "怎样用一块磁铁辨别方向？请简要写出做法和现象。",
+  "options": null,
+  "answer": "把磁铁放在能自由转动的地方，如水中泡沫上，待它静止后，指北的一端是北极，指南的一端是南极，从而辨别方向。",
+  "explanation": "磁铁自由转动后总指南北，可据此辨别方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "3.利用磁铁辨别方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把一块磁铁用细线悬挂起来，静止后，磁铁的南极指向哪个方向？",
+  "options": [
+   "南方",
+   "北方",
+   "东方",
+   "西方"
+  ],
+  "answer": "0",
+  "explanation": "磁铁静止时南极指南，北极指北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "4.磁极与方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "磁铁的北极通常用什么字母表示？",
+  "options": [
+   "S",
+   "N",
+   "E",
+   "W"
+  ],
+  "answer": "1",
+  "explanation": "磁铁的北极用N表示，南极用S表示。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "4.磁极与方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "两块磁铁的南极靠近时，会发生什么现象？",
+  "options": [
+   "相互吸引",
+   "相互排斥",
+   "先吸引后排斥",
+   "没有变化"
+  ],
+  "answer": "1",
+  "explanation": "同名磁极相互排斥，南极和南极是同名磁极。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "4.磁极与方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "磁铁能指示南北方向，主要是因为什么？",
+  "options": [
+   "地球是一个巨大的磁体",
+   "磁铁本身会发光",
+   "地球在自转",
+   "磁铁很重"
+  ],
+  "answer": "0",
+  "explanation": "地球是一个磁体，所以磁铁能指示南北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "4.磁极与方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把磁铁放在桌面上转动，等它静止后，磁铁会指向什么方向？",
+  "options": [
+   "东西方向",
+   "南北方向",
+   "任意方向",
+   "上下方向"
+  ],
+  "answer": "1",
+  "explanation": "磁铁转动后静止，会指向南北方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "4.磁极与方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁的南极用字母N表示。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "磁铁南极用S表示，北极用N表示。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "4.磁极与方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "两块磁铁的异名磁极靠近时会相互吸引。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "异名磁极相互吸引，同名磁极相互排斥。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "4.磁极与方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁指南北的性质叫做磁性。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁铁指南北的性质就叫磁性。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "4.磁极与方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁铁静止时，南极指向北方。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "磁铁静止时南极指南，北极指北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "4.磁极与方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "磁铁的南极用字母______表示。",
+  "options": null,
+  "answer": "S",
+  "explanation": "磁铁南极用S表示，北极用N表示。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "4.磁极与方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "磁铁静止时，南极指向______方。",
+  "options": null,
+  "answer": "南",
+  "explanation": "磁铁静止时南极指南，北极指北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "4.磁极与方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "用一块条形磁铁和一根细线，怎样做实验证明磁铁能指示南北方向？请简要写出操作和现象。",
+  "options": null,
+  "answer": "用细线系住磁铁中间，悬挂起来，等磁铁静止后观察，磁铁的一端指南，另一端指北。",
+  "explanation": "磁铁悬挂静止后指向南北，说明磁铁能指示方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "4.磁极与方向",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "制作小磁针时，用磁铁摩擦钢针的正确方法是？",
+  "options": [
+   "用磁铁在钢针上来回摩擦",
+   "用磁铁沿同一方向摩擦钢针多次",
+   "用磁铁沿不同方向随意摩擦",
+   "用磁铁在钢针上转圈摩擦"
+  ],
+  "answer": "1",
+  "explanation": "磁铁沿同一方向摩擦才能使钢针磁化。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "5.制作小磁针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小磁针要灵敏地指示方向，关键是什么？",
+  "options": [
+   "小磁针要重一些",
+   "小磁针要轻，能自由转动",
+   "小磁针要固定在支架上",
+   "小磁针要涂上颜色"
+  ],
+  "answer": "1",
+  "explanation": "轻且能自由转动的小磁针才灵敏。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "5.制作小磁针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把小磁针放在水面上，静止后它会怎样？",
+  "options": [
+   "一端指南，一端指北",
+   "两端都指南",
+   "两端都指北",
+   "不停地转动"
+  ],
+  "answer": "0",
+  "explanation": "磁针静止后一端指南一端指北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "5.制作小磁针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用细线悬挂小磁针时，为什么要让它能自由转动？",
+  "options": [
+   "为了让它转得更快",
+   "为了让它更重",
+   "为了让它灵敏地指示方向",
+   "为了让它吸引回形针"
+  ],
+  "answer": "2",
+  "explanation": "自由转动才能灵敏地指示方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "5.制作小磁针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "摩擦后的钢针能吸引回形针，这说明什么？",
+  "options": [
+   "钢针变重了",
+   "钢针被磁化了",
+   "钢针变轻了",
+   "钢针变热了"
+  ],
+  "answer": "1",
+  "explanation": "钢针被磁化后能吸引铁制品。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "5.制作小磁针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用磁铁摩擦钢针时，可以来回摩擦。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "摩擦时方向要一致，不能来回。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "5.制作小磁针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "小磁针静止后，一端指南，一端指北。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁针静止后一端指南一端指北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "5.制作小磁针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "小磁针越重，指示方向越灵敏。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "小磁针要轻才能灵敏。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "5.制作小磁针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "摩擦后的钢针能吸引回形针。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁化后的钢针能吸引铁制品。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "5.制作小磁针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "用磁铁沿同一方向摩擦钢针多次，钢针会被______。",
+  "options": null,
+  "answer": "磁化",
+  "explanation": "沿同一方向摩擦能使钢针磁化。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "5.制作小磁针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "小磁针静止后，一端指______，一端指北。",
+  "options": null,
+  "answer": "南",
+  "explanation": "磁针静止后一端指南一端指北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "5.制作小磁针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "怎样用细线悬挂小磁针，使它灵敏地指示方向？",
+  "options": null,
+  "answer": "用细线系在小磁针中间，悬挂起来，让小磁针能自由转动，静止后观察它指南北。",
+  "explanation": "轻且能自由转动的小磁针才灵敏。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "5.制作小磁针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "设计制作一个指南针，最需要用到下面哪组材料？",
+  "options": [
+   "磁针和支架",
+   "木块和橡皮筋",
+   "玻璃杯和吸管",
+   "纸片和胶水"
+  ],
+  "answer": "0",
+  "explanation": "指南针由磁针和支架等部分组成。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "6.设计指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "制作指南针时，把磁针放在支架上，主要是为了什么？",
+  "options": [
+   "让磁针看起来更漂亮",
+   "让磁针能自由转动",
+   "让磁针变得更重",
+   "让磁针不会掉下来"
+  ],
+  "answer": "1",
+  "explanation": "磁针要能自由转动，才能指示方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "6.设计指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小科设计的指南针磁针总是转不动，最可能的原因是？",
+  "options": [
+   "磁针太轻了",
+   "磁针和支架摩擦太大",
+   "支架颜色太深",
+   "磁针太长"
+  ],
+  "answer": "1",
+  "explanation": "摩擦太大会阻碍磁针自由转动。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "6.设计指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "设计指南针前，最先应该做的是什么？",
+  "options": [
+   "先想好要解决的问题",
+   "先画好设计图",
+   "先准备所有材料",
+   "先动手做起来"
+  ],
+  "answer": "0",
+  "explanation": "设计前要先想好要解决的问题。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "6.设计指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪一项不是设计指南针时必须写清楚的内容？",
+  "options": [
+   "使用的材料",
+   "指南针的结构",
+   "制作步骤",
+   "制作者的年龄"
+  ],
+  "answer": "3",
+  "explanation": "设计要写明材料、结构和制作步骤。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "6.设计指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "指南针的磁针必须能自由转动，才能稳定指示南北方向。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁针自由转动才能稳定指示南北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "6.设计指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "设计图只要画得好看就行，不需要标注各部分名称。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "设计图要标注各部分名称。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "6.设计指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "制作指南针时，减少磁针与支架之间的摩擦，可以让磁针转得更灵活。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "减少摩擦能让磁针自由转动。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "6.设计指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "指南针只要能转动，就一定能稳定指示南北方向。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "指南针还要能稳定指示南北方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "6.设计指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "指南针主要由磁针和______等部分组成。",
+  "options": null,
+  "answer": "支架",
+  "explanation": "指南针由磁针和支架等部分组成。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "6.设计指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "设计指南针时，设计图要标注各部分的______。",
+  "options": null,
+  "answer": "名称",
+  "explanation": "设计图要标注各部分名称。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "6.设计指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小科做的指南针磁针转动很慢，还常常停不下来。请你帮他分析原因，并提出改进办法。",
+  "options": null,
+  "answer": "可能是磁针与支架摩擦太大。可以减小接触面、把支架做得光滑，让磁针能自由转动，从而稳定指示南北。",
+  "explanation": "减少摩擦才能让磁针自由转动并稳定指示方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "6.设计指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "制作指南针时，磁针应该怎样放置？",
+  "options": [
+   "水平放置，能自由转动",
+   "竖直放置，固定不动",
+   "斜着放置，用胶水粘牢",
+   "水平放置，用胶水粘牢"
+  ],
+  "answer": "0",
+  "explanation": "磁针要水平放置并能自由转动，才能指示南北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "7.制作指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "磁针转动后慢慢停下来，静止时一般会指向什么方向？",
+  "options": [
+   "东西方向",
+   "南北方向",
+   "任意方向",
+   "上下方向"
+  ],
+  "answer": "1",
+  "explanation": "磁针静止后指向南北，这是指南针能辨别方向的依据。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "7.制作指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "制作指南针时如果发现磁针转不动，最合适的做法是？",
+  "options": [
+   "直接放弃，换一个课题",
+   "把磁针粘得更紧",
+   "检查磁针是否水平、能否自由转动，再改进",
+   "用力吹气让它转起来"
+  ],
+  "answer": "2",
+  "explanation": "制作中发现问题要及时改进，先检查磁针能否自由转动。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "7.制作指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "指南针做好后，为什么要用已知方向去测试它？",
+  "options": [
+   "为了让它转得更快",
+   "为了检查它指示方向是否准确",
+   "为了把磁针固定住",
+   "为了让它变得更重"
+  ],
+  "answer": "1",
+  "explanation": "完成后要测试指南针是否准确，确保能正确辨别方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "7.制作指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种做法更适合让指南针轻便、便于携带使用？",
+  "options": [
+   "用大块木板做底座",
+   "把磁针和底座做得小巧轻便",
+   "在底座上绑一块石头",
+   "用很重的铁盒做外壳"
+  ],
+  "answer": "1",
+  "explanation": "指南针要轻便，便于携带使用。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "7.制作指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "制作指南针时，磁针要水平放置，并且能自由转动。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁针水平且能自由转动，才能正确指示南北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "7.制作指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "磁针转动后静止时，一定指向东西方向。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "磁针静止后指向南北方向，不是东西方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "7.制作指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "指南针做好后，不需要测试就能确定它指示方向准确。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "完成后要测试指南针是否准确。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "7.制作指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "制作指南针时发现问题，应该及时改进。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "制作中发现问题要及时改进。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "7.制作指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "磁针转动后静止时，会指向______方向。",
+  "options": null,
+  "answer": "南北",
+  "explanation": "磁针静止后指向南北方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "7.制作指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "指南针要做得轻便，便于______使用。",
+  "options": null,
+  "answer": "携带",
+  "explanation": "指南针要轻便，便于携带使用。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "7.制作指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "制作指南针时，如果磁针总是转不动，你会怎样检查和改进？",
+  "options": null,
+  "answer": "检查磁针是否水平放置，是否被粘住或卡住；调整支架让磁针能自由转动，再测试它静止时是否指向南北。",
+  "explanation": "发现问题要及时改进，保证磁针水平且能自由转动。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "7.制作指南针",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "使用指南针前，应该先做什么？",
+  "options": [
+   "把指南针放在铁盒里",
+   "让磁针自由转动，等它静止",
+   "用力摇晃指南针",
+   "把指南针倒过来放"
+  ],
+  "answer": "1",
+  "explanation": "使用前要让磁针自由转动并静止，才能准确指示方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "8.用指南针“寻宝”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "指南针静止后，磁针红色的一端通常指向哪个方向？",
+  "options": [
+   "南方",
+   "东方",
+   "北方",
+   "西方"
+  ],
+  "answer": "2",
+  "explanation": "磁针红色一端是N极，静止时指向北方。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "8.用指南针“寻宝”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用指南针辨别方向时，下列做法正确的是？",
+  "options": [
+   "把指南针放在磁铁旁边",
+   "把指南针放在铁质文具盒上",
+   "让指南针远离磁铁和铁器",
+   "把指南针贴近铁门测量"
+  ],
+  "answer": "2",
+  "explanation": "磁铁和铁器会干扰磁针，使用时要远离它们。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "8.用指南针“寻宝”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "磁针静止后，怎样让指南针的刻度与方向对应起来？",
+  "options": [
+   "转动指南针，使磁针与刻度对齐",
+   "把磁针按住不动",
+   "把指南针上下颠倒",
+   "用手拨动磁针让它转快"
+  ],
+  "answer": "0",
+  "explanation": "转动指南针使磁针与刻度对齐，才能读出方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "8.用指南针“寻宝”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用指南针确定方向后，为了更准确，应该怎么做？",
+  "options": [
+   "只看一次就出发",
+   "多次核对方向",
+   "把指南针收起来再猜方向",
+   "只凭感觉走"
+  ],
+  "answer": "1",
+  "explanation": "用指南针确定方向要多次核对，减少误差。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "8.用指南针“寻宝”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "指南针的磁针红色一端（N极）静止时指向北方。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁针红色一端为N极，静止时指北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "8.用指南针“寻宝”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "使用指南针时，把它放在铁质文具盒上不会影响测量结果。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "铁器会干扰磁针，指南针应远离铁器。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "8.用指南针“寻宝”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "使用指南针前，要先让磁针自由转动，等它静止下来。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "磁针自由转动静止后才能准确指示方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "8.用指南针“寻宝”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用指南针找到方向后，不需要再核对，直接按方向走就行。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "确定方向要多次核对，才能更准确。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "8.用指南针“寻宝”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "指南针静止时，磁针红色的一端（N极）指向______方。",
+  "options": null,
+  "answer": "北",
+  "explanation": "磁针红色一端为N极，静止时指北。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "8.用指南针“寻宝”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "使用指南针要远离磁铁和______。",
+  "options": null,
+  "answer": "铁器",
+  "explanation": "磁铁和铁器会干扰磁针指示方向。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "8.用指南针“寻宝”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "用指南针“寻宝”时，怎样操作才能准确找到目标方向？请写出主要步骤。",
+  "options": null,
+  "answer": "先让磁针自由转动静止，远离磁铁和铁器，转动指南针使磁针与刻度对齐，读出方向，多次核对后按方向寻找目标。",
+  "explanation": "按使用前静止、远离干扰、对齐刻度、多次核对的步骤操作。",
+  "unit": "第一单元 辨别方向",
+  "lesson": "8.用指南针“寻宝”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列动物中，属于脊椎动物的是（ ）。",
+  "options": [
+   "蜗牛",
+   "蚯蚓",
+   "麻雀",
+   "蝴蝶"
+  ],
+  "answer": "2",
+  "explanation": "麻雀是鸟，体内有脊柱，属于脊椎动物。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "1.不同种类的动物",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蝙蝠会飞，但它属于（ ）。",
+  "options": [
+   "鸟类",
+   "哺乳动物",
+   "昆虫",
+   "爬行动物"
+  ],
+  "answer": "1",
+  "explanation": "蝙蝠胎生哺乳，是哺乳动物，不是鸟。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "1.不同种类的动物",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "鲸生活在水中，它属于（ ）。",
+  "options": [
+   "鱼类",
+   "哺乳动物",
+   "两栖动物",
+   "无脊椎动物"
+  ],
+  "answer": "1",
+  "explanation": "鲸胎生哺乳，用肺呼吸，是哺乳动物。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "1.不同种类的动物",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列动物中，生殖方式为卵生的是（ ）。",
+  "options": [
+   "猫",
+   "狗",
+   "鸡",
+   "牛"
+  ],
+  "answer": "2",
+  "explanation": "鸡是鸟类，卵生；猫、狗、牛是哺乳动物，胎生。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "1.不同种类的动物",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列动物中，没有脊柱的是（ ）。",
+  "options": [
+   "金鱼",
+   "燕子",
+   "蚯蚓",
+   "猴子"
+  ],
+  "answer": "2",
+  "explanation": "蚯蚓是无脊椎动物，体内没有脊柱。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "1.不同种类的动物",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "鱼、鸟和哺乳动物都有脊柱。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "鱼、鸟、哺乳动物都是脊椎动物，都有脊柱。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "1.不同种类的动物",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "昆虫、蜗牛和蚯蚓都是脊椎动物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "昆虫、蜗牛、蚯蚓都没有脊柱，是无脊椎动物。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "1.不同种类的动物",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蝙蝠是鸟类，因为它会飞。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "蝙蝠胎生哺乳，是哺乳动物，不是鸟。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "1.不同种类的动物",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "鲸是哺乳动物，不是鱼。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "鲸胎生哺乳，用肺呼吸，属于哺乳动物。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "1.不同种类的动物",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "根据体内有无脊柱，动物可以分为脊椎动物和______动物。",
+  "options": null,
+  "answer": "无脊椎",
+  "explanation": "动物按有无脊柱分为脊椎动物和无脊椎动物。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "1.不同种类的动物",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "哺乳动物的主要特征是胎生和______。",
+  "options": null,
+  "answer": "哺乳",
+  "explanation": "哺乳动物胎生哺乳，这是它们的共同特征。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "1.不同种类的动物",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "为什么说鲸是哺乳动物而不是鱼？请写出两点理由。",
+  "options": null,
+  "answer": "鲸胎生哺乳，用肺呼吸，这些是哺乳动物的特征，而鱼是卵生、用鳃呼吸。",
+  "explanation": "鲸胎生哺乳、用肺呼吸，符合哺乳动物特征。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "1.不同种类的动物",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列动物中，属于胎生动物的是（　）。",
+  "options": [
+   "鸡",
+   "鱼",
+   "猫",
+   "青蛙"
+  ],
+  "answer": "2",
+  "explanation": "猫由母体直接生出小动物，属于胎生动物。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "2.动物的繁殖",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于卵生动物，下列说法正确的是（　）。",
+  "options": [
+   "卵生动物都生活在陆地上",
+   "卵生动物都产卵在陆地上",
+   "卵生动物产卵孵化出小动物",
+   "卵生动物都由母体直接生出小动物"
+  ],
+  "answer": "2",
+  "explanation": "卵生动物通过产卵孵化出小动物，卵不一定产在陆地上。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "2.动物的繁殖",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列动物中，繁殖方式与其他三种不同的是（　）。",
+  "options": [
+   "狗",
+   "牛",
+   "鸡",
+   "猫"
+  ],
+  "answer": "2",
+  "explanation": "鸡是卵生动物，狗、牛、猫是胎生动物。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "2.动物的繁殖",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "鱼和青蛙的繁殖方式是（　）。",
+  "options": [
+   "胎生",
+   "卵生",
+   "有的卵生有的胎生",
+   "无法确定"
+  ],
+  "answer": "1",
+  "explanation": "鱼和青蛙都产卵孵化出小动物，属于卵生动物。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "2.动物的繁殖",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小科说：“卵生动物一定把卵产在陆地上。”他的说法（　）。",
+  "options": [
+   "正确，因为卵需要空气",
+   "正确，因为陆地更安全",
+   "错误，鱼把卵产在水里",
+   "错误，因为卵生动物不产卵"
+  ],
+  "answer": "2",
+  "explanation": "鱼把卵产在水中，卵生动物不一定都产在陆地上。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "2.动物的繁殖",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "胎生动物是由母体直接生出小动物的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "胎生动物的幼体在母体内发育，由母体直接生出。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "2.动物的繁殖",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "青蛙是胎生动物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "青蛙产卵孵化出小蝌蚪，属于卵生动物。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "2.动物的繁殖",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "卵生动物产下的卵都能在陆地上孵化。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "鱼卵在水中孵化，卵生动物不一定都在陆地上孵化。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "2.动物的繁殖",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "狗和牛都是胎生动物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "狗和牛都由母体直接生出小动物，属于胎生动物。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "2.动物的繁殖",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "动物繁殖方式主要分为卵生和______两种。",
+  "options": null,
+  "answer": "胎生",
+  "explanation": "动物繁殖方式分为卵生和胎生两大类。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "2.动物的繁殖",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "鸡、鱼、青蛙都是______动物。",
+  "options": null,
+  "answer": "卵生",
+  "explanation": "鸡、鱼、青蛙都产卵孵化出小动物，属于卵生动物。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "2.动物的繁殖",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请举出两种胎生动物和两种卵生动物，并分别说明它们的繁殖方式有什么不同。",
+  "options": null,
+  "answer": "胎生动物如猫、狗，由母体直接生出小动物；卵生动物如鸡、鱼，产卵后孵化出小动物。",
+  "explanation": "胎生由母体直接生出，卵生产卵孵化，繁殖方式不同。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "2.动物的繁殖",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕卵的样子是怎样的？",
+  "options": [
+   "又大又圆，白色",
+   "很小，扁圆形，紫黑色",
+   "很大，椭圆形，黄色",
+   "很小，圆形，绿色"
+  ],
+  "answer": "1",
+  "explanation": "蚕卵很小，呈扁圆形，颜色是紫黑色的。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "3.迎接蚕宝宝的到来",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "刚孵出来的蚕宝宝叫什么？",
+  "options": [
+   "蚕蛾",
+   "蚁蚕",
+   "蚕蛹",
+   "蚕卵"
+  ],
+  "answer": "1",
+  "explanation": "刚孵出的蚕叫蚁蚕，黑色，很小。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "3.迎接蚕宝宝的到来",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "给蚁蚕喂桑叶前，应该怎样处理桑叶？",
+  "options": [
+   "把桑叶泡在水里",
+   "把桑叶擦干，保持新鲜干燥",
+   "把桑叶晒得很干",
+   "把桑叶煮熟再喂"
+  ],
+  "answer": "1",
+  "explanation": "桑叶要新鲜干燥并擦干，不能带水喂蚕。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "3.迎接蚕宝宝的到来",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕卵孵化需要什么条件？",
+  "options": [
+   "适宜的温度和湿度",
+   "非常干燥的环境",
+   "放在冰箱里冷藏",
+   "放在太阳下暴晒"
+  ],
+  "answer": "0",
+  "explanation": "蚕卵孵化需要适宜的温度和湿度。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "3.迎接蚕宝宝的到来",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种东西不能用来喂蚕？",
+  "options": [
+   "新鲜的桑叶",
+   "擦干的桑叶",
+   "蚕卵",
+   "干燥的桑叶"
+  ],
+  "answer": "2",
+  "explanation": "蚕卵不是食物，不能喂蚕。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "3.迎接蚕宝宝的到来",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕卵很小，呈扁圆形，颜色是紫黑色的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是蚕卵的外形特征。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "3.迎接蚕宝宝的到来",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "刚孵出的蚁蚕身体是白色的，个头很大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "蚁蚕是黑色、很小的。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "3.迎接蚕宝宝的到来",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "喂蚕的桑叶要擦干，不能带水。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "带水的桑叶不能喂蚕。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "3.迎接蚕宝宝的到来",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕卵可以当作蚕的食物来喂蚕。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "蚕卵不是食物，不能喂蚕。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "3.迎接蚕宝宝的到来",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "刚孵出的蚕叫______，身体黑色，很小。",
+  "options": null,
+  "answer": "蚁蚕",
+  "explanation": "刚孵出的蚕叫蚁蚕。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "3.迎接蚕宝宝的到来",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "蚕卵孵化需要适宜的温度和______。",
+  "options": null,
+  "answer": "湿度",
+  "explanation": "蚕卵孵化需要适宜的温度和湿度。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "3.迎接蚕宝宝的到来",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明把刚摘的桑叶直接喂给蚁蚕，这样做对吗？应该怎样做？",
+  "options": null,
+  "answer": "不对。刚摘的桑叶可能带水，应先把桑叶擦干，再喂给蚁蚕，保持新鲜干燥。",
+  "explanation": "桑叶要擦干，不能带水喂蚕。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "3.迎接蚕宝宝的到来",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕在生长过程中，身体会经历多次什么？",
+  "options": [
+   "蜕皮",
+   "换毛",
+   "变色",
+   "冬眠"
+  ],
+  "answer": "0",
+  "explanation": "蚕生长要经过多次蜕皮。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "4.幼蚕在生长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕蜕皮前不吃不动，这个现象叫什么？",
+  "options": [
+   "眠",
+   "病",
+   "死",
+   "饿"
+  ],
+  "answer": "0",
+  "explanation": "蚕蜕皮前不吃不动叫眠。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "4.幼蚕在生长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕每次蜕皮后，身体会有什么变化？",
+  "options": [
+   "变大变白",
+   "变小变黄",
+   "变黑变硬",
+   "不变"
+  ],
+  "answer": "0",
+  "explanation": "蚕蜕皮后身体变大变白。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "4.幼蚕在生长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕的身体分为哪三部分？",
+  "options": [
+   "头、胸、腹",
+   "头、颈、尾",
+   "前、中、后",
+   "上、中、下"
+  ],
+  "answer": "0",
+  "explanation": "蚕身体分头、胸、腹三部分。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "4.幼蚕在生长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕一共有多少对足？",
+  "options": [
+   "6对",
+   "8对",
+   "10对",
+   "12对"
+  ],
+  "answer": "1",
+  "explanation": "蚕有8对足。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "4.幼蚕在生长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕蜕皮是生病了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "蚕蜕皮是长大的表现，不是生病。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "4.幼蚕在生长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕在眠的时候不吃也不动。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蚕蜕皮前不吃不动，叫眠。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "4.幼蚕在生长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕的胸部有4对腹足。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "蚕胸部有3对足，腹足4对在腹部。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "4.幼蚕在生长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕每次蜕皮后身体会变大变白。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蚕蜕皮后身体变大变白。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "4.幼蚕在生长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "蚕蜕皮前不吃不动，这种现象叫______。",
+  "options": null,
+  "answer": "眠",
+  "explanation": "蚕蜕皮前不吃不动叫眠。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "4.幼蚕在生长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "蚕的身体分为头、胸、______三部分。",
+  "options": null,
+  "answer": "腹",
+  "explanation": "蚕身体分头、胸、腹三部分。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "4.幼蚕在生长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "观察蚕时，发现蚕不吃不动，身体发亮，这是什么现象？应该怎样处理？",
+  "options": null,
+  "answer": "这是蚕在眠，是蜕皮前的正常现象。不要移动或打扰它，保持安静，等它蜕皮后再喂桑叶。",
+  "explanation": "蚕眠是蜕皮前不吃不动的正常现象。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "4.幼蚕在生长",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕吐丝结茧前，身体会有什么变化？",
+  "options": [
+   "身体变透明",
+   "身体变红",
+   "身体变硬",
+   "身体变长"
+  ],
+  "answer": "0",
+  "explanation": "蚕吐丝前身体会变透明，这是结茧前的特征。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "5.蚕变了新模样",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕吐丝把自己包在茧里后，变成了什么？",
+  "options": [
+   "幼虫",
+   "蛹",
+   "卵",
+   "成虫"
+  ],
+  "answer": "1",
+  "explanation": "蚕在茧里变成蛹，这是蚕的发育过程。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "5.蚕变了新模样",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕蛹的身体颜色和结构是怎样的？",
+  "options": [
+   "白色，不分节",
+   "黄褐色，分头胸腹",
+   "绿色，有翅膀",
+   "黑色，有触角"
+  ],
+  "answer": "1",
+  "explanation": "蛹是黄褐色，身体分为头、胸、腹三部分。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "5.蚕变了新模样",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕茧的作用是什么？",
+  "options": [
+   "提供食物",
+   "保护蛹",
+   "帮助呼吸",
+   "储存水分"
+  ],
+  "answer": "1",
+  "explanation": "蚕茧是蚕吐丝结成的保护壳，保护里面的蛹。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "5.蚕变了新模样",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕结茧后，大约经过多少天变成蛾？",
+  "options": [
+   "3天",
+   "10天",
+   "20天",
+   "30天"
+  ],
+  "answer": "1",
+  "explanation": "蚕结茧后约10天变成蛾。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "5.蚕变了新模样",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕蛹不吃不动，说明它已经死了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "蛹不吃不动是在发育，不是死了。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "5.蚕变了新模样",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕吐丝结茧前，身体会变透明。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蚕吐丝前身体变透明是结茧前的特征。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "5.蚕变了新模样",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕茧是蚕吐丝结成的保护壳。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蚕茧由蚕丝构成，起保护作用。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "5.蚕变了新模样",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕蛹的身体是白色的，不分头胸腹。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "蛹是黄褐色，身体分头胸腹。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "5.蚕变了新模样",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "蚕吐丝把自己包在茧里，变成了______。",
+  "options": null,
+  "answer": "蛹",
+  "explanation": "蚕在茧内由幼虫变成蛹。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "5.蚕变了新模样",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "蚕结茧后大约______天变成蛾。",
+  "options": null,
+  "answer": "10",
+  "explanation": "蚕结茧后约10天羽化成蛾。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "5.蚕变了新模样",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "蚕蛹不吃不动，为什么说它没有死？",
+  "options": null,
+  "answer": "蚕蛹不吃不动是在进行发育，内部在发生变化，过一段时间会变成蛾，所以没有死。",
+  "explanation": "蛹期是发育阶段，内部在变化。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "5.蚕变了新模样",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕蛾从蚕茧里钻出来，说明它已经发育成了蚕的什么阶段？",
+  "options": [
+   "幼虫",
+   "蛹",
+   "成虫",
+   "卵"
+  ],
+  "answer": "2",
+  "explanation": "蚕蛾从茧中钻出，是蚕的成虫。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "6.茧中钻出了蚕蛾",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察蚕蛾的身体，可以清楚地看到它分为哪三部分？",
+  "options": [
+   "头、胸、腹",
+   "头、颈、腹",
+   "头、胸、尾",
+   "胸、腹、翅"
+  ],
+  "answer": "0",
+  "explanation": "蚕蛾身体分头、胸、腹三部分。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "6.茧中钻出了蚕蛾",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕蛾身体上长有触角、足和翅，数量分别是多少？",
+  "options": [
+   "1对触角、3对足、1对翅",
+   "2对触角、3对足、2对翅",
+   "1对触角、3对足、2对翅",
+   "1对触角、4对足、2对翅"
+  ],
+  "answer": "2",
+  "explanation": "蚕蛾有1对触角、3对足、2对翅。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "6.茧中钻出了蚕蛾",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕蛾从茧中钻出后，常常不吃东西，这是因为它的什么退化了？",
+  "options": [
+   "触角",
+   "足",
+   "翅",
+   "口器"
+  ],
+  "answer": "3",
+  "explanation": "蚕蛾口器退化，所以不吃东西。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "6.茧中钻出了蚕蛾",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "两只蚕蛾放在一起，怎样分辨哪只是雌蛾、哪只是雄蛾？",
+  "options": [
+   "腹部大的通常是雌蛾，腹部小的通常是雄蛾",
+   "腹部小的通常是雌蛾，腹部大的通常是雄蛾",
+   "有翅的是雌蛾，无翅的是雄蛾",
+   "触角长的是雌蛾，触角短的是雄蛾"
+  ],
+  "answer": "0",
+  "explanation": "雌蛾腹部大，雄蛾腹部小。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "6.茧中钻出了蚕蛾",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕蛾从茧中钻出后，就是蚕的成虫。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蚕蛾从茧中钻出，是蚕的成虫。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "6.茧中钻出了蚕蛾",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕蛾的口器发达，钻出茧后要大量吃桑叶补充营养。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "蚕蛾口器退化，不吃东西。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "6.茧中钻出了蚕蛾",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕蛾身体上有1对触角、3对足和2对翅。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蚕蛾有1对触角、3对足、2对翅。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "6.茧中钻出了蚕蛾",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "雌蛾和雄蛾的腹部大小差不多，不能用来区分雌雄。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "雌蛾腹部大，雄蛾腹部小，可以区分。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "6.茧中钻出了蚕蛾",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "蚕蛾从茧中钻出，是蚕的______。",
+  "options": null,
+  "answer": "成虫",
+  "explanation": "蚕蛾从茧中钻出，是蚕的成虫。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "6.茧中钻出了蚕蛾",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "蚕蛾身体分为头、胸、______三部分。",
+  "options": null,
+  "answer": "腹",
+  "explanation": "蚕蛾身体分头、胸、腹三部分。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "6.茧中钻出了蚕蛾",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "蚕蛾交配后会发生什么？请简要说明。",
+  "options": null,
+  "answer": "蚕蛾交配后，雌蛾会产卵，产完卵后死去。",
+  "explanation": "蚕蛾交配后产卵，产完卵死去。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "6.茧中钻出了蚕蛾",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "昆虫的身体分为哪三部分？",
+  "options": [
+   "头、胸、腹",
+   "头、足、翅",
+   "头、颈、腹",
+   "胸、腹、尾"
+  ],
+  "answer": "0",
+  "explanation": "昆虫身体分头、胸、腹三部分。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "7.昆虫的一生",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "昆虫一般有几对足和几对翅？",
+  "options": [
+   "2对足，1对翅",
+   "3对足，2对翅",
+   "4对足，2对翅",
+   "3对足，1对翅"
+  ],
+  "answer": "1",
+  "explanation": "昆虫有3对足，一般有2对翅。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "7.昆虫的一生",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "昆虫的一生要经过哪四个阶段？",
+  "options": [
+   "卵、幼虫、成虫",
+   "卵、幼虫、蛹、成虫",
+   "卵、蛹、幼虫、成虫",
+   "幼虫、蛹、成虫"
+  ],
+  "answer": "1",
+  "explanation": "昆虫一生经过卵、幼虫、蛹、成虫。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "7.昆虫的一生",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种动物不是昆虫？",
+  "options": [
+   "蚕",
+   "蝴蝶",
+   "蜜蜂",
+   "蜘蛛"
+  ],
+  "answer": "3",
+  "explanation": "蜘蛛有8条腿，不是昆虫。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "7.昆虫的一生",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蜗牛和蚯蚓为什么不是昆虫？",
+  "options": [
+   "它们没有足",
+   "它们身体没有分头、胸、腹三部分",
+   "它们不会飞",
+   "它们没有眼睛"
+  ],
+  "answer": "1",
+  "explanation": "蜗牛、蚯蚓身体不分头胸腹，不是昆虫。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "7.昆虫的一生",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕、蝴蝶、蜜蜂都是昆虫。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蚕、蝴蝶、蜜蜂都符合昆虫特征。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "7.昆虫的一生",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蜘蛛有8条腿，所以它是昆虫。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "昆虫有3对足，蜘蛛8条腿不是昆虫。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "7.昆虫的一生",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "昆虫的一生都要经过卵、幼虫、蛹、成虫四个阶段。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "昆虫一生经过卵、幼虫、蛹、成虫。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "7.昆虫的一生",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚯蚓身体分头、胸、腹三部分，是昆虫。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "蚯蚓身体不分头胸腹，不是昆虫。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "7.昆虫的一生",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "昆虫身体分为头、胸、______三部分。",
+  "options": null,
+  "answer": "腹",
+  "explanation": "昆虫身体分头、胸、腹三部分。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "7.昆虫的一生",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "昆虫一生要经过卵、幼虫、______、成虫四个阶段。",
+  "options": null,
+  "answer": "蛹",
+  "explanation": "昆虫一生经过卵、幼虫、蛹、成虫。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "7.昆虫的一生",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明在草丛里捉到一只小动物，它有8条腿。请判断它是不是昆虫，并说明理由。",
+  "options": null,
+  "answer": "不是昆虫。昆虫有3对足（6条腿），而它有8条腿，所以不是昆虫。",
+  "explanation": "昆虫有3对足，蜘蛛有8条腿不是昆虫。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "7.昆虫的一生",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕的一生要经历哪四个阶段？",
+  "options": [
+   "卵、幼虫、蛹、成虫",
+   "卵、幼虫、成虫、蛹",
+   "幼虫、卵、蛹、成虫",
+   "卵、蛹、幼虫、成虫"
+  ],
+  "answer": "0",
+  "explanation": "蚕的一生按顺序经历卵、幼虫、蛹、成虫四个阶段。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "8.动物的生命周期",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕的一生大约有多少天？",
+  "options": [
+   "30天左右",
+   "56天左右",
+   "100天左右",
+   "365天左右"
+  ],
+  "answer": "1",
+  "explanation": "蚕的一生大约56天左右。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "8.动物的生命周期",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于动物的生命周期，下列说法正确的是？",
+  "options": [
+   "所有动物的一生都经历卵、幼虫、蛹、成虫四个阶段",
+   "动物死亡后生命周期就结束了，死亡不属于生命周期",
+   "不同动物的生命周期长短各不相同",
+   "动物的一生只包括出生和死亡"
+  ],
+  "answer": "2",
+  "explanation": "不同动物生命周期长短各不相同，死亡也是生命周期的一部分。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "8.动物的生命周期",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列动物中，生命周期阶段与蚕不完全相同的是？",
+  "options": [
+   "蝴蝶",
+   "蜜蜂",
+   "青蛙",
+   "飞蛾"
+  ],
+  "answer": "2",
+  "explanation": "青蛙的发育经历卵、蝌蚪、幼蛙、成蛙，与蚕不完全相同。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "8.动物的生命周期",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蚕吐丝结茧后，在茧里变成什么？",
+  "options": [
+   "卵",
+   "幼虫",
+   "蛹",
+   "成虫"
+  ],
+  "answer": "2",
+  "explanation": "蚕吐丝结茧后在茧内变成蛹。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "8.动物的生命周期",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "动物死亡是生命周期的一部分。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "动物的一生包括出生、生长、繁殖、死亡，死亡是其中一部分。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "8.动物的生命周期",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "所有动物的生命周期阶段都完全相同。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "不同动物的生命周期阶段不完全相同。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "8.动物的生命周期",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕的一生大约56天左右。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蚕的一生大约56天左右。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "8.动物的生命周期",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "动物死亡后，它的生命周期就结束了，所以死亡不属于生命周期。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "死亡是生命周期的一部分，不能排除在外。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "8.动物的生命周期",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "蚕的一生经历卵、幼虫、______、成虫四个阶段。",
+  "options": null,
+  "answer": "蛹",
+  "explanation": "蚕的一生经历卵、幼虫、蛹、成虫四个阶段。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "8.动物的生命周期",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "动物的一生一般要经历出生、生长、繁殖和______。",
+  "options": null,
+  "answer": "死亡",
+  "explanation": "动物的一生经历出生、生长、繁殖、死亡。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "8.动物的生命周期",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "为什么说动物死亡也是生命周期的一部分？请简要说明。",
+  "options": null,
+  "answer": "因为动物的一生包括出生、生长、繁殖和死亡，死亡是生命过程的最后一个阶段，所以属于生命周期的一部分。",
+  "explanation": "死亡是动物生命过程的最后一个阶段，属于生命周期。",
+  "unit": "第二单元 动物的一生",
+  "lesson": "8.动物的生命周期",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "从太空看地球，地球主要呈现什么颜色？",
+  "options": [
+   "绿色",
+   "蓝色",
+   "黄色",
+   "白色"
+  ],
+  "answer": "1",
+  "explanation": "地球表面大部分是海洋，从太空看呈现蓝色。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "1.地球是我们的家园",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "地球表面海洋和陆地的面积比例大约是多少？",
+  "options": [
+   "一半海洋一半陆地",
+   "海洋约占71%，陆地约占29%",
+   "海洋约占29%，陆地约占71%",
+   "海洋约占90%，陆地约占10%"
+  ],
+  "answer": "1",
+  "explanation": "地球表面约71%是海洋，29%是陆地。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "1.地球是我们的家园",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于地球的形状，下列说法正确的是？",
+  "options": [
+   "地球是平的",
+   "地球是方形的",
+   "地球是球形的",
+   "地球是三角形的"
+  ],
+  "answer": "2",
+  "explanation": "地球是球形的，不是平的。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "1.地球是我们的家园",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "目前已知太阳系中唯一有生命的星球是？",
+  "options": [
+   "月球",
+   "火星",
+   "地球",
+   "金星"
+  ],
+  "answer": "2",
+  "explanation": "地球是太阳系中唯一已知有生命的星球。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "1.地球是我们的家园",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "地球上有生命存在，需要具备哪些基本条件？",
+  "options": [
+   "只有空气",
+   "只有水",
+   "空气、水和适宜的温度",
+   "只有适宜的温度"
+  ],
+  "answer": "2",
+  "explanation": "地球上有空气、水和适宜的温度，适合生命生存。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "1.地球是我们的家园",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "地球是太阳系中唯一已知有生命的星球。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "目前已知太阳系中只有地球有生命。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "1.地球是我们的家园",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "地球表面全部是陆地，没有海洋。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "地球表面约71%是海洋，不是全部陆地。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "1.地球是我们的家园",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "从太空看，地球是一个蓝色的星球。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "地球表面大部分是海洋，从太空看是蓝色的。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "1.地球是我们的家园",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "地球上有空气、水和适宜的温度，所以适合生命生存。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "空气、水和适宜的温度是生命存在的重要条件。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "1.地球是我们的家园",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "地球表面约______%是海洋。",
+  "options": null,
+  "answer": "71",
+  "explanation": "地球表面约71%是海洋。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "1.地球是我们的家园",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "地球是太阳系中唯一已知有______的星球。",
+  "options": null,
+  "answer": "生命",
+  "explanation": "地球是太阳系中唯一已知有生命的星球。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "1.地球是我们的家园",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "我们应该怎样爱护地球家园？请写出一种做法。",
+  "options": null,
+  "answer": "不乱扔垃圾，把垃圾分类投放，保护环境。",
+  "explanation": "爱护地球家园要从身边小事做起，不乱扔垃圾。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "1.地球是我们的家园",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "从太空看地球，地球表面大部分被什么覆盖？",
+  "options": [
+   "陆地",
+   "海洋",
+   "云层",
+   "森林"
+  ],
+  "answer": "1",
+  "explanation": "地球表面海洋面积远大于陆地，被称为水的星球。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "2.水的星球",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "比较地球上的海洋和陆地，下列说法正确的是？",
+  "options": [
+   "陆地面积比海洋大",
+   "海洋和陆地面积差不多",
+   "海洋面积比陆地大得多",
+   "海洋面积比陆地小一点"
+  ],
+  "answer": "2",
+  "explanation": "海洋面积约占地球表面的七成，比陆地大得多。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "2.水的星球",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "水在自然界中有三种形态，下面哪一组是水的三种形态？",
+  "options": [
+   "液态、固态、气态",
+   "液态、固态、粉状",
+   "液态、气态、颗粒状",
+   "固态、气态、云雾状"
+  ],
+  "answer": "0",
+  "explanation": "水有液态、固态、气态三种形态。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "2.水的星球",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "湿衣服晾在阳光下变干，水到哪里去了？",
+  "options": [
+   "渗到衣服里面了",
+   "变成了水蒸气跑到空气中",
+   "变成了固态的冰",
+   "被太阳吃掉了"
+  ],
+  "answer": "1",
+  "explanation": "水受热会蒸发变成水蒸气进入空气中。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "2.水的星球",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "地球上水很多，但可供人类直接饮用的淡水却很少，主要原因是？",
+  "options": [
+   "淡水都结成了冰",
+   "大部分水是海水，淡水占比很小",
+   "淡水都藏在石头里",
+   "淡水都被植物吸收了"
+  ],
+  "answer": "1",
+  "explanation": "地球上的水大多是海水，可直接饮用的淡水很少。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "2.水的星球",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "地球表面海洋面积比陆地面积大得多，所以地球被称为“水的星球”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "海洋面积远大于陆地，地球被称为水的星球。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "2.水的星球",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水蒸气是气态的水，看不见，但它是真实存在的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "水蒸气是气态水，无色透明但真实存在。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "2.水的星球",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水蒸发后变成水蒸气，水蒸气再凝结成水，这个过程不能循环。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "水能蒸发、凝结并循环流动，是可以循环的。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "2.水的星球",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "地球上的水很多，所以我们可以随意用水，不需要节约。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "可直接饮用的淡水很少，必须节约用水。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "2.水的星球",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "水在自然界中有液态、固态和______三种形态。",
+  "options": null,
+  "answer": "气态",
+  "explanation": "水有液态、固态、气态三种形态。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "2.水的星球",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "水受热会变成水蒸气，这个过程叫______。",
+  "options": null,
+  "answer": "蒸发",
+  "explanation": "水受热变成水蒸气的过程叫蒸发。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "2.水的星球",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "生活中怎样做到节约用水、一水多用？请举出一个具体例子。",
+  "options": null,
+  "answer": "用淘米水浇花，用洗菜水冲厕所，洗完手及时关紧水龙头，做到一水多用、节约用水。",
+  "explanation": "一水多用和及时关水龙头都能节约用水。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "2.水的星球",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于月球，下列说法正确的是（ ）。",
+  "options": [
+   "月球是地球唯一的天然卫星",
+   "月球是太阳的卫星",
+   "月球是地球的行星",
+   "地球是月球的卫星"
+  ],
+  "answer": "0",
+  "explanation": "月球是地球唯一的天然卫星。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "3.地球的卫星",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "月球绕地球转，地球绕太阳转。下面说法正确的是（ ）。",
+  "options": [
+   "地球绕月球转",
+   "月球绕太阳转",
+   "地球绕太阳转",
+   "太阳绕地球转"
+  ],
+  "answer": "2",
+  "explanation": "月球绕地球转，地球绕太阳转。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "3.地球的卫星",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "宇航员在月球表面不可能看到的是（ ）。",
+  "options": [
+   "环形山",
+   "岩石",
+   "蓝天和白云",
+   "高低不平的地面"
+  ],
+  "answer": "2",
+  "explanation": "月球上没有空气和水，不会有蓝天白云。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "3.地球的卫星",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "我们能在夜晚看到明亮的月亮，是因为（ ）。",
+  "options": [
+   "月球自己会发光",
+   "月球反射太阳光",
+   "月球上有许多灯",
+   "地球把光反射给月球"
+  ],
+  "answer": "1",
+  "explanation": "月球本身不发光，反射太阳光。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "3.地球的卫星",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "月相会发生变化，主要原因是（ ）。",
+  "options": [
+   "月球绕地球运动",
+   "地球绕太阳运动",
+   "月球自己发光强弱变化",
+   "太阳时亮时暗"
+  ],
+  "answer": "0",
+  "explanation": "月相变化是月球绕地球运动形成的。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "3.地球的卫星",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "月球表面有许多环形山，没有空气和水。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "月球表面有环形山，没有空气和水。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "3.地球的卫星",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "月球自己会发光，所以夜晚很明亮。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "月球本身不发光，反射太阳光。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "3.地球的卫星",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "月球上的昼夜温差很大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "月球上昼夜温差很大。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "3.地球的卫星",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "月球是地球唯一的天然卫星，它绕着太阳转。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "月球绕地球转，地球绕太阳转。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "3.地球的卫星",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "月球是地球唯一的天然______。",
+  "options": null,
+  "answer": "卫星",
+  "explanation": "月球是地球唯一的天然卫星。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "3.地球的卫星",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "月球本身不发光，它靠______太阳光而被我们看到。",
+  "options": null,
+  "answer": "反射",
+  "explanation": "月球本身不发光，反射太阳光。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "3.地球的卫星",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "为什么在月球上宇航员要穿厚厚的宇航服？请结合月球的特点说明。",
+  "options": null,
+  "answer": "月球上没有空气和水，昼夜温差很大，宇航服可以保护宇航员、提供氧气并调节温度。",
+  "explanation": "月球没有空气和水，昼夜温差大，需要宇航服保护。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "3.地球的卫星",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "月球表面那些大大小小的圆形凹坑叫什么？",
+  "options": [
+   "环形山",
+   "火山口",
+   "陨石坑",
+   "月海"
+  ],
+  "answer": "0",
+  "explanation": "环形山是月球表面的圆形凹坑。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "4.我们来造 “环形山”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用沙盘和小球模拟造环形山时，小球代表什么？",
+  "options": [
+   "月球",
+   "陨石",
+   "沙盘",
+   "地球"
+  ],
+  "answer": "1",
+  "explanation": "小球模拟撞击月面的陨石。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "4.我们来造 “环形山”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用同样的小球从不同高度落下，下列说法正确的是？",
+  "options": [
+   "越高，坑越小越浅",
+   "越高，坑越大越深",
+   "高度不影响坑的大小",
+   "越高，坑的大小不变"
+  ],
+  "answer": "1",
+  "explanation": "撞击物越高，撞击力越大，坑越大越深。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "4.我们来造 “环形山”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察月球环形山，下列说法正确的是？",
+  "options": [
+   "大小都一样",
+   "都是圆形的山峰",
+   "大小不一，有的中间有山峰",
+   "都是平的没有坑"
+  ],
+  "answer": "2",
+  "explanation": "环形山大小不一，有的中间有山峰。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "4.我们来造 “环形山”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "做造环形山实验时，下列做法正确的是？",
+  "options": [
+   "把小球抛向空中",
+   "对着同学扔小球",
+   "用手把小球轻轻放入沙盘",
+   "站在沙盘上踩"
+  ],
+  "answer": "2",
+  "explanation": "实验时要注意安全，不抛掷小球。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "4.我们来造 “环形山”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "月球上的环形山是陨石撞击形成的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "月球环形山是陨石撞击形成的。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "4.我们来造 “环形山”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用沙盘和小球模拟实验时，小球越大，砸出的坑越小。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "撞击物越大，坑越大越深。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "4.我们来造 “环形山”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "月球上的环形山大小完全一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "环形山大小不一。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "4.我们来造 “环形山”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "做模拟实验时不能把小球抛掷着玩。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "实验时要注意安全，不抛掷小球。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "4.我们来造 “环形山”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "月球表面的圆形凹坑叫______。",
+  "options": null,
+  "answer": "环形山",
+  "explanation": "环形山是月球表面的圆形凹坑。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "4.我们来造 “环形山”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "用沙盘和小球模拟陨石撞击，小球代表______。",
+  "options": null,
+  "answer": "陨石",
+  "explanation": "小球模拟撞击月面的陨石。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "4.我们来造 “环形山”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "用沙盘和小球造环形山时，怎样做才能让坑更大更深？为什么？",
+  "options": null,
+  "answer": "用更大的小球，从更高的地方落下。因为撞击物越大、越高，撞击力越大，坑就越大越深。",
+  "explanation": "撞击物越大、越高，坑越大越深。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "4.我们来造 “环形山”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于太阳，下列说法正确的是（　）。",
+  "options": [
+   "太阳是一颗行星，绕着地球转",
+   "太阳是一颗恒星，能自己发光发热",
+   "太阳的光和热来自地球",
+   "太阳不会发光，只反射光"
+  ],
+  "answer": "1",
+  "explanation": "太阳是一颗恒星，能自己发光发热。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "5.发光发热的太阳",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "太阳系中，处于中心位置的天体是（　）。",
+  "options": [
+   "地球",
+   "月球",
+   "太阳",
+   "北极星"
+  ],
+  "answer": "2",
+  "explanation": "太阳是太阳系的中心天体。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "5.发光发热的太阳",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用眼睛直接看太阳会伤害眼睛，正确的做法是（　）。",
+  "options": [
+   "戴上普通太阳镜看",
+   "用专门的滤光片观察",
+   "用放大镜看",
+   "眯着眼睛看一会儿"
+  ],
+  "answer": "1",
+  "explanation": "观察太阳要用专门的滤光片，不能直视太阳。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "5.发光发热的太阳",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "白天我们能看到教室里的物体，主要因为（　）。",
+  "options": [
+   "教室里的灯一直亮着",
+   "物体自己会发光",
+   "太阳给地球带来了光",
+   "眼睛能发出光"
+  ],
+  "answer": "2",
+  "explanation": "地球上的光主要来自太阳。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "5.发光发热的太阳",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "冬天晒太阳会觉得暖和，这说明（　）。",
+  "options": [
+   "太阳给地球带来热",
+   "太阳离地球很近",
+   "空气自己会发热",
+   "太阳只发光不发热"
+  ],
+  "answer": "0",
+  "explanation": "太阳给地球带来光和热。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "5.发光发热的太阳",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "太阳表面温度很高，所以不能直接用眼睛看太阳。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "太阳表面温度很高，直视会伤害眼睛。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "5.发光发热的太阳",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "地球上的光和热全部来自太阳，没有其他来源。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "地球上的光和热主要来自太阳，不是全部。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "5.发光发热的太阳",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "太阳是太阳系的中心天体，地球绕着太阳转。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "太阳是太阳系的中心天体。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "5.发光发热的太阳",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "太阳本身不发光，我们看到的光是它反射的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "太阳是恒星，能自己发光发热。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "5.发光发热的太阳",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "太阳是一颗______，能自己发光发热。",
+  "options": null,
+  "answer": "恒星",
+  "explanation": "太阳是一颗恒星。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "5.发光发热的太阳",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "太阳是太阳系的______天体。",
+  "options": null,
+  "answer": "中心",
+  "explanation": "太阳是太阳系的中心天体。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "5.发光发热的太阳",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "在科学课上观察太阳时，应该怎样做才能保护眼睛？请写出一种做法。",
+  "options": null,
+  "answer": "使用专门的滤光片观察太阳，不能直接用眼睛看太阳。",
+  "explanation": "观察太阳要用专门的滤光片，不能直视太阳。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "5.发光发热的太阳",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "早晨，小明站在操场上，他的影子朝向哪边？",
+  "options": [
+   "东方",
+   "西方",
+   "南方",
+   "北方"
+  ],
+  "answer": "1",
+  "explanation": "早晨太阳在东方，影子方向与太阳方向相反，所以朝西。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "6.一天中影子的变化",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一天中，同一根旗杆的影子什么时候最短？",
+  "options": [
+   "早晨",
+   "中午",
+   "傍晚",
+   "夜里"
+  ],
+  "answer": "1",
+  "explanation": "中午太阳位置最高，影子最短。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "6.一天中影子的变化",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "从早晨到傍晚，操场上小树的影子是怎样移动的？",
+  "options": [
+   "从东向西移动",
+   "从西向东移动",
+   "从南向北移动",
+   "一直不动"
+  ],
+  "answer": "1",
+  "explanation": "一天中影子从西向东移动，与太阳位置变化有关。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "6.一天中影子的变化",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用一支手电筒模拟太阳，要让物体的影子变短，应该怎么做？",
+  "options": [
+   "把手电筒放低一些",
+   "把手电筒举高一些",
+   "把手电筒移到物体后面",
+   "把手电筒关掉"
+  ],
+  "answer": "1",
+  "explanation": "太阳位置越高影子越短，手电筒举高影子就变短。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "6.一天中影子的变化",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于一天中影子的变化，下列说法正确的是？",
+  "options": [
+   "太阳越高，影子越长",
+   "太阳越低，影子越短",
+   "影子长短变化与太阳高度有关",
+   "中午影子最长"
+  ],
+  "answer": "2",
+  "explanation": "太阳位置越高影子越短，影子长短与太阳高度有关。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "6.一天中影子的变化",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "影子总是在太阳的相反方向。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "影子方向与太阳方向相反。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "6.一天中影子的变化",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "一天中，物体的影子会从东向西移动。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "一天中影子从西向东移动，不是从东向西。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "6.一天中影子的变化",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "早晨和傍晚的影子都比较长，中午的影子比较短。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "早晨和傍晚太阳低影子长，中午太阳高影子短。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "6.一天中影子的变化",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "太阳位置越低，物体的影子就越短。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "太阳位置越低，影子越长，不是越短。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "6.一天中影子的变化",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "一天中，物体的影子从______向______移动。",
+  "options": null,
+  "answer": "西|东",
+  "explanation": "一天中影子从西向东移动。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "6.一天中影子的变化",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "太阳位置越高，物体的影子越______。",
+  "options": null,
+  "answer": "短",
+  "explanation": "太阳越高，影子越短。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "6.一天中影子的变化",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "用手电筒模拟太阳，怎样操作才能观察到影子由长变短、再由短变长的变化？请写出你的做法。",
+  "options": null,
+  "answer": "把手电筒从低处慢慢举高再慢慢放低，观察物体影子的长短变化。",
+  "explanation": "手电筒高低变化模拟太阳高度变化，影子随之长短变化。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "6.一天中影子的变化",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "太阳系一共有几颗行星？",
+  "options": [
+   "七颗",
+   "八颗",
+   "九颗",
+   "十颗"
+  ],
+  "answer": "1",
+  "explanation": "太阳系有八颗行星，地球是其中之一。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "7.地球的“ 兄弟姐妹”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "八颗行星中，离太阳最近的是哪一颗？",
+  "options": [
+   "金星",
+   "水星",
+   "地球",
+   "火星"
+  ],
+  "answer": "1",
+  "explanation": "按离太阳由近到远排列，水星排第一。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "7.地球的“ 兄弟姐妹”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪一组行星都属于类地行星？",
+  "options": [
+   "水星、金星、地球、火星",
+   "木星、土星、天王星、海王星",
+   "水星、木星、地球、海王星",
+   "金星、土星、火星、天王星"
+  ],
+  "answer": "0",
+  "explanation": "水星、金星、地球、火星是类地行星。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "7.地球的“ 兄弟姐妹”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "太阳系中最大的行星是哪一颗？",
+  "options": [
+   "地球",
+   "土星",
+   "木星",
+   "海王星"
+  ],
+  "answer": "2",
+  "explanation": "木星是太阳系中最大的行星。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "7.地球的“ 兄弟姐妹”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于行星，下面说法正确的是哪一项？",
+  "options": [
+   "行星自己会发光",
+   "行星绕着地球公转",
+   "行星绕太阳公转，本身不发光",
+   "行星静止不动"
+  ],
+  "answer": "2",
+  "explanation": "行星本身不发光，绕太阳公转。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "7.地球的“ 兄弟姐妹”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "地球是太阳系八颗行星之一。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "太阳系有八颗行星，地球是其中之一。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "7.地球的“ 兄弟姐妹”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "按离太阳由近到远排列，地球排在第三位。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "顺序为水星、金星、地球、火星……地球排第三。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "7.地球的“ 兄弟姐妹”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "土星是太阳系中最大的行星。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "最大的行星是木星，不是土星。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "7.地球的“ 兄弟姐妹”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "行星自己会发光，所以晚上能看到它们。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "行星本身不发光，靠反射太阳光被看到。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "7.地球的“ 兄弟姐妹”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "八颗行星中，离太阳最远的是______。",
+  "options": null,
+  "answer": "海王星",
+  "explanation": "按离太阳由近到远排列，海王星排最后。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "7.地球的“ 兄弟姐妹”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "太阳系中，有非常明显的行星环的行星是______。",
+  "options": null,
+  "answer": "土星",
+  "explanation": "土星有明显的行星环。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "7.地球的“ 兄弟姐妹”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "为什么说地球是太阳系的“兄弟姐妹”之一？请结合行星的数量和排列说一说。",
+  "options": null,
+  "answer": "太阳系有八颗行星，地球是其中之一；按离太阳由近到远排列，地球排在第三位，和其他行星一起绕太阳公转。",
+  "explanation": "地球是八颗行星之一，排第三位并绕太阳公转。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "7.地球的“ 兄弟姐妹”",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "制作地球科普海报时，下面哪一项是海报必须具备的？",
+  "options": [
+   "标题、图片和文字说明",
+   "只要图片好看就行",
+   "只要写满文字就行",
+   "只要标题醒目就行"
+  ],
+  "answer": "0",
+  "explanation": "海报要有标题、图片和文字说明三部分。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "8.制作地球科普海报",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "写地球科普海报时，为了做到内容真实准确，我们应该怎么做？",
+  "options": [
+   "把数字写得越大越吸引人",
+   "凭印象编一些有趣的数据",
+   "查阅可靠资料，不编造数据",
+   "把别人的说法直接抄下来"
+  ],
+  "answer": "2",
+  "explanation": "海报内容要真实准确，不能编造数据。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "8.制作地球科普海报",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "海报上的文字说明怎样写才合适？",
+  "options": [
+   "越长越详细越好",
+   "简洁明了，重点突出",
+   "用很多生僻的词语",
+   "把知道的都堆在一起"
+  ],
+  "answer": "1",
+  "explanation": "海报文字要简洁，重点突出。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "8.制作地球科普海报",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种版面安排更符合“图文搭配合理”的要求？",
+  "options": [
+   "图片挤在一角，文字铺满全页",
+   "图片和文字大小合适，位置协调",
+   "只放图片，不放文字",
+   "文字和图片互相遮挡"
+  ],
+  "answer": "1",
+  "explanation": "版面要美观，图文搭配合理。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "8.制作地球科普海报",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "介绍地球的海报，最应该突出的主题是下面哪一个？",
+  "options": [
+   "地球上有许多国家",
+   "地球是太阳系最大的行星",
+   "只有一个地球，要保护地球",
+   "地球离太阳最近"
+  ],
+  "answer": "2",
+  "explanation": "介绍地球要突出“只有一个地球”。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "8.制作地球科普海报",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "海报完成后，要检查有没有错别字和标点错误。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "完成后要检查错别字和标点。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "8.制作地球科普海报",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "为了让海报更吸引人，可以自己编一些地球的数据写上去。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "内容要真实准确，不能编造数据。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "8.制作地球科普海报",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "海报的文字说明写得越啰嗦越详细越好。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "海报文字要简洁，重点突出。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "8.制作地球科普海报",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "海报的标题要醒目，让人一眼看出海报的主题。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "海报要有标题，突出主题。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "8.制作地球科普海报",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "一张完整的地球科普海报，一般要有标题、______和文字说明三部分。",
+  "options": null,
+  "answer": "图片",
+  "explanation": "海报要有标题、图片和文字说明。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "8.制作地球科普海报",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "制作地球科普海报时，海报上的内容要真实______，不能编造数据。",
+  "options": null,
+  "answer": "准确",
+  "explanation": "内容要真实准确，不能编造数据。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "8.制作地球科普海报",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明做完地球科普海报后，准备直接交给老师。请你告诉他交之前还要做哪些检查，并说明为什么。",
+  "options": null,
+  "answer": "要检查有没有错别字和标点错误，还要看内容是否真实准确、图文搭配是否合理，这样才能保证海报清楚、正确、美观。",
+  "explanation": "完成后要检查错别字和标点，保证内容准确、版面美观。",
+  "unit": "第三单元 只有一个地球",
+  "lesson": "8.制作地球科普海报",
+  "term": "B"
+ }
+]

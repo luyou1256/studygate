@@ -1,0 +1,5379 @@
+[
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的短语：我每天做早操。",
+  "options": [
+   "do morning exercise",
+   "do morning exercises",
+   "do morning exercising",
+   "do the morning exercises"
+  ],
+  "answer": "1",
+  "explanation": "do morning exercises 中用复数 exercises。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 词汇：日常活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的句子：我们下午踢足球。",
+  "options": [
+   "We play the sports in the afternoon.",
+   "We play sport in the afternoon.",
+   "We play sports in the afternoon.",
+   "We play a sport in the afternoon."
+  ],
+  "answer": "2",
+  "explanation": "play sports 不加 the，sports 用复数。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 词汇：日常活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的句子：我七点吃早饭。",
+  "options": [
+   "I eat breakfast at 7:00.",
+   "I eat a breakfast at 7:00.",
+   "I eat the breakfast at 7:00.",
+   "I eat breakfasts at 7:00."
+  ],
+  "answer": "0",
+  "explanation": "eat breakfast 搭配三餐，三餐前不加冠词。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 词汇：日常活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的句子：我八点去上学。",
+  "options": [
+   "I go to school at 8:00.",
+   "I go school at 8:00.",
+   "I go to the school at 8:00.",
+   "I go a school at 8:00."
+  ],
+  "answer": "0",
+  "explanation": "go to school 固定搭配，school 前不加 the。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 词汇：日常活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I have English class at 9:00.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "have English class 中 class 前加科目，表达正确。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 词汇：日常活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I go home at 5:00.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "go home 不加 to，表达正确。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 词汇：日常活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我七点吃早饭。I ______ breakfast at 7:00.",
+  "options": null,
+  "answer": "eat",
+  "explanation": "eat breakfast 表示吃早饭。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 词汇：日常活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I do morning ______ (exercise) at 7:00.",
+  "options": null,
+  "answer": "exercises",
+  "explanation": "do morning exercises 中 exercise 用复数。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 词汇：日常活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我们下午做运动。We ______ sports in the afternoon.",
+  "options": null,
+  "answer": "play",
+  "explanation": "play sports 表示做运动。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 词汇：日常活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我八点去上学。I go to ______ at 8:00.",
+  "options": null,
+  "answer": "school",
+  "explanation": "go to school 表示去上学。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 词汇：日常活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：别人问你“When do you eat dinner?”，请用英语回答你六点吃晚饭。",
+  "options": null,
+  "answer": "I eat dinner at 6:00.",
+  "explanation": "用 eat dinner 和时间状语回答。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 词汇：日常活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我每天做早操。",
+  "options": null,
+  "answer": "I do morning exercises every day.",
+  "explanation": "do morning exercises 用复数，every day 表示每天。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 词汇：日常活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ do you get up? —At 6:30 a.m.",
+  "options": [
+   "What",
+   "When",
+   "Where",
+   "Who"
+  ],
+  "answer": "1",
+  "explanation": "问作息时间用 When do you...?",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 对话：When do you...?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I usually go to school ______ 7:20 a.m.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "answer": "2",
+  "explanation": "具体时间点前用 at。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 对话：When do you...?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—When does Amy eat breakfast? —She ______ at 7:00.",
+  "options": [
+   "eat",
+   "eats",
+   "eating",
+   "to eat"
+  ],
+  "answer": "1",
+  "explanation": "第三人称单数 She 后动词用 eats。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 对话：When do you...?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What time is it? —It's 6:30 a.m. 句中 6:30 a.m. 读作 ______。",
+  "options": [
+   "six thirty a.m.",
+   "six and thirty a.m.",
+   "six thirty p.m.",
+   "thirty six a.m."
+  ],
+  "answer": "0",
+  "explanation": "6:30 a.m. 读作 six thirty a.m.。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 对话：When do you...?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I always do homework at 7:00 p.m.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "always 放在实义动词前，句子正确。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 对话：When do you...?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：When does he goes to bed?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "does 后动词用原形 go，不用 goes。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 对话：When do you...?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：When ______ (do) Sarah get up?",
+  "options": null,
+  "answer": "does",
+  "explanation": "第三人称单数 Sarah 前用 does。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 对话：When do you...?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我通常七点吃早饭。I ______ eat breakfast at 7:00.",
+  "options": null,
+  "answer": "usually",
+  "explanation": "“通常”对应频率副词 usually。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 对话：When do you...?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：他有时在下午踢足球。He ______ plays football in the afternoon.",
+  "options": null,
+  "answer": "sometimes",
+  "explanation": "“有时”对应频率副词 sometimes。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 对话：When do you...?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：你什么时候做早操？______ do you do morning exercises?",
+  "options": null,
+  "answer": "When",
+  "explanation": "问“什么时候”用 When。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 对话：When do you...?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：do, When, you, get, up (?)",
+  "options": null,
+  "answer": "When do you get up?",
+  "explanation": "When 引导特殊疑问句，do 后接主语和动词原形。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 对话：When do you...?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 When do you go to school? 请用“我通常七点半上学”回答。",
+  "options": null,
+  "answer": "I usually go to school at 7:30 a.m.",
+  "explanation": "回答用 at + 具体时间点，频率副词 usually 放动词前。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part A 对话：When do you...?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的短语：______ shopping",
+  "options": [
+   "go",
+   "goes",
+   "going",
+   "went"
+  ],
+  "answer": "0",
+  "explanation": "go shopping 是固定短语，go 后用动名词。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 词汇：周末活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的短语：______ my room",
+  "options": [
+   "clean",
+   "cleans",
+   "cleaning",
+   "cleaned"
+  ],
+  "answer": "0",
+  "explanation": "clean my room 是动词短语，物主代词 my 不可漏。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 词汇：周末活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的短语：take a ______ class",
+  "options": [
+   "dance",
+   "dancing",
+   "dances",
+   "danced"
+  ],
+  "answer": "1",
+  "explanation": "take a dancing class 中 dancing 双写 n。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 词汇：周末活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的短语：______ the pipa",
+  "options": [
+   "play",
+   "plays",
+   "playing",
+   "played"
+  ],
+  "answer": "0",
+  "explanation": "play the pipa 乐器前加 the，动词用原形。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 词汇：周末活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I wash my clothes on the weekend.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "wash my clothes 中 clothes 是复数，句子正确。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 词汇：周末活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I go for walk after dinner.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "go for a walk 是固定搭配，walk 前要加 a。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 词汇：周末活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I go ______ (swim) on Sundays.",
+  "options": null,
+  "answer": "swimming",
+  "explanation": "go swimming 中 swim 双写 m 加 ing。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 词汇：周末活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：打扫我的房间 clean my r______",
+  "options": null,
+  "answer": "room",
+  "explanation": "clean my room 中 room 意为房间。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 词汇：周末活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She takes a ______ (dance) class.",
+  "options": null,
+  "answer": "dancing",
+  "explanation": "dancing class 中 dance 去 e 加 ing。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 词汇：周末活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我洗我的衣服。I wash my ______.",
+  "options": null,
+  "answer": "clothes",
+  "explanation": "clothes 是复数形式，表示衣服。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 词汇：周末活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：go, I, shopping, on, Sundays (.)",
+  "options": null,
+  "answer": "I go shopping on Sundays.",
+  "explanation": "go shopping 是固定短语，时间状语放句末。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 词汇：周末活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我周末去散步。",
+  "options": null,
+  "answer": "I go for a walk on the weekend.",
+  "explanation": "go for a walk 是固定搭配，周末用 on the weekend。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 词汇：周末活动短语",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What do you do on the weekend? —______",
+  "options": [
+   "I usually go shopping.",
+   "I usually goes shopping.",
+   "I am usually go shopping.",
+   "I usually going shopping."
+  ],
+  "answer": "0",
+  "explanation": "usually后接动词原形，主语I用go。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 对话与语音：What do you do on the weekend?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What ______ your father do on the weekend?",
+  "options": [
+   "do",
+   "does",
+   "is",
+   "are"
+  ],
+  "answer": "1",
+  "explanation": "主语your father是第三人称单数，问句用does。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 对话与语音：What do you do on the weekend?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "We often play football ______ the weekend.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "to"
+  ],
+  "answer": "2",
+  "explanation": "on the weekend是固定搭配，用介词on。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 对话与语音：What do you do on the weekend?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "下列单词中，cl字母组合发音与其他三个不同的是：",
+  "options": [
+   "clock",
+   "clean",
+   "class",
+   "picture"
+  ],
+  "answer": "3",
+  "explanation": "picture中字母组合发音不同，其余含cl发音。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 对话与语音：What do you do on the weekend?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I often read books on the weekend.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "often后接动词原形，on the weekend搭配正确。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 对话与语音：What do you do on the weekend?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：What does you do on the weekend?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语you是第二人称，问句应用do不用does。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 对话与语音：What do you do on the weekend?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我通常在周末洗衣服。I ______ wash my clothes on the weekend.（通常）",
+  "options": null,
+  "answer": "usually",
+  "explanation": "usually意为“通常”，后接动词原形。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 对话与语音：What do you do on the weekend?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My sister often ______ (go) shopping on the weekend.",
+  "options": null,
+  "answer": "goes",
+  "explanation": "主语My sister是第三人称单数，动词加-es。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 对话与语音：What do you do on the weekend?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：他周末做什么？What ______ he do on the weekend?",
+  "options": null,
+  "answer": "does",
+  "explanation": "主语he是第三人称单数，问句用does。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 对话与语音：What do you do on the weekend?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：cl______（时钟）",
+  "options": null,
+  "answer": "ock",
+  "explanation": "clock意为“时钟”，含cl字母组合。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 对话与语音：What do you do on the weekend?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你“What do you do on the weekend?”，请用usually回答你的周末安排。",
+  "options": null,
+  "answer": "I usually play football on the weekend.",
+  "explanation": "用第一人称和usually介绍周末安排，介词用on。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 对话与语音：What do you do on the weekend?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：often / I / on / the / weekend / read / books",
+  "options": null,
+  "answer": "I often read books on the weekend.",
+  "explanation": "often后接动词原形，on the weekend作时间状语。",
+  "unit": "Unit 1 My day?",
+  "lesson": "Unit 1 Part B 对话与语音：What do you do on the weekend?",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I like ______ best. I can swim in the river.",
+  "options": [
+   "spring",
+   "summer",
+   "autumn",
+   "winter"
+  ],
+  "answer": "1",
+  "explanation": "能在河里游泳的季节是夏天，summer 意为夏天。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's learn 词汇（季节）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "There are four ______ in a year.",
+  "options": [
+   "season",
+   "seasons",
+   "seasom",
+   "seasones"
+  ],
+  "answer": "1",
+  "explanation": "four 后接可数名词复数，season 的复数是 seasons。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's learn 词汇（季节）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Which season do you like best? —______",
+  "options": [
+   "I like spring best.",
+   "Yes, I do.",
+   "It's spring.",
+   "I like it."
+  ],
+  "answer": "0",
+  "explanation": "Which season 提问最喜欢哪个季节，用 I like ... best. 回答。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's learn 词汇（季节）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's cold and it snows. It's ______.",
+  "options": [
+   "spring",
+   "summer",
+   "autumn",
+   "winter"
+  ],
+  "answer": "3",
+  "explanation": "寒冷且下雪的季节是冬天 winter。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's learn 词汇（季节）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I like autumn best.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "autumn 意为秋天，句子表达正确。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's learn 词汇（季节）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We can swim in winter.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "冬天寒冷，通常不能游泳，句子不符合常理。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's learn 词汇（季节）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：春天 s______",
+  "options": null,
+  "answer": "pring",
+  "explanation": "spring 意为春天，首字母为 s。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's learn 词汇（季节）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There are four ______ (season) in a year.",
+  "options": null,
+  "answer": "seasons",
+  "explanation": "four 后接名词复数，season 变为 seasons。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's learn 词汇（季节）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我最喜欢秋天。I like ______ best.",
+  "options": null,
+  "answer": "autumn|fall",
+  "explanation": "autumn 与 fall 都表示秋天，可同义替换。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's learn 词汇（季节）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "填入合适的介词：We go swimming ______ summer.",
+  "options": null,
+  "answer": "in",
+  "explanation": "季节前用介词 in，in summer 表示在夏天。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's learn 词汇（季节）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：season, which, best, do, like, you (?)",
+  "options": null,
+  "answer": "Which season do you like best?",
+  "explanation": "Which season 提问，助动词 do 提前，句末用问号。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's learn 词汇（季节）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我最喜欢冬天。",
+  "options": null,
+  "answer": "I like winter best.",
+  "explanation": "like ... best 表示最喜欢，winter 意为冬天。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's learn 词汇（季节）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Why do you like spring? —______ it's warm.",
+  "options": [
+   "So",
+   "Because",
+   "But",
+   "And"
+  ],
+  "answer": "1",
+  "explanation": "回答 Why 用 Because 说明原因。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's talk 对话与句型",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I like ______ best. It's cold and I can make a snowman.",
+  "options": [
+   "spring",
+   "summer",
+   "autumn",
+   "winter"
+  ],
+  "answer": "3",
+  "explanation": "cold 和 make a snowman 对应 winter。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's talk 对话与句型",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Which season do you like best? —I like ______ best.",
+  "options": [
+   "swim",
+   "swims",
+   "swimming",
+   "to swimming"
+  ],
+  "answer": "2",
+  "explanation": "like 后接动名词 swimming，表示喜欢游泳。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's talk 对话与句型",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I like best autumn.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "best 应放在 like 的宾语之后，即 I like autumn best。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's talk 对话与句型",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：—Why do you like winter? —Because it's cold.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "Why 问原因，Because 回答，且 winter 与 cold 搭配正确。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's talk 对话与句型",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—你最喜欢哪个季节？ —______ season do you like best?",
+  "options": null,
+  "answer": "Which",
+  "explanation": "询问最喜欢哪个季节用 Which season。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's talk 对话与句型",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I like ______ (swim) in summer.",
+  "options": null,
+  "answer": "swimming",
+  "explanation": "like 后接动名词，swim 双写 m 加 ing。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's talk 对话与句型",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—你为什么喜欢春天？ —______ it's warm.",
+  "options": null,
+  "answer": "Because",
+  "explanation": "回答 Why 用 Because 引出原因。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's talk 对话与句型",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I like autumn ______. (我最喜欢秋天。)",
+  "options": null,
+  "answer": "best",
+  "explanation": "表示最喜欢用 like...best，best 放在句末。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's talk 对话与句型",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 Which season do you like best? 请用完整句子回答（如喜欢春天，并说明原因）。",
+  "options": null,
+  "answer": "I like spring best. Because it's warm and I can fly kites.",
+  "explanation": "用 I like...best 回答，并用 Because 说明原因。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's talk 对话与句型",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：like, you, which, best, season, do (?)",
+  "options": null,
+  "answer": "Which season do you like best?",
+  "explanation": "特殊疑问句语序：Which season + do you + like best?",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part A Let's talk 对话与句型",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's hot in summer. What do you often do?",
+  "options": [
+   "go on a picnic",
+   "go swimming",
+   "make a snowman",
+   "pick apples"
+  ],
+  "answer": "1",
+  "explanation": "夏天天气炎热，常去游泳，go swimming 与 summer 对应。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's learn 词汇与活动",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Which phrase is correct?",
+  "options": [
+   "go swim",
+   "go swimming",
+   "go swiming",
+   "go to swimming"
+  ],
+  "answer": "1",
+  "explanation": "go 后接动词-ing 形式，swim 双写 m 再加 ing。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's learn 词汇与活动",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "It's cool in autumn. We often ______.",
+  "options": [
+   "pick apples",
+   "go swimming",
+   "make a snowman",
+   "go on a picnic in the snow"
+  ],
+  "answer": "0",
+  "explanation": "秋天凉爽，常摘苹果，pick apples 与 autumn 对应。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's learn 词汇与活动",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "In winter, we can ______.",
+  "options": [
+   "go swimming",
+   "pick apples",
+   "make a snowman",
+   "fly kites in the sea"
+  ],
+  "answer": "2",
+  "explanation": "冬天可以堆雪人，make a snowman 与 winter 对应。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's learn 词汇与活动",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We go on a picnic in spring.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "春天适合野餐，go on a picnic 与 spring 对应正确。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's learn 词汇与活动",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I go swiming in summer.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "swim 的-ing形式应双写 m，写作 swimming。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's learn 词汇与活动",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全短语：去野餐 go ______ a picnic",
+  "options": null,
+  "answer": "on",
+  "explanation": "固定短语 go on a picnic 表示去野餐。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's learn 词汇与活动",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We go ______ (swim) in summer.",
+  "options": null,
+  "answer": "swimming",
+  "explanation": "go 后接动词-ing形式，swim 双写 m 加 ing。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's learn 词汇与活动",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：放风筝 fly k______",
+  "options": null,
+  "answer": "ites|ite",
+  "explanation": "fly kites 中 kite 用复数形式 kites。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's learn 词汇与活动",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全短语：堆雪人 make a s______",
+  "options": null,
+  "answer": "nowman",
+  "explanation": "make a snowman 表示堆雪人。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's learn 词汇与活动",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：go, we, on, a, picnic, spring, in (.)",
+  "options": null,
+  "answer": "We go on a picnic in spring.",
+  "explanation": "按主语+动词短语+时间状语的顺序连成完整句子。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's learn 词汇与活动",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想问朋友秋天常做什么，用英语怎么说？",
+  "options": null,
+  "answer": "What do you often do in autumn?",
+  "explanation": "询问对方秋天常做什么，用 What do you often do in autumn?",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's learn 词汇与活动",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Why do you like winter? —______ I can make a snowman.",
+  "options": [
+   "So",
+   "And",
+   "Because",
+   "But"
+  ],
+  "answer": "2",
+  "explanation": "回答Why要用Because引导原因句。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's talk 对话与表达",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Which sentence is right?",
+  "options": [
+   "Because I can swim, I like summer.",
+   "I like summer because can I swim.",
+   "I like summer because I can swim.",
+   "I like summer because I can swimming."
+  ],
+  "answer": "2",
+  "explanation": "Because引导原因句语序为because+主语+can+动词原形。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's talk 对话与表达",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What's your favourite season? —______",
+  "options": [
+   "I like spring best.",
+   "It's spring.",
+   "Yes, spring.",
+   "I can fly kites."
+  ],
+  "answer": "0",
+  "explanation": "favourite season可转换为like...best回答。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's talk 对话与表达",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I like autumn best because I can pick apples.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "like...best与because原因句搭配正确。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's talk 对话与表达",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There are many flowers in winter.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "冬天一般没有很多花，描述不符合季节特征。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's talk 对话与表达",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I like summer best ______ (because) I can swim.",
+  "options": null,
+  "answer": "because",
+  "explanation": "回答原因用because引导原因句。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's talk 对话与表达",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—Which season do you like best? —I like ______ best.（秋天）",
+  "options": null,
+  "answer": "autumn|fall",
+  "explanation": "秋天英文为autumn或fall。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's talk 对话与表达",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There ______ (be) many flowers in spring.",
+  "options": null,
+  "answer": "are",
+  "explanation": "many flowers是复数，There be句型用are。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's talk 对话与表达",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I can ______ a snowman in winter.（堆）",
+  "options": null,
+  "answer": "make",
+  "explanation": "堆雪人用make a snowman。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's talk 对话与表达",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：like, best, I, spring, because, I, can, fly, kites",
+  "options": null,
+  "answer": "I like spring best because I can fly kites.",
+  "explanation": "按like...best+because+主语+can+动词原形排序。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's talk 对话与表达",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你Which season do you like best? 请用Because说明原因。",
+  "options": null,
+  "answer": "I like winter best because I can make a snowman.",
+  "explanation": "完整回答需用like...best并用Because说明原因。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Part B Let's talk 对话与表达",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读句子，选择正确答案：Robin likes ______ in summer.",
+  "options": [
+   "swim",
+   "swims",
+   "swimming",
+   "to swims"
+  ],
+  "answer": "2",
+  "explanation": "like 后接动名词，swim 变 swimming。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Read and write 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "根据短文内容选择：Why does Robin like spring?",
+  "options": [
+   "Because he can make a snowman.",
+   "Because he can plant flowers.",
+   "Because he can go swimming.",
+   "Because he can pick apples."
+  ],
+  "answer": "1",
+  "explanation": "短文说春天可以种花，because 引出原因。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Read and write 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子描述秋天。",
+  "options": [
+   "It is cold and snowy.",
+   "It is hot and sunny.",
+   "It is cool and windy.",
+   "It is warm and rainy."
+  ],
+  "answer": "2",
+  "explanation": "秋天天气凉爽多风，用 cool and windy。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Read and write 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Robin ______ fall because he can pick apples.",
+  "options": [
+   "like",
+   "likes",
+   "liking",
+   "to like"
+  ],
+  "answer": "1",
+  "explanation": "主语 Robin 是第三人称单数，动词用 likes。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Read and write 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Robin likes winter because he can make a snowman.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "短文提到 Robin 喜欢冬天，因为可以堆雪人。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Read and write 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Robin like spring because he can plant flowers.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语 Robin 是第三人称单数，应用 likes。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Read and write 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Robin likes ______ (swim) in summer.",
+  "options": null,
+  "answer": "swimming",
+  "explanation": "like 后接动名词，swim 双写 m 加 ing。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Read and write 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：秋天是凉爽的。It is ______ in fall.",
+  "options": null,
+  "answer": "cool",
+  "explanation": "cool 表示凉爽的，符合秋天天气。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Read and write 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He ______ (like) fall because he can pick apples.",
+  "options": null,
+  "answer": "likes",
+  "explanation": "He 是第三人称单数，like 加 s。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Read and write 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我喜欢春天，因为我可以种花。I like spring ______ I can plant flowers.",
+  "options": null,
+  "answer": "because",
+  "explanation": "because 表示原因，连接两个句子。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Read and write 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：likes / Robin / because / winter / he / can / a / snowman / make / .",
+  "options": null,
+  "answer": "Robin likes winter because he can make a snowman.",
+  "explanation": "按 Robin likes winter because he can make a snowman. 顺序排列。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Read and write 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据提示回答：What's your favourite season? Why?（用 because 回答）",
+  "options": null,
+  "answer": "My favourite season is spring because I can plant flowers.",
+  "explanation": "用 My favourite season is...because... 回答季节和原因。",
+  "unit": "Unit 2 My favourite season",
+  "lesson": "Unit 2 Read and write 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出拼写正确的月份单词。",
+  "options": [
+   "Janury",
+   "January",
+   "Januray",
+   "Januery"
+  ],
+  "answer": "1",
+  "explanation": "January 的拼写是 J-a-n-u-a-r-y。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出首字母使用正确的一项。",
+  "options": [
+   "january",
+   "February",
+   "march",
+   "april"
+  ],
+  "answer": "1",
+  "explanation": "月份首字母必须大写，February 正确。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— When is the English test? — ______",
+  "options": [
+   "It's on May.",
+   "It's in May.",
+   "It's at May.",
+   "It's May."
+  ],
+  "answer": "1",
+  "explanation": "询问活动时间用 When is...? 回答用 It's in + 月份。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— When is your birthday? — It's ______ May 1st.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "answer": "1",
+  "explanation": "具体日期前用 on，月份前用 in。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：February is the second month of the year.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "February 是一年中的第二个月，表述正确。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The sports meet is in April 3rd.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "具体日期 April 3rd 前应用 on，不用 in。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：三月 ______",
+  "options": null,
+  "answer": "March|march",
+  "explanation": "三月是 March，首字母大写。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：二月 ______",
+  "options": null,
+  "answer": "February|february",
+  "explanation": "二月是 February，注意 r 不要漏写。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：It's in ______ (january).",
+  "options": null,
+  "answer": "January",
+  "explanation": "月份首字母必须大写，应填 January。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：— ______ is the school trip? — It's in June.",
+  "options": null,
+  "answer": "When",
+  "explanation": "询问活动时间用 When is...? 句型。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / When / the / party / ?",
+  "options": null,
+  "answer": "When is the party?",
+  "explanation": "询问活动时间的句型为 When is...?",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：运动会是在五月吗？",
+  "options": null,
+  "answer": "Is the sports meet in May?",
+  "explanation": "月份前用 in，一般疑问句把 Is 提前。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 January 对应的正确缩写。",
+  "options": [
+   "Jan.",
+   "Ja.",
+   "Jan",
+   "J."
+  ],
+  "answer": "0",
+  "explanation": "January 的缩写是 Jan.，首字母大写并带点。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A Let's learn 与 Let's spell",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出 ch 发音与其他三个不同的单词。",
+  "options": [
+   "chicken",
+   "sheep",
+   "lunch",
+   "March"
+  ],
+  "answer": "1",
+  "explanation": "sheep 中 sh 发 /ʃ/，其余 ch 发 /tʃ/。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A Let's learn 与 Let's spell",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—When is the sports meet? —It's ______ May.",
+  "options": [
+   "on",
+   "in",
+   "at",
+   "for"
+  ],
+  "answer": "1",
+  "explanation": "月份前用介词 in，如 in May。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A Let's learn 与 Let's spell",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出拼写正确的月份缩写。",
+  "options": [
+   "Feb",
+   "Feb.",
+   "feb.",
+   "FEb."
+  ],
+  "answer": "1",
+  "explanation": "February 的缩写是 Feb.，首字母大写并带点。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A Let's learn 与 Let's spell",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We have a sports meet in May.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "月份前用 in，句子表达正确。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A Let's learn 与 Let's spell",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The abbreviation of June is Jun",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "June 的缩写应为 Jun.，末尾要带点。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A Let's learn 与 Let's spell",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：一月 ______（首字母大写，写全称）",
+  "options": null,
+  "answer": "January",
+  "explanation": "一月是 January，首字母大写。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A Let's learn 与 Let's spell",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：三月 ______（写全称）",
+  "options": null,
+  "answer": "March",
+  "explanation": "三月是 March，注意 ch 发 /tʃ/。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A Let's learn 与 Let's spell",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "写出 April 的正确缩写：______",
+  "options": null,
+  "answer": "Apr.",
+  "explanation": "April 的缩写是 Apr.，首字母大写并带点。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A Let's learn 与 Let's spell",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据发音规律补全单词：ch______（鸡；填完整单词）",
+  "options": null,
+  "answer": "chicken",
+  "explanation": "chicken 中 ch 发 /tʃ/，意为鸡。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A Let's learn 与 Let's spell",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用英语回答：When is the school trip?（用 in May 回答）",
+  "options": null,
+  "answer": "It's in May.",
+  "explanation": "回答月份用 It's in + 月份。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A Let's learn 与 Let's spell",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / when / the / sports meet / ?",
+  "options": null,
+  "answer": "When is the sports meet?",
+  "explanation": "特殊疑问句 When is...? 询问时间。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part A Let's learn 与 Let's spell",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—When is China's National Day? —It's in ______.",
+  "options": [
+   "September",
+   "October",
+   "November",
+   "December"
+  ],
+  "answer": "1",
+  "explanation": "国庆节在十月，October 拼写注意 c 在 t 前。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—When is Christmas? —It's in ______.",
+  "options": [
+   "November",
+   "October",
+   "December",
+   "September"
+  ],
+  "answer": "2",
+  "explanation": "圣诞节在十二月，December 拼写易错。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—When is Teachers' Day? —It's in ______.",
+  "options": [
+   "September",
+   "October",
+   "November",
+   "December"
+  ],
+  "answer": "0",
+  "explanation": "教师节在九月，September 拼写易错。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—When is American Thanksgiving Day? —It's in ______.",
+  "options": [
+   "October",
+   "November",
+   "December",
+   "September"
+  ],
+  "answer": "1",
+  "explanation": "美国感恩节在十一月，November 拼写易错。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：October is after September.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "十月在九月之后，顺序正确。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：July is in summer in China.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "七月在中国是夏季，表述正确。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：七月 ______",
+  "options": null,
+  "answer": "July",
+  "explanation": "七月是 July，注意大写首字母。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：八月 ______",
+  "options": null,
+  "answer": "August",
+  "explanation": "八月是 August，注意拼写。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：十月 ______",
+  "options": null,
+  "answer": "October",
+  "explanation": "十月是 October，注意 c 在 t 前。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My birthday is on ______ (one) of May.",
+  "options": null,
+  "answer": "the first|first",
+  "explanation": "表示日期用序数词 first。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想知道国庆节在什么时候，用英语怎么问？",
+  "options": null,
+  "answer": "When is China's National Day?",
+  "explanation": "询问节日时间用 When is ...?",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is, When, Christmas (?)",
+  "options": null,
+  "answer": "When is Christmas?",
+  "explanation": "询问圣诞节时间用 When is Christmas?",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "We have a sports meet ______ October 12th.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "answer": "1",
+  "explanation": "具体日期前用介词on。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What do you do in December?\n—We ______ a Christmas party.",
+  "options": [
+   "have",
+   "has",
+   "having",
+   "is"
+  ],
+  "answer": "0",
+  "explanation": "主语We后用动词原形have。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Which month comes after November?",
+  "options": [
+   "October",
+   "December",
+   "September",
+   "August"
+  ],
+  "answer": "1",
+  "explanation": "November之后是December。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "Chinese New Year is in January or February.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "春节在1月或2月，表述正确。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "We have a singing contest in August 20th.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "具体日期前应用on，不用in。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "写出缩写：November ______",
+  "options": null,
+  "answer": "Nov.|nov.",
+  "explanation": "November的缩写是Nov.。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We have a school trip in ______ (September).",
+  "options": null,
+  "answer": "September|september",
+  "explanation": "月份名称首字母大写，填September。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我们十二月有一个新年聚会。\nWe have a New Year party ______ December.",
+  "options": null,
+  "answer": "in",
+  "explanation": "月份前用介词in。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：have / We / in / a / July / trip / school",
+  "options": null,
+  "answer": "We have a school trip in July.",
+  "explanation": "按“We have + 活动 + in + 月份”排序。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "看图说话：学校十月有运动会，请用英文写一句话。",
+  "options": null,
+  "answer": "We have a sports meet in October.",
+  "explanation": "用We have ... in ...描述学校活动。",
+  "unit": "Unit 3 My school calendar",
+  "lesson": "Unit 3 Part B Let's learn 与 Read and write",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的短语：我每天做早操。",
+  "options": [
+   "do morning exercises",
+   "play sports",
+   "eat breakfast",
+   "go to school"
+  ],
+  "answer": "0",
+  "explanation": "做早操是do morning exercises。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第一课时：Unit 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—When do you eat breakfast? —______ 7:00.",
+  "options": [
+   "In",
+   "On",
+   "At",
+   "For"
+  ],
+  "answer": "2",
+  "explanation": "时间点前用at。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第一课时：Unit 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "He ______ gets up at 6:30. 他通常6:30起床。",
+  "options": [
+   "usual",
+   "usually",
+   "often",
+   "always"
+  ],
+  "answer": "1",
+  "explanation": "表示通常用usually。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第一课时：Unit 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What do you do in the morning? —I ______.",
+  "options": [
+   "play sports",
+   "do morning exercises",
+   "eat breakfast",
+   "go to school"
+  ],
+  "answer": "1",
+  "explanation": "morning常做早操。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第一课时：Unit 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I always get up at 6:00.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "always位置正确，句子通顺。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第一课时：Unit 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She go to school at 7:30.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "第三人称单数go应为goes。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第一课时：Unit 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：做早操 d______ morning exercises",
+  "options": null,
+  "answer": "o",
+  "explanation": "do morning exercises中do拼写。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第一课时：Unit 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He ______ (get) up at 6:30.",
+  "options": null,
+  "answer": "gets",
+  "explanation": "第三人称单数get加s。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第一课时：Unit 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "填空：I usually play ______ in the afternoon.",
+  "options": null,
+  "answer": "sports",
+  "explanation": "play sports是固定短语。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第一课时：Unit 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我有时在晚上吃晚餐。I ______ eat dinner in the evening.",
+  "options": null,
+  "answer": "sometimes",
+  "explanation": "有时是sometimes。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第一课时：Unit 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想问同学通常几点起床，用英语怎么问？",
+  "options": null,
+  "answer": "When do you usually get up?",
+  "explanation": "询问作息时间用When do you...?",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第一课时：Unit 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：do, you, when, morning, exercises (?)",
+  "options": null,
+  "answer": "When do you do morning exercises?",
+  "explanation": "疑问词When开头，助动词do提前。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第一课时：Unit 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I like ______ in summer.",
+  "options": [
+   "swim",
+   "swimming",
+   "swims",
+   "to swimming"
+  ],
+  "answer": "1",
+  "explanation": "like 后接动词-ing 形式，like swimming。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第二课时：Unit 2 季节与活动复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Why do you like autumn? —______ I can pick apples.",
+  "options": [
+   "Because",
+   "So",
+   "And",
+   "But"
+  ],
+  "answer": "0",
+  "explanation": "Why 提问用 Because 回答原因。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第二课时：Unit 2 季节与活动复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "We often ______ in spring.",
+  "options": [
+   "go swimming",
+   "go on a picnic",
+   "make a snowman",
+   "go skating"
+  ],
+  "answer": "1",
+  "explanation": "spring 适合 go on a picnic，go swimming 是 summer 活动。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第二课时：Unit 2 季节与活动复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I like winter best. Because I can make a snowman.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "winter 与 make a snowman 搭配正确，Because 说明原因。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第二课时：Unit 2 季节与活动复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I go on a picnic in summer.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "go on a picnic 是 spring 活动，summer 常 go swimming。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第二课时：Unit 2 季节与活动复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：春天 ______",
+  "options": null,
+  "answer": "spring",
+  "explanation": "spring 意为春天。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第二课时：Unit 2 季节与活动复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我在秋天摘苹果。I ______ apples in autumn.",
+  "options": null,
+  "answer": "pick",
+  "explanation": "pick apples 意为摘苹果。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第二课时：Unit 2 季节与活动复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "填介词：We go on a picnic ______ spring.",
+  "options": null,
+  "answer": "in",
+  "explanation": "季节前用介词 in。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第二课时：Unit 2 季节与活动复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：season, which, do, like, you, best (?)",
+  "options": null,
+  "answer": "Which season do you like best?",
+  "explanation": "Which season do you like best? 是询问最喜欢季节的句型。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第二课时：Unit 2 季节与活动复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：—Why do you like summer? —______（用 because 回答，说明可以游泳）",
+  "options": null,
+  "answer": "Because I can go swimming.",
+  "explanation": "Why 问原因，用 Because 回答，go swimming 是 summer 活动。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第二课时：Unit 2 季节与活动复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出拼写正确的月份。",
+  "options": [
+   "Febuary",
+   "Feburary",
+   "February",
+   "Februry"
+  ],
+  "answer": "2",
+  "explanation": "February 是二月的正确拼写。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第三课时：Unit 3 月份与日期复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—When is Children's Day? —It's in ______.",
+  "options": [
+   "June",
+   "May",
+   "July",
+   "April"
+  ],
+  "answer": "0",
+  "explanation": "儿童节在六月，June 是六月。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第三课时：Unit 3 月份与日期复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My birthday is ______ May 5th.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "for"
+  ],
+  "answer": "1",
+  "explanation": "具体日期前用 on。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第三课时：Unit 3 月份与日期复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What will you do on New Year's Day? —I will ______.",
+  "options": [
+   "sing and dance with my friends",
+   "eat mooncakes",
+   "make a snowman in summer",
+   "go to school"
+  ],
+  "answer": "0",
+  "explanation": "元旦计划可用 I will... 表达。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第三课时：Unit 3 月份与日期复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：May is the fifth month of the year.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "May 是一年中的第五个月。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第三课时：Unit 3 月份与日期复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：When is Teachers' Day? It's in September 10th.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "具体日期前应用 on，不用 in。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第三课时：Unit 3 月份与日期复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：一月 ______",
+  "options": null,
+  "answer": "January",
+  "explanation": "一月是 January，首字母大写。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第三课时：Unit 3 月份与日期复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My birthday is on the ______ (three) of June.",
+  "options": null,
+  "answer": "third",
+  "explanation": "表示日期用序数词 third。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第三课时：Unit 3 月份与日期复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—When is National Day? —It's in ______.（十月）",
+  "options": null,
+  "answer": "October",
+  "explanation": "十月是 October，首字母大写。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第三课时：Unit 3 月份与日期复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用 in 或 on 填空：We have a party ______ June 1st.",
+  "options": null,
+  "answer": "on",
+  "explanation": "具体日期前用 on。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第三课时：Unit 3 月份与日期复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据问句写答句：When is Christmas?",
+  "options": null,
+  "answer": "It's in December.",
+  "explanation": "圣诞节在十二月，用 It's in... 回答。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第三课时：Unit 3 月份与日期复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：你端午节打算做什么？",
+  "options": null,
+  "answer": "What will you do on Dragon Boat Festival?",
+  "explanation": "用 What will you do? 询问节日计划。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第三课时：Unit 3 月份与日期复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What's the weather like in spring? —It's ______.",
+  "options": [
+   "warm",
+   "cold",
+   "snowy",
+   "hot"
+  ],
+  "answer": "0",
+  "explanation": "spring 天气温暖，用 warm。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第四课时：综合复习与阅读写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I ______ visit my grandparents this Sunday.",
+  "options": [
+   "am",
+   "will",
+   "do",
+   "did"
+  ],
+  "answer": "1",
+  "explanation": "this Sunday 表示将来，用 will。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第四课时：综合复习与阅读写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My favourite season is ______ because I can make a snowman.",
+  "options": [
+   "spring",
+   "summer",
+   "autumn",
+   "winter"
+  ],
+  "answer": "3",
+  "explanation": "能堆雪人的季节是 winter。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第四课时：综合复习与阅读写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I often go swimming in summer.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "夏天常去游泳，表达正确。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第四课时：综合复习与阅读写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She will goes to the park tomorrow.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "will 后接动词原形 go。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第四课时：综合复习与阅读写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (like) autumn very much.",
+  "options": null,
+  "answer": "like",
+  "explanation": "主语 I 用动词原形 like。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第四课时：综合复习与阅读写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：w______（冬天）",
+  "options": null,
+  "answer": "winter",
+  "explanation": "冬天是 winter。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第四课时：综合复习与阅读写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There ______ (be) two apples on the table.",
+  "options": null,
+  "answer": "are",
+  "explanation": "two apples 是复数，用 are。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第四课时：综合复习与阅读写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：We will ______ ______ ______（去野餐）next week.",
+  "options": null,
+  "answer": "go on a picnic",
+  "explanation": "去野餐是 go on a picnic。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第四课时：综合复习与阅读写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is, my, season, winter, favourite (.)",
+  "options": null,
+  "answer": "Winter is my favourite season.|My favourite season is winter.",
+  "explanation": "按主系表顺序连成完整句子。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第四课时：综合复习与阅读写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我们下周日要去公园。",
+  "options": null,
+  "answer": "We will go to the park next Sunday.",
+  "explanation": "将来时用 will，下周日 next Sunday。",
+  "unit": "Recycle 1",
+  "lesson": "Recycle 1 第四课时：综合复习与阅读写作",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的序数词缩写：third 的缩写是 ______。",
+  "options": [
+   "3th",
+   "3rd",
+   "3st",
+   "3nd"
+  ],
+  "answer": "1",
+  "explanation": "third 的缩写是 3rd，不是 3th。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A 词汇与对话（序数词 first–fifth）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—When is the art show? —It's ______ May 5th.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "for"
+  ],
+  "answer": "2",
+  "explanation": "具体日期前用介词 on。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A 词汇与对话（序数词 first–fifth）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "The art show is on the ______ floor.",
+  "options": [
+   "five",
+   "fifth",
+   "fiveth",
+   "fivth"
+  ],
+  "answer": "1",
+  "explanation": "表示楼层用序数词 fifth。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A 词汇与对话（序数词 first–fifth）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—When is the singing contest? —______",
+  "options": [
+   "It's on April 2nd.",
+   "It's in April 2nd.",
+   "It's at April 2nd.",
+   "It's April 2nd on."
+  ],
+  "answer": "0",
+  "explanation": "询问日期用 It's on + 日期回答。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A 词汇与对话（序数词 first–fifth）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The art show is on May 1st.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "日期表达月份在前、序数词在后，句子正确。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A 词汇与对话（序数词 first–fifth）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The music room is on the third floor.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "序数词前加 the，third 拼写正确。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A 词汇与对话（序数词 first–fifth）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：第二 ______（序数词）",
+  "options": null,
+  "answer": "second",
+  "explanation": "second 表示“第二”，拼写为 s-e-c-o-n-d。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A 词汇与对话（序数词 first–fifth）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "写出序数词缩写：fourth 的缩写是 ______。",
+  "options": null,
+  "answer": "4th",
+  "explanation": "fourth 的缩写是 4th。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A 词汇与对话（序数词 first–fifth）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The art show is on the ______ (one) of May.",
+  "options": null,
+  "answer": "first",
+  "explanation": "表示日期用序数词 first。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A 词汇与对话（序数词 first–fifth）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：The library is on the ______ floor.（第三层）",
+  "options": null,
+  "answer": "third",
+  "explanation": "“第三”是 third，注意 th 结尾。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A 词汇与对话（序数词 first–fifth）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / When / the / show / art / ?",
+  "options": null,
+  "answer": "When is the art show?",
+  "explanation": "询问艺术展时间的正确语序。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A 词汇与对话（序数词 first–fifth）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问 When is the art show? 请用“5月2日”回答。",
+  "options": null,
+  "answer": "It's on May 2nd.",
+  "explanation": "回答日期用 It's on + 月份 + 序数词。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A 词汇与对话（序数词 first–fifth）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的月份拼写。",
+  "options": [
+   "Febuary",
+   "February",
+   "Feburary",
+   "Febrary"
+  ],
+  "answer": "1",
+  "explanation": "February 是二月，注意拼写 February。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A Let's learn 与 Let's talk（月份与日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子。",
+  "options": [
+   "My birthday is on May.",
+   "My birthday is in May 5th.",
+   "My birthday is on May 5th.",
+   "My birthday is at May 5th."
+  ],
+  "answer": "2",
+  "explanation": "具体日期前用 on，May 5th 是具体日期。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A Let's learn 与 Let's talk（月份与日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—When is the art show? —It's ______ June.",
+  "options": [
+   "on",
+   "in",
+   "at",
+   "for"
+  ],
+  "answer": "1",
+  "explanation": "月份前用介词 in，June 是月份。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A Let's learn 与 Let's talk（月份与日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的日期读法：May 5th",
+  "options": [
+   "May five",
+   "May the fifth",
+   "May fifth the",
+   "the May fifth"
+  ],
+  "answer": "1",
+  "explanation": "日期读作 May the fifth，序数词前加 the。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A Let's learn 与 Let's talk（月份与日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：My birthday is in April.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "月份前用 in，April 首字母大写，句子正确。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A Let's learn 与 Let's talk（月份与日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The art show is on March.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "March 是月份，前面应用 in，不能用 on。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A Let's learn 与 Let's talk（月份与日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My birthday is on May ______ (five).",
+  "options": null,
+  "answer": "fifth",
+  "explanation": "具体日期用序数词，five 变为 fifth。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A Let's learn 与 Let's talk（月份与日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：艺术展在六月。The art show is ______ June.",
+  "options": null,
+  "answer": "in",
+  "explanation": "月份前用介词 in。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A Let's learn 与 Let's talk（月份与日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "写出序数词：twelve → ______",
+  "options": null,
+  "answer": "twelfth",
+  "explanation": "twelve 变序数词为 twelfth，注意 ve 变 f。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A Let's learn 与 Let's talk（月份与日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：别人问 When is your birthday? 请用“在五月五日”回答。",
+  "options": null,
+  "answer": "It's on May 5th.",
+  "explanation": "回答生日用 It's on + 具体日期。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A Let's learn 与 Let's talk（月份与日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is, when, art, the, show (?)",
+  "options": null,
+  "answer": "When is the art show?",
+  "explanation": "特殊疑问句 When is the art show? 询问时间。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part A Let's learn 与 Let's talk（月份与日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的序数词：20th 是 ______。",
+  "options": [
+   "twenty",
+   "twentieth",
+   "twentith",
+   "twentyth"
+  ],
+  "answer": "1",
+  "explanation": "整十序数词把 y 变 ie 再加 th，twenty 变 twentieth。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B 词汇与对话（生日与活动日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：艺术展在四月三日。",
+  "options": [
+   "The art show is in April 3rd.",
+   "The art show is on April 3rd.",
+   "The art show is at April 3rd.",
+   "The art show is April 3rd."
+  ],
+  "answer": "1",
+  "explanation": "具体日期前用介词 on，April 3rd 是具体日期。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B 词汇与对话（生日与活动日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— When is the sports meet? — ______",
+  "options": [
+   "It's on May 5th.",
+   "It's in May 5th.",
+   "It's at May 5th.",
+   "It's May 5th on."
+  ],
+  "answer": "0",
+  "explanation": "问活动日期用 When is...? 回答用 It's on + 日期。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B 词汇与对话（生日与活动日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的词：My birthday is on the ______ of June.",
+  "options": [
+   "five",
+   "fifth",
+   "fiveth",
+   "fivth"
+  ],
+  "answer": "1",
+  "explanation": "表示日期用序数词，five 的序数词是 fifth。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B 词汇与对话（生日与活动日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The English test is on April 3rd.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "具体日期前用 on，句子表达正确。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B 词汇与对话（生日与活动日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：When is the art show? It's in May 1st.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "具体日期前应用 on，不能用 in。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B 词汇与对话（生日与活动日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：第十二 ______（序数词）",
+  "options": null,
+  "answer": "twelfth",
+  "explanation": "twelve 变序数词把 ve 变 f 再加 th，即 twelfth。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B 词汇与对话（生日与活动日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My birthday is on the ______ (three) of May.",
+  "options": null,
+  "answer": "third",
+  "explanation": "日期用序数词，three 的序数词是 third。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B 词汇与对话（生日与活动日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：运动会在五月五日。The sports meet is ______ May 5th.",
+  "options": null,
+  "answer": "on",
+  "explanation": "具体日期前用介词 on。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B 词汇与对话（生日与活动日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "写出 30th 的英文序数词：______",
+  "options": null,
+  "answer": "thirtieth",
+  "explanation": "thirty 变序数词把 y 变 ie 再加 th，即 thirtieth。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B 词汇与对话（生日与活动日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你“When is the art show?”，请用“四月三日”回答。",
+  "options": null,
+  "answer": "It's on April 3rd.",
+  "explanation": "问活动日期用 When is...? 回答用 It's on + 日期。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B 词汇与对话（生日与活动日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：英语测试在六月十五日。",
+  "options": null,
+  "answer": "The English test is on June 15th.",
+  "explanation": "具体日期前用 on，15th 是序数词形式。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B 词汇与对话（生日与活动日期）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What's the date today? —It's ______.",
+  "options": [
+   "April 3th, 2024",
+   "April 3rd, 2024",
+   "April the 3rd, 2024",
+   "3rd April, 2024"
+  ],
+  "answer": "1",
+  "explanation": "日期书写用月份+序数词+逗号+年份，3的序数词是3rd。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B Read and write 与 Let's wrap it up",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—When is the art show? —It's ______ May 1st.",
+  "options": [
+   "in",
+   "at",
+   "on",
+   "for"
+  ],
+  "answer": "2",
+  "explanation": "具体日期前用介词on。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B Read and write 与 Let's wrap it up",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "The ______ day of the month is called the tenth.",
+  "options": [
+   "nine",
+   "ninth",
+   "ten",
+   "tenth"
+  ],
+  "answer": "3",
+  "explanation": "第十天用序数词tenth。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B Read and write 与 Let's wrap it up",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Which sentence is right for asking about a date?",
+  "options": [
+   "When is your birthday?",
+   "What's the date today?",
+   "What day is it today?",
+   "How old are you?"
+  ],
+  "answer": "1",
+  "explanation": "What's the date? 问日期，When is...? 问时间。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B Read and write 与 Let's wrap it up",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The art show is on April 3rd.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "具体日期前用on，日期写法正确。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B Read and write 与 Let's wrap it up",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Twentyth is the ordinal form of twenty.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "twenty变序数词是twentieth，y变ie加th。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B Read and write 与 Let's wrap it up",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My birthday is on the ______ (five) of May.",
+  "options": null,
+  "answer": "fifth",
+  "explanation": "five的序数词是fifth。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B Read and write 与 Let's wrap it up",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：tw______（第二十）",
+  "options": null,
+  "answer": "entieth",
+  "explanation": "twenty变序数词为twentieth。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B Read and write 与 Let's wrap it up",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The ______ (one) day of the week is Sunday.",
+  "options": null,
+  "answer": "first",
+  "explanation": "one的序数词是first。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B Read and write 与 Let's wrap it up",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：The art show is ______ April 3rd.（填介词）",
+  "options": null,
+  "answer": "on",
+  "explanation": "具体日期前用介词on。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B Read and write 与 Let's wrap it up",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用英语回答：When is the art show?（假设是5月1日）",
+  "options": null,
+  "answer": "It's on May 1st.",
+  "explanation": "When is...? 回答用It's on+日期。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B Read and write 与 Let's wrap it up",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：今天是2024年4月3日。",
+  "options": null,
+  "answer": "Today is April 3rd, 2024.",
+  "explanation": "日期书写顺序为月份+序数词+逗号+年份。",
+  "unit": "Unit 4 When is the art show?",
+  "lesson": "Unit 4 Part B Read and write 与 Let's wrap it up",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Whose book is this? —It's ______.",
+  "options": [
+   "my",
+   "mine",
+   "me",
+   "I"
+  ],
+  "answer": "1",
+  "explanation": "答语中 It's 后接名词性物主代词 mine，不加名词。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's talk 与 Let's learn（名词性物主代词）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Whose pencils are these? —They're ______.",
+  "options": [
+   "her",
+   "hers",
+   "she",
+   "she's"
+  ],
+  "answer": "1",
+  "explanation": "pencils 是复数，答语用名词性物主代词 hers 单独使用。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's talk 与 Let's learn（名词性物主代词）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "This is ______ dog. Its name is Lucky.",
+  "options": [
+   "our",
+   "ours",
+   "we",
+   "us"
+  ],
+  "answer": "0",
+  "explanation": "dog 前要用形容词性物主代词 our，后接名词。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's talk 与 Let's learn（名词性物主代词）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Is this your ruler? —No, it's not ______. It's Tom's.",
+  "options": [
+   "my",
+   "mine",
+   "me",
+   "I"
+  ],
+  "answer": "1",
+  "explanation": "It's not 后接名词性物主代词 mine，单独使用。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's talk 与 Let's learn（名词性物主代词）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The blue bag is hers.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "hers 是名词性物主代词，可单独使用，句子正确。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's talk 与 Let's learn（名词性物主代词）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This is mine pen.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "mine 不能修饰名词，应改为 my pen。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's talk 与 Let's learn（名词性物主代词）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：—Whose kite is it? —It's ______ (she).",
+  "options": null,
+  "answer": "hers",
+  "explanation": "It's 后接名词性物主代词 hers，单独使用。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's talk 与 Let's learn（名词性物主代词）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：These books are ______ (we).",
+  "options": null,
+  "answer": "ours",
+  "explanation": "are 后接名词性物主代词 ours，单独使用。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's talk 与 Let's learn（名词性物主代词）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：The cat is licking ______ (它的) tail.",
+  "options": null,
+  "answer": "its",
+  "explanation": "its 表所属，修饰名词 tail，注意不是 it's。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's talk 与 Let's learn（名词性物主代词）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—Whose dog is it? —It's ______ (他的).",
+  "options": null,
+  "answer": "his",
+  "explanation": "答语 It's 后接名词性物主代词 his，不加名词。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's talk 与 Let's learn（名词性物主代词）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想问“这是谁的帽子？”，用英语怎么说？",
+  "options": null,
+  "answer": "Whose hat is this?",
+  "explanation": "whose 询问物品归属，单数用 is this。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's talk 与 Let's learn（名词性物主代词）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：yours / is / this / ? / book",
+  "options": null,
+  "answer": "Is this book yours?",
+  "explanation": "一般疑问句，yours 作名词性物主代词单独使用。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's talk 与 Let's learn（名词性物主代词）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：Look! The dog ______ after the ball.",
+  "options": [
+   "run",
+   "runs",
+   "is running",
+   "are running"
+  ],
+  "answer": "2",
+  "explanation": "现在进行时结构为be+动词-ing，主语The dog是单数，用is。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's spell 与 Part B Let's talk（现在进行时）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：—What are you doing? —I ______ a book.",
+  "options": [
+   "read",
+   "am reading",
+   "is reading",
+   "reads"
+  ],
+  "answer": "1",
+  "explanation": "What are you doing?的答语用I'm+动词-ing。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's spell 与 Part B Let's talk（现在进行时）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：—Is she playing football? —No, she ______.",
+  "options": [
+   "isn't",
+   "aren't",
+   "don't",
+   "doesn't"
+  ],
+  "answer": "0",
+  "explanation": "Is she...?的否定回答用No, she isn't.",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's spell 与 Part B Let's talk（现在进行时）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：My brother and I ______ playing football now.",
+  "options": [
+   "am",
+   "is",
+   "are",
+   "be"
+  ],
+  "answer": "2",
+  "explanation": "主语My brother and I是复数，be动词用are。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's spell 与 Part B Let's talk（现在进行时）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He is writeing a letter.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "write去e加-ing，应为writing。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's spell 与 Part B Let's talk（现在进行时）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：They are reading a book now.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "主语They是复数，用are+动词-ing，句子正确。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's spell 与 Part B Let's talk（现在进行时）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Look! The cat is ______ (run) after the mouse.",
+  "options": null,
+  "answer": "running",
+  "explanation": "run是重读闭音节，双写n再加-ing。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's spell 与 Part B Let's talk（现在进行时）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She is ______ (make) a cake now.",
+  "options": null,
+  "answer": "making",
+  "explanation": "make去e加-ing，变为making。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's spell 与 Part B Let's talk（现在进行时）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：他正在踢足球。He is ______ football.",
+  "options": null,
+  "answer": "playing",
+  "explanation": "play直接加-ing，playing football表示踢足球。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's spell 与 Part B Let's talk（现在进行时）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用am/is/are填空：I ______ reading a book now.",
+  "options": null,
+  "answer": "am",
+  "explanation": "主语I与be动词am搭配。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's spell 与 Part B Let's talk（现在进行时）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：别人问你“What are you doing?”，请用“我正在读书”回答。",
+  "options": null,
+  "answer": "I'm reading a book.",
+  "explanation": "What are you doing?用I'm+动词-ing回答。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's spell 与 Part B Let's talk（现在进行时）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is, he, football, playing (.)",
+  "options": null,
+  "answer": "He is playing football.",
+  "explanation": "现在进行时语序为主语+be+动词-ing+其他。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part A Let's spell 与 Part B Let's talk（现在进行时）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Look at the picture. The dog ______ under the tree.",
+  "options": [
+   "sleep",
+   "sleeps",
+   "is sleeping",
+   "sleeping"
+  ],
+  "answer": "2",
+  "explanation": "现在进行时用be+动词-ing，表示正在睡觉。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part B Let's learn 与 Read and write（动物正在做的事）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What is the monkey doing? —It ______.",
+  "options": [
+   "is climbing",
+   "climb",
+   "climbs",
+   "climbing"
+  ],
+  "answer": "0",
+  "explanation": "What is...doing?问正在做什么，答语用be+动词-ing。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part B Let's learn 与 Read and write（动物正在做的事）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "The cat ______ eating fish. It is drinking water.",
+  "options": [
+   "is",
+   "isn't",
+   "aren't",
+   "don't"
+  ],
+  "answer": "1",
+  "explanation": "后句说在喝水，前句应是否定：isn't eating。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part B Let's learn 与 Read and write（动物正在做的事）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My brother usually ______ books in the evening, but now he ______ TV.",
+  "options": [
+   "reads; watches",
+   "reads; is watching",
+   "is reading; watches",
+   "read; is watching"
+  ],
+  "answer": "1",
+  "explanation": "usually用一般现在时，now用现在进行时。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part B Let's learn 与 Read and write（动物正在做的事）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The elephant is drinking water.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "drink的-ing形式是drinking，句子正确。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part B Let's learn 与 Read and write（动物正在做的事）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The birds is flying in the sky.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语birds是复数，be动词应用are。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part B Let's learn 与 Read and write（动物正在做的事）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The dog is ______ (run) in the park.",
+  "options": null,
+  "answer": "running",
+  "explanation": "run的-ing形式要双写n再加ing。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part B Let's learn 与 Read and write（动物正在做的事）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Look! The fish ______ (swim) in the river.",
+  "options": null,
+  "answer": "is swimming",
+  "explanation": "Look!提示现在进行时，swim双写m加ing。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part B Let's learn 与 Read and write（动物正在做的事）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：The panda is ______ (正在爬) the tree.",
+  "options": null,
+  "answer": "climbing",
+  "explanation": "climb的-ing形式直接加ing。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part B Let's learn 与 Read and write（动物正在做的事）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The monkey ______ (not eat) bananas now.",
+  "options": null,
+  "answer": "isn't eating",
+  "explanation": "now提示现在进行时否定句：isn't+动词-ing。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part B Let's learn 与 Read and write（动物正在做的事）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / what / the / doing / elephant (?)",
+  "options": null,
+  "answer": "What is the elephant doing?",
+  "explanation": "特殊疑问句语序：What+is+主语+doing?",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part B Let's learn 与 Read and write（动物正在做的事）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据情景回答：你想问“那只狗正在做什么？”，用英语怎么说？",
+  "options": null,
+  "answer": "What is the dog doing?",
+  "explanation": "询问动物正在做什么用What is...doing?",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Part B Let's learn 与 Read and write（动物正在做的事）",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Whose book is it? —It's ______.",
+  "options": [
+   "my",
+   "mine",
+   "me",
+   "I"
+  ],
+  "answer": "1",
+  "explanation": "答语用名词性物主代词 mine，等于 my book。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Let's check、Story time 与单元复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Look! The dog ______ under the tree.",
+  "options": [
+   "sleep",
+   "sleeps",
+   "is sleeping",
+   "are sleeping"
+  ],
+  "answer": "2",
+  "explanation": "Look 提示现在进行时，主语 the dog 是单数，用 is sleeping。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Let's check、Story time 与单元复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Is he reading a book? —______",
+  "options": [
+   "Yes, he is.",
+   "Yes, he does.",
+   "Yes, he can.",
+   "Yes, he reading."
+  ],
+  "answer": "0",
+  "explanation": "现在进行时疑问句用 be 动词提问，答语也用 be 动词。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Let's check、Story time 与单元复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The cat is climbing the tree.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "主语单数用 is，动词用 -ing 形式，句子正确。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Let's check、Story time 与单元复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Whose rabbits are these? They are my.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "答语应用名词性物主代词 mine，不能用 my。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Let's check、Story time 与单元复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：This is ______ (她的) dog.",
+  "options": null,
+  "answer": "her",
+  "explanation": "her 是形容词性物主代词，后接名词 dog。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Let's check、Story time 与单元复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：—Whose pencils are these? —They are ______ (we).",
+  "options": null,
+  "answer": "ours",
+  "explanation": "答语用名词性物主代词 ours，等于 our pencils。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Let's check、Story time 与单元复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Look! The children ______ (play) football.",
+  "options": null,
+  "answer": "are playing",
+  "explanation": "主语 children 是复数，现在进行时用 are playing。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Let's check、Story time 与单元复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / whose / it / ?",
+  "options": null,
+  "answer": "Whose is it?",
+  "explanation": "whose 问归属，语序为 Whose is it?",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Let's check、Story time 与单元复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：他正在喝水吗？",
+  "options": null,
+  "answer": "Is he drinking water?",
+  "explanation": "现在进行时疑问句把 be 动词 is 提到主语前。",
+  "unit": "Unit 5 Whose dog is it?",
+  "lesson": "Unit 5 Let's check、Story time 与单元复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What are you doing? —______",
+  "options": [
+   "I'm running.",
+   "I run.",
+   "He is running.",
+   "I'm run."
+  ],
+  "answer": "0",
+  "explanation": "问句用What are you doing，答语用I'm+动词-ing。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Look! The boys ______ in the pool.",
+  "options": [
+   "is swimming",
+   "swimming",
+   "are swimming",
+   "are swiming"
+  ],
+  "answer": "2",
+  "explanation": "主语The boys是复数，swim双写m加ing。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What is she doing? —______",
+  "options": [
+   "She is read.",
+   "She is reading.",
+   "She reading.",
+   "She are reading."
+  ],
+  "answer": "1",
+  "explanation": "问句用What is she doing，答语用She is+动词-ing。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He is running now.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "run变running双写n，主语He配is，句子正确。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：They is doing morning exercises.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语They是复数，应配are，不能用is。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Look! Tom ______ (run) in the park.",
+  "options": null,
+  "answer": "is running",
+  "explanation": "现在进行时be+动词-ing，run双写n加ing。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The children ______ (swim) now.",
+  "options": null,
+  "answer": "are swimming",
+  "explanation": "主语children是复数配are，swim双写m加ing。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：他正在做早操。He is doing morning ______.",
+  "options": null,
+  "answer": "exercises",
+  "explanation": "doing morning exercises中exercises用复数形式。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全答语：—What are you doing? —I'm ______ (read) a book.",
+  "options": null,
+  "answer": "reading",
+  "explanation": "问句用What are you doing，答语用I'm+动词-ing。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你“What are you doing?”，请用“我正在跑步”回答。",
+  "options": null,
+  "answer": "I'm running.",
+  "explanation": "问句用What are you doing，答语用I'm+动词-ing。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / she / what / doing / ?",
+  "options": null,
+  "answer": "What is she doing?",
+  "explanation": "问句结构为What is+主语+doing，主语she配is。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的短语：他正在吃午饭。He is ______ lunch.",
+  "options": [
+   "eat",
+   "eating",
+   "eats",
+   "ate"
+  ],
+  "answer": "1",
+  "explanation": "现在进行时用be+动词-ing，eat的-ing形式是eating。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A Let's learn 与 Let's talk 拓展",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：你正在看书吗？",
+  "options": [
+   "Are you read a book?",
+   "Do you reading a book?",
+   "Are you reading a book?",
+   "You are reading a book?"
+  ],
+  "answer": "2",
+  "explanation": "现在进行时一般疑问句把Are提前，动词用-ing形式。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A Let's learn 与 Let's talk 拓展",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：他不在听音乐。",
+  "options": [
+   "He isn't listening music.",
+   "He isn't listening to music.",
+   "He don't listen to music.",
+   "He not listening to music."
+  ],
+  "answer": "1",
+  "explanation": "listen后接to，否定句用isn't+listening to。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A Let's learn 与 Let's talk 拓展",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：—What are you doing? —______",
+  "options": [
+   "I'm reading a book.",
+   "I read a book.",
+   "Yes, I am.",
+   "I'm a student."
+  ],
+  "answer": "0",
+  "explanation": "What are you doing?问正在做什么，用现在进行时回答。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A Let's learn 与 Let's talk 拓展",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Are you eating lunch? —Yes, I am.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "现在进行时一般疑问句的肯定回答是Yes, I am.",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A Let's learn 与 Let's talk 拓展",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He is siting on the chair.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "sit的-ing形式要双写t，应为sitting。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A Let's learn 与 Let's talk 拓展",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：正在读书 reading a b______",
+  "options": null,
+  "answer": "book",
+  "explanation": "读书的短语是reading a book。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A Let's learn 与 Let's talk 拓展",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Look! He is ______ (get) up.",
+  "options": null,
+  "answer": "getting",
+  "explanation": "get的-ing形式双写t，变为getting。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A Let's learn 与 Let's talk 拓展",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She is ______ (sit) on the chair.",
+  "options": null,
+  "answer": "sitting",
+  "explanation": "sit的-ing形式双写t，变为sitting。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A Let's learn 与 Let's talk 拓展",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我正在听音乐。I'm ______ to music.",
+  "options": null,
+  "answer": "listening",
+  "explanation": "listen的-ing形式是listening，后接to。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A Let's learn 与 Let's talk 拓展",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你“What are you doing?”，你正在吃午饭，请用英语回答。",
+  "options": null,
+  "answer": "I'm eating lunch.",
+  "explanation": "问正在做什么，用现在进行时回答。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A Let's learn 与 Let's talk 拓展",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：他不在看书。",
+  "options": null,
+  "answer": "He isn't reading a book.",
+  "explanation": "否定句用isn't+动词-ing形式。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part A Let's learn 与 Let's talk 拓展",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的副词填空：Please talk ______ in the library.",
+  "options": [
+   "quiet",
+   "quietly",
+   "loud",
+   "loudly"
+  ],
+  "answer": "1",
+  "explanation": "修饰动词talk要用副词quietly。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What's he doing? —He's ______.",
+  "options": [
+   "talk",
+   "talking",
+   "talks",
+   "talked"
+  ],
+  "answer": "1",
+  "explanation": "What's he doing?用现在进行时回答，用talking。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想提醒同学轮流玩，应该说：",
+  "options": [
+   "No eating.",
+   "Take turns.",
+   "Talk quietly.",
+   "Keep your desk clean."
+  ],
+  "answer": "1",
+  "explanation": "Take turns.表示“轮流”。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Talk quietly in the library.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "祈使句Talk quietly.表示“安静地说话”，正确。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Keep your desk cleans.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "keep后接形容词clean，不能用cleans。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Please talk ______ (quiet) in class.",
+  "options": null,
+  "answer": "quietly",
+  "explanation": "修饰动词talk用副词quietly。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：loud → ______（大声地）",
+  "options": null,
+  "answer": "loudly",
+  "explanation": "形容词loud加-ly构成副词loudly。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：请保持你的书桌干净。Keep your desk ______.",
+  "options": null,
+  "answer": "clean",
+  "explanation": "keep后接形容词clean。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：不要吃东西。______ eating.",
+  "options": null,
+  "answer": "No",
+  "explanation": "No eating.表示“不要吃东西”。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：turns / Take / .",
+  "options": null,
+  "answer": "Take turns.",
+  "explanation": "Take turns.是表示“轮流”的祈使句。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问“What's he doing?”，他正在说话，请用完整句子回答。",
+  "options": null,
+  "answer": "He's talking.",
+  "explanation": "What's he doing?用He's talking.回答，问答一致。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的答案：Look! The children ______ in the library.",
+  "options": [
+   "talk quietly",
+   "are talking quietly",
+   "are talking quiet",
+   "talks quietly"
+  ],
+  "answer": "1",
+  "explanation": "Look! 提示现在进行时，quietly 修饰动词。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B Read and write 与 Story time",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的答案：______ in the classroom.",
+  "options": [
+   "Don't run",
+   "Not run",
+   "Don't running",
+   "No run"
+  ],
+  "answer": "0",
+  "explanation": "祈使句否定形式用 Don't + 动词原形。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B Read and write 与 Story time",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的答案：Please be ______. The baby is sleeping.",
+  "options": [
+   "quietly",
+   "quiet",
+   "quietly be",
+   "quietly talking"
+  ],
+  "answer": "1",
+  "explanation": "be 后接形容词 quiet，表示保持安静。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B Read and write 与 Story time",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的答案：Zip says to Zoom, \"______! The teacher is coming.\"",
+  "options": [
+   "Be quiet",
+   "Talk quietly",
+   "Don't quiet",
+   "Quietly"
+  ],
+  "answer": "0",
+  "explanation": "提醒别人安静用 Be quiet，是祈使句。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B Read and write 与 Story time",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The students are reading quietly in the library.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "现在进行时 are reading，quietly 修饰动词，正确。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B Read and write 与 Story time",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Don't talking in the library.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "Don't 后应接动词原形 talk，不能用 talking。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B Read and write 与 Story time",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Please talk ______ (quiet) in the library.",
+  "options": null,
+  "answer": "quietly",
+  "explanation": "修饰动词 talk 要用副词 quietly。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B Read and write 与 Story time",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Be ______ (quiet), please. The baby is sleeping.",
+  "options": null,
+  "answer": "quiet",
+  "explanation": "be 后接形容词 quiet，表示安静的状态。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B Read and write 与 Story time",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：Don't ______ (说话) in the library.",
+  "options": null,
+  "answer": "talk",
+  "explanation": "Don't 后接动词原形 talk。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B Read and write 与 Story time",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Look! Zoom is ______ (walk) quietly.",
+  "options": null,
+  "answer": "walking",
+  "explanation": "is 后接动词-ing 形式，构成现在进行时。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B Read and write 与 Story time",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你在图书馆看到同学在大声说话，请用英语提醒他。",
+  "options": null,
+  "answer": "Please talk quietly in the library.",
+  "explanation": "提醒别人小声说话用 talk quietly。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B Read and write 与 Story time",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：请不要在教室里跑。",
+  "options": null,
+  "answer": "Don't run in the classroom, please.",
+  "explanation": "祈使句否定形式用 Don't + 动词原形。",
+  "unit": "Unit 6 Work quietly!",
+  "lesson": "Unit 6 Part B Read and write 与 Story time",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的序数词：1st 的英文是 ______。",
+  "options": [
+   "one",
+   "first",
+   "oneth",
+   "frist"
+  ],
+  "answer": "1",
+  "explanation": "1st 的序数词是 first，拼写为 f-i-r-s-t。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第1课时：Unit 4 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "The music room is on ______ floor.",
+  "options": [
+   "two",
+   "second",
+   "the second",
+   "the two"
+  ],
+  "answer": "2",
+  "explanation": "序数词前通常加 the，表示“第二层”。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第1课时：Unit 4 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的序数词：3rd 的英文是 ______。",
+  "options": [
+   "three",
+   "threeth",
+   "third",
+   "thrid"
+  ],
+  "answer": "2",
+  "explanation": "3rd 的序数词是 third，属于特殊形式。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第1课时：Unit 4 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：My birthday is in May.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "月份前用 in，in May 表示“在五月”，句子正确。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第1课时：Unit 4 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The library is on the two floor.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "表示楼层应用序数词 the second floor，不能用 two。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第1课时：Unit 4 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Today is my ______ (five) birthday.",
+  "options": null,
+  "answer": "fifth",
+  "explanation": "表示“第五个生日”用序数词 fifth。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第1课时：Unit 4 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：第二 second，第三 ______。",
+  "options": null,
+  "answer": "third",
+  "explanation": "third 是“第三”的序数词，拼写为 t-h-i-r-d。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第1课时：Unit 4 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "填入正确的介词：My birthday is ______ May 1st.",
+  "options": null,
+  "answer": "on",
+  "explanation": "具体日期前用介词 on。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第1课时：Unit 4 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "填入正确的介词：The sports meet is ______ May.",
+  "options": null,
+  "answer": "in",
+  "explanation": "月份前用介词 in。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第1课时：Unit 4 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / When / birthday / your / ?",
+  "options": null,
+  "answer": "When is your birthday?",
+  "explanation": "When is ...? 用来询问日期，语序为疑问词+is+主语。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第1课时：Unit 4 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我的生日在五月一日。",
+  "options": null,
+  "answer": "My birthday is on May 1st.",
+  "explanation": "日期表达月份在前、序数词在后，具体日期前用 on。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第1课时：Unit 4 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Look! The monkey is ______ the tree.",
+  "options": [
+   "climb",
+   "climbing",
+   "climbs",
+   "climbed"
+  ],
+  "answer": "1",
+  "explanation": "现在进行时用 be + 动词-ing，climb 直接加 ing。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第2课时：Unit 5 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Is he eating lunch? —Yes, ______.",
+  "options": [
+   "he is",
+   "he does",
+   "he isn't",
+   "is he"
+  ],
+  "answer": "0",
+  "explanation": "Is he ...? 的肯定简略回答是 Yes, he is.",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第2课时：Unit 5 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Which word is spelled correctly?",
+  "options": [
+   "jumpping",
+   "jumping",
+   "jumpin",
+   "jumpng"
+  ],
+  "answer": "1",
+  "explanation": "jump 直接加 ing，拼写为 jumping。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第2课时：Unit 5 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "The panda is eating bamboo. 这句话表示“熊猫正在吃竹子”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "is eating 是现在进行时，表示正在吃。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第2课时：Unit 5 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "—Whose pen is it? —It's her. 这个回答是正确的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "应回答 It's hers.，her 是形容词性物主代词。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第2课时：Unit 5 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Look! She is ______ (dance) in the room.",
+  "options": null,
+  "answer": "dancing",
+  "explanation": "dance 去 e 加 ing，变为 dancing。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第2课时：Unit 5 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The boy is ______ (run) on the playground.",
+  "options": null,
+  "answer": "running",
+  "explanation": "run 是重读闭音节，双写 n 加 ing。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第2课时：Unit 5 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：climb______（正在爬）",
+  "options": null,
+  "answer": "ing",
+  "explanation": "climb 直接加 ing 构成现在分词。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第2课时：Unit 5 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "—Whose kite is it? —It's ______（我的）.",
+  "options": null,
+  "answer": "mine",
+  "explanation": "名词性物主代词 mine 表示“我的（东西）”。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第2课时：Unit 5 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / he / playing / football / ?",
+  "options": null,
+  "answer": "Is he playing football?",
+  "explanation": "现在进行时疑问句把 is 提到句首。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第2课时：Unit 5 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：她正在跳（jump）。",
+  "options": null,
+  "answer": "She is jumping.",
+  "explanation": "现在进行时结构为 be + 动词-ing，jump 双写 p 加 ing。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第2课时：Unit 5 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的句子：",
+  "options": [
+   "She is runing.",
+   "She is running.",
+   "She is run.",
+   "She running."
+  ],
+  "answer": "1",
+  "explanation": "run重读闭音节，变-ing要双写n，即running。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第3课时：Unit 6 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Is she sleeping? —______",
+  "options": [
+   "Yes, she is.",
+   "Yes, she isn't.",
+   "No, she is.",
+   "No, she does."
+  ],
+  "answer": "0",
+  "explanation": "Is she...?肯定回答用Yes, she is.",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第3课时：Unit 6 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What are they doing? —They're ______.",
+  "options": [
+   "swiming",
+   "swim",
+   "swimming",
+   "swims"
+  ],
+  "answer": "2",
+  "explanation": "swim变-ing双写m，即swimming。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第3课时：Unit 6 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "看图：一只熊猫在吃竹子。选出描述正确的句子：",
+  "options": [
+   "The panda is eating bamboo.",
+   "The panda is eat bamboo.",
+   "The panda eating bamboo.",
+   "The panda is eats bamboo."
+  ],
+  "answer": "0",
+  "explanation": "现在进行时结构为be+动词-ing，eating正确。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第3课时：Unit 6 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He is geting up now.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "get变-ing应双写t，即getting，原句拼写错误。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第3课时：Unit 6 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Look! The dog is ______ (run).",
+  "options": null,
+  "answer": "running",
+  "explanation": "run变-ing双写n，即running。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第3课时：Unit 6 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：喝 d______",
+  "options": null,
+  "answer": "drinking",
+  "explanation": "“喝”的-ing形式为drinking。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第3课时：Unit 6 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The baby is ______ (sleep) now.",
+  "options": null,
+  "answer": "sleeping",
+  "explanation": "sleep变-ing直接加ing，即sleeping。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第3课时：Unit 6 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：—What are they doing? —They're ______ (swim).",
+  "options": null,
+  "answer": "swimming",
+  "explanation": "swim变-ing双写m，即swimming。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第3课时：Unit 6 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "看图问答：图中一只猫在睡觉，用Is she...?提问并作肯定回答。",
+  "options": null,
+  "answer": "Is she sleeping? Yes, she is.",
+  "explanation": "现在进行时一般疑问句用Is she+动词-ing，肯定回答Yes, she is.",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第3课时：Unit 6 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：doing, what, are, they (?)",
+  "options": null,
+  "answer": "What are they doing?",
+  "explanation": "特殊疑问句结构为What are+主语+doing?",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第3课时：Unit 6 词汇与对话复习",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项填空：My birthday is on the ______ of May.",
+  "options": [
+   "three",
+   "third",
+   "threeth",
+   "thirty"
+  ],
+  "answer": "1",
+  "explanation": "表示日期要用序数词，5月3日应为 the third of May。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第4课时：综合复习与故事阅读",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项填空：Look! The children ______ in the park.",
+  "options": [
+   "is playing",
+   "are playing",
+   "play",
+   "plays"
+  ],
+  "answer": "1",
+  "explanation": "Look! 提示现在进行时，主语 children 是复数，用 are playing。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第4课时：综合复习与故事阅读",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项填空：This is my sister's book. It's ______ book.",
+  "options": [
+   "her",
+   "his",
+   "she",
+   "hers"
+  ],
+  "answer": "0",
+  "explanation": "名词前用形容词性物主代词 her，hers 后面不能再接名词。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第4课时：综合复习与故事阅读",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项填空：—Whose kite is this? —It's ______.",
+  "options": [
+   "my",
+   "me",
+   "mine",
+   "I"
+  ],
+  "answer": "2",
+  "explanation": "句末单独使用名词性物主代词 mine，表示“我的风筝”。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第4课时：综合复习与故事阅读",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The rabbit is eating carrots.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "现在进行时结构 be + 动词-ing，句子正确。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第4课时：综合复习与故事阅读",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：My birthday is on the twentyth of June.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "20的序数词是 twentieth，不是 twentyth。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第4课时：综合复习与故事阅读",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The monkey is ______ (climb) the tree.",
+  "options": null,
+  "answer": "climbing",
+  "explanation": "现在进行时中动词要用 -ing 形式，climb 去 e 加 ing 吗？不，直接加 ing。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第4课时：综合复习与故事阅读",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：The ______ (第十二) month is December.",
+  "options": null,
+  "answer": "twelfth",
+  "explanation": "12的序数词是 twelfth，注意 ve 变 f 加 th。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第4课时：综合复习与故事阅读",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：These pencils are ______ (we).",
+  "options": null,
+  "answer": "ours",
+  "explanation": "句末用名词性物主代词 ours，表示“我们的铅笔”。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第4课时：综合复习与故事阅读",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：They are ______ (唱歌) in the classroom.",
+  "options": null,
+  "answer": "singing",
+  "explanation": "现在进行时用 singing，表示“正在唱歌”。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第4课时：综合复习与故事阅读",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is, she, reading, a, book, now (.)",
+  "options": null,
+  "answer": "She is reading a book now.",
+  "explanation": "现在进行时句型：主语 + be + 动词-ing + 其他。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第4课时：综合复习与故事阅读",
+  "term": "B"
+ },
+ {
+  "grade": 5,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据情景回答：—What is the girl doing? —She is ______ (画画). 请写出完整句子。",
+  "options": null,
+  "answer": "She is drawing a picture.",
+  "explanation": "回答现在进行时问句，用 She is + 动词-ing 形式。",
+  "unit": "Recycle 2",
+  "lesson": "Recycle 2 第4课时：综合复习与故事阅读",
+  "term": "B"
+ }
+]

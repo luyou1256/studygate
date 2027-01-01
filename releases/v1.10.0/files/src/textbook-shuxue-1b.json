@@ -1,0 +1,6161 @@
+[
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪个图形没有角，边是弯曲的？",
+  "options": [
+   "长方形",
+   "正方形",
+   "圆",
+   "三角形"
+  ],
+  "answer": "2",
+  "explanation": "圆没有角，边是弯曲的。",
+  "unit": "一、认识平面图形",
+  "lesson": "认识平面图形",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "正方形四条边有什么关系？",
+  "options": [
+   "四条边都相等",
+   "只有两条边相等",
+   "对边相等，邻边不相等",
+   "四条边都不相等"
+  ],
+  "answer": "0",
+  "explanation": "正方形四条边都相等。",
+  "unit": "一、认识平面图形",
+  "lesson": "认识平面图形",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "从圆柱的底面能找到什么平面图形？",
+  "options": [
+   "三角形",
+   "长方形",
+   "圆",
+   "平行四边形"
+  ],
+  "answer": "2",
+  "explanation": "圆柱的底面是圆。",
+  "unit": "一、认识平面图形",
+  "lesson": "认识平面图形",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "长方形对边相等。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "长方形对边相等，说法正确。",
+  "unit": "一、认识平面图形",
+  "lesson": "认识平面图形",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "三角形只有两条边。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "三角形有三条边，说法错误。",
+  "unit": "一、认识平面图形",
+  "lesson": "认识平面图形",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "三角形有______条边。",
+  "options": null,
+  "answer": "3|三",
+  "explanation": "三角形有三条边。",
+  "unit": "一、认识平面图形",
+  "lesson": "认识平面图形",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "正方形有______个角。",
+  "options": null,
+  "answer": "4|四",
+  "explanation": "正方形有四个角。",
+  "unit": "一、认识平面图形",
+  "lesson": "认识平面图形",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：6＋7＝______",
+  "options": null,
+  "answer": "13",
+  "explanation": "6加7等于13。",
+  "unit": "一、认识平面图形",
+  "lesson": "认识平面图形",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：15－8＝______",
+  "options": null,
+  "answer": "7",
+  "explanation": "15减8等于7。",
+  "unit": "一、认识平面图形",
+  "lesson": "认识平面图形",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：24＋35＝______",
+  "options": null,
+  "answer": "59",
+  "explanation": "24加35等于59。",
+  "unit": "一、认识平面图形",
+  "lesson": "认识平面图形",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用3根小棒摆一个三角形，摆2个三角形一共要用多少根小棒？",
+  "options": null,
+  "answer": "3×2=6（根），答：一共要用6根小棒。",
+  "explanation": "每个三角形用3根，2个用3×2=6根。",
+  "unit": "一、认识平面图形",
+  "lesson": "认识平面图形",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红有4个正方形纸片，每个正方形有4条边，这些纸片一共有多少条边？",
+  "options": null,
+  "answer": "4×4=16（条），答：一共有16条边。",
+  "explanation": "每个正方形4条边，4个共4×4=16条。",
+  "unit": "一、认识平面图形",
+  "lesson": "认识平面图形",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用两个完全一样的三角形，可以拼成下面哪种图形？",
+  "options": [
+   "正方形",
+   "平行四边形",
+   "圆",
+   "三角形"
+  ],
+  "answer": "1",
+  "explanation": "两个完全一样的三角形可以拼成平行四边形。",
+  "unit": "一、认识平面图形",
+  "lesson": "图形的拼组",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用两个完全一样的长方形，可以拼成下面哪种图形？",
+  "options": [
+   "圆",
+   "三角形",
+   "正方形",
+   "平行四边形"
+  ],
+  "answer": "2",
+  "explanation": "两个完全一样的长方形可以拼成正方形。",
+  "unit": "一、认识平面图形",
+  "lesson": "图形的拼组",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用两个完全一样的正方形，可以拼成下面哪种图形？",
+  "options": [
+   "长方形",
+   "圆",
+   "三角形",
+   "正方形"
+  ],
+  "answer": "0",
+  "explanation": "两个完全一样的正方形可以拼成长方形。",
+  "unit": "一、认识平面图形",
+  "lesson": "图形的拼组",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "四个同样大的小正方形，可以拼成一个大正方形。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "四个小正方形按2行2列拼，正好拼成大正方形。",
+  "unit": "一、认识平面图形",
+  "lesson": "图形的拼组",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "拼图形时，图形可以重叠在一起，也可以不对齐。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "拼组时边与边要对齐，不能重叠。",
+  "unit": "一、认识平面图形",
+  "lesson": "图形的拼组",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用两个完全一样的三角形拼一拼，可以拼成一个______。",
+  "options": null,
+  "answer": "平行四边形",
+  "explanation": "两个完全一样的三角形可以拼成平行四边形。",
+  "unit": "一、认识平面图形",
+  "lesson": "图形的拼组",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用两个完全一样的正方形拼一拼，可以拼成一个______。",
+  "options": null,
+  "answer": "长方形",
+  "explanation": "两个完全一样的正方形可以拼成长方形。",
+  "unit": "一、认识平面图形",
+  "lesson": "图形的拼组",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用四个同样大的小正方形拼一拼，可以拼成一个______。",
+  "options": null,
+  "answer": "大正方形",
+  "explanation": "四个小正方形按2行2列拼，可以拼成大正方形。",
+  "unit": "一、认识平面图形",
+  "lesson": "图形的拼组",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：2＋3＝______。",
+  "options": null,
+  "answer": "5",
+  "explanation": "2加3等于5。",
+  "unit": "一、认识平面图形",
+  "lesson": "图形的拼组",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：7－4＝______。",
+  "options": null,
+  "answer": "3",
+  "explanation": "7减4等于3。",
+  "unit": "一、认识平面图形",
+  "lesson": "图形的拼组",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用两个完全一样的长方形拼成了一个正方形。每个长方形长8厘米，宽4厘米。拼成的正方形边长是多少厘米？",
+  "options": null,
+  "answer": "8厘米。答：拼成的正方形边长是8厘米。",
+  "explanation": "两个长方形拼成正方形，边长等于长方形的长。",
+  "unit": "一、认识平面图形",
+  "lesson": "图形的拼组",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红有4个同样大的小正方形，每个小正方形边长2厘米。她拼成一个大正方形，大正方形的边长是多少厘米？",
+  "options": null,
+  "answer": "2＋2＝4（厘米），答：大正方形的边长是4厘米。",
+  "explanation": "四个小正方形按2行2列拼，边长是2＋2＝4厘米。",
+  "unit": "一、认识平面图形",
+  "lesson": "图形的拼组",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "数图形时，怎样数才不容易漏？",
+  "options": [
+   "随便数",
+   "从上到下、从左到右数",
+   "只数大的",
+   "只数小的"
+  ],
+  "answer": "1",
+  "explanation": "按从上到下、从左到右的顺序数，不容易漏。",
+  "unit": "一、认识平面图形",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用4个同样的小正方形，可以拼成下面哪种图形？",
+  "options": [
+   "三角形",
+   "圆",
+   "大正方形",
+   "长方形"
+  ],
+  "answer": "2",
+  "explanation": "4个同样的小正方形可以拼成一个大正方形。",
+  "unit": "一、认识平面图形",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "数组合图形中的三角形时，只数小的三角形，不用数大三角形。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "数三角形时不能漏掉大三角形。",
+  "unit": "一、认识平面图形",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "补砖时，要一行一行对照，看每行缺几块。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "补砖要一行一行对照，才能数清缺几块。",
+  "unit": "一、认识平面图形",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "3＋4＝______",
+  "options": null,
+  "answer": "7",
+  "explanation": "3加4等于7。",
+  "unit": "一、认识平面图形",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "10－6＝______",
+  "options": null,
+  "answer": "4",
+  "explanation": "10减6等于4。",
+  "unit": "一、认识平面图形",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：25＋13＝______",
+  "options": null,
+  "answer": "38",
+  "explanation": "25加13，个位5＋3＝8，十位2＋1＝3，得38。",
+  "unit": "一、认识平面图形",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用同样大的小三角形拼一个大三角形，需要______个。",
+  "options": null,
+  "answer": "4",
+  "explanation": "4个同样大的小三角形可以拼成一个大三角形。",
+  "unit": "一、认识平面图形",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一行砖有5块，已经摆了3块，还缺______块。",
+  "options": null,
+  "answer": "2",
+  "explanation": "5－3＝2，还缺2块。",
+  "unit": "一、认识平面图形",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有8块小正方形，用4块拼成一个大正方形，还剩几块？",
+  "options": null,
+  "answer": "8－4＝4（块），答：还剩4块。",
+  "explanation": "用总数减去拼图形用的块数。",
+  "unit": "一、认识平面图形",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一排砖有6块，已经摆了4块，还要补几块？",
+  "options": null,
+  "answer": "6－4＝2（块），答：还要补2块。",
+  "explanation": "用每行总块数减去已摆块数。",
+  "unit": "一、认识平面图形",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪种图形四条边都相等？",
+  "options": [
+   "长方形",
+   "正方形",
+   "三角形",
+   "圆"
+  ],
+  "answer": "1",
+  "explanation": "正方形的四条边都相等，长方形只有对边相等。",
+  "unit": "一、认识平面图形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "数图形时，怎样数才不容易漏数？",
+  "options": [
+   "随便数",
+   "先分类再数",
+   "只数大的",
+   "只数小的"
+  ],
+  "answer": "1",
+  "explanation": "先分类再数，可以防止漏数。",
+  "unit": "一、认识平面图形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "长方形的四条边都相等。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "长方形只有对边相等，正方形四条边才都相等。",
+  "unit": "一、认识平面图形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "圆没有角，也没有直直的边。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "圆的边是弯的，没有角。",
+  "unit": "一、认识平面图形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "3+4=______",
+  "options": null,
+  "answer": "7",
+  "explanation": "3加4等于7。",
+  "unit": "一、认识平面图形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "9-5=______",
+  "options": null,
+  "answer": "4",
+  "explanation": "9减5等于4。",
+  "unit": "一、认识平面图形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：23+15=______",
+  "options": null,
+  "answer": "38",
+  "explanation": "23加15，个位3+5=8，十位2+1=3，得38。",
+  "unit": "一、认识平面图形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "正方形有______条边，四条边都相等。",
+  "options": null,
+  "answer": "4",
+  "explanation": "正方形有四条边，且四条边都相等。",
+  "unit": "一、认识平面图形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "长方形有______个角。",
+  "options": null,
+  "answer": "4",
+  "explanation": "长方形有四个角。",
+  "unit": "一、认识平面图形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用4个同样的小正方形拼成一个大正方形，大正方形每条边上有几个小正方形？",
+  "options": null,
+  "answer": "2个。4个小正方形拼成2行2列，每条边上有2个小正方形。",
+  "explanation": "2行2列拼成的大正方形，每条边有2个小正方形。",
+  "unit": "一、认识平面图形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红有5个三角形和3个圆，她一共用了几个图形拼图案？",
+  "options": null,
+  "answer": "5+3=8（个），答：一共用了8个图形。",
+  "explanation": "把三角形和圆的个数相加，5+3=8。",
+  "unit": "一、认识平面图形",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算15-9时，用破十法，下面想法正确的是（　）。",
+  "options": [
+   "把15分成5和10，10-9=1，1+5=6",
+   "把15分成10和5，10-9=1，1+5=6",
+   "把15分成10和5，10-5=5，5+9=14",
+   "先算9+5=14，所以15-9=14"
+  ],
+  "answer": "1",
+  "explanation": "破十法要把十几分成10和几，10减9得1，再和个位合起来。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减9",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算13-9时，想加算减，应该想（　）。",
+  "options": [
+   "9加4得13",
+   "9加3得13",
+   "9加5得13",
+   "9加2得13"
+  ],
+  "answer": "0",
+  "explanation": "想9加几得13，9+4=13，所以13-9=4。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减9",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面说法正确的是（　）。",
+  "options": [
+   "十几减9的差，比被减数的个位少1",
+   "十几减9的差，和被减数的个位一样",
+   "十几减9的差，比被减数的个位多1",
+   "十几减9的差，都比9大"
+  ],
+  "answer": "2",
+  "explanation": "破十后剩下的1要和个位合起来，所以差比个位多1。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减9",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算17-9，用破十法：10-9=1，1+7=8，所以17-9=8。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "破十后剩下的1和个位7合起来是8，计算正确。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减9",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算12-9时，因为9+2=11，所以12-9=2。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "想加算减要想9加几得12，9+3=12，所以12-9=3。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减9",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：16-9=______",
+  "options": null,
+  "answer": "7",
+  "explanation": "10-9=1，1+6=7，所以16-9=7。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减9",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：11-9=______",
+  "options": null,
+  "answer": "2",
+  "explanation": "想9加2得11，所以11-9=2。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减9",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按规律填数：14-9=5，15-9=6，16-9=______",
+  "options": null,
+  "answer": "7",
+  "explanation": "被减数每次多1，差也每次多1，所以填7。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减9",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用破十法算：18-9，先算10-9=1，再算1+______=9，所以18-9=9。",
+  "options": null,
+  "answer": "8",
+  "explanation": "破十后剩下的1要和个位8合起来。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减9",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：19-9=______",
+  "options": null,
+  "answer": "10",
+  "explanation": "个位9-9=0，十位1不变，得10。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减9",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有13个气球，送给同学9个，还剩几个？",
+  "options": null,
+  "answer": "13-9=4（个），答：还剩4个。",
+  "explanation": "求还剩多少用减法，13-9=4。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减9",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "树上有17只小鸟，飞走9只，还剩几只？",
+  "options": null,
+  "answer": "17-9=8（只），答：还剩8只。",
+  "explanation": "飞走用减法，17-9=8。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减9",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用破十法算13-8，先算10-8=2，再算2加几？",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "8"
+  ],
+  "answer": "1",
+  "explanation": "13分成10和3，10-8=2，2+3=5。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减8、7、6",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "算15-7时，想7加几得15？",
+  "options": [
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "answer": "2",
+  "explanation": "想加算减：7+8=15，所以15-7=8。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减8、7、6",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "十几减8，差比被减数的个位多几？",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": "1",
+  "explanation": "十几减8的差比个位多2。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减8、7、6",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "算14-6时，个位4不够减6，要用破十法。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "个位不够减，必须用破十法。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减8、7、6",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "算12-7时，可以直接用个位2减7得5。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "个位2不够减7，不能直接减。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减8、7、6",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：16-8＝______",
+  "options": null,
+  "answer": "8",
+  "explanation": "破十法：10-8=2，2+6=8。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减8、7、6",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：13-6＝______",
+  "options": null,
+  "answer": "7",
+  "explanation": "想6+7=13，所以13-6=7。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减8、7、6",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：17-8＝______",
+  "options": null,
+  "answer": "9",
+  "explanation": "个位7不够减8，破十得10-8=2，2+7=9。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减8、7、6",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "算15-8时，先算10-8＝______",
+  "options": null,
+  "answer": "2",
+  "explanation": "破十法先算10减8得2。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减8、7、6",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "算完14-7=7，用加法检验：7+______=14",
+  "options": null,
+  "answer": "7",
+  "explanation": "差加减数等于被减数，7+7=14。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减8、7、6",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买来12个苹果，吃了7个，还剩几个？",
+  "options": null,
+  "answer": "12-7=5（个），答：还剩5个。",
+  "explanation": "求去掉一部分后剩多少，用减法。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减8、7、6",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "树上有16只小鸟，飞走8只，还剩几只？",
+  "options": null,
+  "answer": "16-8=8（只），答：还剩8只。",
+  "explanation": "先找总数16，再减去飞走的8只。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减8、7、6",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算13-5，下面哪种想法是对的？",
+  "options": [
+   "先算10-5=5，再算5+3=8",
+   "先算5-3=2，再算10+2=12",
+   "先算10-3=7，再算7+5=12",
+   "先算13-3=10，再算10-5=5"
+  ],
+  "answer": "0",
+  "explanation": "破十法：把13分成10和3，10-5=5，5+3=8。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减5、4、3、2",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "想加算减：计算12-4时，先想4加几得12？",
+  "options": [
+   "4+6=10",
+   "4+8=12",
+   "4+7=11",
+   "4+9=13"
+  ],
+  "answer": "1",
+  "explanation": "想4加8得12，所以12-4=8。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减5、4、3、2",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪道题个位够减，可以直接减，不用破十？",
+  "options": [
+   "15-5",
+   "11-5",
+   "12-5",
+   "10-5"
+  ],
+  "answer": "0",
+  "explanation": "15的个位5够减5，可以直接算得10。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减5、4、3、2",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算14-5时，差比被减数的个位4多5，所以14-5=9。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "十几减5，差比个位多5，4+5=9。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减5、4、3、2",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算12-2时，个位2不够减2，要破十。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "个位2够减2，直接算12-2=10，不用破十。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减5、4、3、2",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：11-5=______",
+  "options": null,
+  "answer": "6",
+  "explanation": "破十法：10-5=5，5+1=6。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减5、4、3、2",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：13-4=______",
+  "options": null,
+  "answer": "9",
+  "explanation": "想4加9得13，所以13-4=9。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减5、4、3、2",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：12-3=______",
+  "options": null,
+  "answer": "9",
+  "explanation": "破十法：10-3=7，7+2=9。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减5、4、3、2",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：14-5=______",
+  "options": null,
+  "answer": "9",
+  "explanation": "个位4不够减5，向十位借1，14-5=9。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减5、4、3、2",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "找规律填数：15-5=10，14-5=9，13-5=______",
+  "options": null,
+  "answer": "8",
+  "explanation": "被减数依次少1，差也依次少1，所以得8。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减5、4、3、2",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "树上有12只小鸟，飞走了4只，还剩几只？",
+  "options": null,
+  "answer": "12-4=8（只），答：还剩8只。",
+  "explanation": "求还剩多少用减法，12-4=8。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减5、4、3、2",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有13颗糖，送给弟弟5颗，还剩几颗？",
+  "options": null,
+  "answer": "13-5=8（颗），答：还剩8颗。",
+  "explanation": "求还剩多少用减法，13-5=8。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "十几减5、4、3、2",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明有15个气球，送给弟弟6个。求还剩多少个，应该怎样列式？",
+  "options": [
+   "15+6",
+   "15-6",
+   "6+15",
+   "15-15"
+  ],
+  "answer": "1",
+  "explanation": "求还剩多少用减法，用原来的个数减去送出的个数。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小红有8朵花，小丽有13朵花。小丽比小红多几朵？",
+  "options": [
+   "13+8",
+   "13-8",
+   "8+13",
+   "13-13"
+  ],
+  "answer": "1",
+  "explanation": "求比……多几，用大数减小数求相差数。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "停车场有12辆车，开走5辆，又开来3辆。题目中“又开来3辆”这个条件，求“现在有几辆车”时要不要用？",
+  "options": [
+   "要用，因为车变多了",
+   "不用，因为只求开走后剩几辆",
+   "要用，因为开来和开走都要算",
+   "不用，因为3比5小"
+  ],
+  "answer": "0",
+  "explanation": "开来3辆也是现在的车，求现在有几辆要用这个条件。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求“一共多少”用加法，求“还剩多少”用减法。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "把两部分合起来用加法，从总数里去掉一部分用减法。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "列式算出结果后，不用写单位名称和答语。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "解决问题列式后要写单位名称和答语。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：14-8=______",
+  "options": null,
+  "answer": "6",
+  "explanation": "14减8，想8加6等于14，所以得6。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：17-9=______",
+  "options": null,
+  "answer": "8",
+  "explanation": "17减9，想9加8等于17，所以得8。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：13-7=______",
+  "options": null,
+  "answer": "6",
+  "explanation": "13减7，个位3不够减7，退1当10，10-7=3，3+3=6。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "比12多5的数是______。",
+  "options": null,
+  "answer": "17",
+  "explanation": "求比12多5，用加法：12+5=17。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一本书有16页，看了9页，还剩______页。",
+  "options": null,
+  "answer": "7",
+  "explanation": "求还剩多少用减法：16-9=7。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "树上有15只小鸟，飞走了8只，还剩多少只？请列式并写答语。",
+  "options": null,
+  "answer": "15-8=7（只），答：还剩7只。",
+  "explanation": "求还剩多少用减法，用总数减去飞走的只数。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有9支铅笔，小红有14支铅笔。小红比小明多几支？请列式并写答语。",
+  "options": null,
+  "answer": "14-9=5（支），答：小红比小明多5支。",
+  "explanation": "求比……多几，用大数减小数求相差数。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 13－8，下面哪种想法是对的？",
+  "options": [
+   "8＋5＝13，所以 13－8＝5",
+   "8＋6＝13，所以 13－8＝6",
+   "10－8＝2，2＋3＝5",
+   "13－3＝10，10－8＝2"
+  ],
+  "answer": "0",
+  "explanation": "想加算减：8＋5＝13，所以13－8＝5。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "在退位减法表中，同一列里减数相同，被减数越大，差会怎样？",
+  "options": [
+   "越大",
+   "越小",
+   "不变",
+   "不能确定"
+  ],
+  "answer": "0",
+  "explanation": "减数不变，被减数越大，差就越大。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明有 12 支铅笔，送给同学 5 支，还剩多少支？下面列式正确的是？",
+  "options": [
+   "12＋5",
+   "12－5",
+   "5－12",
+   "12－5＋5"
+  ],
+  "answer": "1",
+  "explanation": "求还剩多少，用减法：12－5。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "同一行里被减数相同，减数越大，差越小。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "被减数不变，减去的越多，剩下的越少。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 15－7 时，可以用 7＋8＝15 来想，所以 15－7＝8。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "想加算减：7＋8＝15，所以15－7＝8。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：14－6＝______",
+  "options": null,
+  "answer": "8",
+  "explanation": "破十法：10－6＝4，4＋4＝8。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：17－9＝______",
+  "options": null,
+  "answer": "8",
+  "explanation": "想加算减：9＋8＝17，所以17－9＝8。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：16－8＝______",
+  "options": null,
+  "answer": "8",
+  "explanation": "个位6减8不够减，从十位退1，16－8＝8。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按规律填数：11－7＝4，12－7＝5，13－7＝______。",
+  "options": null,
+  "answer": "6",
+  "explanation": "减数都是7，被减数每次多1，差也多1。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用加法验算：15－8＝7，因为 8＋______＝15，所以计算正确。",
+  "options": null,
+  "answer": "7",
+  "explanation": "差加减数等于被减数，8＋7＝15。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了 13 个苹果，吃了 6 个，还剩多少个？",
+  "options": null,
+  "answer": "13－6＝7（个），答：还剩7个。",
+  "explanation": "求还剩多少，用减法计算。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "停车场有 8 辆车，又开来 7 辆，现在一共有多少辆？",
+  "options": null,
+  "answer": "8＋7＝15（辆），答：现在一共有15辆。",
+  "explanation": "求一共多少，用加法计算。",
+  "unit": "二、20以内的退位减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "从38接着数，数到45，数到41时，下一个数是（ ）。",
+  "options": [
+   "40",
+   "42",
+   "43",
+   "44"
+  ],
+  "answer": "1",
+  "explanation": "按顺序数，41后面是42。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数数、数的组成-不超过100的数数、数的组成",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪个数是由5个十和7个一组成的？",
+  "options": [
+   "75",
+   "57",
+   "50",
+   "70"
+  ],
+  "answer": "1",
+  "explanation": "5个十是50，7个一是7，合起来是57。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数数、数的组成-不超过100的数数、数的组成",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "数到整十数后，接着数下一个数，正确的是（ ）。",
+  "options": [
+   "29后面是30",
+   "39后面是40",
+   "49后面是50",
+   "59后面是60"
+  ],
+  "answer": "0",
+  "explanation": "满十要进位，29后面是30。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数数、数的组成-不超过100的数数、数的组成",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "10个十是100。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "10个十就是100。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数数、数的组成-不超过100的数数、数的组成",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "从48数到52，数到49后直接数51，中间不用数50。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "数数不能漏数，49后面是50。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数数、数的组成-不超过100的数数、数的组成",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：30＋7＝______",
+  "options": null,
+  "answer": "37",
+  "explanation": "3个十和7个一合起来是37。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数数、数的组成-不超过100的数数、数的组成",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：60＋9＝______",
+  "options": null,
+  "answer": "69",
+  "explanation": "6个十和9个一合起来是69。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数数、数的组成-不超过100的数数、数的组成",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：45＋30＝______",
+  "options": null,
+  "answer": "75",
+  "explanation": "4个十加3个十是7个十，再加5个一是75。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数数、数的组成-不超过100的数数、数的组成",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "8个十和6个一组成的数是______。",
+  "options": null,
+  "answer": "86",
+  "explanation": "8个十是80，6个一是6，合起来是86。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数数、数的组成-不超过100的数数、数的组成",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "从56接着数，数到60，一共数了______个数。",
+  "options": null,
+  "answer": "5",
+  "explanation": "56、57、58、59、60，共5个数。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数数、数的组成-不超过100的数数、数的组成",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有3捆小棒，每捆10根，还有4根散的小棒。一共有多少根小棒？",
+  "options": null,
+  "answer": "3个十是30，30＋4＝34（根），答：一共有34根小棒。",
+  "explanation": "3捆是3个十，再加4个一。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数数、数的组成-不超过100的数数、数的组成",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "从40数到48，一共数了多少个数？",
+  "options": null,
+  "answer": "40、41、42、43、44、45、46、47、48，一共数了9个数。",
+  "explanation": "按顺序数，不重复不漏数。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数数、数的组成-不超过100的数数、数的组成",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个数，十位上是6，个位上是0，这个数读作（　）。",
+  "options": [
+   "六十",
+   "零六",
+   "六",
+   "六十零"
+  ],
+  "answer": "0",
+  "explanation": "十位6表示6个十，个位0不读，读作六十。",
+  "unit": "三、100以内数的认识",
+  "lesson": "读法和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "“四十五”写作（　）。",
+  "options": [
+   "405",
+   "45",
+   "54",
+   "450"
+  ],
+  "answer": "1",
+  "explanation": "四十五是4个十和5个一，写作45。",
+  "unit": "三、100以内数的认识",
+  "lesson": "读法和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪个数中的“3”表示3个十？（　）",
+  "options": [
+   "23",
+   "35",
+   "53",
+   "30"
+  ],
+  "answer": "3",
+  "explanation": "30的3在十位上，表示3个十。",
+  "unit": "三、100以内数的认识",
+  "lesson": "读法和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "读“八十七”时，中间要加“零”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "读几十几时中间不加“零”，八十七直接读。",
+  "unit": "三、100以内数的认识",
+  "lesson": "读法和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "写数时，个位上一个也没有，要写0占位。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "个位没有要写0占位，如七十写作70。",
+  "unit": "三、100以内数的认识",
+  "lesson": "读法和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：5个十和8个一合起来是______。",
+  "options": null,
+  "answer": "58",
+  "explanation": "5个十是50，8个一是8，合起来是58。",
+  "unit": "三、100以内数的认识",
+  "lesson": "读法和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：70里面有______个十。",
+  "options": null,
+  "answer": "7",
+  "explanation": "70的十位是7，表示7个十。",
+  "unit": "三、100以内数的认识",
+  "lesson": "读法和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：6个十是______。",
+  "options": null,
+  "answer": "60",
+  "explanation": "6个十写作60，个位写0占位。",
+  "unit": "三、100以内数的认识",
+  "lesson": "读法和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：36＋20＝______。",
+  "options": null,
+  "answer": "56",
+  "explanation": "36加2个十得56，个位6不变。",
+  "unit": "三、100以内数的认识",
+  "lesson": "读法和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个数，十位上是9，个位上是0，这个数写作______。",
+  "options": null,
+  "answer": "90",
+  "explanation": "9个十写作90，个位写0占位。",
+  "unit": "三、100以内数的认识",
+  "lesson": "读法和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有3捆小棒，每捆10根，还有5根单根的小棒。他一共有多少根小棒？",
+  "options": null,
+  "answer": "3个十是30，30＋5＝35（根），答：一共有35根小棒。",
+  "explanation": "3捆是3个十即30，再加5根得35。",
+  "unit": "三、100以内数的认识",
+  "lesson": "读法和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了4盒鸡蛋，每盒10个，又买了6个散鸡蛋。一共有多少个鸡蛋？",
+  "options": null,
+  "answer": "4个十是40，40＋6＝46（个），答：一共有46个鸡蛋。",
+  "explanation": "4盒是4个十即40，再加6个得46。",
+  "unit": "三、100以内数的认识",
+  "lesson": "读法和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "100是几位数？最高位是什么位？",
+  "options": [
+   "两位数，最高位是十位",
+   "三位数，最高位是百位",
+   "三位数，最高位是十位",
+   "两位数，最高位是个位"
+  ],
+  "answer": "1",
+  "explanation": "100由三个数字组成，是三位数，最高位是百位。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100的认识和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "100里面有几个十？",
+  "options": [
+   "1个",
+   "9个",
+   "10个",
+   "100个"
+  ],
+  "answer": "2",
+  "explanation": "10个十合起来是100。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100的认识和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "99再添上1是多少？",
+  "options": [
+   "90",
+   "98",
+   "99",
+   "100"
+  ],
+  "answer": "3",
+  "explanation": "99添1，个位满十进一，得到100。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100的认识和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "100写作100，读作一百。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "100的写法是100，读作一百。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100的认识和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "100的十位和个位都是0，写数时可以把这两个0省略不写。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "十位和个位的0不能漏写，否则就不是100了。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100的认识和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "10个十是______。",
+  "options": null,
+  "answer": "100",
+  "explanation": "10个十合起来就是100。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100的认识和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "100里面有______个百。",
+  "options": null,
+  "answer": "1",
+  "explanation": "100由1个百组成。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100的认识和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "100比最大的两位数99多______。",
+  "options": null,
+  "answer": "1",
+  "explanation": "100-99=1。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100的认识和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：99＋1＝______",
+  "options": null,
+  "answer": "100",
+  "explanation": "99添1，满十进一，得100。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100的认识和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：98＋2＝______",
+  "options": null,
+  "answer": "100",
+  "explanation": "个位8+2=10，向十位进1，十位9+1=10，得100。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100的认识和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有99张卡片，又买了1张。他现在一共有多少张卡片？",
+  "options": null,
+  "answer": "99+1=100（张），答：他现在一共有100张卡片。",
+  "explanation": "99再添1是100。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100的认识和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一捆小棒有10根，10捆小棒一共有多少根？",
+  "options": null,
+  "answer": "10个十是100，答：一共有100根。",
+  "explanation": "10个十组成100。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100的认识和写法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "在百数表中，和35同一行、在35左边的数是（ ）。",
+  "options": [
+   "34",
+   "36",
+   "25",
+   "45"
+  ],
+  "answer": "0",
+  "explanation": "同一行相邻数相差1，35左边是34。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数的顺序",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "在百数表中，和48同一列、在48下面的数是（ ）。",
+  "options": [
+   "38",
+   "49",
+   "58",
+   "47"
+  ],
+  "answer": "2",
+  "explanation": "同一列上下相邻数相差10，48下面是58。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数的顺序",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "在数轴上，越往右的数（ ）。",
+  "options": [
+   "越大",
+   "越小",
+   "不变",
+   "不能确定"
+  ],
+  "answer": "0",
+  "explanation": "数轴上越往右数越大。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数的顺序",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "百数表每行有10个数，一共有10行。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "百数表每行10个数，共10行。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数的顺序",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "在百数表中，和60同一列、在60上面的数是50。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "同一列上下相邻数相差10，60上面是50。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数的顺序",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按顺序填数：58，59，______，61。",
+  "options": null,
+  "answer": "60",
+  "explanation": "相邻数相差1，59后面是60。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数的顺序",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按顺序填数：69，______，71，72。",
+  "options": null,
+  "answer": "70",
+  "explanation": "69后面是整十数70，再后面是71。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数的顺序",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：40＋7＝______。",
+  "options": null,
+  "answer": "47",
+  "explanation": "4个十和7个一合起来是47。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数的顺序",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：86－6＝______。",
+  "options": null,
+  "answer": "80",
+  "explanation": "86减去6个一，剩下8个十，是80。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数的顺序",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在百数表中，和27同一列、在27下面的数是______。",
+  "options": null,
+  "answer": "37",
+  "explanation": "同一列上下相邻数相差10，27下面是37。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数的顺序",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明在百数表中找到了一个数，它在第4行，这一行从左往右第6个数。这个数是多少？",
+  "options": null,
+  "answer": "第4行是31到40，第6个数是36。答：这个数是36。",
+  "explanation": "每行10个数，第4行第6个数是36。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数的顺序",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红从50开始，一个一个往后数，数到60。她一共数了多少个数？",
+  "options": null,
+  "answer": "50到60一共11个数，60－50＋1＝11（个）。答：一共数了11个数。",
+  "explanation": "从50数到60，包括50和60，共11个数。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数的顺序",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各数中，比 56 大的是（　）。",
+  "options": [
+   "45",
+   "56",
+   "65",
+   "50"
+  ],
+  "answer": "2",
+  "explanation": "十位相同比个位，65的个位5比6小，十位6比5大，所以65大。",
+  "unit": "三、100以内数的认识",
+  "lesson": "比大小",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪个式子是正确的？（　）",
+  "options": [
+   "78＞87",
+   "99＜100",
+   "45＝54",
+   "60＞100"
+  ],
+  "answer": "1",
+  "explanation": "三位数比两位数大，100是三位数，99是两位数，所以99＜100。",
+  "unit": "三、100以内数的认识",
+  "lesson": "比大小",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "比 30 大、比 40 小的数是（　）。",
+  "options": [
+   "29",
+   "40",
+   "35",
+   "41"
+  ],
+  "answer": "2",
+  "explanation": "35的十位是3，个位5，比30大比40小。",
+  "unit": "三、100以内数的认识",
+  "lesson": "比大小",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "判断：两个数比大小时，位数多的数一定大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "先比位数，位数多的数大，如100＞99。",
+  "unit": "三、100以内数的认识",
+  "lesson": "比大小",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "判断：比较 47 和 74 的大小，因为个位 7＞4，所以 47＞74。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "位数相同先比十位，4＜7，所以47＜74。",
+  "unit": "三、100以内数的认识",
+  "lesson": "比大小",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：36＞25，25______36。",
+  "options": null,
+  "answer": "<",
+  "explanation": "开口朝大数，尖头朝小数，25比36小。",
+  "unit": "三、100以内数的认识",
+  "lesson": "比大小",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：在○里填“＞”“＜”或“＝”：48○84，48______84。",
+  "options": null,
+  "answer": "<",
+  "explanation": "十位4＜8，所以48＜84。",
+  "unit": "三、100以内数的认识",
+  "lesson": "比大小",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在○里填“＞”“＜”或“＝”：70○69，70______69。",
+  "options": null,
+  "answer": ">",
+  "explanation": "70的十位7比6大，所以70＞69。",
+  "unit": "三、100以内数的认识",
+  "lesson": "比大小",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在○里填“＞”“＜”或“＝”：55○55，55______55。",
+  "options": null,
+  "answer": "=",
+  "explanation": "两个数相等，用等号。",
+  "unit": "三、100以内数的认识",
+  "lesson": "比大小",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：42＋36＝______。",
+  "options": null,
+  "answer": "78",
+  "explanation": "个位2＋6＝8，十位4＋3＝7，得78。",
+  "unit": "三、100以内数的认识",
+  "lesson": "比大小",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有 38 张卡片，小红有 45 张卡片。谁的卡片多？多多少张？",
+  "options": null,
+  "answer": "45＞38，小红多。45－38＝7（张），答：小红多7张。",
+  "explanation": "先比大小，再用减法求相差数。",
+  "unit": "三、100以内数的认识",
+  "lesson": "比大小",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "商店有 60 个气球，卖出 25 个，还剩多少个？剩下的气球和 40 个比，哪个多？",
+  "options": null,
+  "answer": "60－25＝35（个），35＜40，答：还剩35个，40个多。",
+  "explanation": "先算减法，再比较大小。",
+  "unit": "三、100以内数的认识",
+  "lesson": "比大小",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "48比15大得多，15比48（ ）。",
+  "options": [
+   "大一些",
+   "小一些",
+   "小得多",
+   "大得多"
+  ],
+  "answer": "2",
+  "explanation": "48和15相差33，相差很多，15比48小得多。",
+  "unit": "三、100以内数的认识",
+  "lesson": "用“大得多” “大一些” 说一说",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪句话说得对？",
+  "options": [
+   "99比98大得多",
+   "52比50大得多",
+   "60比58大一些",
+   "30比80小一些"
+  ],
+  "answer": "2",
+  "explanation": "60和58只差2，相差较少，用“大一些”。",
+  "unit": "三、100以内数的认识",
+  "lesson": "用“大得多” “大一些” 说一说",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明有25本书，小红有27本书。比较这两个数，应该说（ ）。",
+  "options": [
+   "25比27大一些",
+   "27比25大得多",
+   "27比25大一些",
+   "25比27小得多"
+  ],
+  "answer": "2",
+  "explanation": "27和25只差2，相差较少，27比25大一些。",
+  "unit": "三、100以内数的认识",
+  "lesson": "用“大得多” “大一些” 说一说",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "“大得多”表示两个数相差很多。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "相差很多时用“大得多”，这句话正确。",
+  "unit": "三、100以内数的认识",
+  "lesson": "用“大得多” “大一些” 说一说",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "75比70大得多，因为75比70大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "75和70只差5，相差较少，应说75比70大一些。",
+  "unit": "三、100以内数的认识",
+  "lesson": "用“大得多” “大一些” 说一说",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：36＋20＝______",
+  "options": null,
+  "answer": "56",
+  "explanation": "36加20，个位不变，十位加2，得56。",
+  "unit": "三、100以内数的认识",
+  "lesson": "用“大得多” “大一些” 说一说",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：78－50＝______",
+  "options": null,
+  "answer": "28",
+  "explanation": "78减50，个位不变，十位减5，得28。",
+  "unit": "三、100以内数的认识",
+  "lesson": "用“大得多” “大一些” 说一说",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：45＋32＝______",
+  "options": null,
+  "answer": "77",
+  "explanation": "个位5＋2＝7，十位4＋3＝7，得77。",
+  "unit": "三、100以内数的认识",
+  "lesson": "用“大得多” “大一些” 说一说",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "62比60大______一些，填“大”或“小”。",
+  "options": null,
+  "answer": "大",
+  "explanation": "62比60大，相差2，相差较少，用“大一些”。",
+  "unit": "三、100以内数的认识",
+  "lesson": "用“大得多” “大一些” 说一说",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "90比20大得______。",
+  "options": null,
+  "answer": "多",
+  "explanation": "90和20相差70，相差很多，用“大得多”。",
+  "unit": "三、100以内数的认识",
+  "lesson": "用“大得多” “大一些” 说一说",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了32个苹果，爸爸买了35个苹果。爸爸买的苹果比妈妈买的多一些还是多得多？为什么？",
+  "options": null,
+  "answer": "多一些。因为35和32只差3，相差较少，所以爸爸买的比妈妈多一些。",
+  "explanation": "35和32相差3，相差较少，用“多一些”。",
+  "unit": "三、100以内数的认识",
+  "lesson": "用“大得多” “大一些” 说一说",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一年级有46人，二年级有80人。二年级人数比一年级多得多还是多一些？请说一句完整的话。",
+  "options": null,
+  "answer": "二年级人数比一年级多得多，因为80和46相差34，相差很多。",
+  "explanation": "80和46相差34，相差很多，用“多得多”。",
+  "unit": "三、100以内数的认识",
+  "lesson": "用“大得多” “大一些” 说一说",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 30＋40 时，应该怎样想？",
+  "options": [
+   "3＋4＝7，所以30＋40＝70",
+   "30＋40＝34",
+   "3＋4＝7，所以30＋40＝7",
+   "30＋40＝43"
+  ],
+  "answer": "0",
+  "explanation": "整十数相加，十位上的3加4得7，结果是70。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100以内简单的加、减法（整十数加减整十数、整十数加一位数和相应的减法）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 50＋6 的结果是（　）。",
+  "options": [
+   "56",
+   "65",
+   "506",
+   "11"
+  ],
+  "answer": "0",
+  "explanation": "整十数加一位数，个位写6，结果是56。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100以内简单的加、减法（整十数加减整十数、整十数加一位数和相应的减法）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 78－8 的结果是（　）。",
+  "options": [
+   "70",
+   "78",
+   "80",
+   "8"
+  ],
+  "answer": "0",
+  "explanation": "几十几减几，个位8减8得0，结果是70。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100以内简单的加、减法（整十数加减整十数、整十数加一位数和相应的减法）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 20＋50 和 50＋20，结果都是70。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "加法交换位置，结果不变，都是70。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100以内简单的加、减法（整十数加减整十数、整十数加一位数和相应的减法）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 46－40 时，个位6减0得6，结果是46。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "46－40是几十几减几十，十位4减4得0，结果是6。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100以内简单的加、减法（整十数加减整十数、整十数加一位数和相应的减法）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：60＋30＝______",
+  "options": null,
+  "answer": "90",
+  "explanation": "整十数相加，十位6加3得9，结果是90。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100以内简单的加、减法（整十数加减整十数、整十数加一位数和相应的减法）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：85－5＝______",
+  "options": null,
+  "answer": "80",
+  "explanation": "几十几减几，个位5减5得0，结果是80。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100以内简单的加、减法（整十数加减整十数、整十数加一位数和相应的减法）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：40＋7＝______",
+  "options": null,
+  "answer": "47",
+  "explanation": "整十数加一位数，个位写7，结果是47。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100以内简单的加、减法（整十数加减整十数、整十数加一位数和相应的减法）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "计算 63－60＝______",
+  "options": null,
+  "answer": "3",
+  "explanation": "几十几减几十，十位6减6得0，结果是3。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100以内简单的加、减法（整十数加减整十数、整十数加一位数和相应的减法）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "20＋______＝50",
+  "options": null,
+  "answer": "30",
+  "explanation": "50减20得30，所以填30。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100以内简单的加、减法（整十数加减整十数、整十数加一位数和相应的减法）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了30个苹果，又买了20个梨。一共买了多少个水果？",
+  "options": null,
+  "answer": "30＋20＝50（个），答：一共买了50个水果。",
+  "explanation": "求一共多少，用加法，30＋20＝50。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100以内简单的加、减法（整十数加减整十数、整十数加一位数和相应的减法）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有45张卡片，送给同学5张。还剩多少张？",
+  "options": null,
+  "answer": "45－5＝40（张），答：还剩40张。",
+  "explanation": "求还剩多少，用减法，45－5＝40。",
+  "unit": "三、100以内数的认识",
+  "lesson": "100以内简单的加、减法（整十数加减整十数、整十数加一位数和相应的减法）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用3个圆片摆数，十位摆2个，个位摆1个，摆出的数是（　）。",
+  "options": [
+   "12",
+   "21",
+   "30",
+   "3"
+  ],
+  "answer": "1",
+  "explanation": "十位2个圆片表示2个十，个位1个表示1个一，是21。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数学活动（选学）-摆一摆 想一想",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用4个圆片摆出的两位数中，最大的是（　）。",
+  "options": [
+   "40",
+   "31",
+   "22",
+   "13"
+  ],
+  "answer": "0",
+  "explanation": "圆片尽量放十位，4个都在十位是40，最大。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数学活动（选学）-摆一摆 想一想",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用5个圆片摆数，下面哪个数不能摆出？（　）",
+  "options": [
+   "14",
+   "23",
+   "32",
+   "51"
+  ],
+  "answer": "3",
+  "explanation": "51的各位数字和是6，需要6个圆片，不能摆出。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数学活动（选学）-摆一摆 想一想",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "用2个圆片可以摆出2、11、20这三个数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "2个圆片摆出的数各位数字和都是2，有2、11、20。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数学活动（选学）-摆一摆 想一想",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "用同样多的圆片摆出的数，十位上的圆片越多，这个数就越小。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "十位圆片越多表示几个十越多，数越大，不是越小。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数学活动（选学）-摆一摆 想一想",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用3个圆片摆数，十位摆1个，个位摆2个，摆出的数是______。",
+  "options": null,
+  "answer": "12",
+  "explanation": "十位1个表示10，个位2个表示2，合起来是12。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数学活动（选学）-摆一摆 想一想",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用4个圆片摆出的数中，个位是0的数是______。",
+  "options": null,
+  "answer": "40",
+  "explanation": "4个圆片都摆在十位，个位没有圆片，是40。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数学活动（选学）-摆一摆 想一想",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用6个圆片摆两位数，按从小到大排，第2个数是______。",
+  "options": null,
+  "answer": "24",
+  "explanation": "6个圆片摆的两位数从小到大是15、24、33、42、51、60。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数学活动（选学）-摆一摆 想一想",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：20＋30＝______。",
+  "options": null,
+  "answer": "50",
+  "explanation": "2个十加3个十是5个十，即50。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数学活动（选学）-摆一摆 想一想",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：45－5＝______。",
+  "options": null,
+  "answer": "40",
+  "explanation": "45减5，个位5减5得0，十位不变，是40。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数学活动（选学）-摆一摆 想一想",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用5个圆片摆数，摆出的两位数中最大的是多少？最小的是多少？",
+  "options": null,
+  "answer": "最大是50，最小是14。答：最大50，最小14。",
+  "explanation": "圆片尽量放十位得最大50，尽量放个位得最小14。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数学活动（选学）-摆一摆 想一想",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红有7个圆片，摆出一个两位数，十位比个位多1个圆片，这个数是多少？",
+  "options": null,
+  "answer": "十位4个、个位3个，摆出的数是43。答：这个数是43。",
+  "explanation": "7个圆片分两份，十位比个位多1，是4和3，得43。",
+  "unit": "三、100以内数的认识",
+  "lesson": "数学活动（选学）-摆一摆 想一想",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各数中，读作“四十六”的是（　）。",
+  "options": [
+   "46",
+   "64",
+   "406",
+   "460"
+  ],
+  "answer": "0",
+  "explanation": "46的十位是4，个位是6，读作四十六。",
+  "unit": "三、100以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "比较63和59的大小，正确的是（　）。",
+  "options": [
+   "63＜59",
+   "63＝59",
+   "63＞59",
+   "不能比较"
+  ],
+  "answer": "2",
+  "explanation": "都是两位数，先比十位，6＞5，所以63＞59。",
+  "unit": "三、100以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小华有35本书，小丽有32本书。小华的书比小丽（　）。",
+  "options": [
+   "少一些",
+   "多一些",
+   "少得多",
+   "多得多"
+  ],
+  "answer": "1",
+  "explanation": "35比32只多3，差距不大，所以是多一些。",
+  "unit": "三、100以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "写数时，十位上的数要对齐十位，个位上的数要对齐个位。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "写数要数位对齐，十位对十位，个位对个位。",
+  "unit": "三、100以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "在百数表中，和45相邻的两个数一定是44和46。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "百数表中45的上下相邻数是35和55，左右才是44和46。",
+  "unit": "三、100以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：30＋40＝______",
+  "options": null,
+  "answer": "70",
+  "explanation": "整十数相加，十位上的3加4等于7，得70。",
+  "unit": "三、100以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：80－50＝______",
+  "options": null,
+  "answer": "30",
+  "explanation": "整十数相减，十位上的8减5等于3，得30。",
+  "unit": "三、100以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：26＋43＝______",
+  "options": null,
+  "answer": "69",
+  "explanation": "个位6＋3＝9，十位2＋4＝6，结果是69。",
+  "unit": "三、100以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "5个十和7个一组成的数是______。",
+  "options": null,
+  "answer": "57",
+  "explanation": "5个十是50，7个一是7，合起来是57。",
+  "unit": "三、100以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在百数表中，56下面的数是______。",
+  "options": null,
+  "answer": "66",
+  "explanation": "百数表中上下相邻的两个数相差10，56＋10＝66。",
+  "unit": "三、100以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了3盒鸡蛋，每盒10个，又买了5个散鸡蛋。妈妈一共买了多少个鸡蛋？",
+  "options": null,
+  "answer": "3×10＝30（个），30＋5＝35（个），答：一共买了35个鸡蛋。",
+  "explanation": "先算3盒共30个，再加5个散鸡蛋。",
+  "unit": "三、100以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一年级有42人，二年级有38人。一年级比二年级多多少人？",
+  "options": null,
+  "answer": "42－38＝4（人），答：一年级比二年级多4人。",
+  "explanation": "求两个年级人数相差多少，用减法计算。",
+  "unit": "三、100以内数的认识",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算34+2时，应该先算什么？",
+  "options": [
+   "先算30+2",
+   "先算4+2",
+   "先算34+20",
+   "先算3+2"
+  ],
+  "answer": "1",
+  "explanation": "两位数加一位数，先算个位4+2。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数和整十数（不进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算25+30时，应该把30加在哪一位上？",
+  "options": [
+   "个位",
+   "十位",
+   "个位和十位都加",
+   "先加个位再加十位"
+  ],
+  "answer": "1",
+  "explanation": "整十数要加在十位上，个位不变。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数和整十数（不进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪道题的结果个位是0？",
+  "options": [
+   "42+5",
+   "30+6",
+   "23+40",
+   "15+4"
+  ],
+  "answer": "2",
+  "explanation": "23+40=63，个位是3？不对，应选结果个位是0的题。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数和整十数（不进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算43+20时，个位上的3不变，十位上的4加2。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "加整十数，十位相加，个位不变。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数和整十数（不进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算52+6时，应该把6加在十位上。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "加一位数要加在个位上，十位不变。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数和整十数（不进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：36+3＝______",
+  "options": null,
+  "answer": "39",
+  "explanation": "个位6+3=9，十位不变是3。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数和整十数（不进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：47+20＝______",
+  "options": null,
+  "answer": "67",
+  "explanation": "十位4+2=6，个位7不变。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数和整十数（不进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：50+24＝______",
+  "options": null,
+  "answer": "74",
+  "explanation": "整十数加在十位上，5+2=7。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数和整十数（不进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：42+35＝______",
+  "options": null,
+  "answer": "77",
+  "explanation": "相同数位对齐，个位2+5=7，十位4+3=7。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数和整十数（不进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "先算个位，再算十位：63+4＝______",
+  "options": null,
+  "answer": "67",
+  "explanation": "先算3+4=7，十位6不变。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数和整十数（不进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有32张卡片，小红又给他5张。小明现在一共有多少张卡片？",
+  "options": null,
+  "answer": "32+5=37（张），答：小明现在一共有37张卡片。",
+  "explanation": "两位数加一位数，个位2+5=7。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数和整十数（不进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了24个苹果，又买了30个梨。妈妈一共买了多少个水果？",
+  "options": null,
+  "answer": "24+30=54（个），答：妈妈一共买了54个水果。",
+  "explanation": "两位数加整十数，十位2+3=5。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数和整十数（不进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算27+5时，先算7+5=12，接下来应该怎样算？",
+  "options": [
+   "十位2+1=3，得32",
+   "十位2+2=4，得42",
+   "十位2不变，得22",
+   "十位2+1=3，个位写2，得32"
+  ],
+  "answer": "3",
+  "explanation": "个位满十要向十位进1，十位2加1得3，个位写2。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数（进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪道题个位相加满十，需要进位？",
+  "options": [
+   "34+5",
+   "42+3",
+   "56+7",
+   "23+4"
+  ],
+  "answer": "2",
+  "explanation": "56+7中6+7=13，满十要进1。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数（进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明算38+6时，先算8+6=14，他写成34。他错在哪里？",
+  "options": [
+   "个位算错了",
+   "忘记向十位进1",
+   "十位多加了1",
+   "个位没有写4"
+  ],
+  "answer": "1",
+  "explanation": "8+6=14满十，十位3要加1得4，不能忘记进位。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数（进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算45+8时，个位5+8=13，要向十位进1。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "5+8=13满十，要向十位进1。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数（进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算29+4时，个位9+4=13，十位2加1得3，所以29+4=33。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "9+4=13进1，十位2+1=3，个位写3，得33。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数（进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：36+7=______",
+  "options": null,
+  "answer": "43",
+  "explanation": "6+7=13进1，十位3+1=4，得43。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数（进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：58+6=______",
+  "options": null,
+  "answer": "64",
+  "explanation": "8+6=14进1，十位5+1=6，得64。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数（进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：47+8=______",
+  "options": null,
+  "answer": "55",
+  "explanation": "7+8=15进1，十位4+1=5，得55。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数（进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "计算26+9时，先算6+9=______，再算十位。",
+  "options": null,
+  "answer": "15",
+  "explanation": "先算个位6+9=15，满十进1。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数（进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "计算67+5时，个位7+5=12，向十位进______。",
+  "options": null,
+  "answer": "1",
+  "explanation": "个位相加满十，向十位进1。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数（进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一盒彩笔有28支，老师又放进7支，现在一共有多少支？",
+  "options": null,
+  "answer": "28+7=35（支），答：现在一共有35支。",
+  "explanation": "8+7=15进1，十位2+1=3，得35。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数（进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角有39本书，又买来8本，现在一共有多少本？",
+  "options": null,
+  "answer": "39+8=47（本），答：现在一共有47本。",
+  "explanation": "9+8=17进1，十位3+1=4，得47。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算加法-两位数加一位数（进位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 58-6 时，应该先算（ ）。",
+  "options": [
+   "8-6=2",
+   "58-6=52",
+   "5-6不够减",
+   "50-6=44"
+  ],
+  "answer": "0",
+  "explanation": "两位数减一位数，个位相减，十位不变。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数和整十数（不退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 76-40 时，应该先算（ ）。",
+  "options": [
+   "6-0=6",
+   "7-4=3",
+   "76-4=72",
+   "40-6=34"
+  ],
+  "answer": "1",
+  "explanation": "减整十数要从十位减，个位不变。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数和整十数（不退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪道题的结果是 5？",
+  "options": [
+   "45-40",
+   "45-4",
+   "50-45",
+   "54-40"
+  ],
+  "answer": "0",
+  "explanation": "45-40=5，十位是0时不写0。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数和整十数（不退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 63-20 时，要先算 3-0，再算 6-2。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "相同数位对齐，个位减个位，十位减十位。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数和整十数（不退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 87-5 时，因为个位 7 减 5 够减，所以十位上的 8 要变成 7。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "个位够减时十位不变，87-5=82。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数和整十数（不退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：67-5=______",
+  "options": null,
+  "answer": "62",
+  "explanation": "个位7-5=2，十位6不变。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数和整十数（不退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：89-60=______",
+  "options": null,
+  "answer": "29",
+  "explanation": "十位8-6=2，个位9不变。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数和整十数（不退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：56-30=______",
+  "options": null,
+  "answer": "26",
+  "explanation": "十位5-3=2，个位6不变。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数和整十数（不退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "48-______=8",
+  "options": null,
+  "answer": "40",
+  "explanation": "48减40得8，十位相减个位不变。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数和整十数（不退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "找规律填数：75-3=72，75-30=______",
+  "options": null,
+  "answer": "45",
+  "explanation": "减整十数从十位减，75-30=45。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数和整十数（不退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了 68 个苹果，吃了 5 个，还剩多少个？",
+  "options": null,
+  "answer": "68-5=63（个），答：还剩63个。",
+  "explanation": "两位数减一位数，个位相减十位不变。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数和整十数（不退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角有 54 本书，借走 20 本，还剩多少本？",
+  "options": null,
+  "answer": "54-20=34（本），答：还剩34本。",
+  "explanation": "减整十数从十位减，个位不变。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数和整十数（不退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 32-5 时，个位 2 减 5 不够减，应该怎样做？",
+  "options": [
+   "从十位退1，个位变成12再减",
+   "把5拆成2和3，先算2-2",
+   "把32看成30，30-5=25",
+   "个位不够减，就把个位写0"
+  ],
+  "answer": "0",
+  "explanation": "个位不够减，要从十位退1当10，12-5=7。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数（退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 43-8，正确的结果是（　）。",
+  "options": [
+   "35",
+   "45",
+   "36",
+   "34"
+  ],
+  "answer": "0",
+  "explanation": "13-8=5，十位4-1=3，得35。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数（退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 50-6，十位退1后个位是10，十位变成0，结果应写成（　）。",
+  "options": [
+   "44",
+   "46",
+   "40",
+   "56"
+  ],
+  "answer": "0",
+  "explanation": "10-6=4，十位0不写，结果是44。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数（退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 61-7 时，个位1减7不够减，要从十位退1当10。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "个位不够减，要向十位借1当10。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数（退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 72-9 时，个位12-9=3，十位还是7，结果是73。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "退位后十位要减1，7-1=6，结果是63。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数（退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：24-6＝______",
+  "options": null,
+  "answer": "18",
+  "explanation": "14-6=8，十位2-1=1，得18。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数（退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：53-7＝______",
+  "options": null,
+  "answer": "46",
+  "explanation": "13-7=6，十位5-1=4，得46。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数（退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：41-5＝______",
+  "options": null,
+  "answer": "36",
+  "explanation": "11-5=6，十位4-1=3，得36。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数（退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "计算 30-8 时，个位0减8不够减，向十位退1后，个位变成______再减。",
+  "options": null,
+  "answer": "10",
+  "explanation": "退1当10，个位0变成10。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数（退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "计算 62-9 时，个位12-9＝3，十位要算6-1＝______。",
+  "options": null,
+  "answer": "5",
+  "explanation": "退位后十位要减1，6-1=5。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数（退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买了35个鸡蛋，吃了8个，还剩多少个？",
+  "options": null,
+  "answer": "35-8=27（个），答：还剩27个。",
+  "explanation": "个位5减8不够减，退1当10，15-8=7，十位3-1=2。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数（退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有42张卡片，送给同学9张，还剩多少张？",
+  "options": null,
+  "answer": "42-9=33（张），答：还剩33张。",
+  "explanation": "个位12-9=3，十位4-1=3，得33。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "口算减法-两位数减一位数（退位）",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 40-8-8，先算什么？",
+  "options": [
+   "40-8",
+   "8-8",
+   "40-8-8",
+   "40+8"
+  ],
+  "answer": "0",
+  "explanation": "连减按从左到右，先算前两个数。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "用连减解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "30-6-6-6 的结果是（ ）。",
+  "options": [
+   "18",
+   "12",
+   "6",
+   "24"
+  ],
+  "answer": "1",
+  "explanation": "30-6=24，24-6=18，18-6=12。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "用连减解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "有 24 个苹果，每次拿走 8 个，几次拿完？",
+  "options": [
+   "2次",
+   "3次",
+   "4次",
+   "8次"
+  ],
+  "answer": "1",
+  "explanation": "24-8-8-8=0，共拿3次。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "用连减解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 50-7-7 时，可以先算 7+7=14，再算 50-14。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "连续减同一个数，可先算一共减去多少。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "用连减解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "连减 60-9-9-9，要从右往左算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "连减要从左往右算。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "用连减解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：45-5-5＝______",
+  "options": null,
+  "answer": "35",
+  "explanation": "45-5=40，40-5=35。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "用连减解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：72-8-8＝______",
+  "options": null,
+  "answer": "56",
+  "explanation": "72-8=64，64-8=56。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "用连减解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "脱式计算填结果：36-7-7-7＝______",
+  "options": null,
+  "answer": "15",
+  "explanation": "36-7=29，29-7=22，22-7=15。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "用连减解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "有 20 颗糖，每次吃 5 颗，______次吃完。",
+  "options": null,
+  "answer": "4",
+  "explanation": "20-5-5-5-5=0，共4次。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "用连减解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按规律填数：54-6-6＝______",
+  "options": null,
+  "answer": "42",
+  "explanation": "54-6=48，48-6=42。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "用连减解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有 30 个气球，每次卖出 6 个，卖 4 次后还剩多少个？",
+  "options": null,
+  "answer": "30-6-6-6-6=6（个），答：还剩6个。",
+  "explanation": "连续减去4个6，结果剩6个。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "用连减解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "有 28 本书，每组分 7 本，可以分给几组？",
+  "options": null,
+  "answer": "28-7-7-7-7=0，答：可以分给4组。",
+  "explanation": "连续减7，减4次正好减完。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "用连减解决问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "口算 36＋5 时，应该先算（　）。",
+  "options": [
+   "6＋5＝11",
+   "30＋5＝35",
+   "36＋5＝41",
+   "6＋5＝10"
+  ],
+  "answer": "0",
+  "explanation": "相同数位对齐，先算个位6＋5＝11。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "口算 52－8 时，个位 2 减 8 不够减，应该（　）。",
+  "options": [
+   "从十位退1，12－8＝4",
+   "把8看成0，直接算52",
+   "用8－2＝6",
+   "从十位退1，10－8＝2"
+  ],
+  "answer": "0",
+  "explanation": "个位不够减，从十位退1，12－8＝4。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面算式中，结果最大的是（　）。",
+  "options": [
+   "40＋30",
+   "70－20",
+   "50＋20",
+   "80－30"
+  ],
+  "answer": "2",
+  "explanation": "先算出结果：70、50、70、50，最大是70。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "整十数相加减，只要在十位上算，个位上的0不变。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "整十数加减在十位上算，个位都是0。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 45－9 时，个位 5 减 9 不够减，要从十位退1，得到 15－9＝6。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "个位不够减从十位退1，15－9＝6。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：56－8＝______",
+  "options": null,
+  "answer": "48",
+  "explanation": "个位6减8不够减，退1后16－8＝8。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：27＋35＝______",
+  "options": null,
+  "answer": "62",
+  "explanation": "个位7＋5＝12，满十进1，十位2＋3＋1＝6。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按规律填数：20、30、40、______、60。",
+  "options": null,
+  "answer": "50",
+  "explanation": "每次多10，40后面是50。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "脱式计算：80－20－30＝______",
+  "options": null,
+  "answer": "30",
+  "explanation": "连减从左到右算，80－20＝60，60－30＝30。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有 25 本书，又买了 8 本。现在一共有多少本书？",
+  "options": null,
+  "answer": "25＋8＝33（本），答：现在一共有33本书。",
+  "explanation": "求一共多少本，用加法计算。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "树上有 42 只小鸟，飞走了 9 只。树上还剩多少只？",
+  "options": null,
+  "answer": "42－9＝33（只），答：树上还剩33只。",
+  "explanation": "求还剩多少，用减法计算。",
+  "unit": "四、100以内的口算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用竖式计算 34＋25 时，应该先算什么？",
+  "options": [
+   "先算十位 3＋2",
+   "先算个位 4＋5",
+   "先算 3＋5",
+   "先算 4＋2"
+  ],
+  "answer": "1",
+  "explanation": "笔算加法要从个位加起。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算加法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 47＋36 时，个位 7＋6＝13，下面写法正确的是哪一项？",
+  "options": [
+   "个位写 3，向十位进 1",
+   "个位写 13，不进位",
+   "个位写 3，不进位",
+   "个位写 1，向十位进 3"
+  ],
+  "answer": "0",
+  "explanation": "个位相加满十，向十位进1。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算加法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用竖式计算 52＋23，十位上应该怎样算？",
+  "options": [
+   "5＋2＝7，直接写 7",
+   "5＋2＝7，再进 1 写 8",
+   "5＋3＝8，直接写 8",
+   "2＋3＝5，写 5"
+  ],
+  "answer": "0",
+  "explanation": "不进位时十位直接落下来，别多写0。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算加法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "笔算加法时，相同数位要对齐，个位对个位，十位对十位。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "相同数位对齐是笔算加法的基本要求。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算加法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 28＋35 时，个位 8＋5＝13，向十位进 1，十位算 2＋3＝5 就可以了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "进位的1不能漏加，十位应算2＋3＋1＝6。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算加法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：23＋45＝______",
+  "options": null,
+  "answer": "68",
+  "explanation": "个位3＋5＝8，十位2＋4＝6。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算加法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：36＋27＝______",
+  "options": null,
+  "answer": "63",
+  "explanation": "个位6＋7＝13，向十位进1，十位3＋2＋1＝6。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算加法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：54＋38＝______",
+  "options": null,
+  "answer": "92",
+  "explanation": "个位4＋8＝12，进1；十位5＋3＋1＝9。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算加法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "笔算加法时，个位相加满十，要向______位进1。",
+  "options": null,
+  "answer": "十|10",
+  "explanation": "个位满十向十位进1。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算加法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "计算 41＋26 时，十位上的 4＋2＝______。",
+  "options": null,
+  "answer": "6",
+  "explanation": "不进位时十位直接相加得6。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算加法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有 25 张卡片，小红有 18 张卡片。两人一共有多少张卡片？",
+  "options": null,
+  "answer": "25＋18＝43（张），答：两人一共有43张卡片。",
+  "explanation": "个位5＋8＝13，进1；十位2＋1＋1＝4。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算加法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一年级有 36 人，二年级有 27 人。两个年级一共有多少人？",
+  "options": null,
+  "answer": "36＋27＝63（人），答：两个年级一共有63人。",
+  "explanation": "个位6＋7＝13，进1；十位3＋2＋1＝6。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算加法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 43－28 时，个位 3 减 8 不够减，应该怎么办？",
+  "options": [
+   "从十位退1，个位变成13再减",
+   "个位不够减，就用8减3",
+   "从十位退1，十位变成4",
+   "把43看成34再减"
+  ],
+  "answer": "0",
+  "explanation": "个位不够减，要从十位退1当10，个位变成13再减。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算减法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 52－36，下面哪个竖式正确？",
+  "options": [
+   "个位2减6不够，从十位退1，个位12－6=6",
+   "个位2减6不够，用6－2=4",
+   "十位5减3=2，个位2减6不够就不减",
+   "个位2减6不够，从十位退1，十位还是5"
+  ],
+  "answer": "0",
+  "explanation": "退位后个位变12，十位要少1，5退1后是4。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算减法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 60－27，十位退1后是0，下面说法正确的是？",
+  "options": [
+   "十位是0，不能再退，个位直接用10减7",
+   "十位是0，还要再退一次",
+   "个位0减7不够，就从十位退1，十位变成0",
+   "十位0减2不够，用2减0"
+  ],
+  "answer": "0",
+  "explanation": "十位退1后是0，不能再退，个位10减7得3。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算减法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 35－18 时，个位5减8不够减，要从十位退1当10。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "个位不够减，从十位退1当10，这是退位减法规则。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算减法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 74－29 时，十位退1后，十位还是7，不用少1。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "十位退1后要少1，7退1后是6，不能忘减。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算减法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：45－27＝______",
+  "options": null,
+  "answer": "18",
+  "explanation": "个位5减7不够，退1当10，15－7=8，十位4退1后是3，3－2=1。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算减法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：62－38＝______",
+  "options": null,
+  "answer": "24",
+  "explanation": "个位2减8不够，退1当10，12－8=4，十位6退1后是5，5－3=2。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算减法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：80－46＝______",
+  "options": null,
+  "answer": "34",
+  "explanation": "个位0减6不够，退1当10，10－6=4，十位8退1后是7，7－4=3。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算减法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "计算 53－27 时，个位不够减，从十位退1，十位上的5要变成______。",
+  "options": null,
+  "answer": "4",
+  "explanation": "十位退1后要少1，5退1后是4。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算减法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "计算 41－26 时，个位1减6不够减，从十位退1当______。",
+  "options": null,
+  "answer": "10",
+  "explanation": "退1当10，个位变成11再减6。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算减法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有 52 张卡片，送给同学 27 张，还剩多少张？",
+  "options": null,
+  "answer": "52－27=25（张），答：还剩25张。",
+  "explanation": "个位2减7不够，退1当10，12－7=5，十位5退1后是4，4－2=2。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算减法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角有 63 本书，借走 28 本，还剩多少本？",
+  "options": null,
+  "answer": "63－28=35（本），答：还剩35本。",
+  "explanation": "个位3减8不够，退1当10，13－8=5，十位6退1后是5，5－2=3。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "笔算减法",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 36+28，个位 6+8=14，应该怎样写？",
+  "options": [
+   "个位写4，向十位进1",
+   "个位写14，十位不加",
+   "个位写4，十位减1",
+   "个位写8，向十位进1"
+  ],
+  "answer": "0",
+  "explanation": "个位满十要向十位进1，个位写4。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 52-27，个位 2 减 7 不够减，应该怎么办？",
+  "options": [
+   "个位用 7-2=5",
+   "向十位借1，个位算12-7",
+   "十位借1后个位算2+7",
+   "个位写0，十位减1"
+  ],
+  "answer": "1",
+  "explanation": "个位不够减，从十位退1当10再减。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面哪道题计算时不需要进位？",
+  "options": [
+   "27+35",
+   "46+28",
+   "34+25",
+   "58+16"
+  ],
+  "answer": "2",
+  "explanation": "34+25个位4+5=9不满十，不用进位。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "竖式计算加法时，相同数位要对齐。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "竖式要先对齐数位再计算。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 43-18 时，个位 3 减 8 不够减，可以直接用 8-3=5。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "不够减要退位，不能倒着减。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：45+27=______",
+  "options": null,
+  "answer": "72",
+  "explanation": "个位5+7=12进1，十位4+2+1=7。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：63-28=______",
+  "options": null,
+  "answer": "35",
+  "explanation": "个位3减8不够，退1后13-8=5。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：38+46=______",
+  "options": null,
+  "answer": "84",
+  "explanation": "个位8+6=14进1，十位3+4+1=8。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "脱式计算：50-18-16=______",
+  "options": null,
+  "answer": "16",
+  "explanation": "连减从左到右：50-18=32，32-16=16。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在进位加法中，个位相加满十，要向______位进1。",
+  "options": null,
+  "answer": "十|10",
+  "explanation": "满十进1是向十位进1。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有 35 张卡片，小红比小明多 18 张。小红有多少张卡片？",
+  "options": null,
+  "answer": "35+18=53（张），答：小红有53张卡片。",
+  "explanation": "求比一个数多几，用加法。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角有 62 本书，借走 27 本，还剩多少本？",
+  "options": null,
+  "answer": "62-27=35（本），答：还剩35本。",
+  "explanation": "求还剩多少，用减法。",
+  "unit": "五、100以内的笔算加、减法",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明有12个苹果，小红有8个苹果。小明比小红多几个？",
+  "options": [
+   "12+8=20（个）",
+   "12-8=4（个）",
+   "8-12=4（个）",
+   "12-8=20（个）"
+  ],
+  "answer": "1",
+  "explanation": "求多几用大数减小数：12-8=4。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "解决求两数相差几的实际问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小兔有15只，小猴有9只。小猴比小兔少几只？",
+  "options": [
+   "15+9=24（只）",
+   "15-9=6（只）",
+   "9-15=6（只）",
+   "15-9=24（只）"
+  ],
+  "answer": "1",
+  "explanation": "求少几也用减法：15-9=6。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "解决求两数相差几的实际问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "求两数相差几，应该怎样算？",
+  "options": [
+   "把两个数相加",
+   "用大数减小数",
+   "用小数减大数",
+   "把两个数相乘"
+  ],
+  "answer": "1",
+  "explanation": "相差几就是大数减小数。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "解决求两数相差几的实际问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求“谁比谁多几”，就是求两个数相差几。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "多几就是相差几，用减法。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "解决求两数相差几的实际问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求两数相差几，可以把两个数相加。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "相差几要用减法，不能相加。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "解决求两数相差几的实际问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：13-7=______",
+  "options": null,
+  "answer": "6",
+  "explanation": "13减7等于6。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "解决求两数相差几的实际问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：16-9=______",
+  "options": null,
+  "answer": "7",
+  "explanation": "16减9等于7。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "解决求两数相差几的实际问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：18-9=______",
+  "options": null,
+  "answer": "9",
+  "explanation": "18减9等于9。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "解决求两数相差几的实际问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "红气球有14个，蓝气球有6个，红气球比蓝气球多______个。",
+  "options": null,
+  "answer": "8",
+  "explanation": "14-6=8，多8个。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "解决求两数相差几的实际问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "比多少时，要先找准______和______。",
+  "options": null,
+  "answer": "大数|小数",
+  "explanation": "先找准大数和小数，再用大数减小数。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "解决求两数相差几的实际问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "树上有17只小鸟，飞走了8只，树上还剩几只？",
+  "options": null,
+  "answer": "17-8=9（只），答：树上还剩9只。",
+  "explanation": "求还剩几只用减法。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "解决求两数相差几的实际问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小华有13支铅笔，小丽有7支铅笔。小华比小丽多几支？",
+  "options": null,
+  "answer": "13-7=6（支），答：小华比小丽多6支。",
+  "explanation": "求多几用大数减小数。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "解决求两数相差几的实际问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明有8支铅笔，小红比小明多3支。小红有几支铅笔？",
+  "options": [
+   "8-3=5（支）",
+   "8+3=11（支）",
+   "3+3=6（支）",
+   "8-5=3（支）"
+  ],
+  "answer": "1",
+  "explanation": "比8多3，用加法8+3=11。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "求比一个数多（或少）几的数是多少",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小丽有12颗糖，小华比小丽少4颗。小华有几颗糖？",
+  "options": [
+   "12+4=16（颗）",
+   "12-4=8（颗）",
+   "12-8=4（颗）",
+   "4+4=8（颗）"
+  ],
+  "answer": "1",
+  "explanation": "比12少4，用减法12-4=8。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "求比一个数多（或少）几的数是多少",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "“比9多5的数是几？”下面想法正确的是？",
+  "options": [
+   "用减法，9-5=4",
+   "用加法，9+5=14",
+   "用减法，5-9",
+   "用加法，9+5=13"
+  ],
+  "answer": "1",
+  "explanation": "比9多5，用加法9+5=14。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "求比一个数多（或少）几的数是多少",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求比一个数多几的数，要用加法算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "比一个数多几，就是在原数上加几。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "求比一个数多（或少）几的数是多少",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求比15少6的数，要用加法算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "比15少6，应该用减法15-6=9。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "求比一个数多（或少）几的数是多少",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：7+5=______",
+  "options": null,
+  "answer": "12",
+  "explanation": "7加5等于12。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "求比一个数多（或少）几的数是多少",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：14-6=______",
+  "options": null,
+  "answer": "8",
+  "explanation": "14减6等于8。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "求比一个数多（或少）几的数是多少",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：25+18=______",
+  "options": null,
+  "answer": "43",
+  "explanation": "25加18，个位5+8=13，十位2+1+1=4，得43。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "求比一个数多（或少）几的数是多少",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "比10多4的数是______。",
+  "options": null,
+  "answer": "14",
+  "explanation": "比10多4，用加法10+4=14。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "求比一个数多（或少）几的数是多少",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "比16少7的数是______。",
+  "options": null,
+  "answer": "9",
+  "explanation": "比16少7，用减法16-7=9。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "求比一个数多（或少）几的数是多少",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小猴摘了9个桃子，小兔比小猴多摘5个。小兔摘了几个桃子？",
+  "options": null,
+  "answer": "9+5=14（个），答：小兔摘了14个桃子。",
+  "explanation": "比9多5，用加法9+5=14。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "求比一个数多（或少）几的数是多少",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "停车场有15辆车，开走了6辆。现在比原来少了几辆？还剩几辆？",
+  "options": null,
+  "answer": "开走了6辆，就比原来少6辆。15-6=9（辆），答：还剩9辆。",
+  "explanation": "开走6辆就是少6辆，用减法15-6=9。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "求比一个数多（或少）几的数是多少",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明有8本书，小红比小明少3本。小红有多少本？两人一共有多少本？应该怎样解答？",
+  "options": [
+   "先算8-3=5（本），再算8+5=13（本）",
+   "先算8+3=11（本），再算8+11=19（本）",
+   "只算8-3=5（本）就答完了",
+   "先算8+8=16（本），再算16-3=13（本）"
+  ],
+  "answer": "0",
+  "explanation": "第一问求小红的本数，得数5是第二问的条件，再求总数。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "含相差数量关系的连续两问的问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "树上有12只鸟，飞走5只。还剩多少只？又飞来4只，现在有多少只？下面说法正确的是（ ）。",
+  "options": [
+   "第一问的得数7是第二问的条件",
+   "第二问不用第一问的得数，直接用12-5+4",
+   "两问可以合成一个算式，只写一个答语",
+   "第一问算完不用写单位"
+  ],
+  "answer": "0",
+  "explanation": "连续两问要一问一问解答，第一问得数是第二问的条件。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "含相差数量关系的连续两问的问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小华有9颗糖，小丽比小华多4颗。小丽有多少颗？两人一共有多少颗？第二问要用到的条件是（ ）。",
+  "options": [
+   "小华有9颗和小丽有13颗",
+   "小华有9颗和小丽比小华多4颗",
+   "只有小丽比小华多4颗",
+   "只有小华有9颗"
+  ],
+  "answer": "0",
+  "explanation": "第二问求总数，要用第一问算出的13颗和小华的9颗。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "含相差数量关系的连续两问的问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "连续两问的题目，第一问的得数常常是第二问的条件，第二问要用第一问算出的结果。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "连续两问前后相连，第一问得数常作第二问条件。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "含相差数量关系的连续两问的问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "连续两问的题目，可以把两问合成一个算式，只写一个答语。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "两问都要列式、写单位和答语，不能漏答。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "含相差数量关系的连续两问的问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：7+6=______",
+  "options": null,
+  "answer": "13",
+  "explanation": "7加6等于13。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "含相差数量关系的连续两问的问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：15-8=______",
+  "options": null,
+  "answer": "7",
+  "explanation": "15减8等于7。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "含相差数量关系的连续两问的问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：36+27=______",
+  "options": null,
+  "answer": "63",
+  "explanation": "个位6+7=13，向十位进1，十位3+2+1=6。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "含相差数量关系的连续两问的问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：52-18=______",
+  "options": null,
+  "answer": "34",
+  "explanation": "个位2减8不够减，向十位借1，12-8=4，十位4-1=3。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "含相差数量关系的连续两问的问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "连续两问的题目，读题时要先圈出______个问号，再动笔。",
+  "options": null,
+  "answer": "两|2",
+  "explanation": "圈出两个问号，提醒自己一问一问解答。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "含相差数量关系的连续两问的问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "停车场有14辆车，开走6辆。还剩多少辆？又开来5辆，现在有多少辆？请一问一问地解答。",
+  "options": null,
+  "answer": "14-6=8（辆），8+5=13（辆）。答：还剩8辆，现在有13辆。",
+  "explanation": "先求剩下8辆，再用8加5求现在13辆。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "含相差数量关系的连续两问的问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小兔有7个萝卜，小猴比小兔多5个。小猴有多少个？它们一共有多少个？请列式解答。",
+  "options": null,
+  "answer": "7+5=12（个），7+12=19（个）。答：小猴有12个，一共有19个。",
+  "explanation": "先求小猴12个，再用7加12求一共19个。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "含相差数量关系的连续两问的问题",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明有8个苹果，小红有5个苹果。小明比小红多几个？",
+  "options": [
+   "8+5=13（个）",
+   "8-5=3（个）",
+   "5-8=3（个）",
+   "8-5=13（个）"
+  ],
+  "answer": "1",
+  "explanation": "求相差几用减法，8-5=3。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小丽有6朵花，小华比小丽多4朵。小华有几朵花？",
+  "options": [
+   "6-4=2（朵）",
+   "6+4=10（朵）",
+   "6+4=2（朵）",
+   "4-6=2（朵）"
+  ],
+  "answer": "1",
+  "explanation": "比……多几用加法，6+4=10。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小刚有12支笔，小强比小刚少5支。小强有几支笔？",
+  "options": [
+   "12+5=17（支）",
+   "12-5=7（支）",
+   "5+12=17（支）",
+   "12-5=17（支）"
+  ],
+  "answer": "1",
+  "explanation": "比……少几用减法，12-5=7。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求两个数相差多少，要用减法计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "求相差几用减法。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "“比……多几”要用减法计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "比……多几应该用加法。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：9+6=______",
+  "options": null,
+  "answer": "15",
+  "explanation": "9加6等于15。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：23+18=______",
+  "options": null,
+  "answer": "41",
+  "explanation": "23加18等于41。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：45-27=______",
+  "options": null,
+  "answer": "18",
+  "explanation": "45减27等于18。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "小明有10本书，小华有6本书。小明比小华多______本。",
+  "options": null,
+  "answer": "4",
+  "explanation": "求相差几用减法，10-6=4。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小芳有9颗糖，小军比小芳多5颗。小军有几颗糖？",
+  "options": null,
+  "answer": "9+5=14（颗），答：小军有14颗糖。",
+  "explanation": "比……多几用加法。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "树上有15只小鸟，飞走了7只。树上还剩几只？飞走的比剩下的少几只？",
+  "options": null,
+  "answer": "15-7=8（只），答：还剩8只。8-7=1（只），答：飞走的比剩下的少1只。",
+  "explanation": "连续两问按顺序解答，先求剩下再求相差。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "整理和复习",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明买一支笔，标价是2元5角。他付了3元，应找回多少钱？",
+  "options": [
+   "5角",
+   "1元",
+   "1元5角",
+   "2元5角"
+  ],
+  "answer": "0",
+  "explanation": "3元减2元5角，找回5角。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "欢乐购物街",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "买一个本子用了1元8角，买一块橡皮用了8角。一共用了多少钱？",
+  "options": [
+   "1元16角",
+   "2元6角",
+   "2元8角",
+   "9元8角"
+  ],
+  "answer": "1",
+  "explanation": "1元8角加8角是2元6角，元和角不能直接混加。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "欢乐购物街",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小红有5元，想买一块3元5角的橡皮。她付的钱够吗？",
+  "options": [
+   "不够，还差1元5角",
+   "够，正好用完",
+   "够，还剩1元5角",
+   "不够，还差5角"
+  ],
+  "answer": "2",
+  "explanation": "5元减3元5角，还剩1元5角，钱够。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "欢乐购物街",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "购物时先看清商品标价，再算要付多少钱。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "看清标价才能算对要付的钱。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "欢乐购物街",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "算钱时，1元可以直接和1角相加，得2元。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "元和角单位不同，不能直接相加。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "欢乐购物街",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：3元＋4元＝______元",
+  "options": null,
+  "answer": "7",
+  "explanation": "3元加4元等于7元。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "欢乐购物街",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：8元－5元＝______元",
+  "options": null,
+  "answer": "3",
+  "explanation": "8元减5元等于3元。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "欢乐购物街",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：26＋38＝______",
+  "options": null,
+  "answer": "64",
+  "explanation": "个位6加8得14，进1，十位2加3加1得6，结果是64。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "欢乐购物街",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1元＝______角",
+  "options": null,
+  "answer": "10",
+  "explanation": "1元等于10角。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "欢乐购物街",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "买一个面包要2元，付了5元，应找回______元。",
+  "options": null,
+  "answer": "3",
+  "explanation": "5元减2元等于3元。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "欢乐购物街",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小丽买一支笔用了2元，买一个本子用了3元。她一共用了多少钱？",
+  "options": null,
+  "answer": "2＋3＝5（元），答：她一共用了5元。",
+  "explanation": "把两样东西的价钱合起来，用加法。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "欢乐购物街",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小刚有10元，买一本故事书用了6元5角。应找回多少钱？",
+  "options": null,
+  "answer": "10元－6元5角＝3元5角，答：应找回3元5角。",
+  "explanation": "付的钱减用去的钱，就是找回的钱。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "欢乐购物街",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "人民币的单位从大到小排列，正确的是（　）。",
+  "options": [
+   "元、角、分",
+   "分、角、元",
+   "元、分、角",
+   "角、元、分"
+  ],
+  "answer": "0",
+  "explanation": "人民币单位顺序是元、角、分。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "认识人民币-认一认、换一换",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "1张1元可以换（　）张1角。",
+  "options": [
+   "5",
+   "10",
+   "20",
+   "100"
+  ],
+  "answer": "1",
+  "explanation": "1元=10角，所以换10张1角。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "认识人民币-认一认、换一换",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "1元等于（　）分。",
+  "options": [
+   "10",
+   "20",
+   "100",
+   "1000"
+  ],
+  "answer": "2",
+  "explanation": "1元=10角，1角=10分，所以1元=100分。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "认识人民币-认一认、换一换",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "1角=10分，1元=10角。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "元、角、分之间的进率都是10。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "认识人民币-认一认、换一换",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "3元5角就是35元。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "3元5角是3元多5角，不是35元。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "认识人民币-认一认、换一换",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1元=______角",
+  "options": null,
+  "answer": "10",
+  "explanation": "1元可以换10张1角。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "认识人民币-认一认、换一换",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1角=______分",
+  "options": null,
+  "answer": "10",
+  "explanation": "1角可以换10个1分。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "认识人民币-认一认、换一换",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1元=______分",
+  "options": null,
+  "answer": "100",
+  "explanation": "1元=10角=100分。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "认识人民币-认一认、换一换",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "5角=______分",
+  "options": null,
+  "answer": "50",
+  "explanation": "1角=10分，5角就是5个10分。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "认识人民币-认一认、换一换",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：2元+3角=______角",
+  "options": null,
+  "answer": "23",
+  "explanation": "2元=20角，20角+3角=23角。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "认识人民币-认一认、换一换",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有1元，买一支铅笔用了6角，还剩多少角？",
+  "options": null,
+  "answer": "1元=10角，10-6=4（角），答：还剩4角。",
+  "explanation": "先把1元换成10角再减。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "认识人民币-认一认、换一换",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈给小红1张1元和2张1角，一共是多少钱？",
+  "options": null,
+  "answer": "1元=10角，10+2=12（角），答：一共1元2角。",
+  "explanation": "元化角后相加，得1元2角。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "认识人民币-认一认、换一换",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "买一个面包要3元5角，付了5元，应找回多少钱？",
+  "options": [
+   "1元5角",
+   "2元5角",
+   "1元",
+   "2元"
+  ],
+  "answer": "0",
+  "explanation": "5元减3元5角，找回1元5角。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "买卖我做主",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "买一支笔2元，买一块橡皮1元，一共要付多少钱？",
+  "options": [
+   "2元",
+   "3元",
+   "1元",
+   "4元"
+  ],
+  "answer": "1",
+  "explanation": "先把两件商品的价钱相加：2+1=3元。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "买卖我做主",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "算钱时，元和角应该怎样对齐？",
+  "options": [
+   "元对元，角对角",
+   "元对角，角对元",
+   "随便对齐",
+   "只算元不算角"
+  ],
+  "answer": "0",
+  "explanation": "元和角要分别对齐，才能算对。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "买卖我做主",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "买东西时，要先看清价钱再付钱。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "先看价钱再付钱，才不会付错。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "买卖我做主",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "付的钱比价钱少，也要找回差价。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "付的钱比价钱多才找回差价。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "买卖我做主",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：5元－2元＝______",
+  "options": null,
+  "answer": "3元",
+  "explanation": "5元减2元等于3元。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "买卖我做主",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：8角＋4角＝______",
+  "options": null,
+  "answer": "1元2角",
+  "explanation": "8角加4角是12角，就是1元2角。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "买卖我做主",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：3元6角＋2元5角＝______",
+  "options": null,
+  "answer": "6元1角",
+  "explanation": "元对元、角对角相加，满10角进1元。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "买卖我做主",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "买一个本子4元，付了10元，应找回______元。",
+  "options": null,
+  "answer": "6",
+  "explanation": "10元减4元等于6元。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "买卖我做主",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明买一支铅笔2元，一块橡皮1元5角。他付了5元，应找回多少钱？",
+  "options": null,
+  "answer": "2元＋1元5角＝3元5角，5元－3元5角＝1元5角。答：应找回1元5角。",
+  "explanation": "先算总价，再用付的钱减总价。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "买卖我做主",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红买一本练习本3元，一瓶水2元。她付了10元，应找回多少钱？",
+  "options": null,
+  "answer": "3元＋2元＝5元，10元－5元＝5元。答：应找回5元。",
+  "explanation": "先算两件商品总价，再算找回的钱。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "买卖我做主",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明讲题时，第一步应该先说什么？",
+  "options": [
+   "先说得数",
+   "先说算式",
+   "先说条件和问题",
+   "先说自己的想法"
+  ],
+  "answer": "2",
+  "explanation": "讲题要先说清条件和问题。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "讲相差问题时，下面哪句话说得最清楚？",
+  "options": [
+   "苹果比梨多3个",
+   "苹果和梨一共3个",
+   "苹果有3个",
+   "苹果和梨差不多"
+  ],
+  "answer": "0",
+  "explanation": "相差问题要说清谁多谁少。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小红说：“因为小明有8支笔，小丽有5支笔，所以小明比小丽多3支。”这句话用到了什么？",
+  "options": [
+   "因为……所以……",
+   "先……再……",
+   "如果……就……",
+   "一边……一边……"
+  ],
+  "answer": "0",
+  "explanation": "说思路要用“因为……所以……”。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "听别人讲题时，有不明白的地方可以举手提问。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "听别人讲要能补充和提问。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "讲题时声音小一点没关系，只要自己听懂就行。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "讲题声音要响亮、条理要清楚。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：12＋7＝______",
+  "options": null,
+  "answer": "19",
+  "explanation": "12加7等于19。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：23＋45＝______",
+  "options": null,
+  "answer": "68",
+  "explanation": "个位3＋5＝8，十位2＋4＝6，得68。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：56－24＝______",
+  "options": null,
+  "answer": "32",
+  "explanation": "个位6－4＝2，十位5－2＝3，得32。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "讲题时，说完条件和问题后，要说清自己的______。",
+  "options": null,
+  "answer": "思路|想法",
+  "explanation": "讲题要说清思路。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有9个苹果，小红有5个苹果。小明讲题时说：“因为小明有9个，小红有5个，所以小明比小红多几个？”请你帮他算出得数，并写出算式和答句。",
+  "options": null,
+  "answer": "9－5＝4（个），答：小明比小红多4个。",
+  "explanation": "求相差数用减法，9减5得4。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小丽讲题时声音很小，同学听不清。请你告诉她讲题时要注意什么？",
+  "options": null,
+  "answer": "讲题声音要响亮，条理要清楚，先说条件和问题，再说思路和算式。",
+  "explanation": "讲题要声音响亮、条理清楚。",
+  "unit": "六、数量间的加减关系",
+  "lesson": "小讲堂",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "数一数：11、12、13、______、15、16。横线上应填几？",
+  "options": [
+   "14",
+   "15",
+   "13",
+   "17"
+  ],
+  "answer": "0",
+  "explanation": "按顺序数数，13后面是14，不跳数不重复。",
+  "unit": "七、复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "1个十和6个一组成的数是（　）。",
+  "options": [
+   "16",
+   "61",
+   "7",
+   "10"
+  ],
+  "answer": "0",
+  "explanation": "1个十和6个一合起来是16。",
+  "unit": "七、复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算8+5时，用凑十法，先把8凑成10，8要加（　）。",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "8"
+  ],
+  "answer": "0",
+  "explanation": "8加2凑成10，所以从5里分出2。",
+  "unit": "七、复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "比较18和15的大小时，十位都是1，再看个位，8比5大，所以18＞15。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "比较大小先看十位，十位相同再看个位。",
+  "unit": "七、复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算15-8时，可以想8+7=15，所以15-8=7。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "退位减法想加算减，8+7=15，所以15-8=7。",
+  "unit": "七、复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：9+4=______",
+  "options": null,
+  "answer": "13",
+  "explanation": "用凑十法，9加1凑成10，再加3得13。",
+  "unit": "七、复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：13-7=______",
+  "options": null,
+  "answer": "6",
+  "explanation": "想7+6=13，所以13-7=6。",
+  "unit": "七、复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：16+8=______",
+  "options": null,
+  "answer": "24",
+  "explanation": "个位6+8=14，向十位进1，结果是24。",
+  "unit": "七、复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "17里面有______个十和______个一。",
+  "options": null,
+  "answer": "1|7",
+  "explanation": "17由1个十和7个一组成。",
+  "unit": "七、复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "按顺序填数：12、13、______、15、______。",
+  "options": null,
+  "answer": "14|16",
+  "explanation": "按顺序数，13后面是14，15后面是16。",
+  "unit": "七、复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有8支铅笔，妈妈又买来5支。小明现在一共有多少支铅笔？",
+  "options": null,
+  "answer": "8+5=13（支），答：一共有13支铅笔。",
+  "explanation": "求一共多少支，用加法计算。",
+  "unit": "七、复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "树上有15只小鸟，飞走了8只。树上还剩多少只小鸟？",
+  "options": null,
+  "answer": "15-8=7（只），答：树上还剩7只小鸟。",
+  "explanation": "求还剩多少，用减法计算，想加算减。",
+  "unit": "七、复习与关联",
+  "lesson": "数与运算",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "妈妈买了8个苹果，吃了3个，还剩几个？",
+  "options": [
+   "8+3=11（个）",
+   "8-3=5（个）",
+   "8-3=11（个）",
+   "8+3=5（个）"
+  ],
+  "answer": "1",
+  "explanation": "求还剩用减法，8-3=5（个）。",
+  "unit": "七、复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明有5支铅笔，小红比小明多2支。小红有几支？",
+  "options": [
+   "5-2=3（支）",
+   "5+2=7（支）",
+   "5+2=3（支）",
+   "5-2=7（支）"
+  ],
+  "answer": "1",
+  "explanation": "求比一个数多几，用加法，5+2=7（支）。",
+  "unit": "七、复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "大括号下面写着“？个”，上面左边4个、右边3个。求一共几个，应选哪个算式？",
+  "options": [
+   "4-3=1（个）",
+   "4+3=7（个）",
+   "7-4=3（个）",
+   "7-3=4（个）"
+  ],
+  "answer": "1",
+  "explanation": "大括号下问号求总数，用加法，4+3=7（个）。",
+  "unit": "七、复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求“一共”用加法，求“还剩”用减法。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "求一共用加法，求还剩用减法，表述正确。",
+  "unit": "七、复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "已知总数和一部分，求另一部分，要用加法。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "已知总数和一部分，求另一部分用减法。",
+  "unit": "七、复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：6+7=______",
+  "options": null,
+  "answer": "13",
+  "explanation": "6加7等于13。",
+  "unit": "七、复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：24+35=______",
+  "options": null,
+  "answer": "59",
+  "explanation": "个位4+5=9，十位2+3=5，得59。",
+  "unit": "七、复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "树上有12只小鸟，飞走5只，还剩______只。",
+  "options": null,
+  "answer": "7",
+  "explanation": "求还剩用减法，12-5=7（只）。",
+  "unit": "七、复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一共有9个气球，红气球有4个，黄气球有______个。",
+  "options": null,
+  "answer": "5",
+  "explanation": "已知总数和一部分，求另一部分用减法，9-4=5（个）。",
+  "unit": "七、复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "停车场有7辆车，又开来5辆。现在一共有几辆车？",
+  "options": null,
+  "answer": "7+5=12（辆），答：现在一共有12辆车。",
+  "explanation": "求一共用加法，7+5=12（辆）。",
+  "unit": "七、复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小华有10颗糖，给了弟弟3颗。小华还剩几颗糖？",
+  "options": null,
+  "answer": "10-3=7（颗），答：小华还剩7颗糖。",
+  "explanation": "求还剩用减法，10-3=7（颗）。",
+  "unit": "七、复习与关联",
+  "lesson": "数量关系",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面图形中，没有角、能滚动的是（ ）。",
+  "options": [
+   "长方形",
+   "正方形",
+   "三角形",
+   "圆"
+  ],
+  "answer": "3",
+  "explanation": "圆的边是弯的，没有角，能滚动。",
+  "unit": "七、复习与关联",
+  "lesson": "图形的认识",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用4个同样的小正方形，可以拼成（ ）。",
+  "options": [
+   "一个更大的正方形",
+   "一个三角形",
+   "一个圆",
+   "一个长方形"
+  ],
+  "answer": "0",
+  "explanation": "4个同样的小正方形可以拼成更大的正方形。",
+  "unit": "七、复习与关联",
+  "lesson": "图形的认识",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "长方形和正方形都有4条边、4个角。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "长方形和正方形都有4条边、4个角。",
+  "unit": "七、复习与关联",
+  "lesson": "图形的认识",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "三角形的边是弯的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "三角形的3条边都是直的。",
+  "unit": "七、复习与关联",
+  "lesson": "图形的认识",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：7＋8＝______",
+  "options": null,
+  "answer": "15",
+  "explanation": "7加8等于15。",
+  "unit": "七、复习与关联",
+  "lesson": "图形的认识",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：13－6＝______",
+  "options": null,
+  "answer": "7",
+  "explanation": "13减6等于7。",
+  "unit": "七、复习与关联",
+  "lesson": "图形的认识",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：36＋27＝______",
+  "options": null,
+  "answer": "63",
+  "explanation": "36加27，个位6＋7＝13，十位3＋2＋1＝6，得63。",
+  "unit": "七、复习与关联",
+  "lesson": "图形的认识",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "长方形有______条边，有______个角。",
+  "options": null,
+  "answer": "4|4",
+  "explanation": "长方形有4条边、4个角。",
+  "unit": "七、复习与关联",
+  "lesson": "图形的认识",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "三角形有______条边，有______个角。",
+  "options": null,
+  "answer": "3|3",
+  "explanation": "三角形有3条边、3个角。",
+  "unit": "七、复习与关联",
+  "lesson": "图形的认识",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用同样的小正方形拼图形，每行摆3个，摆了3行，一共用了多少个小正方形？",
+  "options": null,
+  "answer": "3×3=9（个），答：一共用了9个小正方形。",
+  "explanation": "每行3个，3行就是3个3，用乘法计算。",
+  "unit": "七、复习与关联",
+  "lesson": "图形的认识",
+  "term": "B"
+ },
+ {
+  "grade": 1,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈买来12个苹果，吃了5个，还剩多少个？",
+  "options": null,
+  "answer": "12－5=7（个），答：还剩7个。",
+  "explanation": "求还剩多少，用减法计算。",
+  "unit": "七、复习与关联",
+  "lesson": "图形的认识",
+  "term": "B"
+ }
+]
