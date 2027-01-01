@@ -1,0 +1,3191 @@
+[
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "早上见到老师，你应该说：",
+  "options": [
+   "Good morning!",
+   "Good night!",
+   "Goodbye!",
+   "Hi!"
+  ],
+  "answer": "0",
+  "explanation": "早上见面用Good morning，Good night是晚上道别。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part A How do we greet friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想介绍自己叫Amy，应该说：",
+  "options": [
+   "I'm my Amy.",
+   "My name Amy.",
+   "I'm Amy.",
+   "What's Amy?"
+  ],
+  "answer": "2",
+  "explanation": "介绍自己用I'm加名字，I'm后不加my。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part A How do we greet friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "别人问你What's your name?，你可以回答：",
+  "options": [
+   "I'm fine.",
+   "My name is Mike.",
+   "Good morning.",
+   "Nice to meet you."
+  ],
+  "answer": "1",
+  "explanation": "问名字用What's your name?，回答My name is...",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part A How do we greet friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "放学和朋友告别，你应该说：",
+  "options": [
+   "Good morning!",
+   "Hello!",
+   "Goodbye!",
+   "Nice to meet you."
+  ],
+  "answer": "2",
+  "explanation": "告别说Goodbye!或Bye!，不说Good morning。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part A How do we greet friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Nice to meet you. 的回答是 Nice to meet you, too.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "Nice to meet you.的标准回答是Nice to meet you, too.",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part A How do we greet friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：早上见面时说 Good night!",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "早上见面说Good morning，Good night用于晚上道别。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part A How do we greet friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：早上好！______ morning!",
+  "options": null,
+  "answer": "Good",
+  "explanation": "Good morning意为早上好，首字母大写。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part A How do we greet friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：你好！______!（首字母大写）",
+  "options": null,
+  "answer": "Hello|Hi",
+  "explanation": "问候语Hello!和Hi!都可以，注意首字母大写。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part A How do we greet friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我叫Sarah。I'm ______.",
+  "options": null,
+  "answer": "Sarah",
+  "explanation": "I'm后直接接名字，不加my。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part A How do we greet friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：再见！______!（首字母大写）",
+  "options": null,
+  "answer": "Goodbye|Bye",
+  "explanation": "告别说Goodbye!或Bye!，首字母大写。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part A How do we greet friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：早上见到朋友，你想问他叫什么名字，请用英语写出问句。",
+  "options": null,
+  "answer": "What's your name?",
+  "explanation": "问名字用What's your name?，首字母大写。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part A How do we greet friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：朋友对你说Nice to meet you.，请用英语写出你的回答。",
+  "options": null,
+  "answer": "Nice to meet you, too.",
+  "explanation": "回答Nice to meet you.要用Nice to meet you, too.",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part A How do we greet friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想和同学一起玩，可以说：",
+  "options": [
+   "Let's play!",
+   "Let's plays!",
+   "Let's playing!",
+   "Let's to play!"
+  ],
+  "answer": "0",
+  "explanation": "Let's 后接动词原形。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part B How can we be a good friend?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想把书分享给朋友，可以说：",
+  "options": [
+   "Let's share the book!",
+   "Let's share book!",
+   "Let's share to the book!",
+   "Let's shares the book!"
+  ],
+  "answer": "0",
+  "explanation": "share 后接物品名词，book 前加 the。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part B How can we be a good friend?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "朋友帮你捡起铅笔，你应该说：",
+  "options": [
+   "Thank you.",
+   "You're welcome.",
+   "Let's share!",
+   "Listen!"
+  ],
+  "answer": "0",
+  "explanation": "别人帮助你要说 Thank you。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part B How can we be a good friend?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想告诉朋友你能帮助他，可以说：",
+  "options": [
+   "I can help you.",
+   "I can help your.",
+   "I can help yours.",
+   "I can help he."
+  ],
+  "answer": "0",
+  "explanation": "help 后接人称代词宾格 you。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part B How can we be a good friend?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We can share the apples.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "We can 后接动词原形 share，句子正确。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part B How can we be a good friend?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Let's listens!",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "Let's 后应接动词原形 listen，不能加 s。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part B How can we be a good friend?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全句子：Let's ______!（分享）",
+  "options": null,
+  "answer": "share",
+  "explanation": "分享是 share，Let's 后接动词原形。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part B How can we be a good friend?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I can help ______ (you).",
+  "options": null,
+  "answer": "you",
+  "explanation": "help 后接人称代词宾格 you。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part B How can we be a good friend?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全单词：f______（朋友）",
+  "options": null,
+  "answer": "friend",
+  "explanation": "朋友是 friend。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part B How can we be a good friend?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：They are good ______ (friend).",
+  "options": null,
+  "answer": "friends",
+  "explanation": "主语 They 是复数，friend 要加 s。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part B How can we be a good friend?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：朋友对你说 Thank you.，你应该怎么回答？",
+  "options": null,
+  "answer": "You're welcome.",
+  "explanation": "回应感谢用 You're welcome。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part B How can we be a good friend?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：can, we, be, friends (.)",
+  "options": null,
+  "answer": "We can be friends.",
+  "explanation": "We can 后接动词原形 be，friends 用复数。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part B How can we be a good friend?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "思维导图的中心主题应该写什么？",
+  "options": [
+   "Making friends",
+   "My family",
+   "My school",
+   "Goodbye"
+  ],
+  "answer": "0",
+  "explanation": "本课思维导图中心主题是 Making friends。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part C Project Make a mind map of making friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "“greet”的意思是：",
+  "options": [
+   "说再见",
+   "打招呼",
+   "分享",
+   "帮助"
+  ],
+  "answer": "1",
+  "explanation": "greet 是打招呼，不是 goodbye。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part C Project Make a mind map of making friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "展示思维导图时，你应该说：",
+  "options": [
+   "This is my mind map.",
+   "This is my book.",
+   "Goodbye!",
+   "I am nine."
+  ],
+  "answer": "0",
+  "explanation": "展示导图时说 This is my mind map.",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part C Project Make a mind map of making friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "思维导图的分支应该用：",
+  "options": [
+   "长句子",
+   "关键词",
+   "数字",
+   "图画"
+  ],
+  "answer": "1",
+  "explanation": "分支用关键词，如 greet、share、help、listen。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part C Project Make a mind map of making friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断：Mind map 是思维导图。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "mind map 是思维导图，两个词分开写。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part C Project Make a mind map of making friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断：Greet 的意思是“说再见”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "greet 是打招呼，不是 goodbye。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part C Project Make a mind map of making friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全单词：g______（打招呼）",
+  "options": null,
+  "answer": "greet",
+  "explanation": "greet 是打招呼的意思。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part C Project Make a mind map of making friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全单词：sh______（分享）",
+  "options": null,
+  "answer": "share",
+  "explanation": "share 是分享的意思。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part C Project Make a mind map of making friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全单词：l______（听）",
+  "options": null,
+  "answer": "listen",
+  "explanation": "listen 是听的意思。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part C Project Make a mind map of making friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：This is my ______ ______.（这是我的思维导图。）",
+  "options": null,
+  "answer": "mind map",
+  "explanation": "mind map 是思维导图，两个词分开写。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part C Project Make a mind map of making friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用英语回答：展示思维导图时，你说什么？",
+  "options": null,
+  "answer": "This is my mind map.",
+  "explanation": "展示导图时说 This is my mind map.",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part C Project Make a mind map of making friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用英语写出一个交朋友的关键词，并配一个简单句子。",
+  "options": null,
+  "answer": "Greet. I greet my friend.",
+  "explanation": "每个分支配一个关键词和简单句子。",
+  "unit": "Unit1 Making friends",
+  "lesson": "Part C Project Make a mind map of making friends?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "“家庭”用英语怎么说？",
+  "options": [
+   "family",
+   "father",
+   "friend",
+   "home"
+  ],
+  "answer": "0",
+  "explanation": "family 意为“家庭”，father 是“爸爸”。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part A Who lives with you?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问“谁和你住一起？”，应该说：",
+  "options": [
+   "Who lives with you?",
+   "Who is your father?",
+   "Where is your family?",
+   "What is your family?"
+  ],
+  "answer": "0",
+  "explanation": "Who lives with you? 是问“谁和你住一起”。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part A Who lives with you?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想介绍“这是我的妈妈”，应该说：",
+  "options": [
+   "This is my mother.",
+   "This my mother.",
+   "This's my mother.",
+   "This is my father."
+  ],
+  "answer": "0",
+  "explanation": "介绍家人用 This is my...，is 不能丢。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part A Who lives with you?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想说“她是我奶奶”，应该说：",
+  "options": [
+   "She is my grandma.",
+   "He is my grandma.",
+   "She is my mother.",
+   "She is my sister."
+  ],
+  "answer": "0",
+  "explanation": "grandma 是奶奶，用 She is my... 介绍。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part A Who lives with you?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This is my grandpa.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "grandpa 是爷爷，This is my... 用法正确。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part A Who lives with you?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This's my sister.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "this is 不能写成 this's，is 不能丢。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part A Who lives with you?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：爸爸 ______",
+  "options": null,
+  "answer": "father",
+  "explanation": "father 意为“爸爸”。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part A Who lives with you?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：奶奶 ______",
+  "options": null,
+  "answer": "grandma",
+  "explanation": "grandma 意为“奶奶”。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part A Who lives with you?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：This ______ my brother.",
+  "options": null,
+  "answer": "is",
+  "explanation": "This is my... 句型中 is 不能丢。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part A Who lives with you?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：这是我的姐姐。This is my ______.",
+  "options": null,
+  "answer": "sister",
+  "explanation": "sister 意为“姐姐/妹妹”。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part A Who lives with you?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用英语回答：Who lives with you?（参考：爸爸、妈妈和我）",
+  "options": null,
+  "answer": "My father, my mother and I live together.",
+  "explanation": "用 Who lives with you? 问，回答谁和你住一起。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part A Who lives with you?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译成英语：这是我的爷爷。",
+  "options": null,
+  "answer": "This is my grandpa.",
+  "explanation": "grandpa 是爷爷，用 This is my... 介绍。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part A Who lives with you?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的单词：I have two ______ in my family.",
+  "options": [
+   "family",
+   "familys",
+   "families",
+   "familyes"
+  ],
+  "answer": "2",
+  "explanation": "family 的复数是 families，变 y 为 i 加 es。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part B How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How are families different? —______",
+  "options": [
+   "We have big and small families.",
+   "We are families.",
+   "We like families.",
+   "We have family."
+  ],
+  "answer": "0",
+  "explanation": "问家庭有何不同，可用 We have... 回答。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part B How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My family is big. We have ______, ______ and ______.",
+  "options": [
+   "aunt; uncle; cousin",
+   "father; mother; sister",
+   "grandpa; grandma; cousin",
+   "uncle; aunt; brother"
+  ],
+  "answer": "0",
+  "explanation": "aunt、uncle、cousin 是常见亲戚称呼。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part B How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Does your family have grandparents? —Yes, ______.",
+  "options": [
+   "we have",
+   "we do",
+   "we are",
+   "we has"
+  ],
+  "answer": "1",
+  "explanation": "Does 提问用 do 回答，Yes, we do.",
+  "unit": "Unit2 Different families",
+  "lesson": "Part B How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：My family has a big family.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "My family has... 后接家庭成员，不接 family。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part B How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Some families have grandparents, and some don't.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "有的家庭有祖父母同住，有的没有。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part B How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I have two ______ (family).",
+  "options": null,
+  "answer": "families",
+  "explanation": "family 变复数，y 变 i 加 es。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part B How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：My family is ______ (大的).",
+  "options": null,
+  "answer": "big",
+  "explanation": "big family 表示大家庭。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part B How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：My aunt's son is my ______ (表兄弟).",
+  "options": null,
+  "answer": "cousin",
+  "explanation": "cousin 表示堂/表兄弟姐妹。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part B How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：We ______ (有) a small family.",
+  "options": null,
+  "answer": "have",
+  "explanation": "We have... 表示我们有……。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part B How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：families / are / How / different / ?",
+  "options": null,
+  "answer": "How are families different?",
+  "explanation": "问家庭有何不同，用 How are families different?",
+  "unit": "Unit2 Different families",
+  "lesson": "Part B How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我的家庭有一个叔叔和一个阿姨。",
+  "options": null,
+  "answer": "My family has an uncle and an aunt.",
+  "explanation": "My family has... 表示我的家庭有……。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part B How are families different?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "“家谱”用英语怎么说？",
+  "options": [
+   "family tree",
+   "family card",
+   "family book",
+   "family photo"
+  ],
+  "answer": "0",
+  "explanation": "family tree 是“家谱”，不是“家庭树”。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part C Project Make a family tree",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "家谱从上到下，最上面一层是 ______。",
+  "options": [
+   "grandpa and grandma",
+   "father and mother",
+   "brother and sister",
+   "me"
+  ],
+  "answer": "0",
+  "explanation": "家谱从上到下：祖父母、父母、自己。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part C Project Make a family tree",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "介绍家谱时，应该说：",
+  "options": [
+   "This is my family tree.",
+   "These is my family tree.",
+   "This are my family tree.",
+   "These are my family tree."
+  ],
+  "answer": "0",
+  "explanation": "介绍家谱用 This is my family tree.",
+  "unit": "Unit2 Different families",
+  "lesson": "Part C Project Make a family tree",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "介绍一位家人，正确的句子是：",
+  "options": [
+   "This is my mother.",
+   "These is my mother.",
+   "This are my mother.",
+   "These are my mother."
+  ],
+  "answer": "0",
+  "explanation": "介绍家人用 This is my...，不用 These is。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part C Project Make a family tree",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This is my family tree.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "介绍家谱用 This is my family tree.，句子正确。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part C Project Make a family tree",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：These is my grandpa.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "介绍家人用 This is my...，不用 These is。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part C Project Make a family tree",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：家谱 family ______",
+  "options": null,
+  "answer": "tree",
+  "explanation": "family tree 是“家谱”。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part C Project Make a family tree",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：祖父 ______",
+  "options": null,
+  "answer": "grandpa",
+  "explanation": "grandpa 是“祖父”。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part C Project Make a family tree",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：母亲 ______",
+  "options": null,
+  "answer": "mother",
+  "explanation": "mother 是“母亲”。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part C Project Make a family tree",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：This ______ (be) my family tree.",
+  "options": null,
+  "answer": "is",
+  "explanation": "介绍家谱用 This is my family tree.",
+  "unit": "Unit2 Different families",
+  "lesson": "Part C Project Make a family tree",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / This / family / my / tree / .",
+  "options": null,
+  "answer": "This is my family tree.",
+  "explanation": "介绍家谱用 This is my family tree.",
+  "unit": "Unit2 Different families",
+  "lesson": "Part C Project Make a family tree",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：这是我的哥哥。",
+  "options": null,
+  "answer": "This is my brother.",
+  "explanation": "介绍家人用 This is my...，brother 是“哥哥”。",
+  "unit": "Unit2 Different families",
+  "lesson": "Part C Project Make a family tree",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出属于宠物的单词。",
+  "options": [
+   "cat",
+   "tiger",
+   "lion",
+   "panda"
+  ],
+  "answer": "0",
+  "explanation": "cat 是宠物，tiger、lion、panda 是野生动物。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part A What pets do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What pets do you know? —______",
+  "options": [
+   "I know a cat.",
+   "I have a cat.",
+   "It is a cat.",
+   "I like a cat."
+  ],
+  "answer": "0",
+  "explanation": "问句问知道哪些宠物，用 I know... 回答。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part A What pets do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I ______ a dog.",
+  "options": [
+   "have",
+   "has",
+   "am",
+   "is"
+  ],
+  "answer": "0",
+  "explanation": "主语 I 后用 have，表示“有”。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part A What pets do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的句子。",
+  "options": [
+   "I have a cat.",
+   "I have an cat.",
+   "I has a cat.",
+   "I have cat."
+  ],
+  "answer": "0",
+  "explanation": "cat 前用 a，have 不加 s，且单数前要有 a。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part A What pets do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I have a bird.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "bird 是宠物，a bird 正确，have 不加 s。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part A What pets do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I have an dog.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "dog 前用 a，不用 an。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part A What pets do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：宠物 ______",
+  "options": null,
+  "answer": "pet",
+  "explanation": "pet 表示“宠物”。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part A What pets do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I have two ______ (cat).",
+  "options": null,
+  "answer": "cats",
+  "explanation": "cat 的复数是 cats。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part A What pets do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I have three ______ (fish).",
+  "options": null,
+  "answer": "fish",
+  "explanation": "fish 的复数常为 fish。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part A What pets do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：I ______ a cat.（我有）",
+  "options": null,
+  "answer": "have",
+  "explanation": "have 表示“有”，主语 I 后用 have。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part A What pets do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问 What pets do you know? 请用 I know... 回答一种宠物。",
+  "options": null,
+  "answer": "I know a cat.|I know a dog.|I know a fish.|I know a bird.",
+  "explanation": "问句问知道哪些宠物，用 I know... 回答。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part A What pets do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：have, I, a, dog",
+  "options": null,
+  "answer": "I have a dog.",
+  "explanation": "主语 I 后接 have，a dog 表示一只狗。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part A What pets do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 wild animal 意思相符的一项。",
+  "options": [
+   "a pet cat",
+   "a tiger",
+   "a toy bear",
+   "a school bag"
+  ],
+  "answer": "1",
+  "explanation": "tiger 是野生动物，wild animal 指野生动物。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part B What wild animals do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What wild animals do you know? —______",
+  "options": [
+   "I like pandas.",
+   "Yes, I do.",
+   "It's a panda.",
+   "I know lions and tigers."
+  ],
+  "answer": "3",
+  "explanation": "问句问知道哪些野生动物，应回答动物名称。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part B What wild animals do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I like ______.",
+  "options": [
+   "panda",
+   "a panda",
+   "pandas",
+   "pandaes"
+  ],
+  "answer": "2",
+  "explanation": "like 后表示一类动物时名词用复数 pandas。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part B What wild animals do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的短语。",
+  "options": [
+   "a elephant",
+   "an elephant",
+   "a lions",
+   "an pandas"
+  ],
+  "answer": "1",
+  "explanation": "elephant 以元音音素开头，前面用 an。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part B What wild animals do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Pandas are wild animals.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "panda 是野生动物，句子正确。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part B What wild animals do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：A lion is a pet.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "lion 是野生动物，不是宠物。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part B What wild animals do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：熊猫 ______",
+  "options": null,
+  "answer": "panda",
+  "explanation": "熊猫的英文是 panda。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part B What wild animals do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I like ______ (panda).",
+  "options": null,
+  "answer": "pandas",
+  "explanation": "like 后名词用复数，panda 的复数是 pandas。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part B What wild animals do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "填上正确的冠词：______ elephant",
+  "options": null,
+  "answer": "an",
+  "explanation": "elephant 以元音音素开头，用 an。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part B What wild animals do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I know ______ (狮子).",
+  "options": null,
+  "answer": "lions|a lion",
+  "explanation": "lion 的复数是 lions，也可用 a lion。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part B What wild animals do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 What wild animals do you know? 请用英文回答你知道的两种野生动物。",
+  "options": null,
+  "answer": "I know lions and pandas.",
+  "explanation": "问句问知道哪些野生动物，用 I know... 回答。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part B What wild animals do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我喜欢熊猫。",
+  "options": null,
+  "answer": "I like pandas.",
+  "explanation": "like 后表示一类动物时名词用复数 pandas。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part B What wild animals do you know?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想说“这是一只老虎”，应该怎么说？",
+  "options": [
+   "This is a tiger.",
+   "This is tiger.",
+   "This a tiger.",
+   "This is an tiger."
+  ],
+  "answer": "0",
+  "explanation": "介绍动物用 This is a... 句型，tiger 前要加 a。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part C Project Make an animal picture book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "“图画书”的英文是哪个？",
+  "options": [
+   "picture book",
+   "book picture",
+   "animal book",
+   "story book"
+  ],
+  "answer": "0",
+  "explanation": "picture book 是图画书，每页画一种动物。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part C Project Make an animal picture book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "给长颈鹿配图时，要画清楚它的哪个特征？",
+  "options": [
+   "脖子长",
+   "耳朵短",
+   "尾巴长",
+   "嘴巴小"
+  ],
+  "answer": "0",
+  "explanation": "长颈鹿的特征是脖子长，配图要画清楚。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part C Project Make an animal picture book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "制作动物图画书的正确步骤是？",
+  "options": [
+   "选动物、画图、写句子、装订",
+   "装订、画图、选动物、写句子",
+   "画图、装订、选动物、写句子",
+   "写句子、选动物、装订、画图"
+  ],
+  "answer": "0",
+  "explanation": "制作步骤是选动物、画图、写句子、装订。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part C Project Make an animal picture book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This is a panda.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "This is a... 句型正确，panda 拼写正确。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part C Project Make an animal picture book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：My Animal Book 是图画书的封面书名。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "封面要写书名，如 My Animal Book。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part C Project Make an animal picture book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：老虎 ______",
+  "options": null,
+  "answer": "tiger",
+  "explanation": "老虎的英文是 tiger，拼写要正确。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part C Project Make an animal picture book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：This is ______ tiger.（填 a 或 an）",
+  "options": null,
+  "answer": "a",
+  "explanation": "tiger 以辅音音素开头，前面用 a。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part C Project Make an animal picture book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：This is ______ elephant.（填 a 或 an）",
+  "options": null,
+  "answer": "an",
+  "explanation": "elephant 以元音音素开头，前面用 an。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part C Project Make an animal picture book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用 This is a... 句型介绍熊猫，写一个英文句子。",
+  "options": null,
+  "answer": "This is a panda.",
+  "explanation": "介绍动物用 This is a... 句型，panda 拼写正确。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part C Project Make an animal picture book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "你的动物图画书封面要写书名，请写出英文书名。",
+  "options": null,
+  "answer": "My Animal Book",
+  "explanation": "封面写书名，如 My Animal Book。",
+  "unit": "Unit3 Amazing animals",
+  "lesson": "Part C Project Make an animal picture book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“植物”对应的单词。",
+  "options": [
+   "plant",
+   "get",
+   "from",
+   "fruit"
+  ],
+  "answer": "0",
+  "explanation": "plant 是“植物”，get 是“得到”。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part A What do we get from plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What do we get from plants? —______",
+  "options": [
+   "We get apples from plants.",
+   "We get plants from apples.",
+   "We get from plants apples.",
+   "We get apples plants from."
+  ],
+  "answer": "0",
+  "explanation": "句型是 We get ... from plants.，from 不能漏。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part A What do we get from plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "下面哪个单词不是水果？",
+  "options": [
+   "apple",
+   "banana",
+   "orange",
+   "plant"
+  ],
+  "answer": "3",
+  "explanation": "apple、banana、orange 是水果，plant 是植物。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part A What do we get from plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "We get wood ______ trees.",
+  "options": [
+   "to",
+   "from",
+   "in",
+   "at"
+  ],
+  "answer": "1",
+  "explanation": "from 表示“从……来”，木材来自树木。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part A What do we get from plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We get bananas from plants.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "香蕉是水果，来自植物，句子正确。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part A What do we get from plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We get plants from apples.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "应是 We get apples from plants.，顺序不能颠倒。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part A What do we get from plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：植物 p______",
+  "options": null,
+  "answer": "lant",
+  "explanation": "plant 意为“植物”，注意拼写。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part A What do we get from plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We get oranges ______ (from) plants.",
+  "options": null,
+  "answer": "from",
+  "explanation": "from 表示“从……来”，不能漏掉。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part A What do we get from plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：We get ______ from plants.（苹果）",
+  "options": null,
+  "answer": "apples|apple",
+  "explanation": "apple 是水果类单词，来自植物。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part A What do we get from plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全问句：What do we ______ from plants?（得到）",
+  "options": null,
+  "answer": "get",
+  "explanation": "get 表示“得到”，What do we get 问得到什么。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part A What do we get from plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：get / we / from / oranges / plants",
+  "options": null,
+  "answer": "We get oranges from plants.",
+  "explanation": "按 We get ... from plants. 句型排列。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part A What do we get from plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我们从植物得到香蕉。",
+  "options": null,
+  "answer": "We get bananas from plants.",
+  "explanation": "用 We get ... from plants. 句型，banana 用复数。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part A What do we get from plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子。",
+  "options": [
+   "We can water plants.",
+   "We can water the plants.",
+   "We can waters the plants.",
+   "We can watering the plants."
+  ],
+  "answer": "1",
+  "explanation": "water the plants 中要加 the，can 后接动词原形。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part B How can we help plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How can we help plants? —______",
+  "options": [
+   "We can plant trees.",
+   "We can plants trees.",
+   "We can planting trees.",
+   "We can to plant trees."
+  ],
+  "answer": "0",
+  "explanation": "can 后接动词原形，plant trees 表示种树。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part B How can we help plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Plants need ______.",
+  "options": [
+   "a sun",
+   "suns",
+   "sun",
+   "the suns"
+  ],
+  "answer": "2",
+  "explanation": "sun 表示阳光时用 sun，plants need sun 是固定表达。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part B How can we help plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "“水”在句子 I drink ______. 中应选哪个词？",
+  "options": [
+   "water",
+   "waters",
+   "watering",
+   "watered"
+  ],
+  "answer": "0",
+  "explanation": "water 作名词是“水”，这里用原形 water。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part B How can we help plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We can water the plants.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "can 后接动词原形，water the plants 表达正确。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part B How can we help plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Plants need suns.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "表示阳光用 sun，不用复数 suns。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part B How can we help plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：帮助 ______",
+  "options": null,
+  "answer": "help",
+  "explanation": "help 是“帮助”，本课重点词汇。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part B How can we help plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We can ______ (water) the plants.",
+  "options": null,
+  "answer": "water",
+  "explanation": "can 后接动词原形，water 作动词是“浇水”。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part B How can we help plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：植物需要阳光。Plants need ______.",
+  "options": null,
+  "answer": "sun",
+  "explanation": "sun 是太阳，plants need sun 表示植物需要阳光。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part B How can we help plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We can ______ (plant) trees.",
+  "options": null,
+  "answer": "plant",
+  "explanation": "can 后接动词原形，plant 作动词是“种植”。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part B How can we help plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问 How can we help plants? 请用 We can... 回答。",
+  "options": null,
+  "answer": "We can water the plants.",
+  "explanation": "用 We can water the plants. 回答怎样帮助植物。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part B How can we help plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：can, we, the, water, plants",
+  "options": null,
+  "answer": "We can water the plants.",
+  "explanation": "can 后接动词原形，water the plants 要加 the。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part B How can we help plants?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "“纸花园”的英文是 ______。",
+  "options": [
+   "paper garden",
+   "paper flower",
+   "garden paper",
+   "paper tree"
+  ],
+  "answer": "0",
+  "explanation": "paper 是“纸”，garden 是“花园”，paper garden 是“纸花园”。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part C Project Make a paper garden",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想说“这是我的纸花园。”，应该说：",
+  "options": [
+   "This is my paper garden.",
+   "This is a paper garden.",
+   "That is my paper garden.",
+   "It is my garden paper."
+  ],
+  "answer": "0",
+  "explanation": "介绍自己的作品用 This is my paper garden.",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part C Project Make a paper garden",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "剪纸时，老师会说：______",
+  "options": [
+   "Cut with care.",
+   "Draw with care.",
+   "Glue with care.",
+   "Make with care."
+  ],
+  "answer": "0",
+  "explanation": "cut 是“剪”，剪纸要小心，用 Cut with care.",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part C Project Make a paper garden",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想说“画一朵花”，应该说：",
+  "options": [
+   "draw a flower",
+   "cut a flower",
+   "glue a flower",
+   "make a flower"
+  ],
+  "answer": "0",
+  "explanation": "draw 是“画”，draw a flower 是“画一朵花”。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part C Project Make a paper garden",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This is my paper garden.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "该句正确，用于介绍自己的纸花园作品。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part C Project Make a paper garden",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Glue is “剪刀”.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "glue 是“胶水”，“剪刀”是 scissors。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part C Project Make a paper garden",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：纸 ______",
+  "options": null,
+  "answer": "paper",
+  "explanation": "paper 是“纸”，是本课重点单词。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part C Project Make a paper garden",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：制作 ______",
+  "options": null,
+  "answer": "make",
+  "explanation": "make 是“制作”，Make a ... 表示制作某物。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part C Project Make a paper garden",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：剪 ______",
+  "options": null,
+  "answer": "cut",
+  "explanation": "cut 是“剪”，剪纸时要注意安全。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part C Project Make a paper garden",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：胶水 ______",
+  "options": null,
+  "answer": "glue",
+  "explanation": "glue 是“胶水”，粘贴时不要弄脏手。",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part C Project Make a paper garden",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / This / garden / my / paper / .",
+  "options": null,
+  "answer": "This is my paper garden.",
+  "explanation": "介绍作品用 This is my paper garden.",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part C Project Make a paper garden",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想向同学介绍你的纸花园，请用英语说一句话。",
+  "options": null,
+  "answer": "This is my paper garden.",
+  "explanation": "介绍自己的作品用 This is my paper garden.",
+  "unit": "Unit4 Plants around us",
+  "lesson": "Part C Project Make a paper garden",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 red 意思相同的颜色。",
+  "options": [
+   "红色",
+   "黄色",
+   "蓝色",
+   "绿色"
+  ],
+  "answer": "0",
+  "explanation": "red 是“红色”，要会认读颜色词。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part A What colours do you see?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What colour is it? —______",
+  "options": [
+   "It's yellow.",
+   "It yellow.",
+   "It's a yellow.",
+   "Yellow it's."
+  ],
+  "answer": "0",
+  "explanation": "问颜色用 What colour，回答用 It's + 颜色词。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part A What colours do you see?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的问句：你想问“它是什么颜色？”",
+  "options": [
+   "What's colour is it?",
+   "What colour is it?",
+   "What colour it is?",
+   "What is colour?"
+  ],
+  "answer": "1",
+  "explanation": "问颜色用 What colour，不用 What's colour。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part A What colours do you see?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What colour do you see? —I see ______.",
+  "options": [
+   "red and blue",
+   "red and a blue",
+   "a red and blue",
+   "red or blue"
+  ],
+  "answer": "0",
+  "explanation": "I see red and blue. 中 and 连接颜色，颜色词前不加 a。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part A What colours do you see?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It's green.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "It's 后接颜色词，句子正确。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part A What colours do you see?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：What's colour is it?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "问颜色用 What colour，不用 What's colour。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part A What colours do you see?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：黄色 ______",
+  "options": null,
+  "answer": "yellow",
+  "explanation": "yellow 是“黄色”，要会认读和拼写。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part A What colours do you see?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：It's ______ (blue).",
+  "options": null,
+  "answer": "blue",
+  "explanation": "It's 后直接接颜色词，不能漏掉 s。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part A What colours do you see?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：I see red ______ blue.",
+  "options": null,
+  "answer": "and",
+  "explanation": "and 连接两个颜色词。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part A What colours do you see?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：它是绿色的。It's ______.",
+  "options": null,
+  "answer": "green",
+  "explanation": "green 是“绿色”，It's 后接颜色词。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part A What colours do you see?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用 What colour is it? 和 It's red. 写一组问答。",
+  "options": null,
+  "answer": "What colour is it? It's red.",
+  "explanation": "问颜色用 What colour，回答用 It's + 颜色词。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part A What colours do you see?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我看见红色和蓝色。",
+  "options": null,
+  "answer": "I see red and blue.",
+  "explanation": "I see red and blue. 中 and 连接颜色。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part A What colours do you see?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "红灯亮了，我们应该怎么做？",
+  "options": [
+   "Stop.",
+   "Go.",
+   "Wait.",
+   "Run."
+  ],
+  "answer": "0",
+  "explanation": "红灯停，交通灯 red 表示 stop。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part B How do colours help us?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What colour is the apple? —______",
+  "options": [
+   "It's red.",
+   "They're red.",
+   "It's a red.",
+   "Red is."
+  ],
+  "answer": "0",
+  "explanation": "问单数物品颜色用 It's + 颜色。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part B How do colours help us?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出颜色词位置正确的一项。",
+  "options": [
+   "a apple red",
+   "red a apple",
+   "a red apple",
+   "apple a red"
+  ],
+  "answer": "2",
+  "explanation": "颜色词作形容词放在名词前，如 red apple。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part B How do colours help us?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What colour is the traffic light? —It's ______.",
+  "options": [
+   "green",
+   "blue",
+   "red",
+   "yellow"
+  ],
+  "answer": "0",
+  "explanation": "本课交通灯 green 表示行，It's green.",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part B How do colours help us?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The traffic light is green. We can go.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "绿灯行，green 表示可以走。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part B How do colours help us?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：A red light means go.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "红灯表示停，不是行。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part B How do colours help us?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：蓝色 b______",
+  "options": null,
+  "answer": "lue",
+  "explanation": "blue 表示蓝色，注意与 green 区分。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part B How do colours help us?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：This is a ______ apple. (red)",
+  "options": null,
+  "answer": "red",
+  "explanation": "颜色词作形容词放在名词前。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part B How do colours help us?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：红灯停。______ light means stop.",
+  "options": null,
+  "answer": "Red",
+  "explanation": "红灯用 red light 表示。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part B How do colours help us?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：别人问 What colour is the banana? 请用完整句子回答。",
+  "options": null,
+  "answer": "It's yellow.",
+  "explanation": "问单数物品颜色，用 It's + 颜色回答。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part B How do colours help us?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：红灯停，绿灯行。",
+  "options": null,
+  "answer": "Red light means stop. Green light means go.",
+  "explanation": "交通灯 red 停、green 行。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part B How do colours help us?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想介绍翻翻书的一页是红色，应该说：",
+  "options": [
+   "This is red.",
+   "This is blue.",
+   "I like red.",
+   "It is a red."
+  ],
+  "answer": "0",
+  "explanation": "介绍颜色用 This is red.，表示“这是红色”。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part C Project Make a colour flip book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "下面哪个颜色词拼写正确？",
+  "options": [
+   "yelow",
+   "yello",
+   "yellow",
+   "yellwo"
+  ],
+  "answer": "2",
+  "explanation": "yellow 的拼写是 y-e-l-l-o-w，注意两个 l。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part C Project Make a colour flip book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想表达“我喜欢紫色”，应该说：",
+  "options": [
+   "I like purple.",
+   "This is purple.",
+   "I see purple.",
+   "Purple is this."
+  ],
+  "answer": "0",
+  "explanation": "表达喜好用 I like purple.，表示“我喜欢紫色”。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part C Project Make a colour flip book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "制作翻翻书时，图片是一根香蕉，这一页应该配哪个颜色词？",
+  "options": [
+   "purple",
+   "yellow",
+   "blue",
+   "green"
+  ],
+  "answer": "1",
+  "explanation": "香蕉是黄色的，图片与颜色词要对应，应配 yellow。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part C Project Make a colour flip book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This is purple. 表示“这是紫色”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "This is purple. 正是介绍紫色的句子，表述正确。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part C Project Make a colour flip book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I like red. 表示“这是红色”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "I like red. 表示“我喜欢红色”，不是“这是红色”。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part C Project Make a colour flip book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：黄色 y______",
+  "options": null,
+  "answer": "ellow",
+  "explanation": "黄色是 yellow，首字母 y 已给出，补 ellow。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part C Project Make a colour flip book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：紫色 p______",
+  "options": null,
+  "answer": "urple",
+  "explanation": "紫色是 purple，首字母 p 已给出，补 urple。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part C Project Make a colour flip book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：This is ______ (red).",
+  "options": null,
+  "answer": "red",
+  "explanation": "This is 后直接接颜色词 red，形式不变。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part C Project Make a colour flip book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：I ______ green. 我喜欢绿色。",
+  "options": null,
+  "answer": "like",
+  "explanation": "表达喜好用 I like green.，填 like。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part C Project Make a colour flip book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / This / yellow / .",
+  "options": null,
+  "answer": "This is yellow.",
+  "explanation": "按 This is + 颜色词的顺序组成句子。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part C Project Make a colour flip book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想向同学介绍翻翻书这一页是蓝色，请用英文说一句话。",
+  "options": null,
+  "answer": "This is blue.",
+  "explanation": "介绍颜色用 This is blue.，符合本课功能句。",
+  "unit": "Unit5 The colourful world",
+  "lesson": "Part C Project Make a colour flip book",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出拼写正确的数字“三”。",
+  "options": [
+   "three",
+   "thre",
+   "tree",
+   "theree"
+  ],
+  "answer": "0",
+  "explanation": "数字3的正确拼写是three。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part A When do we use numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How many apples? —______",
+  "options": [
+   "I have five apples.",
+   "I have five apple.",
+   "I have a five apples.",
+   "I have apple five."
+  ],
+  "answer": "0",
+  "explanation": "How many后接复数，回答用I have five apples。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part A When do we use numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出拼写正确的数字“五”。",
+  "options": [
+   "five",
+   "fiv",
+   "fife",
+   "fivve"
+  ],
+  "answer": "0",
+  "explanation": "数字5的正确拼写是five。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part A When do we use numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How many books are there? —______",
+  "options": [
+   "There are six books.",
+   "There are six book.",
+   "There is six books.",
+   "There are a six books."
+  ],
+  "answer": "0",
+  "explanation": "There are后接复数名词，数字前不加a。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part A When do we use numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：How many apples do you have?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "How many后接可数名词复数apples，句子正确。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part A When do we use numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I have a five books.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "数字前不加a，应说I have five books。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part A When do we use numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：三 ______",
+  "options": null,
+  "answer": "three",
+  "explanation": "数字3的英文拼写是three。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part A When do we use numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：How many ______ (apple) do you have?",
+  "options": null,
+  "answer": "apples",
+  "explanation": "How many后接可数名词复数apples。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part A When do we use numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：五 ______",
+  "options": null,
+  "answer": "five",
+  "explanation": "数字5的英文拼写是five。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part A When do we use numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：There are ______ (7) books on the desk.",
+  "options": null,
+  "answer": "seven",
+  "explanation": "数字7的英文是seven。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part A When do we use numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：老师问“How many pencils do you have?”，你有6支铅笔，请用英文回答。",
+  "options": null,
+  "answer": "I have six pencils.",
+  "explanation": "回答数量用I have加数字和名词复数。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part A When do we use numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：many, how, books, there, are (?)",
+  "options": null,
+  "answer": "How many books are there?",
+  "explanation": "How many后接复数名词books，构成询问数量的句子。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part A When do we use numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问同学几岁，应该说：",
+  "options": [
+   "How many are you?",
+   "How old are you?",
+   "How are you?",
+   "What's your number?"
+  ],
+  "answer": "1",
+  "explanation": "问年龄用 How old are you?，不用 How many。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part B How useful are numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How old are you? —______",
+  "options": [
+   "I'm nine years old.",
+   "I'm nine year old.",
+   "I'm nine old.",
+   "I'm nine years."
+  ],
+  "answer": "0",
+  "explanation": "years old 中 year 要加 s，I'm nine years old. 正确。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part B How useful are numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "电话号码 138 应该读作：",
+  "options": [
+   "one hundred and thirty-eight",
+   "one-three-eight",
+   "thirteen-eight",
+   "one thirty-eight"
+  ],
+  "answer": "1",
+  "explanation": "电话号码要逐个读数字，读作 one-three-eight。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part B How useful are numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "现在是七点整，应该说：",
+  "options": [
+   "It's seven.",
+   "It's seven o'clock.",
+   "It's seven years old.",
+   "It's seven clock."
+  ],
+  "answer": "1",
+  "explanation": "整点时间用 It's seven o'clock.，要加 o'clock。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part B How useful are numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I'm eight years old.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "years old 中 year 加 s，句子正确。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part B How useful are numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：How many are you?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "问年龄应该用 How old are you?，不用 How many。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part B How useful are numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我九岁了。I'm nine ______ old.",
+  "options": null,
+  "answer": "years",
+  "explanation": "years old 中 year 要加 s。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part B How useful are numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I'm ten ______ (year) old.",
+  "options": null,
+  "answer": "years",
+  "explanation": "years old 中 year 要加 s。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part B How useful are numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：现在是八点整。It's eight ______.",
+  "options": null,
+  "answer": "o'clock",
+  "explanation": "整点时间要加 o'clock。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part B How useful are numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "电话号码 256 逐个读，读作 two-______-six。",
+  "options": null,
+  "answer": "five",
+  "explanation": "电话号码逐个读数字，5 读作 five。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part B How useful are numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 How old are you?，你九岁，请用完整英文回答。",
+  "options": null,
+  "answer": "I'm nine years old.",
+  "explanation": "回答年龄用 I'm ... years old.，year 要加 s。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part B How useful are numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：old / you / how / are / ?",
+  "options": null,
+  "answer": "How old are you?",
+  "explanation": "问年龄用 How old are you?，注意首字母大写和问号。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part B How useful are numbers?",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "给朋友写生日贺卡，开头应该写：",
+  "options": [
+   "Happy Birthday!",
+   "Happy birthday!",
+   "happy birthday!",
+   "HAPPY BIRTHDAY!"
+  ],
+  "answer": "1",
+  "explanation": "贺卡祝福语首字母大写，其余小写，写作 Happy birthday!",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part C Project Make a birthday card",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想告诉别人“我九岁”，应该说：",
+  "options": [
+   "I'm nine.",
+   "I'm nin.",
+   "I'm nine year.",
+   "I'm nine old."
+  ],
+  "answer": "0",
+  "explanation": "写年龄用 I'm nine. 或 I'm nine years old.，nine 拼写正确。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part C Project Make a birthday card",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "贺卡上写“五月一日”，正确的是：",
+  "options": [
+   "May 1th",
+   "May 1st",
+   "May one",
+   "May first 1"
+  ],
+  "answer": "1",
+  "explanation": "日期用序数词，五月一日写作 May 1st。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part C Project Make a birthday card",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "贺卡结尾署名，应该写：",
+  "options": [
+   "To: Amy",
+   "From: Amy",
+   "Amy To",
+   "Happy Amy"
+  ],
+  "answer": "1",
+  "explanation": "署名用 From:，收卡人用 To:，所以写 From: Amy。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part C Project Make a birthday card",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Happy birthday!",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "生日祝福语首字母大写，其余小写，句子正确。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part C Project Make a birthday card",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I'm nien years old.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "nine 不能写成 nien，拼写错误。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part C Project Make a birthday card",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我九岁。I'm ______.",
+  "options": null,
+  "answer": "nine",
+  "explanation": "年龄用 nine 表示九，拼写为 n-i-n-e。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part C Project Make a birthday card",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全贺卡祝福语：H______ birthday!（首字母已给）",
+  "options": null,
+  "answer": "appy|Happy",
+  "explanation": "生日祝福语 Happy birthday! 首字母大写。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part C Project Make a birthday card",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "贺卡上写“五月一日”：May ______",
+  "options": null,
+  "answer": "1st",
+  "explanation": "日期用序数词，五月一日写作 May 1st。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part C Project Make a birthday card",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全署名：______: Amy（表示来自）",
+  "options": null,
+  "answer": "From|from",
+  "explanation": "署名用 From:，表示来自某人。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part C Project Make a birthday card",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：朋友过生日，你想祝他生日快乐，请写出英文句子。",
+  "options": null,
+  "answer": "Happy birthday!",
+  "explanation": "生日祝福语为 Happy birthday!，首字母大写。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part C Project Make a birthday card",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我九岁。",
+  "options": null,
+  "answer": "I'm nine.|I'm nine years old.",
+  "explanation": "写年龄用 I'm nine. 或 I'm nine years old.。",
+  "unit": "Unit6 Useful numbers",
+  "lesson": "Part C Project Make a birthday card",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想向同学介绍你的朋友Amy，应该说：",
+  "options": [
+   "This is my friend name Amy.",
+   "This is Amy.",
+   "Amy is this.",
+   "My name is Amy."
+  ],
+  "answer": "1",
+  "explanation": "介绍他人用This is...，不能加name。",
+  "unit": "Revision Being a good guest",
+  "lesson": "Revision Being a good guest 复习",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "别人对你说Nice to meet you.，你应该回答：",
+  "options": [
+   "Nice to meet you, too.",
+   "Goodbye.",
+   "What's your name?",
+   "Good morning."
+  ],
+  "answer": "0",
+  "explanation": "别人说Nice to meet you，要回Nice to meet you, too。",
+  "unit": "Revision Being a good guest",
+  "lesson": "Revision Being a good guest 复习",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "放学回家，你和同学告别，应该说：",
+  "options": [
+   "Good night.",
+   "Good morning.",
+   "Bye.",
+   "Hello."
+  ],
+  "answer": "2",
+  "explanation": "告别说Bye/Goodbye，Good night睡前才用。",
+  "unit": "Revision Being a good guest",
+  "lesson": "Revision Being a good guest 复习",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Hi, I'm Mike.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "Hi是常用问候语，句子正确。",
+  "unit": "Revision Being a good guest",
+  "lesson": "Revision Being a good guest 复习",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This is my friend name Lily.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "介绍他人用This is Lily.，不能说friend name。",
+  "unit": "Revision Being a good guest",
+  "lesson": "Revision Being a good guest 复习",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：—What's your name? —My ______ is Chen Jie.",
+  "options": null,
+  "answer": "name",
+  "explanation": "询问姓名用What's your name?回答My name is...",
+  "unit": "Revision Being a good guest",
+  "lesson": "Revision Being a good guest 复习",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：—Nice to meet you. —Nice to meet you, ______.",
+  "options": null,
+  "answer": "too",
+  "explanation": "回应Nice to meet you要用too。",
+  "unit": "Revision Being a good guest",
+  "lesson": "Revision Being a good guest 复习",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：早上见面说Good ______.",
+  "options": null,
+  "answer": "morning",
+  "explanation": "早上问候用Good morning。",
+  "unit": "Revision Being a good guest",
+  "lesson": "Revision Being a good guest 复习",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：Miss Wang is my ______.（老师）",
+  "options": null,
+  "answer": "teacher",
+  "explanation": "Miss后接姓，Miss Wang是王老师。",
+  "unit": "Revision Being a good guest",
+  "lesson": "Revision Being a good guest 复习",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你What's your name?，请用My name is...回答（用你自己的英文名）。",
+  "options": null,
+  "answer": "My name is Li Ming.",
+  "explanation": "询问姓名用What's your name?回答My name is...",
+  "unit": "Revision Being a good guest",
+  "lesson": "Revision Being a good guest 复习",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你第一次见到新朋友，对他说Nice to meet you.，他应该怎么回答？",
+  "options": null,
+  "answer": "Nice to meet you, too.",
+  "explanation": "别人说Nice to meet you，要回Nice to meet you, too。",
+  "unit": "Revision Being a good guest",
+  "lesson": "Revision Being a good guest 复习",
+  "term": "A"
+ }
+]

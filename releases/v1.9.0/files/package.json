@@ -1,0 +1,17 @@
+{
+  "name": "study-gate",
+  "version": "1.9.0",
+  "releaseDate": "2027-01-02",
+  "private": true,
+  "description": "学习任务解锁游戏时长 —— 本地离线家长管控系统",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "enforce": "node src/index.js --enforce",
+    "test": "node --test test/",
+    "seed": "node src/index.js --seed-only"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

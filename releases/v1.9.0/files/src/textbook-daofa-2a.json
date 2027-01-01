@@ -1,0 +1,2871 @@
+[
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "假期里，下面哪种作息安排最合适？",
+  "options": [
+   "晚上玩到很晚，早上睡到中午",
+   "早睡早起，按时吃饭和休息",
+   "白天睡觉，晚上看电视",
+   "想什么时候睡就什么时候睡"
+  ],
+  "answer": "1",
+  "explanation": "假期也要作息有规律，早睡早起身体好。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第1课 假期有收获",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "制定假期计划时，怎样安排才合理？",
+  "options": [
+   "只安排玩耍，不安排学习",
+   "只安排学习，不安排玩耍",
+   "学习和玩耍都安排，时间分配合理",
+   "计划定得越满越好，不用休息"
+  ],
+  "answer": "2",
+  "explanation": "假期计划要合理，做到学习玩耍两不误。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第1课 假期有收获",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "外出游玩时，有陌生人说带你去找爸爸妈妈，你应该怎么做？",
+  "options": [
+   "马上跟着他走",
+   "先跟他走，路上再问",
+   "不跟他走，站在原地等或找工作人员帮忙",
+   "把家里的地址告诉他"
+  ],
+  "answer": "2",
+  "explanation": "外出游玩不跟陌生人走，遇到情况要找可靠的人帮忙。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第1课 假期有收获",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "假期里，下面哪件事是二年级同学能帮家人做的家务？",
+  "options": [
+   "自己整理书包和房间",
+   "独自用煤气灶炒菜",
+   "爬到高处擦窗户",
+   "搬很重的家具"
+  ],
+  "answer": "0",
+  "explanation": "帮家人做力所能及的家务，安全又合适。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第1课 假期有收获",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "假期快结束了，下面哪种做法最好？",
+  "options": [
+   "继续熬夜玩耍，作业开学再说",
+   "把作业拖到最后一天赶写",
+   "提前收心，按时完成作业",
+   "作业不写，等老师提醒"
+  ],
+  "answer": "2",
+  "explanation": "假期结束要收心，按时完成作业。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第1课 假期有收获",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "假期里可以想睡就睡、想玩就玩，不用管作息时间。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "假期作息也要有规律，早睡早起身体好。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第1课 假期有收获",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "假期里帮家人扫地、摆碗筷，是力所能及的家务。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "做力所能及的家务是爱家人的表现。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第1课 假期有收获",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "外出游玩时，陌生人给的东西可以随便吃。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "外出游玩讲安全，不吃陌生人给的东西。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第1课 假期有收获",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "假期里的收获可以记录下来，开学后和同学分享。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "记录假期收获并与同学分享，是很好的习惯。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第1课 假期有收获",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "假期作息要有规律，做到早睡______，身体好。",
+  "options": null,
+  "answer": "早起",
+  "explanation": "早睡早起是假期有规律作息的要求。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第1课 假期有收获",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "假期计划要合理，学习______两不误。",
+  "options": null,
+  "answer": "玩耍",
+  "explanation": "假期计划要合理，学习和玩耍都要安排好。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第1课 假期有收获",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "假期里，你打算怎样安排自己的学习和玩耍？请说一说。",
+  "options": null,
+  "answer": "先定好计划，每天按时完成作业，再安排玩耍和运动，做到学习玩耍两不误。",
+  "explanation": "合理计划能让假期学习玩耍两不误。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第1课 假期有收获",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "每年的教师节是哪一天？",
+  "options": [
+   "9月1日",
+   "9月10日",
+   "10月1日",
+   "6月1日"
+  ],
+  "answer": "1",
+  "explanation": "教师节是每年9月10日。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第2课 教师节快乐",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "教师节是谁的节日？",
+  "options": [
+   "医生的节日",
+   "老师的节日",
+   "警察的节日",
+   "农民的节日"
+  ],
+  "answer": "1",
+  "explanation": "教师节是老师的节日，要尊敬老师。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第2课 教师节快乐",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "早晨到校见到老师，你应该怎么做？",
+  "options": [
+   "低头快步走过去",
+   "主动向老师问好",
+   "等老师先和自己打招呼",
+   "装作没看见"
+  ],
+  "answer": "1",
+  "explanation": "见到老师要主动问好，说话有礼貌。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第2课 教师节快乐",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "上课时，怎样做才是对老师最好的尊重？",
+  "options": [
+   "认真听讲，积极思考",
+   "偷偷看课外书",
+   "和同桌小声聊天",
+   "趴在桌上休息"
+  ],
+  "answer": "0",
+  "explanation": "上课认真听讲，是对老师最好的尊重。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第2课 教师节快乐",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "教师节到了，小明想表达对老师的祝福，下面哪种做法最合适？",
+  "options": [
+   "送给老师很贵重的礼物",
+   "请老师吃一顿大餐",
+   "真诚地说一句祝福的话",
+   "让爸爸妈妈给老师送钱"
+  ],
+  "answer": "2",
+  "explanation": "送老师祝福要真诚，不必送贵重礼物。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第2课 教师节快乐",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "教师节是每年9月10日。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "教师节是每年9月10日。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第2课 教师节快乐",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "教师节送给老师的礼物越贵重，越能表示尊敬。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "祝福要真诚，不必送贵重礼物。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第2课 教师节快乐",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "老师每天备课、批改作业很辛苦，我们要懂得感恩。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "老师辛苦付出，要懂得感恩。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第2课 教师节快乐",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "上课时和同桌说话，只要声音小，就不算不尊重老师。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "上课认真听讲才是对老师最好的尊重。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第2课 教师节快乐",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "教师节是每年的______。",
+  "options": null,
+  "answer": "9月10日|九月十日",
+  "explanation": "教师节是每年9月10日。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第2课 教师节快乐",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "见到老师要主动______，说话有礼貌。",
+  "options": null,
+  "answer": "问好",
+  "explanation": "见到老师主动问好，说话有礼貌。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第2课 教师节快乐",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "教师节快到了，你想对老师说一句什么祝福的话？请写下来。",
+  "options": null,
+  "answer": "老师，您辛苦了！谢谢您教我们知识，祝您教师节快乐，身体健康！",
+  "explanation": "祝福要真诚，表达对老师的感恩。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第2课 教师节快乐",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "中秋节是农历的哪一天？",
+  "options": [
+   "八月十五",
+   "正月十五",
+   "五月初五",
+   "九月初九"
+  ],
+  "answer": "0",
+  "explanation": "中秋节是农历八月十五。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第3课 团团圆圆过中秋",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "中秋节时，人们常常会做什么？",
+  "options": [
+   "赏月、吃月饼",
+   "贴春联、放鞭炮",
+   "吃粽子、赛龙舟",
+   "登高、插茱萸"
+  ],
+  "answer": "0",
+  "explanation": "赏月、吃月饼是中秋习俗。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第3课 团团圆圆过中秋",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "月饼是圆圆的，它象征着什么？",
+  "options": [
+   "团团圆圆",
+   "长长久久",
+   "平平安安",
+   "年年有余"
+  ],
+  "answer": "0",
+  "explanation": "月饼圆圆的，象征团团圆圆。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第3课 团团圆圆过中秋",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "中秋传说中，飞到月亮上的是谁？",
+  "options": [
+   "嫦娥",
+   "牛郎",
+   "织女",
+   "夸父"
+  ],
+  "answer": "0",
+  "explanation": "中秋传说有嫦娥奔月。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第3课 团团圆圆过中秋",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "中秋晚上，小明想一个人到外面赏月，他应该怎么做？",
+  "options": [
+   "告诉家人，和家人一起赏月",
+   "自己悄悄出去",
+   "叫上同学去远处",
+   "不告诉任何人"
+  ],
+  "answer": "0",
+  "explanation": "赏月时要注意安全，不独自外出。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第3课 团团圆圆过中秋",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "中秋节是家人团聚的节日，我们要珍惜亲情。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "中秋是团圆节，要珍惜亲情。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第3课 团团圆圆过中秋",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "中秋传说中有“玉兔捣药”的故事。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "中秋传说有玉兔捣药。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第3课 团团圆圆过中秋",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "中秋节是农历正月十五。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "中秋节是农历八月十五。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第3课 团团圆圆过中秋",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "中秋赏月时，可以独自跑到很远的地方去。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "赏月要注意安全，不独自外出。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第3课 团团圆圆过中秋",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "中秋节是农历______。",
+  "options": null,
+  "answer": "八月十五",
+  "explanation": "中秋节是农历八月十五。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第3课 团团圆圆过中秋",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "中秋传说中有嫦娥奔月和______的故事。",
+  "options": null,
+  "answer": "玉兔捣药",
+  "explanation": "中秋传说有嫦娥奔月、玉兔捣药。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第3课 团团圆圆过中秋",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "中秋节晚上，你想和家人一起赏月，你会怎样做？请写一写。",
+  "options": null,
+  "answer": "我会和家人一起在安全的地方赏月，不独自外出，还会一起吃月饼，感受团圆的快乐。",
+  "explanation": "赏月要安全，和家人团圆。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第3课 团团圆圆过中秋",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "国庆节是每年的哪一天？",
+  "options": [
+   "10月1日",
+   "5月1日",
+   "6月1日",
+   "1月1日"
+  ],
+  "answer": "0",
+  "explanation": "国庆节是每年10月1日。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第4课 欢欢喜喜庆国庆",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "国庆节是祖国妈妈的生日，我们应该怎样表达祝福？",
+  "options": [
+   "大声说“祖国妈妈生日快乐”",
+   "把国旗当作玩具玩",
+   "唱国歌时随便说话",
+   "在国旗上画画"
+  ],
+  "answer": "0",
+  "explanation": "爱祖国可以从祝福祖国做起。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第4课 欢欢喜喜庆国庆",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "升国旗时，我们应该怎么做？",
+  "options": [
+   "立正、敬礼",
+   "边跑边看",
+   "坐着不动",
+   "和同学聊天"
+  ],
+  "answer": "0",
+  "explanation": "升国旗要立正敬礼。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第4课 欢欢喜喜庆国庆",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "唱国歌时，正确的做法是？",
+  "options": [
+   "肃立，认真唱",
+   "小声哼着玩",
+   "边唱边打闹",
+   "只张嘴不出声"
+  ],
+  "answer": "0",
+  "explanation": "唱国歌要肃立。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第4课 欢欢喜喜庆国庆",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "国庆节放假外出游玩，下面哪种做法最安全？",
+  "options": [
+   "跟紧大人，不乱跑",
+   "自己跑到远处玩",
+   "和陌生人走",
+   "在马路上追跑"
+  ],
+  "answer": "0",
+  "explanation": "外出游玩要注意安全，跟紧大人。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第4课 欢欢喜喜庆国庆",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "国庆节是祖国妈妈的生日。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "国庆节是祖国妈妈的生日。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第4课 欢欢喜喜庆国庆",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "升国旗时可以一边敬礼一边和同学说话。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "升国旗要立正敬礼，不能说话。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第4课 欢欢喜喜庆国庆",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "我国的国旗是五星红旗。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "国旗是五星红旗。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第4课 欢欢喜喜庆国庆",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "唱国歌时可以坐着随便唱。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "唱国歌要肃立。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第4课 欢欢喜喜庆国庆",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "我国的国歌是《______》。",
+  "options": null,
+  "answer": "义勇军进行曲",
+  "explanation": "国歌是《义勇军进行曲》。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第4课 欢欢喜喜庆国庆",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "升国旗时，我们要立正、______。",
+  "options": null,
+  "answer": "敬礼",
+  "explanation": "升国旗要立正敬礼。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第4课 欢欢喜喜庆国庆",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "国庆节放假，你和家人外出游玩，应该怎样注意安全？",
+  "options": null,
+  "answer": "跟紧大人，不到危险的地方玩，不跟陌生人走，过马路看红绿灯。",
+  "explanation": "外出游玩要注意安全，跟紧大人。",
+  "unit": "第一单元 过好节假日",
+  "lesson": "第4课 欢欢喜喜庆国庆",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "我们班的班主任是（ ）。",
+  "options": [
+   "王老师",
+   "李老师",
+   "张老师",
+   "刘老师"
+  ],
+  "answer": "0",
+  "explanation": "班主任是王老师，要记住老师的姓名。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第5课 这是我们班",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "我们班一共有（ ）名同学。",
+  "options": [
+   "30",
+   "35",
+   "40",
+   "45"
+  ],
+  "answer": "1",
+  "explanation": "班级人数是35人，要清楚自己班的人数。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第5课 这是我们班",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "我们班的班级口号是（ ）。",
+  "options": [
+   "团结友爱，快乐成长",
+   "好好学习，天天向上",
+   "我运动，我健康",
+   "文明守纪，勤奋学习"
+  ],
+  "answer": "0",
+  "explanation": "班级口号是“团结友爱，快乐成长”，要牢记。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第5课 这是我们班",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下面哪一项是我们班的共同优点？（ ）",
+  "options": [
+   "爱劳动",
+   "爱打架",
+   "爱迟到",
+   "爱乱扔垃圾"
+  ],
+  "answer": "0",
+  "explanation": "爱劳动是班级的共同优点，其他是不良行为。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第5课 这是我们班",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "班级是我们共同的家，我们应该（ ）。",
+  "options": [
+   "爱护班级的桌椅",
+   "在课桌上乱涂乱画",
+   "把垃圾扔在教室角落",
+   "值日时偷懒"
+  ],
+  "answer": "0",
+  "explanation": "班级是共同的家，要爱护公物，保持整洁。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第5课 这是我们班",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "“我们班”和“我”是一样的，都只代表自己。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "“我们班”代表集体，“我”代表个人，两者不同。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第5课 这是我们班",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "班级是我们共同的家，我们要爱护它。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "班级是共同的家，爱护班级是每个人的责任。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第5课 这是我们班",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "介绍自己时，只要说出名字就可以了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "介绍自己还要说出在班级中的角色，如值日生等。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第5课 这是我们班",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "我们班的特色是“人人爱阅读”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "班级特色是人人爱阅读，这是我们的共同优点。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第5课 这是我们班",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "我们班的班训是“______”。",
+  "options": null,
+  "answer": "团结勤奋|团结、勤奋",
+  "explanation": "班训是“团结勤奋”，要记住内容。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第5课 这是我们班",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "我是班级的______，负责擦黑板。",
+  "options": null,
+  "answer": "值日生",
+  "explanation": "在班级中担任值日生，要明确自己的角色。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第5课 这是我们班",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "向新同学介绍自己时，你应该说些什么？",
+  "options": null,
+  "answer": "说出自己的名字，并介绍在班级中的角色，比如我是值日生，负责擦黑板。",
+  "explanation": "介绍自己要说名字和班级角色，让同学了解你。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第5课 这是我们班",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "上课铃响了，我们应该怎么做？",
+  "options": [
+   "继续和同桌说笑",
+   "马上坐好，准备上课",
+   "慢慢收拾书包",
+   "跑到操场上玩"
+  ],
+  "answer": "1",
+  "explanation": "上课铃响后要立即坐好，这是上课的基本规则。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第6课 班级生活有规则",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "课间在教室里，下面哪种做法是对的？",
+  "options": [
+   "在课桌间追逐打闹",
+   "大声喊叫比谁声音大",
+   "轻声慢步，不打扰别人",
+   "把同学的文具藏起来"
+  ],
+  "answer": "2",
+  "explanation": "课间要轻声慢步，不打扰他人，维护班级秩序。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第6课 班级生活有规则",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "排队做操时，小明想插到队伍前面，你应该怎么说？",
+  "options": [
+   "快点插，别让人看见",
+   "插队没关系，反正很快",
+   "请按顺序排队，大家都一样",
+   "你插我也插，一起插"
+  ],
+  "answer": "2",
+  "explanation": "规则面前人人平等，排队要按顺序，不能插队。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第6课 班级生活有规则",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "班级规则是谁制定的？",
+  "options": [
+   "只有班长一个人",
+   "老师一个人说了算",
+   "全班同学共同商量制定",
+   "谁成绩好谁说了算"
+  ],
+  "answer": "2",
+  "explanation": "班级规则是大家共同制定的，人人都要遵守。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第6课 班级生活有规则",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "有同学在教室里乱扔纸屑，这样做会怎样？",
+  "options": [
+   "只影响他自己，和别人无关",
+   "让教室变脏，影响全班同学",
+   "说明他很有个性，值得学习",
+   "纸屑会自己跑回垃圾桶"
+  ],
+  "answer": "1",
+  "explanation": "违反规则会影响他人和集体，破坏班级环境。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第6课 班级生活有规则",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "班级规则是大家一起制定的，所以每个人都要遵守。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "规则由大家共同制定，人人都要遵守。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第6课 班级生活有规则",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "班长是班干部，可以不遵守班级规则。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "规则面前人人平等，班干部也要遵守规则。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第6课 班级生活有规则",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "上课时认真听讲、举手发言，是应该做的行为。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "认真听讲、举手发言符合上课规则，是应该做的。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第6课 班级生活有规则",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "课间在走廊上追跑打闹，只要没撞到人就没事。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "课间追跑打闹容易影响他人安全，是不应该做的。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第6课 班级生活有规则",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "班级规则是大家共同______的，所以人人都要遵守。",
+  "options": null,
+  "answer": "制定",
+  "explanation": "班级规则由全班同学共同商量制定。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第6课 班级生活有规则",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "规则的作用是维护班级的______，让大家学习生活更有序。",
+  "options": null,
+  "answer": "秩序",
+  "explanation": "规则能维护班级秩序，让班级生活更有序。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第6课 班级生活有规则",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "下课了，有同学在教室里大声喊叫、追跑打闹，你会怎么做？请说说理由。",
+  "options": null,
+  "answer": "我会劝他轻声慢步，不要追跑打闹，因为这样会影响其他同学休息，也容易撞伤别人，破坏班级秩序。",
+  "explanation": "劝阻不守规则的行为，说明规则能维护班级秩序。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第6课 班级生活有规则",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "值日生小明的任务不包括下面哪一项？",
+  "options": [
+   "扫地",
+   "擦桌子",
+   "关灯",
+   "批改作业"
+  ],
+  "answer": "3",
+  "explanation": "值日生职责是扫地、擦桌、关灯，批改作业是老师的事。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第7课 我是班级值日生",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "轮到小丽值日，她早上应该怎么做？",
+  "options": [
+   "等同学来叫再去",
+   "按时到岗，认真做值日",
+   "先玩一会儿再打扫",
+   "让别人替自己做"
+  ],
+  "answer": "1",
+  "explanation": "值日要按时到岗，认真负责。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第7课 我是班级值日生",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "值日结束后，值日生应该做什么？",
+  "options": [
+   "马上跑出去玩",
+   "检查整理教室再离开",
+   "把工具随便一放",
+   "等明天再说"
+  ],
+  "answer": "1",
+  "explanation": "值日结束后要检查整理教室。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第7课 我是班级值日生",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "关于值日，下面想法正确的是哪一项？",
+  "options": [
+   "值日是为大家服务，很有意义",
+   "值日太麻烦，是负担",
+   "值日只是做给老师看",
+   "值日做不做都一样"
+  ],
+  "answer": "0",
+  "explanation": "值日是为大家服务，不是负担。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第7课 我是班级值日生",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下面哪件事是值日生要做、普通同学不用做的？",
+  "options": [
+   "认真听讲",
+   "按时完成作业",
+   "按分工表完成值日任务",
+   "课间文明休息"
+  ],
+  "answer": "2",
+  "explanation": "值日生要按分工表完成值日任务，这是额外责任。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第7课 我是班级值日生",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "值日生只要扫完地就可以走了，不用检查教室。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "值日结束后要检查整理教室再离开。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第7课 我是班级值日生",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "值日分工表上的任务和顺序，值日生要记清楚。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "要记住分工表上的任务和顺序。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第7课 我是班级值日生",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "值日是为大家服务，不是负担。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "懂得值日是为大家服务，不是负担。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第7课 我是班级值日生",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "普通同学可以代替值日生关灯、擦桌子，值日生不用做。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "值日生要分清自己的责任，认真完成值日任务。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第7课 我是班级值日生",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "值日生的职责有扫地、擦桌和______。",
+  "options": null,
+  "answer": "关灯",
+  "explanation": "值日生职责包括扫地、擦桌、关灯。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第7课 我是班级值日生",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "值日生要按______表上的任务和顺序做值日。",
+  "options": null,
+  "answer": "分工",
+  "explanation": "要记住值日分工表上的任务和顺序。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第7课 我是班级值日生",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "轮到你值日，你会怎么做？请写出两点做法。",
+  "options": null,
+  "answer": "我会按时到岗，按分工表认真扫地、擦桌、关灯；值日结束后检查整理教室再离开。",
+  "explanation": "值日要按时到岗、认真负责并检查整理。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第7课 我是班级值日生",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "班级要出一期黑板报，下面哪种做法是为班级作贡献？",
+  "options": [
+   "主动报名帮忙画图画字",
+   "等别人都做完了再去看",
+   "只关心自己的作业写没写",
+   "让同学替自己完成任务"
+  ],
+  "answer": "0",
+  "explanation": "主动参与班级事务，就是为班级作贡献。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第8课 我为班级作贡献",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "小明每天按时完成作业、认真值日，这说明了什么？",
+  "options": [
+   "做好自己的事也是为班级作贡献",
+   "只有帮别人做事才算作贡献",
+   "自己的事和班级没有关系",
+   "值日可以随便应付一下"
+  ],
+  "answer": "0",
+  "explanation": "把自己的事做好，也是在为班级添光彩。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第8课 我为班级作贡献",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "运动会上，班级接力赛需要大家参加，正确的做法是：",
+  "options": [
+   "积极报名，为班级出力",
+   "躲在一边看热闹",
+   "说自己不会就不参加",
+   "只给好朋友加油"
+  ],
+  "answer": "0",
+  "explanation": "参加班级活动要积极出力，共同争取荣誉。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第8课 我为班级作贡献",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "同学小红忘带彩笔，正着急画画，你应该：",
+  "options": [
+   "把自己的彩笔借给她用",
+   "装作没看见走开",
+   "笑她粗心大意",
+   "让她自己想办法"
+  ],
+  "answer": "0",
+  "explanation": "关心同学、帮助他人也是一种贡献。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第8课 我为班级作贡献",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下面哪种想法是真正“为班级”？",
+  "options": [
+   "为了让班级更整洁，主动捡起地上的纸",
+   "为了得到老师表扬才打扫卫生",
+   "为了自己不被批评才交作业",
+   "为了让同学羡慕自己才帮忙"
+  ],
+  "answer": "0",
+  "explanation": "为班级着想是真心付出，不是只为自己。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第8课 我为班级作贡献",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "为班级作贡献的方式有很多种，做好自己的事也是其中一种。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "做好自己的事同样是为班级作贡献。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第8课 我为班级作贡献",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "班级的荣誉只要靠几个能干的同学去争取就行了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "班级荣誉需要每个人共同争取。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第8课 我为班级作贡献",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "同学遇到困难时，主动关心和帮助他，也是为班级作贡献。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "关心同学、帮助他人是贡献。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第8课 我为班级作贡献",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "参加班级活动时，只要人到了就行，不用出力。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "参加班级活动要积极出力。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第8课 我为班级作贡献",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "班级的荣誉需要______共同争取。",
+  "options": null,
+  "answer": "每个人|大家",
+  "explanation": "班级荣誉靠每个人共同努力。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第8课 我为班级作贡献",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "做好______的事，也是为班级作贡献。",
+  "options": null,
+  "answer": "自己",
+  "explanation": "把自己的事做好就是为班级作贡献。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第8课 我为班级作贡献",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "班级大扫除时，你可以怎样为班级作贡献？请写出一种做法和理由。",
+  "options": null,
+  "answer": "我可以主动擦桌子、扫地，把教室打扫干净，让同学们在整洁的环境里学习，这就是为班级作贡献。",
+  "explanation": "主动参加班级劳动，就是为班级作贡献。",
+  "unit": "第二单元 我爱我们班",
+  "lesson": "第8课 我为班级作贡献",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "家乡的山水指的是什么？",
+  "options": [
+   "家乡的山、河、湖等自然景物",
+   "家乡的楼房和街道",
+   "家乡的公园和游乐场",
+   "家乡的商店和学校"
+  ],
+  "answer": "0",
+  "explanation": "家乡的山水指家乡的山、河、湖等自然景物。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第9课 我爱家乡山和水",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下面哪一处是家乡的山水？",
+  "options": [
+   "长江",
+   "教室",
+   "书包",
+   "操场"
+  ],
+  "answer": "0",
+  "explanation": "长江是家乡的河流，属于山水。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第9课 我爱家乡山和水",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "看到有人往河里倒脏水，我们应该怎么做？",
+  "options": [
+   "跟着一起倒",
+   "假装没看见",
+   "劝他不要倒，并告诉大人",
+   "觉得好玩拍手笑"
+  ],
+  "answer": "2",
+  "explanation": "不往河里倒脏水，要爱护家乡山水。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第9课 我爱家乡山和水",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "去家乡的山上玩，下面哪种做法是对的？",
+  "options": [
+   "在树上刻自己的名字",
+   "把垃圾扔进垃圾桶",
+   "在石头上乱涂乱画",
+   "摘花折树枝"
+  ],
+  "answer": "1",
+  "explanation": "山水美在自然，不能乱刻乱画，垃圾要扔进垃圾桶。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第9课 我爱家乡山和水",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "向同学介绍家乡的泰山，下面哪种说法最清楚？",
+  "options": [
+   "泰山很美",
+   "泰山在山东省泰安市",
+   "泰山很高",
+   "泰山有很多树"
+  ],
+  "answer": "1",
+  "explanation": "介绍家乡山水时要说清它在哪里。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第9课 我爱家乡山和水",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "家乡的山水养育了我们，我们要爱护它。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "家乡山水养育我们，要爱护不污染。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第9课 我爱家乡山和水",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "往河里倒脏水没关系，河水会自己变干净。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "不能往河里倒脏水，会污染家乡的河水。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第9课 我爱家乡山和水",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "在景区的石头上刻字留念是爱护山水的表现。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "山水美在自然，不能乱刻乱画。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第9课 我爱家乡山和水",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "不乱扔垃圾是保护家乡山水的好行为。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "不乱扔垃圾能保护家乡山水。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第9课 我爱家乡山和水",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "家乡的山水指家乡的山、河、______等自然景物。",
+  "options": null,
+  "answer": "湖",
+  "explanation": "家乡的山水包括山、河、湖等自然景物。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第9课 我爱家乡山和水",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "保护家乡的河水，我们不能往河里倒______。",
+  "options": null,
+  "answer": "脏水|污水",
+  "explanation": "不往河里倒脏水是爱护家乡山水的做法。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第9课 我爱家乡山和水",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "小明去家乡的湖边玩，看到湖边有垃圾，他应该怎么做？为什么？",
+  "options": null,
+  "answer": "他应该把垃圾捡起来扔进垃圾桶，并劝别人不乱扔垃圾。因为家乡山水养育我们，要爱护不污染。",
+  "explanation": "爱护家乡山水，不乱扔垃圾，不污染湖水。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第9课 我爱家乡山和水",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下面哪一项属于家乡的物产？",
+  "options": [
+   "家乡出产的苹果",
+   "商店里卖的玩具",
+   "外地运来的大米",
+   "电视里看到的风景"
+  ],
+  "answer": "0",
+  "explanation": "物产是家乡出产的农产品和特产。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第10课 家乡物产养育我",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "小明的家乡盛产红枣，这主要和什么有关？",
+  "options": [
+   "当地的气候和土地",
+   "学校的课程安排",
+   "小朋友的喜好",
+   "电视节目的介绍"
+  ],
+  "answer": "0",
+  "explanation": "特产与当地气候、土地有关。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第10课 家乡物产养育我",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "吃饭时，碗里还剩一些米饭，正确的做法是？",
+  "options": [
+   "把剩下的米饭倒掉",
+   "把米饭吃干净，不浪费",
+   "把米饭藏起来",
+   "把米饭留给别人倒掉"
+  ],
+  "answer": "1",
+  "explanation": "要珍惜粮食，不浪费物产。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第10课 家乡物产养育我",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "家乡的橘子被运到外地卖，这样做的好处是？",
+  "options": [
+   "让橘子变少",
+   "帮助家乡农民增加收入",
+   "让橘子坏得更快",
+   "让外地人吃不到橘子"
+  ],
+  "answer": "1",
+  "explanation": "家乡物产运到外地，可以帮助增收。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第10课 家乡物产养育我",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "我们吃到的粮食和水果，是哪里来的？",
+  "options": [
+   "农民辛勤劳动种出来的",
+   "从天上掉下来的",
+   "商店凭空变出来的",
+   "小朋友随手捡来的"
+  ],
+  "answer": "0",
+  "explanation": "物产是农民辛勤劳动换来的。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第10课 家乡物产养育我",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "家乡出产的农产品和特产，都叫作物产。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "物产就是家乡出产的农产品和特产。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第10课 家乡物产养育我",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "家乡的特产和当地的气候、土地没有关系。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "特产与当地气候、土地密切相关。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第10课 家乡物产养育我",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "农民种出粮食很辛苦，我们要珍惜粮食。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "物产是农民辛勤劳动换来的，要珍惜。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第10课 家乡物产养育我",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "家乡的物产只能自己吃，不能运到外地。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "家乡物产可以运到外地，帮助增收。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第10课 家乡物产养育我",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "家乡出产的农产品和特产，叫做______。",
+  "options": null,
+  "answer": "物产",
+  "explanation": "物产是家乡出产的农产品和特产。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第10课 家乡物产养育我",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "吃饭时我们要珍惜粮食，做到不______。",
+  "options": null,
+  "answer": "浪费",
+  "explanation": "要珍惜粮食，不浪费物产。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第10课 家乡物产养育我",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "如果你的家乡有一种特产，你会怎样向大家介绍它？请写出你的做法。",
+  "options": null,
+  "answer": "我会说出特产的名称，介绍它和当地气候、土地的关系，还可以说它是农民辛勤劳动种出来的，请大家珍惜。",
+  "explanation": "介绍特产要说名称、来源和劳动付出。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第10课 家乡物产养育我",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "家乡的医生、老师、农民、工人，他们都是（　）。",
+  "options": [
+   "家乡人",
+   "外地人",
+   "陌生人",
+   "客人"
+  ],
+  "answer": "0",
+  "explanation": "农民、工人、医生、老师等各行各业的人都是家乡人。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第11课 可亲可敬的家乡人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "小明看到清洁工阿姨正在扫马路，他应该（　）。",
+  "options": [
+   "绕着走开，不理她",
+   "说“扫地的有什么了不起”",
+   "主动问好，说声“您辛苦了”",
+   "嫌她扫得慢，催她快点"
+  ],
+  "answer": "2",
+  "explanation": "要尊重普通劳动者，见到家乡人主动问好、有礼貌。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第11课 可亲可敬的家乡人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "农民伯伯种出粮食，工人叔叔盖起楼房，这说明（　）。",
+  "options": [
+   "只有名人才能为家乡作贡献",
+   "各行各业的人都在为家乡作贡献",
+   "只有大人才能为家乡作贡献",
+   "家乡的事和普通人没有关系"
+  ],
+  "answer": "1",
+  "explanation": "各行各业的人都在用自己的劳动为家乡作贡献。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第11课 可亲可敬的家乡人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "家乡的名人做了很多好事，我们应该（　）。",
+  "options": [
+   "记住他们的事迹，向他们学习",
+   "只记住他们的名字就够了",
+   "觉得他们离我们太远，不用学",
+   "把他们的事迹当成笑话讲"
+  ],
+  "answer": "0",
+  "explanation": "要记住家乡名人的事迹，向他们学习。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第11课 可亲可敬的家乡人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "放学路上遇到邻居李奶奶，最合适的做法是（　）。",
+  "options": [
+   "低头快走，假装没看见",
+   "大声喊她的外号",
+   "主动问好：“李奶奶好！”",
+   "等她先跟我打招呼"
+  ],
+  "answer": "2",
+  "explanation": "见到家乡人要主动问好、有礼貌。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第11课 可亲可敬的家乡人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "清洁工、快递员也是家乡人，他们的劳动值得我们尊重。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "普通劳动者也是家乡人，要尊重他们的劳动。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第11课 可亲可敬的家乡人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "只有科学家、名人才能为家乡作贡献，普通人做不了什么。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "各行各业的人都在为家乡作贡献，普通人同样重要。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第11课 可亲可敬的家乡人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "同学说“扫地的没出息”，这种看不起人的话是不对的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "要尊重普通劳动者，不说看不起的话。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第11课 可亲可敬的家乡人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "别人帮了我，不用说谢谢，反正他们本来就是干这个的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "要感谢家乡人的付出，学会说谢谢。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第11课 可亲可敬的家乡人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "农民、工人、医生、老师等，都是我们的______。",
+  "options": null,
+  "answer": "家乡人",
+  "explanation": "家乡人包括农民、工人、医生、老师等各行各业的人。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第11课 可亲可敬的家乡人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "见到家乡人，我们要主动______，有礼貌。",
+  "options": null,
+  "answer": "问好|打招呼",
+  "explanation": "见到家乡人要主动问好、有礼貌。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第11课 可亲可敬的家乡人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "早上出门，你遇到正在扫地的清洁工阿姨，你会怎么做、怎么说？请写一写。",
+  "options": null,
+  "answer": "我会主动向阿姨问好，说“阿姨早上好，您辛苦了”，并感谢她为大家把街道打扫干净。",
+  "explanation": "要尊重普通劳动者，主动问好并感谢他们的付出。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第11课 可亲可敬的家乡人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "家乡修了新路、盖了新房，还建了公园，这些变化主要靠什么？",
+  "options": [
+   "大家辛勤劳动和国家帮助",
+   "等一等，变化自己会来",
+   "只有大人关心就行",
+   "靠运气变好"
+  ],
+  "answer": "0",
+  "explanation": "家乡变化靠大家劳动和国家帮助。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第12课 家乡新变化",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "说家乡变化时，怎样说才清楚？",
+  "options": [
+   "只说现在很美",
+   "只说以前很旧",
+   "说清以前怎样、现在怎样",
+   "不用比较，随便说"
+  ],
+  "answer": "2",
+  "explanation": "新旧对比要说清以前和现在。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第12课 家乡新变化",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "家乡变化中，有些老房子、老树应该怎样？",
+  "options": [
+   "全部拆掉",
+   "好好保护",
+   "不用管它",
+   "换成新东西"
+  ],
+  "answer": "1",
+  "explanation": "变化中也要保护老房子、老树。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第12课 家乡新变化",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "家乡变美了，我们小学生可以怎样爱护环境？",
+  "options": [
+   "随手扔垃圾",
+   "在公园里摘花",
+   "不乱扔垃圾，爱护花草",
+   "在墙上乱画"
+  ],
+  "answer": "2",
+  "explanation": "家乡变美了，我们也要爱护环境。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第12课 家乡新变化",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "看到家乡的新变化，我们心里应该怎样？",
+  "options": [
+   "感到高兴，并说说感受",
+   "觉得和自己没关系",
+   "有点不高兴",
+   "只顾自己玩"
+  ],
+  "answer": "0",
+  "explanation": "要为家乡变化感到高兴并说感受。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第12课 家乡新变化",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "家乡修了新路、盖了新房、建了公园，都是大家劳动和国家帮助的结果。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "变化靠大家劳动和国家帮助。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第12课 家乡新变化",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "家乡变美了，环境好坏和我们小学生没有关系。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "家乡变美了，我们也要爱护环境。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第12课 家乡新变化",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "家乡有了新变化，老房子、老树就可以随便拆掉、砍掉。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "变化中也要保护老房子、老树。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第12课 家乡新变化",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "介绍家乡变化时，说清以前怎样、现在怎样，别人更容易听懂。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "新旧对比要说清以前和现在。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第12课 家乡新变化",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "家乡变化靠大家劳动和______帮助。",
+  "options": null,
+  "answer": "国家",
+  "explanation": "家乡变化离不开国家帮助。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第12课 家乡新变化",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "家乡变美了，我们也要______环境。",
+  "options": null,
+  "answer": "爱护|保护",
+  "explanation": "家乡变美了，要爱护环境。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第12课 家乡新变化",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "你的家乡有哪些新变化？请说清以前怎样、现在怎样，再说说你的感受。",
+  "options": null,
+  "answer": "以前路窄又旧，现在修了新路；以前没有公园，现在建了公园。家乡变美了，我很高兴，也要爱护环境。",
+  "explanation": "要新旧对比说清变化，并说出感受。",
+  "unit": "第三单元 我的家乡美",
+  "lesson": "第12课 家乡新变化",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "我国陆地面积大约是多少万平方千米？",
+  "options": [
+   "约560万平方千米",
+   "约960万平方千米",
+   "约1260万平方千米",
+   "约34万平方千米"
+  ],
+  "answer": "1",
+  "explanation": "我国陆地面积约960万平方千米，这是课本上的重要数据。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第13课 美丽中国我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "我国一共有多少个省级行政区？",
+  "options": [
+   "23个",
+   "31个",
+   "34个",
+   "56个"
+  ],
+  "answer": "2",
+  "explanation": "我国有34个省级行政区，包括省、自治区、直辖市和特别行政区。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第13课 美丽中国我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "我国共有56个民族，其中人口最多的是哪个民族？",
+  "options": [
+   "壮族",
+   "汉族",
+   "蒙古族",
+   "回族"
+  ],
+  "answer": "1",
+  "explanation": "我国有56个民族，汉族人口最多。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第13课 美丽中国我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下面哪两条河是我国的大河？",
+  "options": [
+   "长江和珠江",
+   "黄河和淮河",
+   "长江和黄河",
+   "珠江和黑龙江"
+  ],
+  "answer": "2",
+  "explanation": "长江、黄河是我国的大河，被称为中华民族的母亲河。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第13课 美丽中国我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "我国地势的总特点是怎样的？",
+  "options": [
+   "东高西低，呈三级阶梯",
+   "西高东低，呈三级阶梯",
+   "南高北低，呈三级阶梯",
+   "四周高中间低，呈三级阶梯"
+  ],
+  "answer": "1",
+  "explanation": "我国地势西高东低，呈三级阶梯分布。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第13课 美丽中国我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "我国有34个省级行政区。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "我国共有34个省级行政区，这是课本要求记住的知识。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第13课 美丽中国我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "我国人口最多的民族是壮族。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "我国有56个民族，人口最多的是汉族，不是壮族。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第13课 美丽中国我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "长江和黄河都是我国的大河。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "长江、黄河是我国的大河，这一说法正确。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第13课 美丽中国我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "我国地势是东高西低。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "我国地势是西高东低，呈三级阶梯，不是东高西低。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第13课 美丽中国我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "我国陆地面积约______万平方千米。",
+  "options": null,
+  "answer": "960",
+  "explanation": "我国陆地面积约960万平方千米，要准确记住这个数据。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第13课 美丽中国我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "我国有______个民族，其中汉族人口最多。",
+  "options": null,
+  "answer": "56",
+  "explanation": "我国共有56个民族，汉族人口最多。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第13课 美丽中国我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "小明的同学说：“我国只有长江一条大河。”请你用学过的知识告诉他，我国还有哪条大河，并说说我国的地势特点。",
+  "options": null,
+  "answer": "我国还有黄河，长江和黄河都是我国的大河。我国地势西高东低，呈三级阶梯分布。",
+  "explanation": "长江、黄河是我国的大河，地势西高东低呈三级阶梯。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第13课 美丽中国我们的家",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "我国一共有多少个民族？",
+  "options": [
+   "55个",
+   "56个",
+   "50个",
+   "60个"
+  ],
+  "answer": "1",
+  "explanation": "我国是统一的多民族国家，共有56个民族。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第14课 我们都是中国人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "在我国，人口最多的民族是哪个民族？",
+  "options": [
+   "壮族",
+   "汉族",
+   "回族",
+   "满族"
+  ],
+  "answer": "1",
+  "explanation": "汉族人口最多，其他55个民族是少数民族。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第14课 我们都是中国人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "我国人口最多的少数民族是哪个民族？",
+  "options": [
+   "蒙古族",
+   "壮族",
+   "藏族",
+   "维吾尔族"
+  ],
+  "answer": "1",
+  "explanation": "壮族是我国人口最多的少数民族。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第14课 我们都是中国人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "小明班上有来自不同民族的同学，小明应该怎么做？",
+  "options": [
+   "只和同民族的同学玩",
+   "嘲笑同学的口音",
+   "尊重同学，友好相处",
+   "让同学改成自己的习惯"
+  ],
+  "answer": "2",
+  "explanation": "各民族一律平等，同学之间要互相尊重。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第14课 我们都是中国人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下面哪个是我国的一个自治区？",
+  "options": [
+   "新疆维吾尔自治区",
+   "云南省",
+   "四川省",
+   "贵州省"
+  ],
+  "answer": "0",
+  "explanation": "我国有五个自治区，新疆维吾尔自治区是其中之一。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第14课 我们都是中国人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "我国有55个少数民族。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "我国共56个民族，其中少数民族有55个。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第14课 我们都是中国人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "汉族人口最多，所以汉族比其他民族高一等。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "各民族一律平等，不能因为人口多少而分高低。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第14课 我们都是中国人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "各民族要像石榴籽一样紧紧抱在一起。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这句话说明各民族要团结友爱、紧紧相依。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第14课 我们都是中国人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "我国只有汉族，没有其他民族。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "我国是统一的多民族国家，共有56个民族。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第14课 我们都是中国人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "我国共有______个民族。",
+  "options": null,
+  "answer": "56|五十六",
+  "explanation": "我国是统一的多民族国家，共56个民族。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第14课 我们都是中国人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "我国有______个自治区。",
+  "options": null,
+  "answer": "5|五",
+  "explanation": "我国有五个自治区，分别是新疆、西藏、内蒙古、广西、宁夏。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第14课 我们都是中国人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "在班级里，如果有同学来自不同的民族，你会怎样和他相处？请说说你的做法。",
+  "options": null,
+  "answer": "我会尊重他的民族习惯，和他友好相处，一起学习、一起玩，不嘲笑他，也不因为民族不同而疏远他。",
+  "explanation": "各民族一律平等，要互相尊重、团结友爱。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第14课 我们都是中国人",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "春节是我国的传统节日，它是农历的哪一天？",
+  "options": [
+   "正月初一",
+   "腊月三十",
+   "正月十五",
+   "八月十五"
+  ],
+  "answer": "0",
+  "explanation": "春节是农历正月初一，是我国传统节日。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第15课 红红火火中国年",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "过年时，下列哪一项是春节的习俗？",
+  "options": [
+   "吃月饼",
+   "吃粽子",
+   "贴春联",
+   "赏花灯"
+  ],
+  "answer": "2",
+  "explanation": "贴春联是春节的习俗，吃月饼、吃粽子、赏花灯分别属于其他节日。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第15课 红红火火中国年",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "除夕是农历一年的最后一天，这一天晚上人们要做什么？",
+  "options": [
+   "守岁",
+   "赛龙舟",
+   "赏月",
+   "吃元宵"
+  ],
+  "answer": "0",
+  "explanation": "除夕是农历一年的最后一天，要守岁。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第15课 红红火火中国年",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "元宵节是农历正月十五，这一天人们会做什么？",
+  "options": [
+   "吃粽子、赛龙舟",
+   "吃月饼、赏月",
+   "吃元宵、赏花灯",
+   "贴春联、放鞭炮"
+  ],
+  "answer": "2",
+  "explanation": "元宵节是正月十五，要吃元宵、赏花灯。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第15课 红红火火中国年",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "端午节吃粽子、赛龙舟，是为了纪念哪位古人？",
+  "options": [
+   "屈原",
+   "李白",
+   "孔子",
+   "岳飞"
+  ],
+  "answer": "0",
+  "explanation": "端午节吃粽子、赛龙舟，是纪念屈原。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第15课 红红火火中国年",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "中秋节是农历八月十五，人们在这一天吃月饼、赏月。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "中秋节是农历八月十五，习俗是吃月饼、赏月。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第15课 红红火火中国年",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "春节是农历正月十五，这一天要吃元宵。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "春节是正月初一，正月十五是元宵节。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第15课 红红火火中国年",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "除夕是农历一年的最后一天，晚上要守岁。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "除夕是农历一年的最后一天，有守岁的习俗。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第15课 红红火火中国年",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "端午节是农历八月十五，人们要吃月饼。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "端午节吃粽子赛龙舟，八月十五是中秋节。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第15课 红红火火中国年",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "春节是农历______，是我国传统节日。",
+  "options": null,
+  "answer": "正月初一|一月一日",
+  "explanation": "春节是农历正月初一，是我国传统节日。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第15课 红红火火中国年",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "元宵节是农历______，人们要吃元宵、赏花灯。",
+  "options": null,
+  "answer": "正月十五",
+  "explanation": "元宵节是正月十五，习俗是吃元宵、赏花灯。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第15课 红红火火中国年",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "中秋节晚上，小明一家准备过节。请你说说中秋节是哪一天，人们一般会做些什么？",
+  "options": null,
+  "answer": "中秋节是农历八月十五。这一天人们一般会吃月饼、赏月，一家人团聚在一起。",
+  "explanation": "中秋节是农历八月十五，习俗是吃月饼、赏月。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第15课 红红火火中国年",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "每周一升国旗时，我们应该怎么做？",
+  "options": [
+   "立正站好，行注目礼",
+   "和同学小声说话",
+   "东张西望看风景",
+   "低头玩手指"
+  ],
+  "answer": "0",
+  "explanation": "升国旗时要立正、行注目礼，少先队员敬队礼。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第16课 祖国，我为您自豪",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "我国的国歌是下面哪一首？",
+  "options": [
+   "《义勇军进行曲》",
+   "《歌唱祖国》",
+   "《我和我的祖国》",
+   "《红旗飘飘》"
+  ],
+  "answer": "0",
+  "explanation": "我国的国歌是《义勇军进行曲》。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第16课 祖国，我为您自豪",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下面哪一项不是我国古代四大发明？",
+  "options": [
+   "造纸术",
+   "印刷术",
+   "地动仪",
+   "指南针"
+  ],
+  "answer": "2",
+  "explanation": "四大发明是造纸术、印刷术、火药和指南针。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第16课 祖国，我为您自豪",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下面哪一处是我国著名的古代建筑？",
+  "options": [
+   "长城",
+   "埃菲尔铁塔",
+   "金字塔",
+   "自由女神像"
+  ],
+  "answer": "0",
+  "explanation": "长城和故宫是我国的著名建筑。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第16课 祖国，我为您自豪",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "我国航天员乘坐什么飞船飞上太空？",
+  "options": [
+   "神舟飞船",
+   "复兴号列车",
+   "蛟龙号潜水器",
+   "C919大飞机"
+  ],
+  "answer": "0",
+  "explanation": "神舟飞船是我国载人航天的重要成就。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第16课 祖国，我为您自豪",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "升国旗时，少先队员不需要敬队礼。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "升国旗时少先队员要敬队礼。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第16课 祖国，我为您自豪",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "故宫是我国著名的建筑。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "故宫和长城都是我国著名建筑。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第16课 祖国，我为您自豪",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "我国是四大文明古国之一。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "我国历史悠久，是四大文明古国之一。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第16课 祖国，我为您自豪",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "我国的国旗是______。",
+  "options": null,
+  "answer": "五星红旗",
+  "explanation": "五星红旗是我国的国旗。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第16课 祖国，我为您自豪",
+  "term": "A"
+ },
+ {
+  "grade": 2,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "我国古代四大发明是造纸术、印刷术、火药和______。",
+  "options": null,
+  "answer": "指南针",
+  "explanation": "四大发明包括指南针。",
+  "unit": "第四单元 我爱我们的祖国",
+  "lesson": "第16课 祖国，我为您自豪",
+  "term": "A"
+ }
+]
