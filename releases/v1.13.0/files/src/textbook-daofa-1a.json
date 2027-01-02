@@ -1,0 +1,2881 @@
+[
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "早上上学前，小明应该先做什么？",
+  "options": [
+   "打开电视看动画片",
+   "整理好书包再出门",
+   "等妈妈催了再准备",
+   "把书包里的东西倒出来"
+  ],
+  "answer": "1",
+  "explanation": "上学前要提前整理好书包，做好上学准备。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第1课 开开心心上学去",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "上课时，小红发现铅笔不见了，她应该怎么办？",
+  "options": [
+   "大声哭起来",
+   "不告诉老师，自己乱翻",
+   "举手告诉老师，向老师求助",
+   "抢同学的铅笔用"
+  ],
+  "answer": "2",
+  "explanation": "遇到困难要会向老师求助，不能乱翻或抢东西。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第1课 开开心心上学去",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "整理书包时，下面哪种做法最好？",
+  "options": [
+   "书本和文具乱塞进去",
+   "把课本放在一起，文具放进文具盒",
+   "把橡皮和铅笔随便扔在书包里",
+   "把书包塞得鼓鼓的，拉不上拉链"
+  ],
+  "answer": "1",
+  "explanation": "整理书包要把物品分类摆放整齐。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第1课 开开心心上学去",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "上学路上，下面哪种做法是安全的？",
+  "options": [
+   "在马路上追逐打闹",
+   "走人行道，过马路看红绿灯",
+   "边走边玩手机",
+   "翻越马路中间的护栏"
+  ],
+  "answer": "1",
+  "explanation": "上学路上要遵守交通规则，注意安全。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第1课 开开心心上学去",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下面哪一样是学习用品？",
+  "options": [
+   "橡皮",
+   "水杯",
+   "雨伞",
+   "饭盒"
+  ],
+  "answer": "0",
+  "explanation": "橡皮是学习用品，水杯、雨伞、饭盒是生活用品。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第1课 开开心心上学去",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "我是小学生了，每天要按时上学，不迟到。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "小学生要按时上学，这是基本要求。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第1课 开开心心上学去",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "书包里的东西随便放就行，不用整理。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "书包里的物品要摆放整齐，方便取用。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第1课 开开心心上学去",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "遇到不会做的题，可以举手问老师。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "遇到困难会向老师、同学求助。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第1课 开开心心上学去",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "上学快迟到了，可以闯红灯过马路。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "上学路上要注意安全，不能闯红灯。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第1课 开开心心上学去",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "我是小学生了，每天要按时______，不迟到。",
+  "options": null,
+  "answer": "上学",
+  "explanation": "按时上学是小学生的基本要求。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第1课 开开心心上学去",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "整理书包时，要把学习用品摆放______。",
+  "options": null,
+  "answer": "整齐",
+  "explanation": "整理书包要做到物品摆放整齐。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第1课 开开心心上学去",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "早上出门前，你怎样准备书包？请说一说。",
+  "options": null,
+  "answer": "先看看课程表，把课本、铅笔、橡皮等学习用品放进书包，摆放整齐，再拉好拉链。",
+  "explanation": "提前整理书包，物品摆放整齐，上学不慌张。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第1课 开开心心上学去",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "我们国家的国旗是（　）。",
+  "options": [
+   "五星红旗",
+   "红领巾",
+   "少先队队旗",
+   "天安门"
+  ],
+  "answer": "0",
+  "explanation": "五星红旗是我国的国旗。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第2课 我向国旗敬个礼",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "学校举行升旗仪式时，我们应该（　）。",
+  "options": [
+   "立正站好，行注目礼",
+   "和同学小声说话",
+   "东张西望看热闹",
+   "坐着不动"
+  ],
+  "answer": "0",
+  "explanation": "升国旗时要立正、行注目礼。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第2课 我向国旗敬个礼",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "唱国歌的时候，正确的做法是（　）。",
+  "options": [
+   "肃立，认真唱",
+   "边唱边跑",
+   "大声喊叫",
+   "低头玩手指"
+  ],
+  "answer": "0",
+  "explanation": "唱国歌时要肃立，认真唱。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第2课 我向国旗敬个礼",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "升旗时，下面哪种做法是不对的？",
+  "options": [
+   "立正站好",
+   "不说话",
+   "打闹嬉笑",
+   "行注目礼"
+  ],
+  "answer": "2",
+  "explanation": "升旗时不能说话、打闹。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第2课 我向国旗敬个礼",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "关于国旗，下面说法正确的是（　）。",
+  "options": [
+   "国旗是国家的象征，要爱护",
+   "国旗可以随便涂画",
+   "国旗可以当抹布用",
+   "国旗可以随意踩踏"
+  ],
+  "answer": "0",
+  "explanation": "国旗是国家的象征，要爱护国旗。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第2课 我向国旗敬个礼",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "升国旗时，我们要立正站好，行注目礼。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "升国旗时要立正、行注目礼。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第2课 我向国旗敬个礼",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "唱国歌时，可以一边唱一边和同学说话。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "唱国歌时要肃立，不能说话。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第2课 我向国旗敬个礼",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "升旗仪式上，戴着帽子的小朋友要脱帽。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "升旗仪式要脱帽、行队礼。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第2课 我向国旗敬个礼",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "国旗只是一块布，弄脏了也没关系。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "国旗是国家的象征，要爱护国旗。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第2课 我向国旗敬个礼",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "我国的国旗是______。",
+  "options": null,
+  "answer": "五星红旗",
+  "explanation": "五星红旗是我国的国旗。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第2课 我向国旗敬个礼",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "升国旗时，我们要立正，行______。",
+  "options": null,
+  "answer": "注目礼",
+  "explanation": "升国旗时要立正、行注目礼。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第2课 我向国旗敬个礼",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "升旗仪式开始了，小明还在东张西望、和同学说话。他应该怎么做？为什么？",
+  "options": null,
+  "answer": "他应该马上立正站好，不说话、不打闹，认真行注目礼。因为升国旗是很庄严的事，要尊敬国旗。",
+  "explanation": "升旗时不能说话、打闹、东张西望。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第2课 我向国旗敬个礼",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "小明想借一本故事书，他应该去校园里的哪个地方？",
+  "options": [
+   "操场",
+   "图书室",
+   "教室",
+   "食堂"
+  ],
+  "answer": "1",
+  "explanation": "图书室是借书、看书的地方。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第3课 这是我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下课后，同学们在操场上做操、跑步，这说明操场的主要用途是什么？",
+  "options": [
+   "上课写字",
+   "借阅图书",
+   "体育锻炼",
+   "吃饭休息"
+  ],
+  "answer": "2",
+  "explanation": "操场是进行体育锻炼和活动的场所。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第3课 这是我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "小红在校园里找不到卫生间，她最应该怎么做？",
+  "options": [
+   "大声哭喊",
+   "看校园指示牌",
+   "随便走进一间教室",
+   "一直站在原地等"
+  ],
+  "answer": "1",
+  "explanation": "校园指示牌能帮助我们找到各个场所。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第3课 这是我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "上下楼梯时，正确的做法是：",
+  "options": [
+   "靠右走，不推挤",
+   "靠左走，快跑",
+   "两人并排慢慢走",
+   "扶着栏杆往下滑"
+  ],
+  "answer": "0",
+  "explanation": "上下楼梯要靠右走，不推挤，注意安全。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第3课 这是我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "课间活动时，下面哪种做法是文明的？",
+  "options": [
+   "在走廊里追逐打闹",
+   "在教室里大声喊叫",
+   "在操场上跳绳、做游戏",
+   "推挤同学抢先下楼"
+  ],
+  "answer": "2",
+  "explanation": "课间活动要文明，不追逐打闹。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第3课 这是我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "教室是我们上课学习的地方，要保持安静和整洁。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "教室是学习场所，应保持安静整洁。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第3课 这是我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "校园里的花草树木可以随便摘、随便踩。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "要爱护校园花草树木，不能随意采摘踩踏。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第3课 这是我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "看到校园里的指示牌，可以帮助我们不迷路。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "学会看指示牌，能帮助我们找到要去的地方。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第3课 这是我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "课间在楼梯上你追我赶，可以锻炼身体。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "楼梯上追逐打闹很危险，要文明有序。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第3课 这是我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "校园里供同学们借书、看书的地方叫______。",
+  "options": null,
+  "answer": "图书室",
+  "explanation": "图书室是借阅图书、安静阅读的场所。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第3课 这是我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "上下楼梯要靠______走，不推挤。",
+  "options": null,
+  "answer": "右",
+  "explanation": "上下楼梯靠右走，既安全又有秩序。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第3课 这是我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "课间休息时，小刚想在走廊里和同学追逐打闹，你会怎么劝他？",
+  "options": null,
+  "answer": "我会劝他不要在走廊追逐打闹，这样容易撞到同学，很不安全，可以到操场上文明地做游戏。",
+  "explanation": "课间活动要文明，不追逐打闹，注意安全。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第3课 这是我们的校园",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "放学时，我们应该怎样做？",
+  "options": [
+   "自己一个人跑回家",
+   "排队跟老师同学一起走",
+   "在路上追着同学玩",
+   "等所有同学都走了再走"
+  ],
+  "answer": "1",
+  "explanation": "放学要排队，跟老师同学一起走才安全。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第4课 平平安安回家来",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "过马路时，我们应该走哪里？",
+  "options": [
+   "人行横道",
+   "马路中间",
+   "汽车旁边",
+   "随便哪里都可以"
+  ],
+  "answer": "0",
+  "explanation": "过马路要走人行横道，这样才安全。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第4课 平平安安回家来",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "看到黄灯亮了，我们应该怎么做？",
+  "options": [
+   "快速跑过去",
+   "等一等",
+   "慢慢走过去",
+   "跟着别人一起过"
+  ],
+  "answer": "1",
+  "explanation": "黄灯亮了要等一等，不能抢行。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第4课 平平安安回家来",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "在马路上，下面哪种做法是对的？",
+  "options": [
+   "和同学追逐打闹",
+   "在路上踢球",
+   "靠边行走，不在路上玩",
+   "蹲在路边看蚂蚁"
+  ],
+  "answer": "2",
+  "explanation": "不在马路上玩耍、追逐、打闹，要靠边行走。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第4课 平平安安回家来",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "如果走失了，应该找谁帮忙？",
+  "options": [
+   "随便一个陌生人",
+   "警察或商店工作人员",
+   "自己到处乱跑",
+   "躲在角落里哭"
+  ],
+  "answer": "1",
+  "explanation": "走失时要会求助，找警察或可靠的大人帮忙。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第4课 平平安安回家来",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "红灯亮了，可以快速跑过马路。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "红灯停，不能跑过马路。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第4课 平平安安回家来",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "过马路时，要看红绿灯。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "过马路要看红绿灯，遵守交通规则。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第4课 平平安安回家来",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "陌生人给的东西可以随便接受。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "不接受陌生人的东西，不跟陌生人走。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第4课 平平安安回家来",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "放学后要排队跟老师同学一起走。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "放学排队跟老师同学一起走才安全。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第4课 平平安安回家来",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "过马路要走______。",
+  "options": null,
+  "answer": "人行横道",
+  "explanation": "过马路要走人行横道。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第4课 平平安安回家来",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "红灯______，绿灯行。",
+  "options": null,
+  "answer": "停",
+  "explanation": "红灯停，绿灯行。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第4课 平平安安回家来",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "放学路上，一个陌生人说带你去找妈妈，你该怎么办？",
+  "options": null,
+  "answer": "不跟陌生人走，不接受他的东西，站在原地或找警察、老师帮忙，并说出父母姓名和电话。",
+  "explanation": "不跟陌生人走，走失会求助。",
+  "unit": "第一单元 我是小学生啦",
+  "lesson": "第4课 平平安安回家来",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "早上走进校门，看见王老师，你应该怎么做？",
+  "options": [
+   "低头快步走过去",
+   "主动说“老师好”",
+   "等老师先跟你说话",
+   "和同学大声聊天"
+  ],
+  "answer": "1",
+  "explanation": "见到老师要主动问好，说“老师好”。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第5课 老师，您好！",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "上课铃响了，老师走进教室，班长喊“起立”，同学们应该怎么做？",
+  "options": [
+   "坐着不动，等老师讲课",
+   "站起来向老师问好",
+   "收拾书包准备下课",
+   "和同桌小声说话"
+  ],
+  "answer": "1",
+  "explanation": "上课起立要向老师问好。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第5课 老师，您好！",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下课了，老师要离开教室，同学们应该说什么？",
+  "options": [
+   "老师再见",
+   "老师好",
+   "老师快走",
+   "什么也不说"
+  ],
+  "answer": "0",
+  "explanation": "下课时要向老师说“老师再见”。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第5课 老师，您好！",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "你想进老师办公室，门是关着的，应该怎么做？",
+  "options": [
+   "直接推门进去",
+   "先敲门，得到允许再进",
+   "在门口大声喊老师",
+   "从门缝往里看"
+  ],
+  "answer": "1",
+  "explanation": "进老师办公室要先敲门，得到允许再进。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第5课 老师，您好！",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "老师正在讲话，你有问题想补充，应该怎么做？",
+  "options": [
+   "马上站起来大声说",
+   "打断老师的话",
+   "认真听，等老师说完再举手",
+   "和同桌讨论起来"
+  ],
+  "answer": "2",
+  "explanation": "老师说话时要认真听，不随便插话。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第5课 老师，您好！",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "称呼老师时，可以叫老师的姓，如“王老师”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "称呼老师要带姓，如“王老师”。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第5课 老师，您好！",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "给老师起外号，叫外号也很亲切，可以这样叫。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "称呼老师不能叫外号，要带姓称呼。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第5课 老师，您好！",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "老师帮你捡起了掉在地上的铅笔，你应该说“谢谢老师”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "老师帮助了自己要说“谢谢老师”。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第5课 老师，您好！",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "进老师办公室不用敲门，直接进去就行。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "进老师办公室要先敲门，得到允许再进。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第5课 老师，您好！",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "称呼老师要带姓，比如“______老师”。",
+  "options": null,
+  "answer": "王|张|李|刘|陈|赵",
+  "explanation": "称呼老师要带姓，如“王老师”。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第5课 老师，您好！",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "见到老师要主动问好，说“______”。",
+  "options": null,
+  "answer": "老师好",
+  "explanation": "见到老师要主动问好，说“老师好”。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第5课 老师，您好！",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "下课后你想去办公室找老师问问题，到了办公室门口应该怎么做？请说一说。",
+  "options": null,
+  "answer": "先轻轻敲门，等老师说“请进”后再进去；见到老师先问好，问完问题说“谢谢老师”，离开时说“老师再见”。",
+  "explanation": "进办公室要先敲门，得到允许再进。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第5课 老师，您好！",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "你想认识新同学，最好的做法是：",
+  "options": [
+   "等他先来找你说话",
+   "主动说“你好，我叫……”",
+   "偷偷看他的名字牌",
+   "请老师帮你介绍"
+  ],
+  "answer": "1",
+  "explanation": "交朋友要主动打招呼，说出自己的名字。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第6课 拉拉手，交朋友",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "课间玩积木时，同学也想玩，你应该：",
+  "options": [
+   "把积木全抱在自己怀里",
+   "让他等着，自己玩够了再说",
+   "和他轮流玩、一起分享",
+   "告诉他积木是我的，不能碰"
+  ],
+  "answer": "2",
+  "explanation": "和同学玩要轮流、分享，不抢玩具。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第6课 拉拉手，交朋友",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "同学不小心碰了你一下，还说了“对不起”，你应该说：",
+  "options": [
+   "没关系",
+   "你走路不长眼睛",
+   "我要碰回去",
+   "我要告诉老师"
+  ],
+  "answer": "0",
+  "explanation": "同学不小心碰到你，要说“没关系”。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第6课 拉拉手，交朋友",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "看到别的同学在玩游戏，你想加入，应该先问：",
+  "options": [
+   "你们玩得真没意思",
+   "我可以一起玩吗",
+   "快让我玩，不然我告老师",
+   "这个游戏我早就会了"
+  ],
+  "answer": "1",
+  "explanation": "想加入别人的游戏，要先问“我可以一起玩吗”。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第6课 拉拉手，交朋友",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "有同学给小刚起外号，还笑他，这样做：",
+  "options": [
+   "很好玩，可以跟着一起笑",
+   "是开玩笑，没关系",
+   "会伤害同学，是不对的",
+   "只要小刚不哭就可以"
+  ],
+  "answer": "2",
+  "explanation": "起外号、嘲笑同学是不对的，会伤害人。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第6课 拉拉手，交朋友",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "同学不小心碰到我，我说“没关系”，这是有礼貌的表现。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "同学不小心碰到你，说“没关系”是对的。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第6课 拉拉手，交朋友",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "给同学起难听的外号，只是开个玩笑，不会伤害他。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "起外号、嘲笑同学会伤害人，是不对的。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第6课 拉拉手，交朋友",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "想玩别人的玩具，不用问，直接拿过来就行。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "玩玩具要轮流、分享，不能抢。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第6课 拉拉手，交朋友",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "看到小同学被欺负，我应该去帮助他。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "朋友之间要互相帮助，不欺负弱小同学。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第6课 拉拉手，交朋友",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "交朋友要主动打招呼，可以说：“______，我叫小明。”",
+  "options": null,
+  "answer": "你好",
+  "explanation": "主动打招呼是交朋友的第一步。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第6课 拉拉手，交朋友",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "想加入别人的游戏，要先问：“我可以______玩吗？”",
+  "options": null,
+  "answer": "一起",
+  "explanation": "想加入别人的游戏，要先问“我可以一起玩吗”。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第6课 拉拉手，交朋友",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "课间，小丽想和几个同学一起跳绳，她应该怎么做？请说一说。",
+  "options": null,
+  "answer": "她应该先走过去有礼貌地问：“我可以一起玩吗？”得到同意后再和大家轮流跳绳。",
+  "explanation": "想加入别人的游戏，要先问“我可以一起玩吗”。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第6课 拉拉手，交朋友",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "上课前，小明应该先做什么？",
+  "options": [
+   "把课本、铅笔、橡皮准备好",
+   "先和同学聊一会儿天",
+   "等老师来了再找课本",
+   "把玩具放进书包里玩一会儿"
+  ],
+  "answer": "0",
+  "explanation": "上课前要准备好课本、铅笔、橡皮等学习用品。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第7课 上课了，好好学",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "听到上课铃响了，我们应该怎么做？",
+  "options": [
+   "马上回座位坐好",
+   "慢慢走回座位",
+   "先去喝水再回座位",
+   "站在门口等老师"
+  ],
+  "answer": "0",
+  "explanation": "听到上课铃要马上回座位坐好，准备上课。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第7课 上课了，好好学",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "上课时想回答问题，正确的做法是？",
+  "options": [
+   "先举手，老师同意后再站起来说",
+   "直接站起来大声说",
+   "小声和同桌说",
+   "等老师问到自己再说"
+  ],
+  "answer": "0",
+  "explanation": "发言要先举手，老师同意后再站起来说。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第7课 上课了，好好学",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "上课时，眼睛应该看哪里？",
+  "options": [
+   "看老师或黑板",
+   "看窗外的风景",
+   "看同桌的文具",
+   "看自己的手"
+  ],
+  "answer": "0",
+  "explanation": "上课坐姿要端正，眼睛看老师或黑板。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第7课 上课了，好好学",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "同学正在发言，我们应该怎么做？",
+  "options": [
+   "认真听，不打断、不插嘴",
+   "马上说出自己的想法",
+   "和旁边同学讨论",
+   "低头玩橡皮"
+  ],
+  "answer": "0",
+  "explanation": "别人发言时要认真听，不打断、不插嘴。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第7课 上课了，好好学",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "上课前要把课本、铅笔、橡皮准备好。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "上课前准备好学习用品，是上课的好习惯。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第7课 上课了，好好学",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "上课时，可以随便离开座位去玩。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "上课不玩东西、不随便说话、不离开座位。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第7课 上课了，好好学",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "别人发言时，我可以插嘴说出自己的想法。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "别人发言时要认真听，不打断、不插嘴。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第7课 上课了，好好学",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "听到上课铃，要马上回座位坐好。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "听到上课铃要马上回座位坐好。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第7课 上课了，好好学",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "上课发言要先______，老师同意后再站起来说。",
+  "options": null,
+  "answer": "举手",
+  "explanation": "发言要先举手，老师同意后再站起来说。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第7课 上课了，好好学",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "上课时坐姿要端正，眼睛要看______或黑板。",
+  "options": null,
+  "answer": "老师",
+  "explanation": "上课坐姿要端正，眼睛看老师或黑板。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第7课 上课了，好好学",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "上课时，同桌想和你说话，你应该怎么做？为什么？",
+  "options": null,
+  "answer": "我会小声告诉他上课要认真听讲，不随便说话，下课再聊。因为上课随便说话会影响自己和同学学习。",
+  "explanation": "上课不随便说话，要认真听讲。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第7课 上课了，好好学",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "课间十分钟，我们应该先做什么？",
+  "options": [
+   "先和同学玩游戏",
+   "先上厕所、喝水",
+   "先整理书包",
+   "先看课外书"
+  ],
+  "answer": "1",
+  "explanation": "课间要先上厕所、喝水，再玩。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第8课 课余生活真丰富",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下面哪种课间活动是安全的？",
+  "options": [
+   "在走廊里追跑打闹",
+   "和同学玩推人游戏",
+   "在教室里下棋",
+   "爬栏杆看风景"
+  ],
+  "answer": "2",
+  "explanation": "课间活动要选安全的，不追跑、不推人、不爬栏杆。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第8课 课余生活真丰富",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "玩完玩具后，应该怎么做？",
+  "options": [
+   "放在地上不管",
+   "交给老师保管",
+   "放回原处",
+   "带回家去"
+  ],
+  "answer": "2",
+  "explanation": "玩完玩具、用完物品要放回原处。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第8课 课余生活真丰富",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "听到上课铃响了，我们应该？",
+  "options": [
+   "把游戏玩完再回教室",
+   "立刻停止游戏回教室",
+   "慢慢走回教室",
+   "先和同学说再见"
+  ],
+  "answer": "1",
+  "explanation": "听到上课铃要立刻停止游戏回教室。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第8课 课余生活真丰富",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "课间十分钟，可以先去喝水、上厕所，再和同学玩。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "课间要先上厕所、喝水，再玩。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第8课 课余生活真丰富",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "在走廊里和同学追跑打闹很好玩，可以经常这样做。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "课间不在走廊追跑打闹，要选安全的活动。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第8课 课余生活真丰富",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "上下楼梯时，靠右走、不推挤是安全的做法。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "上下楼梯靠右走，不推挤、不跳台阶。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第8课 课余生活真丰富",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "课间可以玩推人、爬栏杆的游戏。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "课间不玩危险游戏，如推人、爬栏杆。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第8课 课余生活真丰富",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "上下楼梯要靠______走，不推挤、不跳台阶。",
+  "options": null,
+  "answer": "右",
+  "explanation": "上下楼梯靠右走是安全规则。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第8课 课余生活真丰富",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "玩完玩具、用完物品要放回______。",
+  "options": null,
+  "answer": "原处",
+  "explanation": "物品用完要放回原处，保持整洁。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第8课 课余生活真丰富",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "课间十分钟，小明想先玩游戏，你觉得他应该先做什么？为什么？",
+  "options": null,
+  "answer": "他应该先上厕所、喝水，再去玩。因为课间时间短，先做好这些事，玩的时候才不会着急，也不影响上课。",
+  "explanation": "课间要先上厕所、喝水，再玩。",
+  "unit": "第二单元 过好校园生活",
+  "lesson": "第8课 课余生活真丰富",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "晚上睡觉前，下面哪种做法最好？",
+  "options": [
+   "玩一会儿手机",
+   "看一集动画片",
+   "整理好书包，按时上床睡觉",
+   "再吃一些零食"
+  ],
+  "answer": "2",
+  "explanation": "睡前不玩手机、不看电视，按时睡觉，才能睡得好。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第9课 作息有规律",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "小学生每天要睡够多少小时？",
+  "options": [
+   "8小时",
+   "9小时",
+   "10小时",
+   "12小时"
+  ],
+  "answer": "2",
+  "explanation": "小学生每天要睡够10小时，才能长身体、有精神。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第9课 作息有规律",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "早上闹钟响了，小明还想再睡一会儿，他应该怎么做？",
+  "options": [
+   "关掉闹钟继续睡",
+   "马上起床，按时上学",
+   "等妈妈来叫再起",
+   "再睡十分钟也没关系"
+  ],
+  "answer": "1",
+  "explanation": "早睡早起，按时起床，才能按时上学不迟到。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第9课 作息有规律",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下面哪种做法能帮助我们按时上学不迟到？",
+  "options": [
+   "晚上很晚才睡",
+   "早上赖床不起",
+   "提前整理好书包和衣服",
+   "上学路上慢慢走"
+  ],
+  "answer": "2",
+  "explanation": "提前做好准备，早上不慌张，就能按时上学。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第9课 作息有规律",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "作息时间表上写着“晚上9:00睡觉”，下面说法正确的是？",
+  "options": [
+   "9:00是上午的时间",
+   "9:00是晚上睡觉的时间",
+   "9:00是中午吃饭的时间",
+   "9:00是早上起床的时间"
+  ],
+  "answer": "1",
+  "explanation": "要分清作息时间表上的时间，晚上9:00是睡觉时间。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第9课 作息有规律",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "按时作息对身体好，能让我们上课更有精神。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "按时作息对身体好，这是本课的重要道理。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第9课 作息有规律",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "睡前玩手机、看电视可以帮助我们更快入睡。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "睡前玩手机、看电视会影响睡眠，不应该这样做。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第9课 作息有规律",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "小学生每天睡够10小时，第二天上课才不容易犯困。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "小学生每天要睡够10小时，睡眠充足才有精神。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第9课 作息有规律",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "早上赖床不起，只要跑得快，就不会迟到。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "赖床容易迟到，应该按时起床，按时上学。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第9课 作息有规律",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "小学生每天要睡够______小时。",
+  "options": null,
+  "answer": "10|十",
+  "explanation": "小学生每天要睡够10小时，这是本课考点。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第9课 作息有规律",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "我们要做到早睡早起，按时______和起床。",
+  "options": null,
+  "answer": "睡觉",
+  "explanation": "早睡早起，按时睡觉和起床，作息有规律。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第9课 作息有规律",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "小明晚上总是玩手机到很晚才睡，第二天上课没精神。请你告诉他应该怎么做。",
+  "options": null,
+  "answer": "小明应该睡前不玩手机，按时上床睡觉，每天睡够10小时，这样第二天上课才有精神。",
+  "explanation": "睡前不玩手机、按时睡觉，作息有规律对身体好。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第9课 作息有规律",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "吃饭前，我们应该先做什么？",
+  "options": [
+   "先洗手",
+   "先看电视",
+   "先玩玩具",
+   "先喝水"
+  ],
+  "answer": "0",
+  "explanation": "饭前洗手能洗掉手上的细菌，是吃饭前的好习惯。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第10课 吃饭有讲究",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "吃饭时，下面哪种做法是正确的？",
+  "options": [
+   "边吃饭边看动画片",
+   "边吃饭边玩玩具",
+   "细嚼慢咽，不说话",
+   "狼吞虎咽，吃得越快越好"
+  ],
+  "answer": "2",
+  "explanation": "细嚼慢咽、不说话有助于消化，也是吃饭的好习惯。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第10课 吃饭有讲究",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "小明吃饭时只吃肉，不吃青菜。这样做对吗？",
+  "options": [
+   "对，爱吃就多吃",
+   "不对，吃饭不挑食、不偏食",
+   "对，青菜没有营养",
+   "不对，应该只吃青菜"
+  ],
+  "answer": "1",
+  "explanation": "各种食物都有营养，吃饭要不挑食、不偏食。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第10课 吃饭有讲究",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "在公共场合和家人一起吃饭时，用公筷公勺有什么好处？",
+  "options": [
+   "让饭菜更好吃",
+   "讲卫生，减少病菌传播",
+   "可以吃得更快",
+   "让桌子更干净"
+  ],
+  "answer": "1",
+  "explanation": "用公筷公勺能减少病菌传播，是讲卫生的做法。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第10课 吃饭有讲究",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "碗里的饭吃不完，下面哪种做法最合适？",
+  "options": [
+   "把剩下的饭倒掉",
+   "按自己的饭量盛饭，不剩饭",
+   "把饭藏起来",
+   "让别人帮忙吃掉"
+  ],
+  "answer": "1",
+  "explanation": "按饭量盛饭、不剩饭，是爱惜粮食的表现。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第10课 吃饭有讲究",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "饭后漱口可以清洁口腔，是吃饭后的好习惯。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "饭后漱口能清洁口腔，是吃饭后的好习惯。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第10课 吃饭有讲究",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "吃饭时边吃边玩，既影响消化，也不安全。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "边吃边玩影响消化，还容易呛到，是不好的习惯。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第10课 吃饭有讲究",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "吃饭时说话声音越大，说明越有礼貌。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "吃饭时要安静，细嚼慢咽，不说话才是好习惯。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第10课 吃饭有讲究",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "饭菜不合口味时，可以随便把饭菜倒掉。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "粮食来之不易，不能随意倒掉，要爱惜粮食。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第10课 吃饭有讲究",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "吃饭前要______，饭后要漱口。",
+  "options": null,
+  "answer": "洗手",
+  "explanation": "饭前洗手、饭后漱口是吃饭前后的卫生习惯。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第10课 吃饭有讲究",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "吃饭时要细嚼慢咽，不______。",
+  "options": null,
+  "answer": "说话",
+  "explanation": "吃饭时细嚼慢咽、不说话，有利于消化。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第10课 吃饭有讲究",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "中午在学校吃饭，你的同桌一边吃饭一边玩玩具，你会怎么劝他？",
+  "options": null,
+  "answer": "我会劝他先把玩具收起来，吃完饭再玩。边吃边玩会影响消化，还容易呛到，不安全。",
+  "explanation": "边吃边玩影响消化且不安全，应劝同学专心吃饭。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第10课 吃饭有讲究",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "早上在校门口见到老师，你应该怎么做？",
+  "options": [
+   "低着头快步走过去",
+   "主动说“老师好”",
+   "等老师先和你打招呼",
+   "假装没看见老师"
+  ],
+  "answer": "1",
+  "explanation": "见到老师要主动问好，这是有礼貌的表现。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第11课 对人有礼貌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "同学帮你捡起了掉在地上的铅笔，你应该说什么？",
+  "options": [
+   "“请”",
+   "“对不起”",
+   "“谢谢”",
+   "“再见”"
+  ],
+  "answer": "2",
+  "explanation": "别人帮助了自己，要主动说“谢谢”。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第11课 对人有礼貌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "你不小心碰倒了同学的文具盒，应该怎么做？",
+  "options": [
+   "马上走开，装作不知道",
+   "主动说“对不起”，并帮忙捡起来",
+   "等同学自己捡起来",
+   "说“是你自己放得不好”"
+  ],
+  "answer": "1",
+  "explanation": "做错事要主动说“对不起”，并想办法弥补。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第11课 对人有礼貌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "向同学借橡皮时，下面哪种说法最有礼貌？",
+  "options": [
+   "“喂，把橡皮给我！”",
+   "“请把橡皮借我用一下，好吗？”",
+   "“橡皮拿来！”",
+   "“快点给我橡皮！”"
+  ],
+  "answer": "1",
+  "explanation": "向别人提出请求时，要用“请”并好好说话。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第11课 对人有礼貌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "同学正在讲一件事，你想插话，应该怎么做？",
+  "options": [
+   "大声打断他，抢着说",
+   "等他说完再举手说",
+   "一边听一边喊叫",
+   "转身不理他"
+  ],
+  "answer": "1",
+  "explanation": "不打断别人说话，等对方说完再说，是尊重别人的表现。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第11课 对人有礼貌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "和同学说话时，眼睛看着对方，认真听，是有礼貌的表现。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "说话时看着对方、认真听，能表示尊重。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第11课 对人有礼貌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "别人帮助了我，不用说谢谢，反正他愿意帮我。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "别人帮助自己，要主动说“谢谢”。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第11课 对人有礼貌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "做错事时，只要没人看见，就不用说“对不起”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "做错事要主动说“对不起”，不能因为没人看见就不说。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第11课 对人有礼貌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "在教室里和同学说话，要轻声说，不喊叫。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "说话不喊叫，既礼貌又不影响别人。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第11课 对人有礼貌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "见到老师时，要主动说：“老师______！”",
+  "options": null,
+  "answer": "好",
+  "explanation": "见到老师要主动问好，说“老师好”。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第11课 对人有礼貌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "别人帮助了我，我要说：“______！”",
+  "options": null,
+  "answer": "谢谢",
+  "explanation": "别人帮助自己，要主动说“谢谢”。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第11课 对人有礼貌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "课间同学正在讲一个故事，你也想说话。你应该怎么做？请写出你的做法。",
+  "options": null,
+  "answer": "先安静地听同学把故事讲完，等他说完后再举手，得到同意后再说自己的想法。",
+  "explanation": "不打断别人说话，等对方说完再说，是有礼貌的表现。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第11课 对人有礼貌",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "课间在操场上玩，下面做法正确的是（　）。",
+  "options": [
+   "追着同学跑，推他一下",
+   "排队玩滑梯，不推不挤",
+   "在楼梯上玩捉迷藏",
+   "抢别人的跳绳先玩"
+  ],
+  "answer": "1",
+  "explanation": "玩时要注意安全，不推挤打闹。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第12课 玩也有学问",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "玩完玩具后，我们应该（　）。",
+  "options": [
+   "把玩具放回原处",
+   "随手放在地上",
+   "交给别人去收",
+   "藏到桌子下面"
+  ],
+  "answer": "0",
+  "explanation": "玩完要把玩具放回原处，养成好习惯。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第12课 玩也有学问",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "和同学一起玩跳房子游戏时，正确的做法是（　）。",
+  "options": [
+   "想怎么跳就怎么跳",
+   "自己定规则让大家听",
+   "按大家说好的规则玩",
+   "输了就不玩了"
+  ],
+  "answer": "2",
+  "explanation": "玩游戏要遵守规则，大家才能玩得开心。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第12课 玩也有学问",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "两个同学都想玩同一个皮球，下面做法正确的是（　）。",
+  "options": [
+   "谁力气大谁先玩",
+   "互相谦让，轮流玩",
+   "抢到手就先玩",
+   "谁也不让谁"
+  ],
+  "answer": "1",
+  "explanation": "玩时懂得谦让，不争抢。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第12课 玩也有学问",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下面哪个地方不能去玩耍？（　）",
+  "options": [
+   "学校操场",
+   "小区花园",
+   "马路边和水边",
+   "家里的客厅"
+  ],
+  "answer": "2",
+  "explanation": "不在马路边、水边玩耍，才安全。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第12课 玩也有学问",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "玩完玩具后，要把玩具放回原处。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "玩完收好玩具是好习惯。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第12课 玩也有学问",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "玩游戏时，规则可以自己想改就改。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "玩游戏要遵守规则，不能随意改。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第12课 玩也有学问",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "在河边玩水很有趣，可以常去玩。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "水边危险，不能去水边玩耍。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第12课 玩也有学问",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "玩和学都要安排好时间，不能只顾着玩。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "玩和学都要安排好时间。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第12课 玩也有学问",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "玩完玩具后，要把玩具放回______。",
+  "options": null,
+  "answer": "原处",
+  "explanation": "玩完要把玩具放回原处。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第12课 玩也有学问",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "玩游戏时，大家要遵守______。",
+  "options": null,
+  "answer": "规则",
+  "explanation": "玩游戏要遵守规则。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第12课 玩也有学问",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "课间玩的时候，有同学想抢你的玩具，你应该怎么做？为什么？",
+  "options": null,
+  "answer": "我会和他商量，大家轮流玩，不争抢。因为玩时懂得谦让，遵守规则，才能玩得开心又安全。",
+  "explanation": "玩时懂得谦让，不争抢，遵守规则。",
+  "unit": "第三单元 养成良好习惯",
+  "lesson": "第12课 玩也有学问",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "在教室里上课时，我们应该怎样说话？",
+  "options": [
+   "大声说，让全班都听见",
+   "小声说，不打扰别人",
+   "想怎么说就怎么说",
+   "和同桌大声聊天"
+  ],
+  "answer": "1",
+  "explanation": "教室里要小声说话，不打扰别人学习。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第13课 我们小点儿声",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "在图书馆看书时，下面哪种做法是对的？",
+  "options": [
+   "和同学大声讨论书里的内容",
+   "把书翻得哗哗响",
+   "小声说话，保持安静",
+   "在书架间跑来跑去"
+  ],
+  "answer": "2",
+  "explanation": "图书馆是安静场所，要小声说话。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第13课 我们小点儿声",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "午休时，同学正在睡觉，你应该怎么做？",
+  "options": [
+   "大声叫醒他一起玩",
+   "在教室里大声唱歌",
+   "轻轻走路，不说话",
+   "用力关门发出声音"
+  ],
+  "answer": "2",
+  "explanation": "别人休息时不能大声吵闹，要轻声。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第13课 我们小点儿声",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "看到同伴在走廊里大声喊叫，你可以怎样提醒他？",
+  "options": [
+   "也大声喊回去",
+   "对他说“请小声一点”",
+   "不理他，自己走开",
+   "告诉老师他做错了"
+  ],
+  "answer": "1",
+  "explanation": "用“请小声一点”提醒同伴，既礼貌又有效。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第13课 我们小点儿声",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "上下楼梯时，正确的做法是什么？",
+  "options": [
+   "轻声慢步，靠右走",
+   "大声说话，快速跑",
+   "和同学推挤着下楼",
+   "在楼梯上跳着走"
+  ],
+  "answer": "0",
+  "explanation": "上下楼梯要轻声慢步，注意安全。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第13课 我们小点儿声",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "在公共场所说话，要控制好自己的音量。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "公共场所说话要控制音量，不影响他人。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第13课 我们小点儿声",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "在教室里，只要自己高兴，就可以大声喧哗。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "大声喧哗会影响别人学习和休息。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第13课 我们小点儿声",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "别人休息的时候，我们不能大声吵闹。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "别人休息时要保持安静，不能吵闹。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第13课 我们小点儿声",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "提醒同伴小声说话时，可以大声喊“请小声一点”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "提醒别人时自己也要小声，不能大声喊。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第13课 我们小点儿声",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "在图书馆、教室等场所，我们要______说话。",
+  "options": null,
+  "answer": "小声|轻声",
+  "explanation": "教室、图书馆等场所要小声说话。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第13课 我们小点儿声",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "上下楼梯、走廊里要轻声______。",
+  "options": null,
+  "answer": "慢步",
+  "explanation": "上下楼梯、走廊里要轻声慢步。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第13课 我们小点儿声",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "课间，同桌在教室里大声说话，影响了其他同学看书。你会怎样提醒他？请写出你的做法和理由。",
+  "options": null,
+  "answer": "我会走到他身边，小声说：“请小声一点，大家在看书，大声说话会影响别人。”",
+  "explanation": "用礼貌的话提醒同伴，并说明大声会影响别人。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第13课 我们小点儿声",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下面哪一样是大家共同使用的公物？",
+  "options": [
+   "自己的水彩笔",
+   "教室里的课桌椅",
+   "妈妈的手机",
+   "自己的书包"
+  ],
+  "answer": "1",
+  "explanation": "课桌椅是学校供大家共同使用的公物。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第14课 人人爱护公物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "小刚在教室墙壁上画画，这样做对吗？",
+  "options": [
+   "对，画得好看就行",
+   "不对，墙壁是公物，不能乱涂乱画",
+   "对，墙壁可以随便画",
+   "不对，因为画得不好看"
+  ],
+  "answer": "1",
+  "explanation": "墙壁是公物，不能在墙壁上乱涂乱画。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第14课 人人爱护公物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "小丽从图书角借了一本书，看完后应该怎么做？",
+  "options": [
+   "随手放在桌上",
+   "把书页折角做记号",
+   "按时归还并保持整洁",
+   "把书带回家不还"
+  ],
+  "answer": "2",
+  "explanation": "借用的图书要按时归还，并保持整洁。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第14课 人人爱护公物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "小强不小心把教室的窗玻璃打碎了，他应该怎么办？",
+  "options": [
+   "悄悄走开，不告诉别人",
+   "主动报告老师",
+   "把碎玻璃藏起来",
+   "说是别人打碎的"
+  ],
+  "answer": "1",
+  "explanation": "损坏公物要主动报告老师。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第14课 人人爱护公物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "用完水龙头后，正确的做法是？",
+  "options": [
+   "用力拧紧，越快越好",
+   "不关水龙头就走",
+   "轻轻关好水龙头",
+   "用脚踢一下水龙头"
+  ],
+  "answer": "2",
+  "explanation": "开关水龙头要轻开轻关，用完要关好。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第14课 人人爱护公物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "体育器材是公物，大家要一起爱护。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "体育器材是大家共同使用的公物，要爱护。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第14课 人人爱护公物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "图书是公物，借了可以不按时归还。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "借用的图书要按时归还，不能拖延。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第14课 人人爱护公物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "开关门窗时要轻开轻关，不要用力摔。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "开关门窗要轻开轻关，避免损坏公物。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第14课 人人爱护公物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "在课桌上乱涂乱画没关系，反正是自己的座位。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "课桌是公物，不能在课桌上乱涂乱画。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第14课 人人爱护公物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "课桌椅、图书、体育器材都是大家共同使用的______。",
+  "options": null,
+  "answer": "公物",
+  "explanation": "课桌椅、图书、体育器材都是公物。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第14课 人人爱护公物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "借用的图书要按时______，并保持整洁。",
+  "options": null,
+  "answer": "归还",
+  "explanation": "借用的图书要按时归还，保持整洁。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第14课 人人爱护公物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "小明在教室里不小心弄坏了椅子，他应该怎么做？为什么？",
+  "options": null,
+  "answer": "他应该主动报告老师，因为椅子是公物，损坏公物要主动报告老师，不能隐瞒。",
+  "explanation": "损坏公物要主动报告老师，这是爱护公物的表现。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第14课 人人爱护公物",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "小明吃完香蕉，手里拿着香蕉皮，他应该怎么做？",
+  "options": [
+   "随手扔在路边",
+   "放进垃圾桶里",
+   "藏在草丛里",
+   "交给同学拿着"
+  ],
+  "answer": "1",
+  "explanation": "果皮要放进垃圾桶，不能随地乱扔。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第15课 我们不乱扔",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "在公园里，小红看到地上有一张纸屑，她应该怎么做？",
+  "options": [
+   "假装没看见走开",
+   "用脚踢到一边",
+   "主动捡起来放进垃圾桶",
+   "等清洁工来捡"
+  ],
+  "answer": "2",
+  "explanation": "看到地上的垃圾要主动捡起来。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第15课 我们不乱扔",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "关于扔垃圾，下面说法正确的是哪一项？",
+  "options": [
+   "垃圾扔进垃圾桶就行，不用分类",
+   "公共场所的垃圾可以随手丢",
+   "垃圾分类投放，不混在一起扔",
+   "包装袋可以放在座位上不管"
+  ],
+  "answer": "2",
+  "explanation": "垃圾要分类投放，不能混在一起扔。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第15课 我们不乱扔",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "在电影院看完电影，手里的饮料瓶和包装袋应该怎么处理？",
+  "options": [
+   "留在座位上让工作人员收",
+   "随手丢在过道里",
+   "带出影厅扔进垃圾桶",
+   "塞进座椅缝隙里"
+  ],
+  "answer": "2",
+  "explanation": "公共场所不能随手丢弃包装袋，要扔进垃圾桶。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第15课 我们不乱扔",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "乱扔垃圾会带来什么影响？下面说法正确的是哪一项？",
+  "options": [
+   "会让环境更干净",
+   "会污染环境，也影响他人",
+   "会让垃圾桶变少",
+   "对别人没有任何影响"
+  ],
+  "answer": "1",
+  "explanation": "乱扔垃圾会污染环境、影响他人。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第15课 我们不乱扔",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "果皮、纸屑要放进垃圾桶里。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "果皮和纸屑都属于垃圾，要放进垃圾桶。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第15课 我们不乱扔",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "在公共场所，包装袋可以随手丢在地上。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "公共场所不能随手丢弃包装袋。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第15课 我们不乱扔",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "看到地上的垃圾，主动捡起来是讲文明的表现。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "主动捡起地上的垃圾是文明行为。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第15课 我们不乱扔",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "垃圾只要扔进垃圾桶，就可以把不同垃圾混在一起扔。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "垃圾要分类投放，不能混在一起扔。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第15课 我们不乱扔",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "垃圾要扔进______里，不能随地乱扔。",
+  "options": null,
+  "answer": "垃圾桶",
+  "explanation": "垃圾要扔进垃圾桶，这是基本要求。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第15课 我们不乱扔",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "果皮、______要放进垃圾桶里。",
+  "options": null,
+  "answer": "纸屑",
+  "explanation": "果皮和纸屑都要放进垃圾桶。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第15课 我们不乱扔",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "在校园里，你看到同学把包装袋随手丢在地上，你会怎么做？请说说你的做法和理由。",
+  "options": null,
+  "answer": "我会劝他把包装袋捡起来扔进垃圾桶，并告诉他乱扔垃圾会污染环境、影响他人，这样做不文明。",
+  "explanation": "乱扔垃圾影响环境，应劝其改正。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第15课 我们不乱扔",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "下课了，同学们要下楼做操，怎样做才对？",
+  "options": [
+   "一个跟着一个排队下楼",
+   "抢在别人前面跑下去",
+   "在楼梯上追着同学玩",
+   "从楼梯扶手上滑下去"
+  ],
+  "answer": "0",
+  "explanation": "上下楼梯要排队，一个跟着一个，不推不挤。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第16课 大家排好队",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "课间去接水，前面已经有几位同学，你应该怎么做？",
+  "options": [
+   "挤到最前面先接",
+   "排到队伍后面等一等",
+   "大声催前面的人快点",
+   "把别人的杯子挪开"
+  ],
+  "answer": "1",
+  "explanation": "打水要排队，按先后顺序，不插队。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第16课 大家排好队",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "排队时，后面的同学一直推你，你应该怎么做？",
+  "options": [
+   "转过身用力推回去",
+   "大声和他吵起来",
+   "提醒他不要推挤，排好队",
+   "离开队伍去别处玩"
+  ],
+  "answer": "2",
+  "explanation": "排队不推不挤，可以礼貌提醒同学。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第16课 大家排好队",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "在公共场所上厕所，很多人都在等，怎样做是文明的？",
+  "options": [
+   "谁跑得快谁先进",
+   "站在门口大声喊叫",
+   "不排队直接进去",
+   "按先后顺序排队等候"
+  ],
+  "answer": "3",
+  "explanation": "公共场所如厕也要排队，讲文明守秩序。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第16课 大家排好队",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "choice",
+  "prompt": "排队时，下面哪种做法是不对的？",
+  "options": [
+   "安静地站在队伍里",
+   "一个跟着一个往前走",
+   "在队伍里追逐打闹",
+   "按先后顺序排队"
+  ],
+  "answer": "2",
+  "explanation": "排队时不能追逐打闹、大声喧哗。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第16课 大家排好队",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "进出教室时，同学们要排队，一个跟着一个走。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "进出教室要排队，不推不挤。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第16课 大家排好队",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "排队时，只要自己挤到前面，别人也不会说什么。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "插队是不守秩序的行为，要按先后顺序。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第16课 大家排好队",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "排队时大声喧哗、追逐打闹，会影响别人。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "排队要安静有序，不能追逐打闹。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第16课 大家排好队",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "judge",
+  "prompt": "在公共场所打水时，人少就可以不排队。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "公共场所打水也要排队，讲文明守秩序。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第16课 大家排好队",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "排队时要一个跟着一个，不推不______。",
+  "options": null,
+  "answer": "挤",
+  "explanation": "排队不推不挤，才能安全有序。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第16课 大家排好队",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "fill",
+  "prompt": "排队要按先后______，不能插队。",
+  "options": null,
+  "answer": "顺序",
+  "explanation": "排队要按先后顺序，不插队。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第16课 大家排好队",
+  "term": "A"
+ },
+ {
+  "grade": 1,
+  "subject": "道法",
+  "type": "short",
+  "prompt": "排队时，有同学想插到你前面，你会怎么做？为什么？",
+  "options": null,
+  "answer": "我会礼貌地提醒他排队要按先后顺序，不能插队。因为排队是讲文明、守秩序的表现。",
+  "explanation": "排队讲文明守秩序，要按先后顺序不插队。",
+  "unit": "第四单元 我们讲文明",
+  "lesson": "第16课 大家排好队",
+  "term": "A"
+ }
+]

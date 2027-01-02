@@ -1,951 +1,951 @@
 {
- "version": "1.12.0",
+ "version": "1.13.0",
  "released": "2027-01-02",
  "notes": "",
  "files": {
   "README.md": {
-   "sha256": "c7abb2fd5dc893e7c08717a9ce6129e17c163e33863d170733d49a0372d3ea48",
-   "size": 38364,
-   "repo": "releases/v1.12.0/files/README.md"
+   "sha256": "894f803e5df37e8ece1c743ad46907f335876408418d02de13a61338614abfbe",
+   "size": 38325,
+   "repo": "releases/v1.13.0/files/README.md"
   },
   "docs/CHANGELOG.md": {
-   "sha256": "7a91e9a1b4778aabf040814ca3d9de5eb35783b36a9a5b74eb8605dd682ca036",
-   "size": 94717,
-   "repo": "releases/v1.12.0/files/docs/CHANGELOG.md"
+   "sha256": "cbbfee6f509a21678961f5fab9dd4af0800fa3c39c2ff3003bda448c5ff73bd1",
+   "size": 96327,
+   "repo": "releases/v1.13.0/files/docs/CHANGELOG.md"
   },
   "docs/PROJECT-GUIDE.md": {
-   "sha256": "2edd6764513187c5a431e05e83f8a45b0aa884c12de01c627baffd5f7e0153c6",
-   "size": 34433,
-   "repo": "releases/v1.12.0/files/docs/PROJECT-GUIDE.md"
+   "sha256": "f7c5911b8d16fe0c59cbc423a6d4f6e88defb77ef03f17fe139cc616a182276e",
+   "size": 34798,
+   "repo": "releases/v1.13.0/files/docs/PROJECT-GUIDE.md"
   },
   "package.json": {
-   "sha256": "efb239bdd979e8c3917653a0169162589eccd968bcf8aeae119189b072f97afc",
+   "sha256": "cc5d796ec5580b5791382a540686c5d0ff9b90a6d65ce1780132d26593b9ae54",
    "size": 435,
-   "repo": "releases/v1.12.0/files/package.json"
+   "repo": "releases/v1.13.0/files/package.json"
   },
   "public/index.html": {
    "sha256": "632455932ba55e2539ff07bfad7603a67c763963406360f89b7f8aa2bb0a12dd",
    "size": 44872,
-   "repo": "releases/v1.12.0/files/public/index.html"
+   "repo": "releases/v1.13.0/files/public/index.html"
   },
   "public/parent-bank.js": {
    "sha256": "a3ca173baa773cf51d363f1d7b864cd21d9e3150eec6a889d8fcc99f7cd14634",
    "size": 23156,
-   "repo": "releases/v1.12.0/files/public/parent-bank.js"
+   "repo": "releases/v1.13.0/files/public/parent-bank.js"
   },
   "public/parent-games.js": {
    "sha256": "698642ca72882b8061b41bb3c32b9b9c67169bfda5cf287d675ba653cb735cdb",
    "size": 15526,
-   "repo": "releases/v1.12.0/files/public/parent-games.js"
+   "repo": "releases/v1.13.0/files/public/parent-games.js"
   },
   "public/parent.html": {
    "sha256": "8f98fcef145135a94d2438cf553184d229da824ad72364c6248f2f63c1321c94",
    "size": 77315,
-   "repo": "releases/v1.12.0/files/public/parent.html"
+   "repo": "releases/v1.13.0/files/public/parent.html"
   },
   "scripts/analyze-taxonomy.js": {
    "sha256": "a38963f351b3368d72dce1588e20ecdd129fe1f98393368188aa58f44dca7f76",
    "size": 2645,
-   "repo": "releases/v1.12.0/files/scripts/analyze-taxonomy.js"
+   "repo": "releases/v1.13.0/files/scripts/analyze-taxonomy.js"
   },
   "scripts/build-taxonomy-seed.js": {
    "sha256": "165edf70741b13af9d5c678249ff5297940738b412b4bd76436dbc9df64cebe7",
    "size": 4849,
-   "repo": "releases/v1.12.0/files/scripts/build-taxonomy-seed.js"
+   "repo": "releases/v1.13.0/files/scripts/build-taxonomy-seed.js"
   },
   "scripts/check-pages.js": {
    "sha256": "edb13da9ddf299d4bfd0770f3433b78211e3d04d357c76d7fe7808b6119c421e",
    "size": 762,
-   "repo": "releases/v1.12.0/files/scripts/check-pages.js"
+   "repo": "releases/v1.13.0/files/scripts/check-pages.js"
   },
   "scripts/clean-mulan-math.js": {
    "sha256": "d2b9256ecd26a38ec0a55acd7e3fdabcbc0b9d8b2f0643b694e2b02ca725c9fa",
    "size": 5048,
-   "repo": "releases/v1.12.0/files/scripts/clean-mulan-math.js"
+   "repo": "releases/v1.13.0/files/scripts/clean-mulan-math.js"
   },
   "scripts/doctor.ps1": {
    "sha256": "a20ef598aa4852ecf83112c765199aed438af18bed7a439d2b521712146d0bfe",
    "size": 3114,
-   "repo": "releases/v1.12.0/files/scripts/doctor.ps1"
+   "repo": "releases/v1.13.0/files/scripts/doctor.ps1"
   },
   "scripts/enrich-textbook-outlines.js": {
    "sha256": "d7b1077c9e05330b8e0634e47efd7306b487df7915516f72a89fe79f1496589a",
    "size": 8565,
-   "repo": "releases/v1.12.0/files/scripts/enrich-textbook-outlines.js"
+   "repo": "releases/v1.13.0/files/scripts/enrich-textbook-outlines.js"
   },
   "scripts/extract-mulan-math.py": {
    "sha256": "3cb03cac4738bc563d3ffe8a1b040468598a43b11d14b7067a11fda475a7489a",
    "size": 15651,
-   "repo": "releases/v1.12.0/files/scripts/extract-mulan-math.py"
+   "repo": "releases/v1.13.0/files/scripts/extract-mulan-math.py"
   },
   "scripts/fetch-textbook-outlines.js": {
    "sha256": "2abf3b578029870a7165aad28d9e288470a006d5f6b6166a5a0fbfba490e7fb8",
    "size": 8794,
-   "repo": "releases/v1.12.0/files/scripts/fetch-textbook-outlines.js"
+   "repo": "releases/v1.13.0/files/scripts/fetch-textbook-outlines.js"
   },
   "scripts/gen-math-figures.js": {
    "sha256": "24fa2e170ac054d98db8d79f7f1a87ade0ac38bd6cce465944fc358949ea65d1",
    "size": 34730,
-   "repo": "releases/v1.12.0/files/scripts/gen-math-figures.js"
+   "repo": "releases/v1.13.0/files/scripts/gen-math-figures.js"
   },
   "scripts/gen-math-special.js": {
    "sha256": "31e1c2482b5df780605c0fc7cff8b78e04cf023b8603bdeb9623960b44dd3f91",
    "size": 9599,
-   "repo": "releases/v1.12.0/files/scripts/gen-math-special.js"
+   "repo": "releases/v1.13.0/files/scripts/gen-math-special.js"
   },
   "scripts/gen-subject-figures.js": {
    "sha256": "5036b2cac034b3016abc3996735cbd57753dbc5666f406367560f4c838fa40dd",
    "size": 83835,
-   "repo": "releases/v1.12.0/files/scripts/gen-subject-figures.js"
+   "repo": "releases/v1.13.0/files/scripts/gen-subject-figures.js"
   },
   "scripts/gen-textbook-bank.js": {
    "sha256": "81022c6ae6f9e9736a830383ff584dd45a509c82bbd572e27975ba51e4811012",
    "size": 16547,
-   "repo": "releases/v1.12.0/files/scripts/gen-textbook-bank.js"
+   "repo": "releases/v1.13.0/files/scripts/gen-textbook-bank.js"
   },
   "scripts/harden.ps1": {
    "sha256": "4f61c24c059b90dd6f4ce38454b31f5b9959b0563885b76b9ef0eca622d67d1a",
    "size": 5295,
-   "repo": "releases/v1.12.0/files/scripts/harden.ps1"
+   "repo": "releases/v1.13.0/files/scripts/harden.ps1"
   },
   "scripts/import-chinese.js": {
    "sha256": "2bc6df5dc8eeb2f3f598a3e9cea5032d2291ab1830f67991175021d1dc333671",
    "size": 3422,
-   "repo": "releases/v1.12.0/files/scripts/import-chinese.js"
+   "repo": "releases/v1.13.0/files/scripts/import-chinese.js"
   },
   "scripts/import-essays.js": {
    "sha256": "f58254f11fae1a4661d7f41a376b230ddc612f0b3a7141e29ca19d86c767563e",
    "size": 14126,
-   "repo": "releases/v1.12.0/files/scripts/import-essays.js"
+   "repo": "releases/v1.13.0/files/scripts/import-essays.js"
   },
   "scripts/import-mulan-math.js": {
    "sha256": "dbfd17ff513dc8a7345e158a9a8830fed27f9cc40ffcf4f3a9c7d0ccf0396d87",
    "size": 3041,
-   "repo": "releases/v1.12.0/files/scripts/import-mulan-math.js"
+   "repo": "releases/v1.13.0/files/scripts/import-mulan-math.js"
   },
   "scripts/import-taxonomy.js": {
    "sha256": "bb46a27b286262c106e563872f61b72b11980ecf905c452b22fc1e43d6fa6ec5",
    "size": 3515,
-   "repo": "releases/v1.12.0/files/scripts/import-taxonomy.js"
+   "repo": "releases/v1.13.0/files/scripts/import-taxonomy.js"
   },
   "scripts/inspect-questions.js": {
    "sha256": "7cd30a03d7959355169afb555be76abf7e6fa52d19f9c7fb4cdaff933a1175ba",
    "size": 966,
-   "repo": "releases/v1.12.0/files/scripts/inspect-questions.js"
+   "repo": "releases/v1.13.0/files/scripts/inspect-questions.js"
   },
   "scripts/install.ps1": {
    "sha256": "e1dc2272a925e397d2f13aebee404372e0823dfff2e66a75fc4cc31e46e9c41b",
    "size": 7865,
-   "repo": "releases/v1.12.0/files/scripts/install.ps1"
+   "repo": "releases/v1.13.0/files/scripts/install.ps1"
   },
   "scripts/list-procs.ps1": {
    "sha256": "c310a7c2b94a7e6186a2a29160e4f64077073669dd5d3cb2ae5c14918c71510e",
    "size": 2029,
-   "repo": "releases/v1.12.0/files/scripts/list-procs.ps1"
+   "repo": "releases/v1.13.0/files/scripts/list-procs.ps1"
   },
   "scripts/list-windows.ps1": {
    "sha256": "3404d4b404c24c266d6c8c0ec1cd4383ce300da8f741378bf585306ef1a76a75",
    "size": 3750,
-   "repo": "releases/v1.12.0/files/scripts/list-windows.ps1"
+   "repo": "releases/v1.13.0/files/scripts/list-windows.ps1"
   },
   "scripts/math-special-outline.json": {
    "sha256": "ddce4f5088b5619b58c71a3fead6b989747271e7bdcdd46890e69528afea8190",
    "size": 8631,
-   "repo": "releases/v1.12.0/files/scripts/math-special-outline.json"
+   "repo": "releases/v1.13.0/files/scripts/math-special-outline.json"
   },
   "scripts/public-shortcuts.ps1": {
    "sha256": "1b2dcd300d3f7ca2051dbc75606b0785e00a0eff8d6c1af48af6c40a0bbc3994",
    "size": 1216,
-   "repo": "releases/v1.12.0/files/scripts/public-shortcuts.ps1"
+   "repo": "releases/v1.13.0/files/scripts/public-shortcuts.ps1"
   },
   "scripts/push-release-api.js": {
    "sha256": "5b625c20dbc0ad88c49df3996390b75bf4cea3ad57d677ab8f0aaa8ce80b3ebe",
    "size": 3301,
-   "repo": "releases/v1.12.0/files/scripts/push-release-api.js"
+   "repo": "releases/v1.13.0/files/scripts/push-release-api.js"
   },
   "scripts/reset-password.js": {
    "sha256": "01f8991b0e98b80a12ddb7afb9909826fae1c3ab47b17d22c1b0e5cb96fd2a94",
    "size": 544,
-   "repo": "releases/v1.12.0/files/scripts/reset-password.js"
+   "repo": "releases/v1.13.0/files/scripts/reset-password.js"
   },
   "scripts/reset-password.ps1": {
    "sha256": "a4ff1a5d77c0695b13824ef9f0971cc20fcc676c16a8a0c1b1907f7efd3537e9",
    "size": 3095,
-   "repo": "releases/v1.12.0/files/scripts/reset-password.ps1"
+   "repo": "releases/v1.13.0/files/scripts/reset-password.ps1"
   },
   "scripts/shortcut.ps1": {
    "sha256": "855188fc666f0f3645636159386073ce225ed4856c196a26c89f7268cdddf723",
    "size": 2709,
-   "repo": "releases/v1.12.0/files/scripts/shortcut.ps1"
+   "repo": "releases/v1.13.0/files/scripts/shortcut.ps1"
   },
   "scripts/stats.js": {
    "sha256": "40bd03a16759eda4c39646476a7adbc7676c56e1b094c773556a5f033dd69a96",
    "size": 921,
-   "repo": "releases/v1.12.0/files/scripts/stats.js"
+   "repo": "releases/v1.13.0/files/scripts/stats.js"
   },
   "scripts/textbook-outlines/daofa-1a.json": {
    "sha256": "05afa9935a6419b941b52da6628c646dc3ec106cd593257155b6c6e10fe46102",
    "size": 6827,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/daofa-1a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/daofa-1a.json"
   },
   "scripts/textbook-outlines/daofa-1b.json": {
    "sha256": "2239df27041ad393c5993ad90649123c9469dad5165f87c58ab2dfb9bd0fc921",
    "size": 7421,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/daofa-1b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/daofa-1b.json"
   },
   "scripts/textbook-outlines/daofa-2a.json": {
    "sha256": "bdc00ddf20006be6085057ed916e183e8e575d47df7ded544b35d48c28700e70",
    "size": 7016,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/daofa-2a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/daofa-2a.json"
   },
   "scripts/textbook-outlines/daofa-2b.json": {
    "sha256": "19903f6c05bc7aaab01900c3b0ad1f37cbd19235b86e7964104e91a795ef1831",
    "size": 6888,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/daofa-2b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/daofa-2b.json"
   },
   "scripts/textbook-outlines/daofa-3a.json": {
    "sha256": "b69824d092d85bfc19442c7f93a6efcb1599fce09f1dc4bc6609460978dbfb15",
    "size": 6172,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/daofa-3a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/daofa-3a.json"
   },
   "scripts/textbook-outlines/daofa-3b.json": {
    "sha256": "e611d89c1c1dc1f50c9934507881cad40abe27b913786ccec2358204387711b8",
    "size": 5727,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/daofa-3b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/daofa-3b.json"
   },
   "scripts/textbook-outlines/daofa-4a.json": {
    "sha256": "a3a01a6f1db730fbcd45e99a3289e145e857e63b21146dae63b3c74f83777ff2",
    "size": 9059,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/daofa-4a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/daofa-4a.json"
   },
   "scripts/textbook-outlines/daofa-4b.json": {
    "sha256": "c18a2f272a0f739cdcdc30107b2df6ddbee125c9ee39567be587544b22cc59da",
    "size": 5856,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/daofa-4b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/daofa-4b.json"
   },
   "scripts/textbook-outlines/daofa-5a.json": {
    "sha256": "945dae9ad295c9e52031fe766f58e89135b153281d06d40a48db55bb1a1e7439",
    "size": 10716,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/daofa-5a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/daofa-5a.json"
   },
   "scripts/textbook-outlines/daofa-5b.json": {
    "sha256": "6519e68f86aaf1c20df7663ad6cc0ad1b4d21da2488badf24eed15a7d2203412",
    "size": 5613,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/daofa-5b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/daofa-5b.json"
   },
   "scripts/textbook-outlines/daofa-6a.json": {
    "sha256": "fdefa61b527f3183a64af30844c6af9dbf2065234a1725b3511d05eeac0c9967",
    "size": 5474,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/daofa-6a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/daofa-6a.json"
   },
   "scripts/textbook-outlines/daofa-6b.json": {
    "sha256": "0f4766505ac9aa41648f77fdc034b00bf5e5054a53e956e9ed06f1bd89fa058d",
    "size": 4886,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/daofa-6b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/daofa-6b.json"
   },
   "scripts/textbook-outlines/kexue-1a.json": {
    "sha256": "8cbc2899871b774f49bef49d8a1dbc0bf6e140ade588181b6f175d441f4397d5",
    "size": 5316,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/kexue-1a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/kexue-1a.json"
   },
   "scripts/textbook-outlines/kexue-1b.json": {
    "sha256": "8915c01dfec347a652d2036418534b7bbde238a775ac1ef797bd07ebf83b612f",
    "size": 4794,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/kexue-1b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/kexue-1b.json"
   },
   "scripts/textbook-outlines/kexue-2a.json": {
    "sha256": "d71fbf2a5e72d3af96002f1d59ad0ba392f60786ae1ef96b541589079413f894",
    "size": 4823,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/kexue-2a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/kexue-2a.json"
   },
   "scripts/textbook-outlines/kexue-2b.json": {
    "sha256": "2633f9a2bae42f1692d68e21e161ec3d9ba19a87ea8b9e9599e83a8da06b026b",
    "size": 5629,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/kexue-2b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/kexue-2b.json"
   },
   "scripts/textbook-outlines/kexue-3a.json": {
    "sha256": "5ef89d2537b9e5f636d4aa2a4c7e109944c35c47ba40e7d82f357b4afe7d100e",
    "size": 8726,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/kexue-3a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/kexue-3a.json"
   },
   "scripts/textbook-outlines/kexue-3b.json": {
    "sha256": "dd8a85f215f00701d8f797c2c93013f4cc89c3644304f3e0fd2097f380edc1c6",
    "size": 9263,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/kexue-3b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/kexue-3b.json"
   },
   "scripts/textbook-outlines/kexue-4a.json": {
    "sha256": "859a70b835434dd81878cf5f358b0a55e0640008028a3de3a1ee6a2cbf7b1cba",
    "size": 13870,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/kexue-4a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/kexue-4a.json"
   },
   "scripts/textbook-outlines/kexue-4b.json": {
    "sha256": "311b9ddbc7e0633fe954dfcdc0ff197c815f9f39b4f2f170913fabcbe3eced31",
    "size": 10285,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/kexue-4b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/kexue-4b.json"
   },
   "scripts/textbook-outlines/kexue-5a.json": {
    "sha256": "52b4e52af4fb6239ad057a5e1a3871bfaee4edd48679a7ddcdd5ecb1174db2ac",
    "size": 15461,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/kexue-5a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/kexue-5a.json"
   },
   "scripts/textbook-outlines/kexue-5b.json": {
    "sha256": "ee4c1ed577406894f4a5c31550dceda7f33491b98baf905b31cbe114a3105ddf",
    "size": 11685,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/kexue-5b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/kexue-5b.json"
   },
   "scripts/textbook-outlines/kexue-6a.json": {
    "sha256": "153fb9cfe6afd08bf3e6e3972316620fb82fca535a6b7eedb5b309a72e832e8b",
    "size": 10633,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/kexue-6a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/kexue-6a.json"
   },
   "scripts/textbook-outlines/kexue-6b.json": {
    "sha256": "8ffc086d65c47668f53f408b383ce69453dbb0359fd0cd2df6cbcfc1a85a8cc3",
    "size": 11612,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/kexue-6b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/kexue-6b.json"
   },
   "scripts/textbook-outlines/shuxue-1a.json": {
    "sha256": "68f110e54d7005c317a73df2e97036e3efa18cd31ba33d906a4c0868b923438e",
    "size": 16129,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/shuxue-1a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/shuxue-1a.json"
   },
   "scripts/textbook-outlines/shuxue-1b.json": {
    "sha256": "23059ea5652633a731636e78a4aa04c0c2d165b9c9f891dd584a04930cf1d80a",
    "size": 15615,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/shuxue-1b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/shuxue-1b.json"
   },
   "scripts/textbook-outlines/shuxue-2a.json": {
    "sha256": "e3770abbfca1e40a4ce8cb42d47ed512df2e0b976d19b4cdaffd441cc08db211",
    "size": 15281,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/shuxue-2a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/shuxue-2a.json"
   },
   "scripts/textbook-outlines/shuxue-2b.json": {
    "sha256": "2b4f451a301e185a13a5be1064b4f7256f218cbff1806dc6519f5b8d8ab4824d",
    "size": 10619,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/shuxue-2b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/shuxue-2b.json"
   },
   "scripts/textbook-outlines/shuxue-3a.json": {
    "sha256": "9e78c48138bca169fbbfc2cbf68db7591191db083b5fe90357095c92caed586e",
    "size": 20140,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/shuxue-3a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/shuxue-3a.json"
   },
   "scripts/textbook-outlines/shuxue-3b.json": {
    "sha256": "0e29eab71a468adf37e6819a2094aa87332339716e63c767da434169b169c884",
    "size": 13128,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/shuxue-3b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/shuxue-3b.json"
   },
   "scripts/textbook-outlines/shuxue-4a.json": {
    "sha256": "3cdc7372835f000b7ef0589522551630e83462684d97ac9b9ab263bd91e5efe9",
    "size": 14117,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/shuxue-4a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/shuxue-4a.json"
   },
   "scripts/textbook-outlines/shuxue-4b.json": {
    "sha256": "35f6458f4a7c0fe98f42540c22dfe2d851bf2183de41212d0d2fdbb7ce4c3a6e",
    "size": 18338,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/shuxue-4b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/shuxue-4b.json"
   },
   "scripts/textbook-outlines/shuxue-5a.json": {
    "sha256": "86f36e01d0de59bbdce914b700064587f89789fe09a4e026c670548cab19dff1",
    "size": 14524,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/shuxue-5a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/shuxue-5a.json"
   },
   "scripts/textbook-outlines/shuxue-5b.json": {
    "sha256": "488b29c04a4ed11b780d245aa6f2e526b871644a0e5b117a9a0418124df4e029",
    "size": 21246,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/shuxue-5b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/shuxue-5b.json"
   },
   "scripts/textbook-outlines/shuxue-6a.json": {
    "sha256": "c3859d79b8ba1bb0bdfbdd09f5128bfe72ffab3b1842b70063c95820d036d868",
    "size": 10788,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/shuxue-6a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/shuxue-6a.json"
   },
   "scripts/textbook-outlines/shuxue-6b.json": {
    "sha256": "c2a38c696aa48833094585a04845d83a1d29f4d089b13900387ee96a30e328aa",
    "size": 17844,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/shuxue-6b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/shuxue-6b.json"
   },
   "scripts/textbook-outlines/yingyu-3a.json": {
    "sha256": "4e210f78103dca21bbaafca13b591746c44bfca0021cd75933daf6d319b17dac",
    "size": 8994,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yingyu-3a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yingyu-3a.json"
   },
   "scripts/textbook-outlines/yingyu-3b.json": {
    "sha256": "c68dd7704fba8e2a71384b8f7c4e8e28a4ec9c25524509a0c869a75d0e76d501",
    "size": 8784,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yingyu-3b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yingyu-3b.json"
   },
   "scripts/textbook-outlines/yingyu-4a.json": {
    "sha256": "62719b968af5b76c89f3b63b5a67ac2c24e9b64db8eb730b7757e4378e09ef43",
    "size": 9181,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yingyu-4a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yingyu-4a.json"
   },
   "scripts/textbook-outlines/yingyu-4b.json": {
    "sha256": "bd032466fe47d36a34505c7063053862ba6cb4e9df06ebc94650a2b3276af1c1",
    "size": 12152,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yingyu-4b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yingyu-4b.json"
   },
   "scripts/textbook-outlines/yingyu-5a.json": {
    "sha256": "cb418e5328616805d28afd7bc80fc5201525e2ec1ee889dbd845d20bcd9f18fa",
    "size": 12414,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yingyu-5a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yingyu-5a.json"
   },
   "scripts/textbook-outlines/yingyu-5b.json": {
    "sha256": "e134791726604375220271bb6c60ee214f37ea7198a00c0e6aa482035a8399fb",
    "size": 14944,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yingyu-5b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yingyu-5b.json"
   },
   "scripts/textbook-outlines/yingyu-6a.json": {
    "sha256": "195c9b2201967883fb57920efbf35d15abe0c986461d0aad74e8af7a9d94522f",
    "size": 11426,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yingyu-6a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yingyu-6a.json"
   },
   "scripts/textbook-outlines/yingyu-6b.json": {
    "sha256": "c225e163755c63130570d3682a67329d76b9c300637fc3a68da16040e7ae4b43",
    "size": 8959,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yingyu-6b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yingyu-6b.json"
   },
   "scripts/textbook-outlines/yuwen-1a.json": {
    "sha256": "e766de951fc57fafb4d33ccc4cab65717024086056de78d4254f2e530acdb739",
    "size": 19116,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yuwen-1a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yuwen-1a.json"
   },
   "scripts/textbook-outlines/yuwen-1b.json": {
    "sha256": "588ffdfad57a61aeaa467734b198f550ad9bbb73b8c440feaa2095ad65728a08",
    "size": 18769,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yuwen-1b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yuwen-1b.json"
   },
   "scripts/textbook-outlines/yuwen-2a.json": {
    "sha256": "f574af4c00f75e82ec64bb1fe30606b5dedba6f596d2c4a209ce6f767f27807d",
    "size": 17968,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yuwen-2a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yuwen-2a.json"
   },
   "scripts/textbook-outlines/yuwen-2b.json": {
    "sha256": "fffab7bd13d766b991170d6fc04c7ba4298476b23858af35c6525fb1946ed96b",
    "size": 17974,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yuwen-2b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yuwen-2b.json"
   },
   "scripts/textbook-outlines/yuwen-3a.json": {
    "sha256": "90cdeaeb2c4efcb5ed0ed79a5436a760be1f63e22e30cbce8fd9d01fbfc02001",
    "size": 18656,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yuwen-3a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yuwen-3a.json"
   },
   "scripts/textbook-outlines/yuwen-3b.json": {
    "sha256": "ea2fea774b25d3084cf10ee0e495c013bea31ff7a25f125cc8ad0d16758ca1f3",
    "size": 16854,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yuwen-3b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yuwen-3b.json"
   },
   "scripts/textbook-outlines/yuwen-4a.json": {
    "sha256": "ff65d9b69043082792fdc248c98ed0bdcb36e8d99998ec573f496c3254451fb8",
    "size": 16121,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yuwen-4a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yuwen-4a.json"
   },
   "scripts/textbook-outlines/yuwen-4b.json": {
    "sha256": "3474bf1ca0b23101f4a803d65042c4c505e1071efe3beadb74e16ef1583a365b",
    "size": 17321,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yuwen-4b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yuwen-4b.json"
   },
   "scripts/textbook-outlines/yuwen-5a.json": {
    "sha256": "2a2d86f65e46db6ca81c117b2c4c355f64eecbc483de5ef57c6b08e348ac7d1f",
    "size": 16325,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yuwen-5a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yuwen-5a.json"
   },
   "scripts/textbook-outlines/yuwen-5b.json": {
    "sha256": "e35092db6a0c5481de2834ca12b609b9c97f315890cf070d15a6086f388d3105",
    "size": 15680,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yuwen-5b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yuwen-5b.json"
   },
   "scripts/textbook-outlines/yuwen-6a.json": {
    "sha256": "2a368e4525afb54f66ce044c58d4977b7975ea36b96d1af5c6a4452f4a6dc701",
    "size": 16096,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yuwen-6a.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yuwen-6a.json"
   },
   "scripts/textbook-outlines/yuwen-6b.json": {
    "sha256": "7b6e31927f1604a7a87c4a5cea11332ad21ee02b9303e2ea8c3dfce0e1f266ff",
    "size": 16180,
-   "repo": "releases/v1.12.0/files/scripts/textbook-outlines/yuwen-6b.json"
+   "repo": "releases/v1.13.0/files/scripts/textbook-outlines/yuwen-6b.json"
   },
   "scripts/ui-agent.ps1": {
    "sha256": "c2ae04228f57dea8fec162d821c1ab30af71a6f4ea0aae6108c4d9d55c118ec4",
    "size": 12464,
-   "repo": "releases/v1.12.0/files/scripts/ui-agent.ps1"
+   "repo": "releases/v1.13.0/files/scripts/ui-agent.ps1"
   },
   "scripts/ui-agent.vbs": {
    "sha256": "9ea8f71e23f3e37109e563d6a5c35963f6b1d4758f0f929c0354f4cb0186f971",
    "size": 459,
-   "repo": "releases/v1.12.0/files/scripts/ui-agent.vbs"
+   "repo": "releases/v1.13.0/files/scripts/ui-agent.vbs"
   },
   "scripts/uninstall.ps1": {
    "sha256": "607fee09ae20fb5ffbd3cc7c18687a10dd1fcdc559b52ec1f408b196f90ae01f",
    "size": 2750,
-   "repo": "releases/v1.12.0/files/scripts/uninstall.ps1"
+   "repo": "releases/v1.13.0/files/scripts/uninstall.ps1"
   },
   "scripts/unlock.ps1": {
    "sha256": "fe0c9273b54b393a496e6388601b6292e81b33d9404bffd4443aedbfcc23400d",
    "size": 2154,
-   "repo": "releases/v1.12.0/files/scripts/unlock.ps1"
+   "repo": "releases/v1.13.0/files/scripts/unlock.ps1"
   },
   "scripts/watchdog.ps1": {
    "sha256": "7a1c62b82fe224b252fa98df6d73291d3887b148121d7da63226e5a94be6f86c",
    "size": 1136,
-   "repo": "releases/v1.12.0/files/scripts/watchdog.ps1"
+   "repo": "releases/v1.13.0/files/scripts/watchdog.ps1"
   },
   "scripts/watchdog.vbs": {
    "sha256": "70880440a71679a2cc27e237c5f3b9ed16d96635a8292c0e56398603c1d90da7",
    "size": 357,
-   "repo": "releases/v1.12.0/files/scripts/watchdog.vbs"
+   "repo": "releases/v1.13.0/files/scripts/watchdog.vbs"
   },
   "src/ai.js": {
    "sha256": "8fbba72499aa3d7a9df63d69354d571d89f336417ceb8e82197b8f11868245e1",
    "size": 10734,
-   "repo": "releases/v1.12.0/files/src/ai.js"
+   "repo": "releases/v1.13.0/files/src/ai.js"
   },
   "src/chinese-mujuan-4.json": {
    "sha256": "7a528643e0308dd94fcd2078d06227586687763505176cc865b3112d7c393da2",
    "size": 30471,
-   "repo": "releases/v1.12.0/files/src/chinese-mujuan-4.json"
+   "repo": "releases/v1.13.0/files/src/chinese-mujuan-4.json"
   },
   "src/chinese-mujuan-5.json": {
    "sha256": "30c42e7e42354304f1c537797080eacc49c1228ff806fcc3398bd1da2341ff4c",
    "size": 29754,
-   "repo": "releases/v1.12.0/files/src/chinese-mujuan-5.json"
+   "repo": "releases/v1.13.0/files/src/chinese-mujuan-5.json"
   },
   "src/choice-fix.js": {
    "sha256": "f23348188232943f127e8baceb3d2266a8ae68d7ae02838288e17bda39ded2c7",
    "size": 8203,
-   "repo": "releases/v1.12.0/files/src/choice-fix.js"
+   "repo": "releases/v1.13.0/files/src/choice-fix.js"
   },
   "src/content-en.js": {
    "sha256": "159b52cfefa711e53465eda63cdde890207b1ff4b3eb63f769ababf3db8393ca",
    "size": 10723,
-   "repo": "releases/v1.12.0/files/src/content-en.js"
+   "repo": "releases/v1.13.0/files/src/content-en.js"
   },
   "src/content-extra.js": {
    "sha256": "64f8d2fd4dd93615367d37024fa12c3b54fc98724801187c0b7ee1143a5c736e",
    "size": 17586,
-   "repo": "releases/v1.12.0/files/src/content-extra.js"
+   "repo": "releases/v1.13.0/files/src/content-extra.js"
   },
   "src/content-extra2.js": {
    "sha256": "f6608c3a367dd5d0bae183855d2dcda92920a23a750abf7f5092d4ebad3a839b",
    "size": 14927,
-   "repo": "releases/v1.12.0/files/src/content-extra2.js"
+   "repo": "releases/v1.13.0/files/src/content-extra2.js"
   },
   "src/content-grammar.js": {
    "sha256": "07d809f2df13bd6029fa93b3572a9f86cda39478c8395f6653f5874ee6d504d0",
    "size": 6426,
-   "repo": "releases/v1.12.0/files/src/content-grammar.js"
+   "repo": "releases/v1.13.0/files/src/content-grammar.js"
   },
   "src/content-judge.js": {
    "sha256": "f56d4807481b31fad87c138a5916cb098595e39740e2828eb4a459b0b7ca0685",
    "size": 11338,
-   "repo": "releases/v1.12.0/files/src/content-judge.js"
+   "repo": "releases/v1.13.0/files/src/content-judge.js"
   },
   "src/content-math.js": {
    "sha256": "e6ad9195f11c1092294d8e339127079795d477006140de7c824b2d726ec701e6",
    "size": 9305,
-   "repo": "releases/v1.12.0/files/src/content-math.js"
+   "repo": "releases/v1.13.0/files/src/content-math.js"
   },
   "src/content.js": {
    "sha256": "176a452be570a303c056f788c34537f56e53d32bcb1b5a98895588ab0eea10c7",
    "size": 34490,
-   "repo": "releases/v1.12.0/files/src/content.js"
+   "repo": "releases/v1.13.0/files/src/content.js"
   },
   "src/db.js": {
    "sha256": "ae0ab74ec8d5b1d241d4fb52e6eddd3a970711fe71c265aa764e9177f8f92bb5",
    "size": 46908,
-   "repo": "releases/v1.12.0/files/src/db.js"
+   "repo": "releases/v1.13.0/files/src/db.js"
   },
   "src/enforcer.js": {
    "sha256": "fdb3d0323b9a4764e2aa5f9ecb76db1a32926faa4a4cb65616d70892f250540a",
    "size": 20551,
-   "repo": "releases/v1.12.0/files/src/enforcer.js"
+   "repo": "releases/v1.13.0/files/src/enforcer.js"
   },
   "src/essays.json": {
    "sha256": "f412618fc5029d581f4714956248c8e15d4932220ebabcb6aa877c1aba45d00c",
    "size": 480658,
-   "repo": "releases/v1.12.0/files/src/essays.json"
+   "repo": "releases/v1.13.0/files/src/essays.json"
   },
   "src/github.js": {
    "sha256": "7d6657aae1300811c80d68829149349100994dd5086f6f7ba06a343b89501667",
    "size": 5278,
-   "repo": "releases/v1.12.0/files/src/github.js"
+   "repo": "releases/v1.13.0/files/src/github.js"
   },
   "src/index.js": {
    "sha256": "553ca2d5bbebd2de7673efdbb8899ab609a22b583fd73f2802eab6a777f1f3f8",
    "size": 29225,
-   "repo": "releases/v1.12.0/files/src/index.js"
+   "repo": "releases/v1.13.0/files/src/index.js"
   },
   "src/knowledge-points.json": {
-   "sha256": "ecf8a5661ff178277f004d8a7bfa37e6b5dcdc61fb4f78a338ed86808066c9ef",
-   "size": 450518,
-   "repo": "releases/v1.12.0/files/src/knowledge-points.json"
+   "sha256": "20b99154c4f56d77e4e95a437b96c55d69ad5b59422da40671e1652e6dc2cccd",
+   "size": 505173,
+   "repo": "releases/v1.13.0/files/src/knowledge-points.json"
   },
   "src/math-figures.json": {
    "sha256": "a0853adf433ac06e240a1ea7c51d01ad60650da9c871a7d073cf0a8cce444ad7",
    "size": 225009,
-   "repo": "releases/v1.12.0/files/src/math-figures.json"
+   "repo": "releases/v1.13.0/files/src/math-figures.json"
   },
   "src/math-mulan.json": {
    "sha256": "618b541e613049a001a73e25092d7a3269f29b5c333faf2cdc5f032ef89b1489",
    "size": 232192,
-   "repo": "releases/v1.12.0/files/src/math-mulan.json"
+   "repo": "releases/v1.13.0/files/src/math-mulan.json"
   },
   "src/math-special.json": {
    "sha256": "82d8fa3aa91c3110ed3315fe6948b9bb40cb9a426394288a3477a12690f270e6",
    "size": 194909,
-   "repo": "releases/v1.12.0/files/src/math-special.json"
+   "repo": "releases/v1.13.0/files/src/math-special.json"
   },
   "src/mdns.js": {
    "sha256": "99f2387330c285100f021239107990d42cf5f9c612f998a417394c2e12dc41e8",
    "size": 3228,
-   "repo": "releases/v1.12.0/files/src/mdns.js"
+   "repo": "releases/v1.13.0/files/src/mdns.js"
   },
   "src/policy.js": {
    "sha256": "f993d9e3ede2b08003f1c8df66de54461f51572b938f29b74983c18759c1a10c",
    "size": 6328,
-   "repo": "releases/v1.12.0/files/src/policy.js"
+   "repo": "releases/v1.13.0/files/src/policy.js"
   },
   "src/quiz.js": {
    "sha256": "f02ae7ba53f8b15d8fb6fce0fe4d0236a23f775147c386b71ab4934581b9cdd9",
    "size": 40754,
-   "repo": "releases/v1.12.0/files/src/quiz.js"
+   "repo": "releases/v1.13.0/files/src/quiz.js"
   },
   "src/scoring.js": {
    "sha256": "699642e84f3662370b53a66404e1fe67b5e21ced3ae8c154578d8dc2185d9d54",
    "size": 1673,
-   "repo": "releases/v1.12.0/files/src/scoring.js"
+   "repo": "releases/v1.13.0/files/src/scoring.js"
   },
   "src/seed-taxonomy.json": {
    "sha256": "b8f9dcf51acc5763dde8200b4fb8cfdf794bf31414232aedef47f481c847517b",
    "size": 1932189,
-   "repo": "releases/v1.12.0/files/src/seed-taxonomy.json"
+   "repo": "releases/v1.13.0/files/src/seed-taxonomy.json"
   },
   "src/seed-topics.json": {
    "sha256": "9d3d33c5bb34ccfaf82a7cb795328d7c4bfdbf2d037ab9678502c1ed0991b1ac",
    "size": 524539,
-   "repo": "releases/v1.12.0/files/src/seed-topics.json"
+   "repo": "releases/v1.13.0/files/src/seed-topics.json"
   },
   "src/server.js": {
    "sha256": "073cd027948557b9b6fc019c60eabd9b8a9bcb92801191accbc7e07a894c5b3b",
    "size": 67480,
-   "repo": "releases/v1.12.0/files/src/server.js"
+   "repo": "releases/v1.13.0/files/src/server.js"
   },
   "src/subject-figures.json": {
    "sha256": "a7fc46037ad6692269d03e106513fcf9c5685f57aaff380aa432a93d7ddcd59b",
    "size": 408609,
-   "repo": "releases/v1.12.0/files/src/subject-figures.json"
+   "repo": "releases/v1.13.0/files/src/subject-figures.json"
   },
   "src/tamper.js": {
    "sha256": "81f692afe15186fac43b29a73c09d7a1fa133fb972f33d61bb87d23679d1c8f5",
    "size": 933,
-   "repo": "releases/v1.12.0/files/src/tamper.js"
+   "repo": "releases/v1.13.0/files/src/tamper.js"
   },
   "src/textbook-bank.js": {
    "sha256": "68c4daaa7810d16ca1147f78f66e6a901e394f653782414b7fd3a6584abab2b8",
    "size": 9213,
-   "repo": "releases/v1.12.0/files/src/textbook-bank.js"
+   "repo": "releases/v1.13.0/files/src/textbook-bank.js"
   },
   "src/textbook-daofa-1a.json": {
    "sha256": "6c858f437fc4f26fae82a9039d46c06f27afd69e7dfc9a5386267096251662da",
    "size": 78440,
-   "repo": "releases/v1.12.0/files/src/textbook-daofa-1a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-daofa-1a.json"
   },
   "src/textbook-daofa-1b.json": {
    "sha256": "4244967f72a94fdc3f46d88a5de986cc58b339a7e66bf1accf0b5df315f6abe5",
    "size": 81468,
-   "repo": "releases/v1.12.0/files/src/textbook-daofa-1b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-daofa-1b.json"
   },
   "src/textbook-daofa-2a.json": {
    "sha256": "73e9f2739c7cde3c736320aba60970edfd3bb69d743bde7c87ac001646f5a43f",
    "size": 77469,
-   "repo": "releases/v1.12.0/files/src/textbook-daofa-2a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-daofa-2a.json"
   },
   "src/textbook-daofa-2b.json": {
    "sha256": "1bdca6ff1fb767079ea7df2944aa9a23e24632a966c468e23348a83086f1284a",
    "size": 82486,
-   "repo": "releases/v1.12.0/files/src/textbook-daofa-2b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-daofa-2b.json"
   },
   "src/textbook-daofa-3a.json": {
    "sha256": "7a3a00c27b7258723d04db1369f24600d1ec677a7318ff158aa2177965aee62f",
    "size": 69601,
-   "repo": "releases/v1.12.0/files/src/textbook-daofa-3a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-daofa-3a.json"
   },
   "src/textbook-daofa-3b.json": {
    "sha256": "7af886b469a806bb0e40c6d09f969a730bb6345d44b0cfccca7598e01c009224",
    "size": 63099,
-   "repo": "releases/v1.12.0/files/src/textbook-daofa-3b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-daofa-3b.json"
   },
   "src/textbook-daofa-4a.json": {
    "sha256": "0e87c0796d578cf2fe8d8038a83f2d64bb04ee1891b4954d7b2ab2dc64cf2398",
    "size": 65262,
-   "repo": "releases/v1.12.0/files/src/textbook-daofa-4a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-daofa-4a.json"
   },
   "src/textbook-daofa-4b.json": {
    "sha256": "7a3d3c58014c6abd69f8f08f6a481a6837a8a0d13483a9ce70f36932fb451bae",
    "size": 63584,
-   "repo": "releases/v1.12.0/files/src/textbook-daofa-4b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-daofa-4b.json"
   },
   "src/textbook-daofa-5a.json": {
    "sha256": "fd8e866014aeeee014b1fff129875e53dde1a3f23f4a9640e36bc5a747ac9479",
    "size": 71980,
-   "repo": "releases/v1.12.0/files/src/textbook-daofa-5a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-daofa-5a.json"
   },
   "src/textbook-daofa-5b.json": {
    "sha256": "710894e932a6184a6feba33442601996b76609cdde079c81d83931be0c1900cf",
    "size": 62920,
-   "repo": "releases/v1.12.0/files/src/textbook-daofa-5b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-daofa-5b.json"
   },
   "src/textbook-daofa-6a.json": {
    "sha256": "041991ffb46bd17b54324a947fea32e756fcfdc5c6a65d546ab8e868757e6218",
    "size": 60801,
-   "repo": "releases/v1.12.0/files/src/textbook-daofa-6a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-daofa-6a.json"
   },
   "src/textbook-daofa-6b.json": {
    "sha256": "87ef413cc7c6cc4e15dddb1aab1ca42741c39b88adc5e0dec8e2b333cd7b19e1",
    "size": 52545,
-   "repo": "releases/v1.12.0/files/src/textbook-daofa-6b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-daofa-6b.json"
   },
   "src/textbook-kexue-1a.json": {
    "sha256": "3cdcb344e52fa120bd63605bf953505b0b0eb0d399f592278864d2a7660c8097",
    "size": 62163,
-   "repo": "releases/v1.12.0/files/src/textbook-kexue-1a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-kexue-1a.json"
   },
   "src/textbook-kexue-1b.json": {
    "sha256": "8aad843c02118f6764222bfbee792369ed1ad0d75be70bb7aa2cb02c524ba2a7",
    "size": 61364,
-   "repo": "releases/v1.12.0/files/src/textbook-kexue-1b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-kexue-1b.json"
   },
   "src/textbook-kexue-2a.json": {
    "sha256": "e222c3be80171d48797f7b8bbb11f864a96aef5f57edcabbf67573fead22e6ce",
    "size": 58951,
-   "repo": "releases/v1.12.0/files/src/textbook-kexue-2a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-kexue-2a.json"
   },
   "src/textbook-kexue-2b.json": {
    "sha256": "b47aedd19e52a5dc46abdf74f7684c0e7a63daaad6f360a6ebd7b14a9b8e4487",
    "size": 63049,
-   "repo": "releases/v1.12.0/files/src/textbook-kexue-2b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-kexue-2b.json"
   },
   "src/textbook-kexue-3a.json": {
    "sha256": "c89c0f58090b9e4d56e12069bc161461206ee2f2d54950bc8fe82267faff3733",
    "size": 114155,
-   "repo": "releases/v1.12.0/files/src/textbook-kexue-3a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-kexue-3a.json"
   },
   "src/textbook-kexue-3b.json": {
    "sha256": "c9fb273c440b47ac8648432bf5f6cbb5f21574857540ca04cb00cdb5a1ca7878",
    "size": 113759,
-   "repo": "releases/v1.12.0/files/src/textbook-kexue-3b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-kexue-3b.json"
   },
   "src/textbook-kexue-4a.json": {
    "sha256": "a7ca853b2868926b4318ba306a3769e7704d7fae5cc2c5d6b29f217b82d4aba0",
    "size": 119065,
-   "repo": "releases/v1.12.0/files/src/textbook-kexue-4a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-kexue-4a.json"
   },
   "src/textbook-kexue-4b.json": {
    "sha256": "31a9561595f1390161f1225d55b0175fe9c2c249494817ecfc4e11d3d207dd11",
    "size": 110368,
-   "repo": "releases/v1.12.0/files/src/textbook-kexue-4b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-kexue-4b.json"
   },
   "src/textbook-kexue-5a.json": {
    "sha256": "18adfab3579bb315765b631430ac58c02485d25183d651f2b64b38d35279e7c0",
    "size": 142951,
-   "repo": "releases/v1.12.0/files/src/textbook-kexue-5a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-kexue-5a.json"
   },
   "src/textbook-kexue-5b.json": {
    "sha256": "b16b60e1fd52c5a372a4570d33ebcba6d4ce3ca443c42ce9eea00bad96d8e0ae",
    "size": 135104,
-   "repo": "releases/v1.12.0/files/src/textbook-kexue-5b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-kexue-5b.json"
   },
   "src/textbook-kexue-6a.json": {
    "sha256": "ef697a25f15b84275096976faf95c9c4251b02b7f65b62ff98956c91c58deadc",
    "size": 136196,
-   "repo": "releases/v1.12.0/files/src/textbook-kexue-6a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-kexue-6a.json"
   },
   "src/textbook-kexue-6b.json": {
    "sha256": "4cf0553b7e3e8f6f257e56bdea41b68278ab151756a60305d0d54586a9496ee8",
    "size": 134203,
-   "repo": "releases/v1.12.0/files/src/textbook-kexue-6b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-kexue-6b.json"
   },
   "src/textbook-shuxue-1a.json": {
    "sha256": "25a941061dd2925d4a610c9f906149f27b05e800ecf99f4e27d6e84db8445fc7",
    "size": 169542,
-   "repo": "releases/v1.12.0/files/src/textbook-shuxue-1a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-shuxue-1a.json"
   },
   "src/textbook-shuxue-1b.json": {
    "sha256": "8d17504ee18022d9205c05655611cdb83f222b90b079b516d50574f2831c725c",
    "size": 162703,
-   "repo": "releases/v1.12.0/files/src/textbook-shuxue-1b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-shuxue-1b.json"
   },
   "src/textbook-shuxue-2a.json": {
    "sha256": "1b5997abc46486ba98dcfb57fa86e42a67751f3c65f506d7e67a94c015959a03",
    "size": 167337,
-   "repo": "releases/v1.12.0/files/src/textbook-shuxue-2a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-shuxue-2a.json"
   },
   "src/textbook-shuxue-2b.json": {
    "sha256": "6a94b48e534ae3868b002d863e13f9b801dc93830eee65eab0abdbb7ca308e5c",
    "size": 107477,
-   "repo": "releases/v1.12.0/files/src/textbook-shuxue-2b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-shuxue-2b.json"
   },
   "src/textbook-shuxue-3a.json": {
    "sha256": "c5e1ba73a7f9b0ac762354d67be05ece7bdc3d6724b3a4998154d0b6d6c7c185",
    "size": 217387,
-   "repo": "releases/v1.12.0/files/src/textbook-shuxue-3a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-shuxue-3a.json"
   },
   "src/textbook-shuxue-3b.json": {
    "sha256": "5764572d360d472d87659859fa15d8a1ffaceedb5accc07d181284c5fcdb8477",
    "size": 124135,
-   "repo": "releases/v1.12.0/files/src/textbook-shuxue-3b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-shuxue-3b.json"
   },
   "src/textbook-shuxue-4a.json": {
    "sha256": "f8f207454cdf811a63cdfbb7f5f60f4b01703e1e3c6f06fb81e14c5460b0d797",
    "size": 129117,
-   "repo": "releases/v1.12.0/files/src/textbook-shuxue-4a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-shuxue-4a.json"
   },
   "src/textbook-shuxue-4b.json": {
    "sha256": "279e71b147f7a7bbcc7731f7d19e6c2d953de64009c0d2a580bd8cc84f2630ab",
    "size": 178951,
-   "repo": "releases/v1.12.0/files/src/textbook-shuxue-4b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-shuxue-4b.json"
   },
   "src/textbook-shuxue-5a.json": {
    "sha256": "ef63f790d9de8c6c08d4dee33c8cdebb3bfc3aadc86a3f55e069af85d9264e06",
    "size": 151020,
-   "repo": "releases/v1.12.0/files/src/textbook-shuxue-5a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-shuxue-5a.json"
   },
   "src/textbook-shuxue-5b.json": {
    "sha256": "03460b5873690585b486307f31e4075f326af35e9cf23e10adecf593201ec694",
    "size": 207140,
-   "repo": "releases/v1.12.0/files/src/textbook-shuxue-5b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-shuxue-5b.json"
   },
   "src/textbook-shuxue-6a.json": {
    "sha256": "ba58dba6f5da8c3363929a3acc86ae830e981380f6953b1db9215b6bb3951c4f",
    "size": 115285,
-   "repo": "releases/v1.12.0/files/src/textbook-shuxue-6a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-shuxue-6a.json"
   },
   "src/textbook-shuxue-6b.json": {
    "sha256": "497fe20d6645ae5edd5b166125ef4f4f3f6c929d183305e9a1f120b72f49c9f3",
    "size": 187187,
-   "repo": "releases/v1.12.0/files/src/textbook-shuxue-6b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-shuxue-6b.json"
   },
   "src/textbook-yingyu-3a.json": {
    "sha256": "bf0315ab67b8386601cec624c61c2c63407ac524a2c2c48112b5c6ae473be422",
    "size": 82346,
-   "repo": "releases/v1.12.0/files/src/textbook-yingyu-3a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yingyu-3a.json"
   },
   "src/textbook-yingyu-3b.json": {
    "sha256": "5ae430e63bc5128519d4f3dbabef3721df1fc91aab29b263f6f395b8e4d8fd4b",
    "size": 80850,
-   "repo": "releases/v1.12.0/files/src/textbook-yingyu-3b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yingyu-3b.json"
   },
   "src/textbook-yingyu-4a.json": {
    "sha256": "bf16d4b2a7be454636bdd53b478504169adca25409dc9127ec483d3c7ea31bfb",
    "size": 86446,
-   "repo": "releases/v1.12.0/files/src/textbook-yingyu-4a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yingyu-4a.json"
   },
   "src/textbook-yingyu-4b.json": {
    "sha256": "2e035c783a771161a1dce93052efb796188bf76eee898e47355db790811f75c4",
    "size": 120200,
-   "repo": "releases/v1.12.0/files/src/textbook-yingyu-4b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yingyu-4b.json"
   },
   "src/textbook-yingyu-5a.json": {
    "sha256": "22678ee08fbb36e143002c889e17c646da52818665887d9a8d3b68a8d45fb651",
    "size": 129908,
-   "repo": "releases/v1.12.0/files/src/textbook-yingyu-5a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yingyu-5a.json"
   },
   "src/textbook-yingyu-5b.json": {
    "sha256": "20a2a786b163ea226f5e2eb91d42ad2ba04869c0e375bbca6af742f2783193fd",
    "size": 145448,
-   "repo": "releases/v1.12.0/files/src/textbook-yingyu-5b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yingyu-5b.json"
   },
   "src/textbook-yingyu-6a.json": {
    "sha256": "d7286569abdefde41a045da17a193c41af423925d7900b64dd2e74728330f3cf",
    "size": 115538,
-   "repo": "releases/v1.12.0/files/src/textbook-yingyu-6a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yingyu-6a.json"
   },
   "src/textbook-yingyu-6b.json": {
    "sha256": "33af7f6a5357f8925b531cd0f3039a289e8711a5ff6a9d07ba44483dc58f27fb",
    "size": 92147,
-   "repo": "releases/v1.12.0/files/src/textbook-yingyu-6b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yingyu-6b.json"
   },
   "src/textbook-yuwen-1a.json": {
    "sha256": "1101126cfd61eb5d9f159d4d5503c63966ca4cf9be7932338a65b88ee32e4052",
    "size": 169599,
-   "repo": "releases/v1.12.0/files/src/textbook-yuwen-1a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yuwen-1a.json"
   },
   "src/textbook-yuwen-1b.json": {
    "sha256": "73fbc3b98ae1f97e36bd614f240d947a2a22b5d57dfcfe49d45b7df9b18a037a",
    "size": 154952,
-   "repo": "releases/v1.12.0/files/src/textbook-yuwen-1b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yuwen-1b.json"
   },
   "src/textbook-yuwen-2a.json": {
    "sha256": "5ab8e316663fcc152ce1c6f5fbccaae48e21daac7820a5174413d512e23d27a6",
    "size": 155893,
-   "repo": "releases/v1.12.0/files/src/textbook-yuwen-2a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yuwen-2a.json"
   },
   "src/textbook-yuwen-2b.json": {
    "sha256": "3f5fbf53c1131ebe12844fef64d915ad084b199e787b6e768769ae62f4524f50",
    "size": 152166,
-   "repo": "releases/v1.12.0/files/src/textbook-yuwen-2b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yuwen-2b.json"
   },
   "src/textbook-yuwen-3a.json": {
    "sha256": "8c27200f83dfa4d6588da0c35467a0830cc6f1341b0706adf32726dd54419405",
    "size": 154788,
-   "repo": "releases/v1.12.0/files/src/textbook-yuwen-3a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yuwen-3a.json"
   },
   "src/textbook-yuwen-3b.json": {
    "sha256": "a5c0852a987f5330f3f2cbe6ecaf56f22ac3a4a5900fe0d4f2d479d43adddf85",
    "size": 151007,
-   "repo": "releases/v1.12.0/files/src/textbook-yuwen-3b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yuwen-3b.json"
   },
   "src/textbook-yuwen-4a.json": {
    "sha256": "d380745630a09d3920f6ec71ef3d26b2854ff707480bcf940b7efa1e2e84d586",
    "size": 154048,
-   "repo": "releases/v1.12.0/files/src/textbook-yuwen-4a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yuwen-4a.json"
   },
   "src/textbook-yuwen-4b.json": {
    "sha256": "35dcf880c9e6b0b0eb5b4602e0db8fa61781d466cd443170f6011df5357433f1",
    "size": 155113,
-   "repo": "releases/v1.12.0/files/src/textbook-yuwen-4b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yuwen-4b.json"
   },
   "src/textbook-yuwen-5a.json": {
    "sha256": "5bb8891f12c07aeb36b0b3dbfbbd3bc63a67fc9f2a6530e7d6241d1a9ef45bd8",
    "size": 148134,
-   "repo": "releases/v1.12.0/files/src/textbook-yuwen-5a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yuwen-5a.json"
   },
   "src/textbook-yuwen-5b.json": {
    "sha256": "4d58f8e52f20ddfc80666e5f55ab0bdf01fe11f5464e88d3e09be04e2d9fe242",
    "size": 143742,
-   "repo": "releases/v1.12.0/files/src/textbook-yuwen-5b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yuwen-5b.json"
   },
   "src/textbook-yuwen-6a.json": {
    "sha256": "106c295746c42e2c03ad78afc42e046eeb906a20ddf5bdb586689433c4a56e33",
    "size": 155135,
-   "repo": "releases/v1.12.0/files/src/textbook-yuwen-6a.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yuwen-6a.json"
   },
   "src/textbook-yuwen-6b.json": {
    "sha256": "e709fa62139a54b32076793219bb8508532fa37ff7670496362639b8233199f9",
    "size": 161945,
-   "repo": "releases/v1.12.0/files/src/textbook-yuwen-6b.json"
+   "repo": "releases/v1.13.0/files/src/textbook-yuwen-6b.json"
   },
   "src/updater.js": {
    "sha256": "cd229f7c09635ad716db6f7686fdb3e175eb44d8aeb7548b852bf23a9e62b901",
    "size": 14191,
-   "repo": "releases/v1.12.0/files/src/updater.js"
+   "repo": "releases/v1.13.0/files/src/updater.js"
   },
   "src/version.js": {
    "sha256": "8e44d8c960011cdba2e91202098c07d7094ce50bf9fc7d06455a512f6c22ead8",
    "size": 874,
-   "repo": "releases/v1.12.0/files/src/version.js"
+   "repo": "releases/v1.13.0/files/src/version.js"
   },
   "src/warn.js": {
    "sha256": "ccfb5d9f59bda18a113b5a305a645339bb6af1c6d7b909cb0242ef8534fc81c1",
    "size": 827,
-   "repo": "releases/v1.12.0/files/src/warn.js"
+   "repo": "releases/v1.13.0/files/src/warn.js"
   },
   "安装与验证指南.md": {
    "sha256": "ad73699a262e39f6a7efeaa72c3ea016b94b0f57bf5d8c6d2c78c4fe314f02e5",
    "size": 17971,
-   "repo": "releases/v1.12.0/files/安装与验证指南.md"
+   "repo": "releases/v1.13.0/files/安装与验证指南.md"
   }
  },
  "full": {
-  "name": "studygate-full-v1.12.0.zip",
-  "release": "https://github.com/luyou1256/studygate/releases/download/v1.12.0/studygate-full-v1.12.0.zip"
+  "name": "studygate-full-v1.13.0.zip",
+  "release": "https://github.com/luyou1256/studygate/releases/download/v1.13.0/studygate-full-v1.13.0.zip"
  }
 }

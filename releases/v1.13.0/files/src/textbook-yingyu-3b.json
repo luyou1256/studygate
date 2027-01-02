@@ -1,0 +1,3164 @@
+[
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "早上见到新同学，你应该说：",
+  "options": [
+   "Good afternoon.",
+   "Good morning.",
+   "Nice to meet you, too.",
+   "What's your name?"
+  ],
+  "answer": "1",
+  "explanation": "Good morning 用于上午见面问候。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part A How do we greet new people?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "下午见到老师，你应该说：",
+  "options": [
+   "Good morning.",
+   "Good afternoon.",
+   "Hi, I'm Amy.",
+   "Nice to meet you."
+  ],
+  "answer": "1",
+  "explanation": "Good afternoon 用于下午见面问候。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part A How do we greet new people?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问新朋友的名字，应该说：",
+  "options": [
+   "What's your name?",
+   "I'm Mike.",
+   "Nice to meet you.",
+   "Good afternoon."
+  ],
+  "answer": "0",
+  "explanation": "问对方名字用 What's your name?",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part A How do we greet new people?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "别人对你说 Nice to meet you.，你应该回答：",
+  "options": [
+   "Nice to meet you.",
+   "Good morning.",
+   "Nice to meet you, too.",
+   "I'm Sarah."
+  ],
+  "answer": "2",
+  "explanation": "回答 Nice to meet you. 用 Nice to meet you, too.",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part A How do we greet new people?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Hi 和 Hello 都可以用来问候新朋友。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "Hi/Hello 用于熟人、新朋友都可。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part A How do we greet new people?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Good morning 用于下午见面问候。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "Good morning 用于上午，下午用 Good afternoon。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part A How do we greet new people?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：下午好。______ afternoon.",
+  "options": null,
+  "answer": "Good",
+  "explanation": "Good afternoon 表示下午好。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part A How do we greet new people?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我叫迈克。I'm ______.",
+  "options": null,
+  "answer": "Mike",
+  "explanation": "介绍自己用 I'm + 名字。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part A How do we greet new people?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：你叫什么名字？What's your ______?",
+  "options": null,
+  "answer": "name",
+  "explanation": "问名字用 What's your name?",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part A How do we greet new people?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：很高兴见到你。Nice to ______ you.",
+  "options": null,
+  "answer": "meet",
+  "explanation": "Nice to meet you. 表示很高兴见到你。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part A How do we greet new people?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：早上你见到新朋友 Amy，请用英语向她问好并介绍自己。",
+  "options": null,
+  "answer": "Good morning! I'm + 自己的名字.",
+  "explanation": "上午问好用 Good morning，介绍自己用 I'm + 名字。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part A How do we greet new people?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：新朋友对你说 Nice to meet you.，请用英语回答。",
+  "options": null,
+  "answer": "Nice to meet you, too.",
+  "explanation": "回答 Nice to meet you. 用 Nice to meet you, too.",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part A How do we greet new people?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想请同学帮你打开窗户，最礼貌的说法是：",
+  "options": [
+   "Open the window.",
+   "Please open the window.",
+   "Open the window, please.",
+   "You open the window."
+  ],
+  "answer": "2",
+  "explanation": "请别人帮忙时，Please 常加在句末。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part B How can we be polite?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "别人说 Thank you. 时，你应该回答：",
+  "options": [
+   "Thank you.",
+   "I'm sorry.",
+   "You're welcome.",
+   "Excuse me."
+  ],
+  "answer": "2",
+  "explanation": "别人道谢后应回答 You're welcome.",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part B How can we be polite?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想打扰别人问路，应先说：",
+  "options": [
+   "Goodbye.",
+   "Excuse me.",
+   "I'm sorry.",
+   "Thank you."
+  ],
+  "answer": "1",
+  "explanation": "打扰别人前先说 Excuse me.",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part B How can we be polite?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你的老师姓王，是女老师，正确的称呼是：",
+  "options": [
+   "Miss Wang",
+   "Miss Wang Li",
+   "Mr Wang",
+   "Miss Li"
+  ],
+  "answer": "0",
+  "explanation": "称呼老师用 Miss/Mr 加姓，不加名字。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part B How can we be polite?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：放学和同学告别时说 Good night.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "告别说 Goodbye./Bye.，不说 Good night。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part B How can we be polite?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：别人说 I'm sorry. 时，可以回答 That's OK.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "道歉的回答是 That's OK.",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part B How can we be polite?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：请打开门。______ open the door, please.",
+  "options": null,
+  "answer": "Please",
+  "explanation": "请别人帮忙时句首或句末用 Please。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part B How can we be polite?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：打扰一下，这是你的书吗？______ me, is this your book?",
+  "options": null,
+  "answer": "Excuse",
+  "explanation": "打扰别人先说 Excuse me.",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part B How can we be polite?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：对不起，我迟到了。I'm ______.",
+  "options": null,
+  "answer": "sorry",
+  "explanation": "道歉说 I'm sorry.",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part B How can we be polite?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：再见，Miss Li! ______, Miss Li!",
+  "options": null,
+  "answer": "Goodbye|Bye",
+  "explanation": "告别说 Goodbye./Bye.",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part B How can we be polite?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学帮你捡起书，你说 Thank you. 他应该怎么回答？请写出完整英文句子。",
+  "options": null,
+  "answer": "You're welcome.",
+  "explanation": "别人道谢后回答 You're welcome.",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part B How can we be polite?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你不小心碰到同学，应该说什么？请写出完整英文句子。",
+  "options": null,
+  "answer": "I'm sorry.",
+  "explanation": "道歉说 I'm sorry.",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part B How can we be polite?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：I ______ a new student.",
+  "options": [
+   "am",
+   "is",
+   "are",
+   "be"
+  ],
+  "answer": "0",
+  "explanation": "I 后面用 am。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：She ______ my new friend.",
+  "options": [
+   "am",
+   "is",
+   "are",
+   "be"
+  ],
+  "answer": "1",
+  "explanation": "she 是第三人称单数，用 is。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：______ you from Canada?",
+  "options": [
+   "Am",
+   "Is",
+   "Are",
+   "Be"
+  ],
+  "answer": "2",
+  "explanation": "you 后面用 are，疑问句把 are 提前。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：—Are you Amy? —Yes, ______.",
+  "options": [
+   "I'm",
+   "I am",
+   "am I",
+   "you are"
+  ],
+  "answer": "1",
+  "explanation": "肯定答语用 Yes, I am.，不用 Yes, I'm.",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：What's your name?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "What's 是 What is 的缩写，撇号不能漏。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：—Is he your brother? —Yes, he's.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "肯定答语用 Yes, he is.，不能用缩写 he's。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用 be 动词的适当形式填空：We ______ good friends.",
+  "options": null,
+  "answer": "are",
+  "explanation": "we 是复数，be 动词用 are。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用 be 动词的适当形式填空：It ______ a nice picture.",
+  "options": null,
+  "answer": "is",
+  "explanation": "it 是第三人称单数，用 is。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全缩写：What______ your name?（填 is 的缩写形式）",
+  "options": null,
+  "answer": "'s",
+  "explanation": "What's 是 What is 的缩写，撇号不能漏。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—Are you from the UK? —No, I'm ______.（不是）",
+  "options": null,
+  "answer": "not",
+  "explanation": "否定答语用 No, I'm not.",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / she / my / teacher / new",
+  "options": null,
+  "answer": "She is my new teacher.",
+  "explanation": "主语 She 后接 is，再接表语。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：别人问 Are you Li Ming? 你是 Li Ming，请用完整英文回答。",
+  "options": null,
+  "answer": "Yes, I am.",
+  "explanation": "一般疑问句肯定答语用 Yes, I am.，不用 I'm。",
+  "unit": "Unit 1 Meeting new people",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的句子：",
+  "options": [
+   "It's a big dog.",
+   "It's a dog big.",
+   "It's big a dog.",
+   "It's dog big."
+  ],
+  "answer": "0",
+  "explanation": "形容词要放在名词前，所以是 a big dog。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part A How do we describe things?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What colour is it? —______",
+  "options": [
+   "It's a red.",
+   "It's red.",
+   "They're red.",
+   "Red is it."
+  ],
+  "answer": "1",
+  "explanation": "问颜色用 What colour is it? 答 It's + 颜色。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part A How do we describe things?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 big 意思相反的词：",
+  "options": [
+   "long",
+   "short",
+   "small",
+   "cute"
+  ],
+  "answer": "2",
+  "explanation": "big 的反义词是 small。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part A How do we describe things?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What are these? —______",
+  "options": [
+   "It's long.",
+   "They're long.",
+   "They're a long.",
+   "It's a long."
+  ],
+  "answer": "1",
+  "explanation": "描述多个事物用 They're + 形容词。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part A How do we describe things?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It's a cute cat.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "形容词 cute 放在名词 cat 前，句子正确。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part A How do we describe things?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Its big.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "表示“它是大的”应用 It's，Its 表示“它的”。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part A How do we describe things?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：It's ______ (small) and cute.",
+  "options": null,
+  "answer": "small",
+  "explanation": "It's 后接形容词描述事物。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part A How do we describe things?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：它很长。It's ______.",
+  "options": null,
+  "answer": "long",
+  "explanation": "long 表示“长的”，放在 It's 后。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part A How do we describe things?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用 It's 或 Its 填空：______ a short pencil.",
+  "options": null,
+  "answer": "It's|It’s",
+  "explanation": "It's 是 It is 的缩写，表示“它是”。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part A How do we describe things?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：它们是小的。______ small.",
+  "options": null,
+  "answer": "They're|They’re",
+  "explanation": "描述多个事物用 They're + 形容词。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part A How do we describe things?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / it / a / long / ruler",
+  "options": null,
+  "answer": "It is a long ruler.",
+  "explanation": "形容词 long 放在名词 ruler 前，构成完整句子。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part A How do we describe things?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想问“它是什么颜色？”，用英语怎么说？",
+  "options": null,
+  "answer": "What colour is it?",
+  "explanation": "问颜色用 What colour is it? 这一功能句。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part A How do we describe things?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“I'm happy.”意思相同的句子。",
+  "options": [
+   "I am happy.",
+   "I feel happy.",
+   "I like happy.",
+   "I'm sad."
+  ],
+  "answer": "0",
+  "explanation": "I'm 是 I am 的缩写，意思相同。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part B How do we express our feelings?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How do you feel? —______",
+  "options": [
+   "I feel tired.",
+   "I'm tired.",
+   "I like tired.",
+   "I tired."
+  ],
+  "answer": "0",
+  "explanation": "问感受用 How do you feel? 答 I feel + 形容词。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part B How do we express our feelings?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出搭配正确的一项。",
+  "options": [
+   "I feel a dog.",
+   "I feel happy.",
+   "I feel my dog.",
+   "I feel tired."
+  ],
+  "answer": "1",
+  "explanation": "feel 后接形容词，不接名词。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part B How do we express our feelings?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想表达“我喜欢我的狗。”，应说：",
+  "options": [
+   "I feel my dog.",
+   "I'm my dog.",
+   "I like my dog.",
+   "I happy my dog."
+  ],
+  "answer": "2",
+  "explanation": "表达喜欢用 I like... 句型。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part B How do we express our feelings?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I'm sad.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "I'm + 形容词可表达感受，sad 是感受词。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part B How do we express our feelings?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I feel a happy.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "feel 后接形容词，不加 a。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part B How do we express our feelings?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我很开心。I'm ______.",
+  "options": null,
+  "answer": "happy",
+  "explanation": "happy 表示“开心的”，I'm happy. 表达感受。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part B How do we express our feelings?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我累了。I feel ______.",
+  "options": null,
+  "answer": "tired",
+  "explanation": "tired 表示“累的”，feel 后接形容词。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part B How do we express our feelings?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I'm ______ (sad).",
+  "options": null,
+  "answer": "sad",
+  "explanation": "sad 是形容词，I'm sad. 表达感受。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part B How do we express our feelings?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：How do you ______?",
+  "options": null,
+  "answer": "feel",
+  "explanation": "问感受用 How do you feel?",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part B How do we express our feelings?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 How do you feel? 你有点生气，请用英文回答。",
+  "options": null,
+  "answer": "I feel angry.",
+  "explanation": "问感受用 How do you feel? 答 I feel + 形容词。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part B How do we express our feelings?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：feel / I / happy / .",
+  "options": null,
+  "answer": "I feel happy.",
+  "explanation": "feel 后接形容词，构成 I feel happy.",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part B How do we express our feelings?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的 be 动词：I ______ a pupil.",
+  "options": [
+   "am",
+   "is",
+   "are",
+   "be"
+  ],
+  "answer": "0",
+  "explanation": "主语 I 用 am。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的 be 动词：You ______ my friend.",
+  "options": [
+   "am",
+   "is",
+   "are",
+   "be"
+  ],
+  "answer": "2",
+  "explanation": "主语 you 用 are。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的冠词：This is ______ orange.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "/"
+  ],
+  "answer": "1",
+  "explanation": "orange 以元音音素开头，用 an。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：______ she tall?",
+  "options": [
+   "Am",
+   "Is",
+   "Are",
+   "Be"
+  ],
+  "answer": "1",
+  "explanation": "一般疑问句把 is 提到句首，主语 she 用 is。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He are my brother.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语 he 用 is，不用 are。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It's not big.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "否定句在 be 动词后加 not，句子正确。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She ______ (be) tall.",
+  "options": null,
+  "answer": "is",
+  "explanation": "主语 she 用 is。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We ______ (be) happy.",
+  "options": null,
+  "answer": "are",
+  "explanation": "主语 we 用 are。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：一个苹果 an ______",
+  "options": null,
+  "answer": "apple",
+  "explanation": "apple 以元音音素开头，用 an。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：It ______ (be) not small.",
+  "options": null,
+  "answer": "is",
+  "explanation": "主语 it 用 is，否定加 not。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / she / tall / .",
+  "options": null,
+  "answer": "She is tall.",
+  "explanation": "主语 she 后接 is，再接形容词 tall。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：它是大的吗？",
+  "options": null,
+  "answer": "Is it big?",
+  "explanation": "一般疑问句把 is 提到句首。",
+  "unit": "Unit 2 Expressing yourself",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "我想说“我有一把尺子”，应说：",
+  "options": [
+   "I have a ruler.",
+   "I has a ruler.",
+   "I have ruler.",
+   "I am a ruler."
+  ],
+  "answer": "0",
+  "explanation": "have 表示“有”，主语 I 后用 have，ruler 前加 a。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part A What tools help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "这些在近处，应说：",
+  "options": [
+   "Those are pens.",
+   "These are pens.",
+   "This is a pen.",
+   "That is a pen."
+  ],
+  "answer": "1",
+  "explanation": "these 指近处复数，后接 are 和复数名词。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part A What tools help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：What's this? It's a pencil.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "What's this? 用 It's a... 回答，句子正确。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part A What tools help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I has a book.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语 I 后用 have，不用 has。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part A What tools help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用 a 或 an 填空：This is ______ eraser.",
+  "options": null,
+  "answer": "an",
+  "explanation": "eraser 以元音音素开头，用 an。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part A What tools help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：尺子 r______",
+  "options": null,
+  "answer": "uler",
+  "explanation": "ruler 意为“尺子”，注意拼写。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part A What tools help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：What are these? They're ______ (book).",
+  "options": null,
+  "answer": "books",
+  "explanation": "these 是复数，回答用复数 books。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part A What tools help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我有一支钢笔。I have ______ pen.",
+  "options": null,
+  "answer": "a",
+  "explanation": "pen 以辅音音素开头，前面用 a。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part A What tools help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：别人问 What's this?，你手里是一把尺子，请用完整英文回答。",
+  "options": null,
+  "answer": "It's a ruler.",
+  "explanation": "What's this? 用 It's a... 回答，不用 This is。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part A What tools help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：are / these / books / .",
+  "options": null,
+  "answer": "These are books.",
+  "explanation": "these 指近处复数，后接 are 和复数名词。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part A What tools help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I can see with my ______.",
+  "options": [
+   "ears",
+   "eyes",
+   "nose",
+   "mouth"
+  ],
+  "answer": "1",
+  "explanation": "see 表示看，用眼睛看，所以选 eyes。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part B How do our senses help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I can smell with my ______.",
+  "options": [
+   "hand",
+   "mouth",
+   "nose",
+   "ear"
+  ],
+  "answer": "2",
+  "explanation": "smell 表示闻，用鼻子闻，所以选 nose。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part B How do our senses help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Can you hear? —Yes, ______.",
+  "options": [
+   "I can",
+   "I can't",
+   "I do",
+   "I am"
+  ],
+  "answer": "0",
+  "explanation": "Can you...? 的肯定回答是 Yes, I can.",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part B How do our senses help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I can touch with my ______.",
+  "options": [
+   "mouth",
+   "eyes",
+   "ears",
+   "hands"
+  ],
+  "answer": "3",
+  "explanation": "touch 表示触摸，用手触摸，所以选 hands。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part B How do our senses help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "I can see with my eyes. 这句话正确吗？",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "see with eyes 是正确表达，my 不能换成 I。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part B How do our senses help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "I can hear with my nose. 这句话正确吗？",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "hear 表示听，应该用 ears，不能用 nose。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part B How do our senses help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：眼睛 ______",
+  "options": null,
+  "answer": "eye|eyes",
+  "explanation": "眼睛的英文是 eye，复数形式是 eyes。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part B How do our senses help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I see two ______ (bird).",
+  "options": null,
+  "answer": "birds",
+  "explanation": "two 后面接名词复数，bird 的复数是 birds。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part B How do our senses help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我用耳朵听。I hear with my ______.",
+  "options": null,
+  "answer": "ears",
+  "explanation": "hear with ears 表示用耳朵听，my 后接复数 ears。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part B How do our senses help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我用嘴尝。I taste with my ______.",
+  "options": null,
+  "answer": "mouth",
+  "explanation": "taste with mouth 表示用嘴尝，my 后接 mouth。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part B How do our senses help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：别人问你 Can you see? 你会怎么回答？请用完整英文句子回答。",
+  "options": null,
+  "answer": "Yes, I can. I can see with my eyes.",
+  "explanation": "Can you...? 用 Yes, I can. 回答，并说明用眼睛看。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part B How do our senses help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：with / I / my / smell / nose / can",
+  "options": null,
+  "answer": "I can smell with my nose.",
+  "explanation": "情态动词 can 后接动词原形，smell with my nose 表示用鼻子闻。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part B How do our senses help us learn?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：This is ______ orange.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "/"
+  ],
+  "answer": "1",
+  "explanation": "orange以元音音素开头，前面用an。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：______ are my books.",
+  "options": [
+   "This",
+   "That",
+   "These",
+   "It"
+  ],
+  "answer": "2",
+  "explanation": "books是复数，these配are。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：She ______ a new pencil.",
+  "options": [
+   "have",
+   "has",
+   "is",
+   "are"
+  ],
+  "answer": "1",
+  "explanation": "she是第三人称单数，用has。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项：—Can you see the bird? —Yes, ______.",
+  "options": [
+   "I can",
+   "I do",
+   "I am",
+   "you can"
+  ],
+  "answer": "0",
+  "explanation": "Can you...?的肯定回答是Yes, I can.",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I can sings a song.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "can后接动词原形，sings应改为sing。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：That is a ruler.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "that配is，ruler前用a，句子正确。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用a或an填空：I have ______ apple.",
+  "options": null,
+  "answer": "an",
+  "explanation": "apple以元音音素开头，用an。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用have或has填空：We ______ two pens.",
+  "options": null,
+  "answer": "have",
+  "explanation": "we是第一人称复数，用have。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：These ______ (be) my books.",
+  "options": null,
+  "answer": "are",
+  "explanation": "these是复数，be动词用are。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：书 b______",
+  "options": null,
+  "answer": "book",
+  "explanation": "book意为“书”，单数前要加a/an。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：can / you / a / see / bird / ?",
+  "options": null,
+  "answer": "Can you see a bird?",
+  "explanation": "can提到句首构成一般疑问句，后接动词原形。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：这是我的书。",
+  "options": null,
+  "answer": "This is my book.",
+  "explanation": "this配is，book前要加my。",
+  "unit": "Unit 3 Learning better",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "______ do we eat? — We eat bread.",
+  "options": [
+   "What",
+   "Where",
+   "Who",
+   "How"
+  ],
+  "answer": "0",
+  "explanation": "询问吃什么用What do we eat?",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part A What do we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "找出不可数名词：",
+  "options": [
+   "apple",
+   "egg",
+   "milk",
+   "banana"
+  ],
+  "answer": "2",
+  "explanation": "milk是不可数名词，没有复数形式。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part A What do we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的短语：",
+  "options": [
+   "a milk",
+   "a water",
+   "a bread",
+   "an egg"
+  ],
+  "answer": "3",
+  "explanation": "egg可数，单数前用an；milk, water, bread不可数，不能加a/an。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part A What do we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I like apples.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "like后接可数名词复数表泛指，句子正确。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part A What do we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We eat a bread.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "bread是不可数名词，前面不能加a。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part A What do we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I like ______ (egg).",
+  "options": null,
+  "answer": "eggs",
+  "explanation": "like后接可数名词复数表泛指，egg变eggs。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part A What do we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：面包 ______",
+  "options": null,
+  "answer": "bread",
+  "explanation": "bread是不可数名词，意为面包。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part A What do we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用a, an或/填空：I eat ______ apple.",
+  "options": null,
+  "answer": "an",
+  "explanation": "apple以元音音素开头，单数前用an。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part A What do we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：______ do we eat? — We eat rice.",
+  "options": null,
+  "answer": "What",
+  "explanation": "询问吃什么用What do we eat?",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part A What do we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：eat, we, what, do (?)",
+  "options": null,
+  "answer": "What do we eat?",
+  "explanation": "特殊疑问句结构：What + do + we + eat?",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part A What do we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我们吃鸡蛋。",
+  "options": null,
+  "answer": "We eat eggs.",
+  "explanation": "用We eat...回答，egg用复数eggs表泛指。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part A What do we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What shall we eat? —______ have some salad.",
+  "options": [
+   "Let's",
+   "Let",
+   "Would",
+   "Are"
+  ],
+  "answer": "0",
+  "explanation": "Let's后接动词原形，表示建议吃什么。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part B What shall we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Would you like some milk? —______",
+  "options": [
+   "Yes, I would.",
+   "Yes, please.",
+   "No, I don't.",
+   "Yes, I like."
+  ],
+  "answer": "1",
+  "explanation": "Would you like...?肯定回答用Yes, please.",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part B What shall we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I'm hungry. I don't have ______ food in my bag.",
+  "options": [
+   "some",
+   "any",
+   "a",
+   "many"
+  ],
+  "answer": "1",
+  "explanation": "否定句中用any，不用some。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part B What shall we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Eating too much ______ is bad for you.",
+  "options": [
+   "apples",
+   "sugar",
+   "salads",
+   "milk"
+  ],
+  "answer": "1",
+  "explanation": "too much后接不可数名词，sugar是不可数名词。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part B What shall we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Let's have some apples.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "Let's后接动词原形have，句子正确。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part B What shall we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We can to have some bread.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "can后接动词原形，不能加to。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part B What shall we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：让我们吃些沙拉吧。Let's ______ some salad.",
+  "options": null,
+  "answer": "have",
+  "explanation": "Let's后接动词原形have，表示“吃”。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part B What shall we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Would you like some ______ (apple)?",
+  "options": null,
+  "answer": "apples",
+  "explanation": "some后接可数名词复数apples。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part B What shall we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用some或any填空：Do you have ______ juice?",
+  "options": null,
+  "answer": "any",
+  "explanation": "疑问句中用any，不用some。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part B What shall we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：太多糖对身体不好。______ ______ sugar is bad for you.",
+  "options": null,
+  "answer": "Too much|too much",
+  "explanation": "too much后接不可数名词sugar。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part B What shall we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想建议同学吃些水果，用Let's...回答：What shall we eat?",
+  "options": null,
+  "answer": "Let's have some fruit.",
+  "explanation": "用Let's加动词原形回答What shall we eat?。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part B What shall we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：苹果是健康食品。",
+  "options": null,
+  "answer": "Apples are healthy food.",
+  "explanation": "healthy food表示健康食品，apple是健康食品。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part B What shall we eat?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I like ______.",
+  "options": [
+   "banana",
+   "bananas",
+   "a banana",
+   "an banana"
+  ],
+  "answer": "1",
+  "explanation": "like后接名词复数，banana变bananas。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I ______ like cola.",
+  "options": [
+   "am not",
+   "don't",
+   "doesn't",
+   "not"
+  ],
+  "answer": "1",
+  "explanation": "I的否定用don't like。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Do you like milk? —______",
+  "options": [
+   "Yes, I do.",
+   "No, I do.",
+   "Yes, I don't.",
+   "No, I am not."
+  ],
+  "answer": "0",
+  "explanation": "Do you like...?肯定回答用Yes, I do.",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I have ______ apple.",
+  "options": [
+   "a",
+   "an",
+   "some",
+   "any"
+  ],
+  "answer": "1",
+  "explanation": "apple以元音音素开头，用an。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "I don't like cola. 这句话表示“我不喜欢可乐”。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "don't like表示不喜欢，翻译正确。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "I like a milk. 这句话是正确的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "milk不可数，like后不加a。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I like ______ (banana).",
+  "options": null,
+  "answer": "bananas",
+  "explanation": "like后接名词复数，banana加s。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I have ______ (a) egg.",
+  "options": null,
+  "answer": "an",
+  "explanation": "egg以元音音素开头，用an。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：Do you have ______ (一些) milk?",
+  "options": null,
+  "answer": "any",
+  "explanation": "疑问句中一般用any。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I ______ (不) like cola.",
+  "options": null,
+  "answer": "don't",
+  "explanation": "I的否定用don't。",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你“Do you like milk?”，你很喜欢牛奶，请用英语回答。",
+  "options": null,
+  "answer": "Yes, I do.",
+  "explanation": "Do you like...?肯定回答用Yes, I do.",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：like, I, don't, cola (.)",
+  "options": null,
+  "answer": "I don't like cola.",
+  "explanation": "否定句结构为I don't like cola.",
+  "unit": "Unit 4 Healthy food",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问同学有什么种类的旧东西，应该说：",
+  "options": [
+   "What kinds of old things do you have?",
+   "What kinds of old things are you?",
+   "What kinds of old things you have?",
+   "What kind of old things do you have?"
+  ],
+  "answer": "0",
+  "explanation": "问种类用What kinds of old things do you have?",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part A What kinds of old things do you have?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What kinds of old things do you have? —______",
+  "options": [
+   "I am old toys.",
+   "I have old toys.",
+   "I has old toys.",
+   "I have old toy."
+  ],
+  "answer": "1",
+  "explanation": "回答用I have...，不能用I am...",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part A What kinds of old things do you have?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：",
+  "options": [
+   "I have some old book.",
+   "I have some old books.",
+   "I has some old books.",
+   "I am some old books."
+  ],
+  "answer": "1",
+  "explanation": "books是可数名词，要用复数形式。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part A What kinds of old things do you have?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What kinds of old things do you have? —I have some old toys. ______ are in the box.",
+  "options": [
+   "It",
+   "He",
+   "They",
+   "She"
+  ],
+  "answer": "2",
+  "explanation": "old toys是复数，用they指代。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part A What kinds of old things do you have?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I have some old toys.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "I have some old toys.表达正确，toys用复数。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part A What kinds of old things do you have?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：—What kinds of old things do you have? —I am old books.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "回答应用I have...，不能用I am...",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part A What kinds of old things do you have?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I have some old ______ (toy).",
+  "options": null,
+  "answer": "toys",
+  "explanation": "toys是可数名词，前面有some，要用复数。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part A What kinds of old things do you have?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：I have some old b______ (书).",
+  "options": null,
+  "answer": "books",
+  "explanation": "books表示“书”，可数名词要用复数。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part A What kinds of old things do you have?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用have或has填空：She ______ some old books.",
+  "options": null,
+  "answer": "has",
+  "explanation": "主语She是第三人称单数，用has。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part A What kinds of old things do you have?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：What ______ of old things do you have?",
+  "options": null,
+  "answer": "kinds",
+  "explanation": "问种类用What kinds of...，kinds用复数。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part A What kinds of old things do you have?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：old / do / things / what / have / you / kinds / of / ?",
+  "options": null,
+  "answer": "What kinds of old things do you have?",
+  "explanation": "按问句语序排列：What kinds of old things do you have?",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part A What kinds of old things do you have?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你What kinds of old things do you have? 请用I have...回答（写一句英文）。",
+  "options": null,
+  "answer": "I have some old toys.",
+  "explanation": "回答用I have...，old toys用复数。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part A What kinds of old things do you have?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How can old boxes be reused?\n—We can ______ a toy car.",
+  "options": [
+   "to make",
+   "make",
+   "makes",
+   "making"
+  ],
+  "answer": "1",
+  "explanation": "can后接动词原形，不能加to。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part B How can old things be reused?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "“reuse”的意思是______。",
+  "options": [
+   "扔掉",
+   "再利用",
+   "买新的",
+   "收起来"
+  ],
+  "answer": "1",
+  "explanation": "reuse意为“再利用”，不是扔掉。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part B How can old things be reused?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How can old things be reused?\n—______ can make a pen holder.",
+  "options": [
+   "We",
+   "Our",
+   "Us",
+   "Ours"
+  ],
+  "answer": "0",
+  "explanation": "答句用We can…，主语用We。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part B How can old things be reused?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问“旧东西怎样再利用？”，应该说：",
+  "options": [
+   "How can old things be reused?",
+   "What can old things be reused?",
+   "How old things can be reused?",
+   "Can old things be reused how?"
+  ],
+  "answer": "0",
+  "explanation": "问句用How can…be reused?",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part B How can old things be reused?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We can to make a toy car with old boxes.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "can后不能加to，应为can make。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part B How can old things be reused?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We can reuse old boxes to make a box for toys.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "old boxes可reuse成收纳盒，句子正确。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part B How can old things be reused?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全单词：r______（再利用）",
+  "options": null,
+  "answer": "euse",
+  "explanation": "reuse意为“再利用”，注意拼写。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part B How can old things be reused?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We can ______ (make) a toy car.",
+  "options": null,
+  "answer": "make",
+  "explanation": "can后动词用原形make。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part B How can old things be reused?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：We can ______ old boxes.（我们可以再利用旧盒子。）",
+  "options": null,
+  "answer": "reuse",
+  "explanation": "“再利用”英文是reuse。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part B How can old things be reused?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：How can old things be ______?（旧东西怎样再利用？）",
+  "options": null,
+  "answer": "reused",
+  "explanation": "be后接reused，问句用be reused。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part B How can old things be reused?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：can / We / a toy car / make / .",
+  "options": null,
+  "answer": "We can make a toy car.",
+  "explanation": "can后接动词原形，语序为We can make…。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part B How can old things be reused?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我们可以用旧盒子做一个收纳盒。",
+  "options": null,
+  "answer": "We can make a box for toys with old boxes.",
+  "explanation": "用We can make…，old boxes可reuse成收纳盒。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part B How can old things be reused?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择填空：He ______ a new toy car.",
+  "options": [
+   "have",
+   "has",
+   "is have",
+   "are have"
+  ],
+  "answer": "1",
+  "explanation": "主语he是第三人称单数，have要变成has。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的复数形式：toy → ______",
+  "options": [
+   "toies",
+   "toys",
+   "toyes",
+   "toy"
+  ],
+  "answer": "1",
+  "explanation": "名词复数一般在词尾加s，toy→toys。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How can you make a kite? —______",
+  "options": [
+   "I can make it with paper.",
+   "Yes, I can.",
+   "I have a kite.",
+   "It is a kite."
+  ],
+  "answer": "0",
+  "explanation": "How can...?问方式，用can句型回答方式。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I can sing and dance.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "can后接动词原形，sing和dance都正确。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She is have a doll.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "be动词is不能和实义动词have连用。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He ______ (have) two balls.",
+  "options": null,
+  "answer": "has",
+  "explanation": "主语he是第三人称单数，have变has。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "写出复数形式：car → ______",
+  "options": null,
+  "answer": "cars",
+  "explanation": "名词复数一般在词尾加s。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I ______ a toy bear.（我有一只玩具熊。）",
+  "options": null,
+  "answer": "have",
+  "explanation": "I have后接名词，表示拥有。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We can ______ (play) with old toys.",
+  "options": null,
+  "answer": "play",
+  "explanation": "can后接动词原形play。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：别人问“How can you make a plane?”，请用can句型回答。",
+  "options": null,
+  "answer": "I can make it with paper.",
+  "explanation": "How can...?问方式，答用can句型说明方式。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：can, she, the, old, toys, play, with",
+  "options": null,
+  "answer": "She can play with the old toys.",
+  "explanation": "can后接动词原形，主语she后用can。",
+  "unit": "Unit 5 Old toys",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想知道同桌有多少支铅笔，应该问：",
+  "options": [
+   "How much pencils do you have?",
+   "How many pencil do you have?",
+   "How many pencils do you have?",
+   "How many are pencils you have?"
+  ],
+  "answer": "2",
+  "explanation": "问数量用 How many，后接可数名词复数 pencils。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part A How do numbers help us count and sort?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出拼写正确的数字单词：",
+  "options": [
+   "twelve",
+   "twelv",
+   "twelf",
+   "twelwe"
+  ],
+  "answer": "0",
+  "explanation": "12 的拼写是 twelve，注意 v 和 e 的顺序。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part A How do numbers help us count and sort?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想让同学按颜色把书分类，应该说：",
+  "options": [
+   "Count the books by colour.",
+   "Sort the books by colour.",
+   "How many books by colour?",
+   "Sort the colour by books."
+  ],
+  "answer": "1",
+  "explanation": "按类别分类用 sort...by...，如 sort the books by colour。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part A How do numbers help us count and sort?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How many apples do you have? —______",
+  "options": [
+   "Six.",
+   "Six apple.",
+   "How much?",
+   "Yes, I do."
+  ],
+  "answer": "0",
+  "explanation": "How many 的答语可直接用数字回答数量。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part A How do numbers help us count and sort?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Count the apples.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "count 后接可数名词复数，apples 正确。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part A How do numbers help us count and sort?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：How much pens are there?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "问可数名词数量用 How many，不用 How much。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part A How do numbers help us count and sort?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：十五 ______",
+  "options": null,
+  "answer": "fifteen",
+  "explanation": "15 的拼写是 fifteen，注意 fif 后接 teen。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part A How do numbers help us count and sort?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Count the ______ (book).",
+  "options": null,
+  "answer": "books",
+  "explanation": "count 后接可数名词复数，book 变 books。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part A How do numbers help us count and sort?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我有六支钢笔。I have ______ pens.",
+  "options": null,
+  "answer": "six",
+  "explanation": "六的英文是 six，数字后要加名词 pens。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part A How do numbers help us count and sort?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：按颜色分类。______ the books by colour.",
+  "options": null,
+  "answer": "Sort",
+  "explanation": "分类用 sort，句首首字母大写。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part A How do numbers help us count and sort?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 How many rulers do you have? 你有三把尺子，请用完整英文句子回答。",
+  "options": null,
+  "answer": "I have three rulers.",
+  "explanation": "回答数量时数字后要加名词复数 rulers。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part A How do numbers help us count and sort?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：请数一数这些书。",
+  "options": null,
+  "answer": "Count the books, please.",
+  "explanation": "count 后接可数名词复数 books。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part A How do numbers help us count and sort?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想知道一个书包多少钱，应该问：",
+  "options": [
+   "How many is it?",
+   "How much is it?",
+   "How much are it?",
+   "How many are they?"
+  ],
+  "answer": "1",
+  "explanation": "问价钱用 How much，不用 How many。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part B How do numbers help us make decisions?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "A pen is 5 yuan. A book is 10 yuan. The pen is ______ than the book.",
+  "options": [
+   "cheaper",
+   "more expensive",
+   "cheap",
+   "expensive"
+  ],
+  "answer": "0",
+  "explanation": "5 yuan 比 10 yuan 便宜，用 cheaper than。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part B How do numbers help us make decisions?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How much is the ruler? —______",
+  "options": [
+   "It's ten yuan.",
+   "They're ten yuan.",
+   "It's ten.",
+   "How much is it?"
+  ],
+  "answer": "0",
+  "explanation": "单数物品回答用 It's ... yuan。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part B How do numbers help us make decisions?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想买下那支 8 元的铅笔，可以说：",
+  "options": [
+   "I'll take it.",
+   "I'll take they.",
+   "I take it.",
+   "I'll take them."
+  ],
+  "answer": "0",
+  "explanation": "做决定用 I'll take...，单数用 it。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part B How do numbers help us make decisions?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：—How much is the bag? —It's twelve yuan.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "问价钱用 How much，回答 It's ... yuan 正确。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part B How do numbers help us make decisions?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The apple is more cheaper than the banana.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "cheaper 前不能加 more，比较级用法错误。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part B How do numbers help us make decisions?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：这个玩具 10 元。The toy is ten ______.",
+  "options": null,
+  "answer": "yuan",
+  "explanation": "数字加 yuan 表示价格。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part B How do numbers help us make decisions?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：This bag is ______ (cheap) than that one.",
+  "options": null,
+  "answer": "cheaper",
+  "explanation": "比较两个物品用 cheaper than。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part B How do numbers help us make decisions?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—这个苹果多少钱？—______ much is the apple?",
+  "options": null,
+  "answer": "How",
+  "explanation": "问价钱用 How much。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part B How do numbers help us make decisions?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我要买下它。I'll ______ it.",
+  "options": null,
+  "answer": "take",
+  "explanation": "做决定用 I'll take...",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part B How do numbers help us make decisions?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想知道一本书的价格，用英语问一问。",
+  "options": null,
+  "answer": "How much is the book?",
+  "explanation": "问价钱用 How much is...?",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part B How do numbers help us make decisions?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / this / cheaper / than / that / one / .",
+  "options": null,
+  "answer": "This one is cheaper than that one.",
+  "explanation": "比较两个物品用 ... cheaper than ...。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part B How do numbers help us make decisions?",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的单词：I have two ______.",
+  "options": [
+   "book",
+   "books",
+   "bookes",
+   "book's"
+  ],
+  "answer": "1",
+  "explanation": "一般名词变复数加s，book的复数是books。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的单词：Look at the ______. They are big.",
+  "options": [
+   "box",
+   "boxs",
+   "boxes",
+   "boxies"
+  ],
+  "answer": "2",
+  "explanation": "以x结尾的名词变复数加es，box的复数是boxes。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：______ many children are there?",
+  "options": [
+   "What",
+   "How",
+   "Who",
+   "Where"
+  ],
+  "answer": "1",
+  "explanation": "询问数量用How many，后接可数名词复数。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：______ are my books.",
+  "options": [
+   "It",
+   "This",
+   "They",
+   "He"
+  ],
+  "answer": "2",
+  "explanation": "主语books是复数，be动词用are，代词用They。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There are three child in the room.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "child的复数是children，three后应接复数。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It is a pencil.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "主语It是单数，be动词用is，句子正确。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I see two ______ (box).",
+  "options": null,
+  "answer": "boxes",
+  "explanation": "以x结尾的名词变复数加es。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：How many ______ (child) are there?",
+  "options": null,
+  "answer": "children",
+  "explanation": "child是不规则复数，复数为children。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：One ______ (book) is on the desk.",
+  "options": null,
+  "answer": "book",
+  "explanation": "数字one后接可数名词单数形式。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我有两本书。I have two ______.",
+  "options": null,
+  "answer": "books",
+  "explanation": "two后接可数名词复数，book变books。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：many / are / how / books / there",
+  "options": null,
+  "answer": "How many books are there?",
+  "explanation": "How many后接可数名词复数，询问数量。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：它们是盒子。",
+  "options": null,
+  "answer": "They are boxes.",
+  "explanation": "主语是复数用They are，box变复数加es。",
+  "unit": "Unit 6 Numbers in life",
+  "lesson": "Part C (optional) — Grammar",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "“school fair” 的中文意思是：",
+  "options": [
+   "学校集市",
+   "学校游园会",
+   "学校运动会",
+   "学校图书馆"
+  ],
+  "answer": "1",
+  "explanation": "school fair 是“学校游园会”，不是“学校集市”。",
+  "unit": "Revision Going to a school fair",
+  "lesson": "Revision Going to a school fair 复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— Where is the school fair? — ______",
+  "options": [
+   "It's five yuan.",
+   "I can sing.",
+   "It's in the playground.",
+   "Let's go to the fair."
+  ],
+  "answer": "2",
+  "explanation": "Where 问地点，用 It's in/on... 回答。",
+  "unit": "Revision Going to a school fair",
+  "lesson": "Revision Going to a school fair 复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— What can you do at the fair? — ______",
+  "options": [
+   "I can to sing.",
+   "I can sing.",
+   "I can singing.",
+   "I sing can."
+  ],
+  "answer": "1",
+  "explanation": "can 后接动词原形，不能说 I can to sing。",
+  "unit": "Revision Going to a school fair",
+  "lesson": "Revision Going to a school fair 复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "— How much is it? — ______",
+  "options": [
+   "It's five yuan.",
+   "It's in the park.",
+   "I can dance.",
+   "It's a fair."
+  ],
+  "answer": "0",
+  "explanation": "How much 问价格，答 It's five yuan。",
+  "unit": "Revision Going to a school fair",
+  "lesson": "Revision Going to a school fair 复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Let's go to the school fair.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "go to 后接地点，句子正确。",
+  "unit": "Revision Going to a school fair",
+  "lesson": "Revision Going to a school fair 复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I can to dance at the fair.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "can 后接动词原形，应说 I can dance。",
+  "unit": "Revision Going to a school fair",
+  "lesson": "Revision Going to a school fair 复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：学校游园会在操场上。The school fair is ______ the playground.",
+  "options": null,
+  "answer": "in",
+  "explanation": "表示在操场上用 in the playground。",
+  "unit": "Revision Going to a school fair",
+  "lesson": "Revision Going to a school fair 复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I can ______ (sing) at the fair.",
+  "options": null,
+  "answer": "sing",
+  "explanation": "can 后接动词原形 sing。",
+  "unit": "Revision Going to a school fair",
+  "lesson": "Revision Going to a school fair 复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：它五元。It's five ______.",
+  "options": null,
+  "answer": "yuan",
+  "explanation": "价格单位“元”用 yuan。",
+  "unit": "Revision Going to a school fair",
+  "lesson": "Revision Going to a school fair 复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：让我们去游园会吧。Let's ______ to the fair.",
+  "options": null,
+  "answer": "go",
+  "explanation": "Let's 后接动词原形，go to 后接地点。",
+  "unit": "Revision Going to a school fair",
+  "lesson": "Revision Going to a school fair 复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：fair / where / the / is / school / ?",
+  "options": null,
+  "answer": "Where is the school fair?",
+  "explanation": "Where 引导的特殊疑问句，问游园会地点。",
+  "unit": "Revision Going to a school fair",
+  "lesson": "Revision Going to a school fair 复习",
+  "term": "B"
+ },
+ {
+  "grade": 3,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问 What can you do at the fair? 请用 I can... 回答。",
+  "options": null,
+  "answer": "I can sing and dance at the fair.",
+  "explanation": "用 I can 加动词原形回答能做什么。",
+  "unit": "Revision Going to a school fair",
+  "lesson": "Revision Going to a school fair 复习",
+  "term": "B"
+ }
+]
