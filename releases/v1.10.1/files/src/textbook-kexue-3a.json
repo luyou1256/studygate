@@ -1,0 +1,4346 @@
+[
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪一句是在描述天气？",
+  "options": [
+   "今天早上北京下了小雨",
+   "夏天一般比较热",
+   "这里一年四季分明",
+   "地球绕着太阳转"
+  ],
+  "answer": "0",
+  "explanation": "天气是短时间内的大气状况，要说明时间、地点和天气要素。",
+  "unit": "第一单元 天气",
+  "lesson": "1.我们关心天气",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列哪一项不是天气要素？",
+  "options": [
+   "气温",
+   "降水",
+   "风",
+   "身高"
+  ],
+  "answer": "3",
+  "explanation": "天气要素包括气温、降水、风和云，身高与天气无关。",
+  "unit": "第一单元 天气",
+  "lesson": "1.我们关心天气",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明说：“昨天晴，今天下雨了。”这说明天气有什么特点？",
+  "options": [
+   "天气每天都不变",
+   "天气每天都在变化",
+   "天气只在夏天变化",
+   "天气和云没有关系"
+  ],
+  "answer": "1",
+  "explanation": "天气每天都在变化，不是一成不变的。",
+  "unit": "第一单元 天气",
+  "lesson": "1.我们关心天气",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "同一时间，南方城市在下雨，北方城市却是晴天。这说明什么？",
+  "options": [
+   "同一时间不同地方天气可能不同",
+   "天气不会变化",
+   "天气只和季节有关",
+   "所有地方天气都一样"
+  ],
+  "answer": "0",
+  "explanation": "同一时间不同地方的天气可能不一样。",
+  "unit": "第一单元 天气",
+  "lesson": "1.我们关心天气",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "农民伯伯看到天气预报说最近有雨，他最可能做什么？",
+  "options": [
+   "把衣服穿得更少",
+   "安排农事活动，如播种或灌溉",
+   "把家里的窗户都打开",
+   "停止一切户外活动"
+  ],
+  "answer": "1",
+  "explanation": "天气会影响农事活动，农民会根据天气安排农活。",
+  "unit": "第一单元 天气",
+  "lesson": "1.我们关心天气",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "天气是指短时间内的大气状况。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "天气是短时间内的大气状况，这是天气的基本概念。",
+  "unit": "第一单元 天气",
+  "lesson": "1.我们关心天气",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "一个地方的天气一旦确定，就不会再变化了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "天气每天都在变化，不是一成不变的。",
+  "unit": "第一单元 天气",
+  "lesson": "1.我们关心天气",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "同一时间，不同地方的天气可能不一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "同一时间不同地方的天气可能不同。",
+  "unit": "第一单元 天气",
+  "lesson": "1.我们关心天气",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "描述天气时，只要说出天气要素就可以了，不用说明时间和地点。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "描述天气要说清时间、地点和天气要素。",
+  "unit": "第一单元 天气",
+  "lesson": "1.我们关心天气",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "天气要素主要有气温、降水、风、______。",
+  "options": null,
+  "answer": "云",
+  "explanation": "天气要素包括气温、降水、风和云。",
+  "unit": "第一单元 天气",
+  "lesson": "1.我们关心天气",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "天气是指______时间内的大气状况。",
+  "options": null,
+  "answer": "短",
+  "explanation": "天气是短时间内的大气状况。",
+  "unit": "第一单元 天气",
+  "lesson": "1.我们关心天气",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请用一句话描述今天的天气，要求说清时间、地点和至少两个天气要素。",
+  "options": null,
+  "answer": "今天上午，我们学校所在的城市天气晴朗，气温大约20℃，有微风。",
+  "explanation": "描述天气要说清时间、地点和天气要素，如气温、风、云等。",
+  "unit": "第一单元 天气",
+  "lesson": "1.我们关心天气",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "气温计主要由哪三部分组成？",
+  "options": [
+   "液泡、液柱、刻度",
+   "玻璃管、水银、数字",
+   "液泡、玻璃管、外壳",
+   "刻度、指针、液泡"
+  ],
+  "answer": "0",
+  "explanation": "气温计由液泡、液柱和刻度三部分组成。",
+  "unit": "第一单元 天气",
+  "lesson": "2.认识气温计",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "气温计上表示温度的单位是摄氏度，它的符号写作什么？",
+  "options": [
+   "°F",
+   "℃",
+   "K",
+   "°"
+  ],
+  "answer": "1",
+  "explanation": "摄氏度用符号℃表示。",
+  "unit": "第一单元 天气",
+  "lesson": "2.认识气温计",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "读气温计时，视线应该怎样看液柱？",
+  "options": [
+   "从上往下看",
+   "从下往上看",
+   "与液柱顶端齐平",
+   "斜着看"
+  ],
+  "answer": "2",
+  "explanation": "读数时视线要与液柱顶端齐平，才能读准。",
+  "unit": "第一单元 天气",
+  "lesson": "2.认识气温计",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把气温计放在桌上测气温时，正确的做法是？",
+  "options": [
+   "竖直放置，液泡不碰壁",
+   "横着放，液泡贴桌面",
+   "斜靠在墙上，液泡碰墙",
+   "液泡浸在水里"
+  ],
+  "answer": "0",
+  "explanation": "气温计要竖直放置，液泡不能碰壁。",
+  "unit": "第一单元 天气",
+  "lesson": "2.认识气温计",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "气温计上显示零下5摄氏度，应该读作？",
+  "options": [
+   "5摄氏度",
+   "零下5摄氏度",
+   "负5度",
+   "5度以下"
+  ],
+  "answer": "1",
+  "explanation": "零下温度要读作“零下几摄氏度”。",
+  "unit": "第一单元 天气",
+  "lesson": "2.认识气温计",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "气温计可以用来测量一杯水的温度。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "气温计不能用来测水温，测水温要用温度计。",
+  "unit": "第一单元 天气",
+  "lesson": "2.认识气温计",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "气温计的单位是摄氏度，符号写作℃。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "摄氏度是气温计的单位，符号是℃。",
+  "unit": "第一单元 天气",
+  "lesson": "2.认识气温计",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "读气温计时，视线可以从液柱上方往下看。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "视线要与液柱顶端齐平，不能从上往下看。",
+  "unit": "第一单元 天气",
+  "lesson": "2.认识气温计",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "气温计要竖直放置，液泡不能碰到容器壁。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "竖直放置且液泡不碰壁，读数才准确。",
+  "unit": "第一单元 天气",
+  "lesson": "2.认识气温计",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "气温计上表示温度的单位是______，符号写作℃。",
+  "options": null,
+  "answer": "摄氏度",
+  "explanation": "气温计的单位是摄氏度。",
+  "unit": "第一单元 天气",
+  "lesson": "2.认识气温计",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "气温计上显示零下3摄氏度，应读作______。",
+  "options": null,
+  "answer": "零下3摄氏度|零下三摄氏度",
+  "explanation": "零下温度读作“零下几摄氏度”。",
+  "unit": "第一单元 天气",
+  "lesson": "2.认识气温计",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明想用气温计测一杯热水的温度，这样做对吗？为什么？",
+  "options": null,
+  "answer": "不对。气温计不能用来测水温，测水温要用专门的温度计，否则可能损坏气温计或读不准。",
+  "explanation": "气温计不能用来测水温或体温。",
+  "unit": "第一单元 天气",
+  "lesson": "2.认识气温计",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "测量气温时，气温计应该放在哪里？",
+  "options": [
+   "阳光直射的窗台上",
+   "阴凉通风的地方",
+   "教室里靠近暖气片的地方",
+   "地面正上方紧贴地面的地方"
+  ],
+  "answer": "1",
+  "explanation": "气温要在阴凉通风处测量，避免阳光和热源影响。",
+  "unit": "第一单元 天气",
+  "lesson": "3.测量气温",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "气温计离地面的高度大约是多少？",
+  "options": [
+   "约0.5米",
+   "约1.5米",
+   "约3米",
+   "约5米"
+  ],
+  "answer": "1",
+  "explanation": "气温计要离地面约1.5米高，测出的气温更准确。",
+  "unit": "第一单元 天气",
+  "lesson": "3.测量气温",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "为什么不能把气温计放在阳光直射的地方？",
+  "options": [
+   "阳光会让气温计颜色变深",
+   "阳光直射处温度偏高，测出的不是气温",
+   "阳光会让气温计液柱下降",
+   "阳光直射处没有风"
+  ],
+  "answer": "1",
+  "explanation": "阳光直射处温度偏高，不能反映真实气温。",
+  "unit": "第一单元 天气",
+  "lesson": "3.测量气温",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "每天测量气温时，应该怎样做？",
+  "options": [
+   "每天换一个地点测",
+   "每天在同一时间、同一地点测",
+   "每天只在中午测一次",
+   "每天在阳光下测"
+  ],
+  "answer": "1",
+  "explanation": "每天同一时间、同一地点测气温，便于比较。",
+  "unit": "第一单元 天气",
+  "lesson": "3.测量气温",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "读取气温计的示数时，正确的做法是？",
+  "options": [
+   "液柱还在上升时马上读",
+   "等液柱稳定后再读",
+   "把气温计拿在手里读",
+   "把气温计放在阳光下读"
+  ],
+  "answer": "1",
+  "explanation": "读数要等液柱稳定后再读，结果才准确。",
+  "unit": "第一单元 天气",
+  "lesson": "3.测量气温",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "记录气温时，只写数字就可以了，不需要写单位。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "记录气温要写数值和单位℃，不能只写数字。",
+  "unit": "第一单元 天气",
+  "lesson": "3.测量气温",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "气温计要放在阴凉通风的地方测量气温。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "阴凉通风处测出的气温更接近真实气温。",
+  "unit": "第一单元 天气",
+  "lesson": "3.测量气温",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "把气温计放在阳光直射的窗台上，测出的气温更准确。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "阳光直射处温度偏高，测出的不是真实气温。",
+  "unit": "第一单元 天气",
+  "lesson": "3.测量气温",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "每天在同一时间、同一地点测量气温，便于比较气温的变化。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "同一时间、同一地点测量，条件相同便于比较。",
+  "unit": "第一单元 天气",
+  "lesson": "3.测量气温",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "气温计要离地面约______米高。",
+  "options": null,
+  "answer": "1.5",
+  "explanation": "气温计离地面约1.5米高，测出的气温更准确。",
+  "unit": "第一单元 天气",
+  "lesson": "3.测量气温",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "记录气温时，要在数值后面写上单位______。",
+  "options": null,
+  "answer": "℃|摄氏度",
+  "explanation": "记录气温要写数值和单位℃，如25℃。",
+  "unit": "第一单元 天气",
+  "lesson": "3.测量气温",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明把气温计放在阳光直射的窗台上测气温，这样做对吗？为什么？",
+  "options": null,
+  "answer": "不对。阳光直射处温度偏高，测出的不是真实气温，应放在阴凉通风处测量。",
+  "explanation": "阳光直射处温度偏高，不能反映真实气温。",
+  "unit": "第一单元 天气",
+  "lesson": "3.测量气温",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列哪种现象不属于降水？",
+  "options": [
+   "下雨",
+   "下雪",
+   "下冰雹",
+   "刮大风"
+  ],
+  "answer": "3",
+  "explanation": "降水包括雨、雪、冰雹等，刮大风不是降水。",
+  "unit": "第一单元 天气",
+  "lesson": "4.测量降水量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "测量降水量时，应该使用哪种工具？",
+  "options": [
+   "雨量器",
+   "温度计",
+   "风向标",
+   "风速仪"
+  ],
+  "answer": "0",
+  "explanation": "降水量用雨量器测量，单位是毫米。",
+  "unit": "第一单元 天气",
+  "lesson": "4.测量降水量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "雨量器应该放在什么地方测量降水量？",
+  "options": [
+   "大树下",
+   "空旷平坦的地方",
+   "屋檐下",
+   "墙角边"
+  ],
+  "answer": "1",
+  "explanation": "雨量器要放在空旷平坦的地方，避免遮挡。",
+  "unit": "第一单元 天气",
+  "lesson": "4.测量降水量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "使用雨量器读数时，视线应该怎样？",
+  "options": [
+   "从上往下看",
+   "从下往上看",
+   "与水面齐平",
+   "随便看"
+  ],
+  "answer": "2",
+  "explanation": "读数时视线要与水面齐平，才能读得准确。",
+  "unit": "第一单元 天气",
+  "lesson": "4.测量降水量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "降水量是指什么？",
+  "options": [
+   "一天内降水的多少",
+   "一段时间内降水的多少",
+   "一次降水的多少",
+   "一年内降水的多少"
+  ],
+  "answer": "1",
+  "explanation": "降水量指一段时间内降水的多少。",
+  "unit": "第一单元 天气",
+  "lesson": "4.测量降水量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "雨量器的口要与地面保持水平。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "雨量器口要与地面保持水平，才能准确测量。",
+  "unit": "第一单元 天气",
+  "lesson": "4.测量降水量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "降水量可以用厘米作单位来测量。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "降水量用雨量器测量，单位是毫米。",
+  "unit": "第一单元 天气",
+  "lesson": "4.测量降水量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "雪和冰雹也属于降水。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "降水包括雨、雪、冰雹等形式。",
+  "unit": "第一单元 天气",
+  "lesson": "4.测量降水量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "雨量器可以放在大树下面测量降水量。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "雨量器要放在空旷平坦的地方，不能放在树下。",
+  "unit": "第一单元 天气",
+  "lesson": "4.测量降水量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "降水量用______来测量，单位是毫米。",
+  "options": null,
+  "answer": "雨量器",
+  "explanation": "降水量用雨量器测量，单位是毫米。",
+  "unit": "第一单元 天气",
+  "lesson": "4.测量降水量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "雨量器要放在______的地方。",
+  "options": null,
+  "answer": "空旷平坦",
+  "explanation": "雨量器要放在空旷平坦的地方，避免遮挡。",
+  "unit": "第一单元 天气",
+  "lesson": "4.测量降水量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "使用雨量器测量降水量时，应该注意什么？",
+  "options": null,
+  "answer": "雨量器要放在空旷平坦的地方，器口与地面水平，读数时视线与水面齐平。",
+  "explanation": "雨量器放置和读数都要规范，才能准确测量降水量。",
+  "unit": "第一单元 天气",
+  "lesson": "4.测量降水量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "“今天刮的是东南风”，这里的“东南风”指的是什么？",
+  "options": [
+   "风从东南方向吹来",
+   "风往东南方向吹去",
+   "风在东南方向停住",
+   "风从东南方向吹向西北"
+  ],
+  "answer": "0",
+  "explanation": "风向指风吹来的方向，东南风是从东南方吹来的风。",
+  "unit": "第一单元 天气",
+  "lesson": "5.观测风",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观测风向时，我们通常使用哪种工具？",
+  "options": [
+   "温度计",
+   "风向标",
+   "雨量器",
+   "风速仪"
+  ],
+  "answer": "1",
+  "explanation": "风向用风向标观测，它能指示风吹来的方向。",
+  "unit": "第一单元 天气",
+  "lesson": "5.观测风",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "气象上表示风力大小，通常用什么来表示？",
+  "options": [
+   "风级",
+   "度数",
+   "毫米",
+   "千克"
+  ],
+  "answer": "0",
+  "explanation": "风力大小用风级表示，共分为13级。",
+  "unit": "第一单元 天气",
+  "lesson": "5.观测风",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于风级，下面说法正确的是哪一项？",
+  "options": [
+   "风级越大，风力越弱",
+   "风级越小，风力越强",
+   "风级越大，风力越强",
+   "风级和风力大小没有关系"
+  ],
+  "answer": "2",
+  "explanation": "风级越大，说明风力越强，两者正相关。",
+  "unit": "第一单元 天气",
+  "lesson": "5.观测风",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明想观测校园里的风，下面哪个地点最合适？",
+  "options": [
+   "教学楼之间的窄过道",
+   "操场中央空旷的地方",
+   "大树树荫下",
+   "教室窗户旁边"
+  ],
+  "answer": "1",
+  "explanation": "观测风要选空旷、无遮挡的地方，操场中央最合适。",
+  "unit": "第一单元 天气",
+  "lesson": "5.观测风",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "风向是指风吹去的方向。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "风向指风吹来的方向，不是吹去的方向。",
+  "unit": "第一单元 天气",
+  "lesson": "5.观测风",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "风向标可以帮我们判断风是从哪个方向吹来的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "风向标用来观测风向，即风吹来的方向。",
+  "unit": "第一单元 天气",
+  "lesson": "5.观测风",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "风级一共有13级，风级越大风力越强。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "风力用风级表示共13级，风级越大风力越强。",
+  "unit": "第一单元 天气",
+  "lesson": "5.观测风",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观测风时，站在高墙旁边也能准确测出风向和风力。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "高墙会遮挡风，观测风要选空旷、无遮挡的地方。",
+  "unit": "第一单元 天气",
+  "lesson": "5.观测风",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "风向是指风______的方向。",
+  "options": null,
+  "answer": "吹来",
+  "explanation": "风向的定义就是风吹来的方向。",
+  "unit": "第一单元 天气",
+  "lesson": "5.观测风",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "风力大小用______表示，共分为13级。",
+  "options": null,
+  "answer": "风级",
+  "explanation": "风力大小用风级表示，共13级。",
+  "unit": "第一单元 天气",
+  "lesson": "5.观测风",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明在校园里观测风，他应该选择怎样的地点？记录风时要写清哪些内容？",
+  "options": null,
+  "answer": "应选择空旷、无遮挡的地方，如操场中央；记录时要写清风向和风力。",
+  "explanation": "观测风要选空旷无遮挡处，记录需写清风向和风力。",
+  "unit": "第一单元 天气",
+  "lesson": "5.观测风",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "云是由什么组成的？",
+  "options": [
+   "天空中的灰尘",
+   "天空中的小水滴或小冰晶",
+   "天空中的空气",
+   "太阳发出的光"
+  ],
+  "answer": "1",
+  "explanation": "云是天空中的小水滴或小冰晶聚集形成的。",
+  "unit": "第一单元 天气",
+  "lesson": "6.观察云",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察天空时，云量不超过四分之一，天气情况是（　）。",
+  "options": [
+   "晴",
+   "多云",
+   "阴",
+   "雨"
+  ],
+  "answer": "0",
+  "explanation": "云量不超过四分之一为晴。",
+  "unit": "第一单元 天气",
+  "lesson": "6.观察云",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "天空中的云量超过四分之三，天气情况是（　）。",
+  "options": [
+   "晴",
+   "多云",
+   "阴",
+   "雾"
+  ],
+  "answer": "2",
+  "explanation": "云量超过四分之三为阴。",
+  "unit": "第一单元 天气",
+  "lesson": "6.观察云",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列不属于云的形状的是（　）。",
+  "options": [
+   "层状",
+   "积状",
+   "卷状",
+   "球状"
+  ],
+  "answer": "3",
+  "explanation": "云的形状主要有层状、积状、卷状。",
+  "unit": "第一单元 天气",
+  "lesson": "6.观察云",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "要观察云，我们应该（　）。",
+  "options": [
+   "站在教室里透过窗户看",
+   "站在空旷处抬头看",
+   "站在大树下往上看",
+   "低头看地面"
+  ],
+  "answer": "1",
+  "explanation": "观察云要站在空旷处抬头看，视野更开阔。",
+  "unit": "第一单元 天气",
+  "lesson": "6.观察云",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "云是天空中的小水滴或小冰晶。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "云由小水滴或小冰晶组成。",
+  "unit": "第一单元 天气",
+  "lesson": "6.观察云",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "云量超过四分之三时，天气是晴。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "云量超过四分之三为阴，不是晴。",
+  "unit": "第一单元 天气",
+  "lesson": "6.观察云",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "云的形状有层状、积状、卷状等。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "云的形状主要有层状、积状、卷状。",
+  "unit": "第一单元 天气",
+  "lesson": "6.观察云",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察云时，站在高楼之间的狭窄处抬头看最合适。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "观察云要站在空旷处抬头看。",
+  "unit": "第一单元 天气",
+  "lesson": "6.观察云",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "云量不超过四分之一时，天气情况是______。",
+  "options": null,
+  "answer": "晴",
+  "explanation": "云量不超过四分之一为晴。",
+  "unit": "第一单元 天气",
+  "lesson": "6.观察云",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "云量超过四分之三时，天气情况是______。",
+  "options": null,
+  "answer": "阴",
+  "explanation": "云量超过四分之三为阴。",
+  "unit": "第一单元 天气",
+  "lesson": "6.观察云",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明想观察今天的云，他应该怎样做？请写出观察的位置和动作。",
+  "options": null,
+  "answer": "站在空旷处，抬头看天空中的云，观察云的形状和云量。",
+  "explanation": "观察云要站在空旷处抬头看。",
+  "unit": "第一单元 天气",
+  "lesson": "6.观察云",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "天气预报通常会预报下面哪一组内容？",
+  "options": [
+   "气温、降水、风",
+   "气温、身高、体重",
+   "降水、颜色、声音",
+   "风、形状、大小"
+  ],
+  "answer": "0",
+  "explanation": "天气预报主要预报气温、降水和风等天气情况。",
+  "unit": "第一单元 天气",
+  "lesson": "7.天气预报",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "天气预报里的信息主要来自哪里？",
+  "options": [
+   "同学的猜测",
+   "气象台的观测和分析",
+   "电视节目的评论",
+   "路边广告牌"
+  ],
+  "answer": "1",
+  "explanation": "天气预报来自气象台的观测和分析。",
+  "unit": "第一单元 天气",
+  "lesson": "7.天气预报",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "看天气预报时，首先要注意什么？",
+  "options": [
+   "主持人穿什么衣服",
+   "日期和地区",
+   "背景音乐",
+   "广告内容"
+  ],
+  "answer": "1",
+  "explanation": "看天气预报要关注日期和地区，才能知道是哪里的天气。",
+  "unit": "第一单元 天气",
+  "lesson": "7.天气预报",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "天气预报中，表示“晴”的符号通常是下面哪一种？",
+  "options": [
+   "太阳",
+   "云朵",
+   "雨滴",
+   "雪花"
+  ],
+  "answer": "0",
+  "explanation": "太阳符号表示晴天，云朵表示阴天。",
+  "unit": "第一单元 天气",
+  "lesson": "7.天气预报",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明明天要去春游，他看天气预报主要是为了什么？",
+  "options": [
+   "提前做准备",
+   "知道主持人是谁",
+   "记住广告词",
+   "数一数有几个符号"
+  ],
+  "answer": "0",
+  "explanation": "天气预报可以帮助我们提前做好准备。",
+  "unit": "第一单元 天气",
+  "lesson": "7.天气预报",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "天气预报只预报气温，不预报降水和风。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "天气预报要预报气温、降水、风等多项内容。",
+  "unit": "第一单元 天气",
+  "lesson": "7.天气预报",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "天气预报可以帮助我们提前准备雨伞和衣物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "天气预报能帮助我们提前做准备。",
+  "unit": "第一单元 天气",
+  "lesson": "7.天气预报",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "看天气预报时，不用管是哪个地区的天气。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "看天气预报要关注日期和地区。",
+  "unit": "第一单元 天气",
+  "lesson": "7.天气预报",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "天气预报可以预报今天、明天和未来几天的天气。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "天气预报有今天、明天、未来几天等不同时段。",
+  "unit": "第一单元 天气",
+  "lesson": "7.天气预报",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "天气预报要预报气温、______和风等天气情况。",
+  "options": null,
+  "answer": "降水",
+  "explanation": "气温、降水和风都是天气预报要预报的内容。",
+  "unit": "第一单元 天气",
+  "lesson": "7.天气预报",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "天气预报来自气象台的______和分析。",
+  "options": null,
+  "answer": "观测",
+  "explanation": "气象台通过观测和分析来制作天气预报。",
+  "unit": "第一单元 天气",
+  "lesson": "7.天气预报",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "天气预报中的“未来几天”预报对我们生活有什么帮助？请举一个例子说明。",
+  "options": null,
+  "answer": "可以提前知道未来几天的天气变化，比如知道要下雨就提前带雨伞，知道要降温就多穿衣服，做好准备。",
+  "explanation": "天气预报能帮助我们提前为未来几天的天气做准备。",
+  "unit": "第一单元 天气",
+  "lesson": "7.天气预报",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下雨天出门，最合适的做法是（　）。",
+  "options": [
+   "带好雨伞或雨衣",
+   "穿凉鞋踩水玩",
+   "不带伞跑得快",
+   "把书包顶在头上挡雨"
+  ],
+  "answer": "0",
+  "explanation": "雨天要带伞或穿雨衣，避免淋湿感冒。",
+  "unit": "第一单元 天气",
+  "lesson": "8.天气的影响",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下雪后路面结冰，走路时应该（　）。",
+  "options": [
+   "小步慢走，注意防滑",
+   "大步快跑赶时间",
+   "边跑边看手机",
+   "穿光滑的皮鞋出门"
+  ],
+  "answer": "0",
+  "explanation": "雪天路滑，小步慢走能防止摔倒。",
+  "unit": "第一单元 天气",
+  "lesson": "8.天气的影响",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "刮大风时，下面做法正确的是（　）。",
+  "options": [
+   "到广告牌下面躲风",
+   "在树下捡树枝玩",
+   "远离广告牌和高空悬挂物",
+   "站在楼顶看风景"
+  ],
+  "answer": "2",
+  "explanation": "大风天要远离广告牌和高空物，防止被砸伤。",
+  "unit": "第一单元 天气",
+  "lesson": "8.天气的影响",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "连续几天晴朗少雨，对农业生产最可能的影响是（　）。",
+  "options": [
+   "庄稼缺水，需要浇水",
+   "庄稼一定长得更好",
+   "农田里积水增多",
+   "农作物全部被冻坏"
+  ],
+  "answer": "0",
+  "explanation": "天气影响农业生产，久晴少雨时庄稼容易缺水。",
+  "unit": "第一单元 天气",
+  "lesson": "8.天气的影响",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "天气预报说明天有暴雨，我们应该（　）。",
+  "options": [
+   "提前做好防护，减少外出",
+   "照常去河边玩水",
+   "把窗户全部打开通风",
+   "不用做任何准备"
+  ],
+  "answer": "0",
+  "explanation": "极端天气要提前做好防护，关注天气预报。",
+  "unit": "第一单元 天气",
+  "lesson": "8.天气的影响",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "天气变化会影响人们的穿衣、出行和农业生产。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "天气影响人们的衣食住行，也影响动植物和农业。",
+  "unit": "第一单元 天气",
+  "lesson": "8.天气的影响",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "下雪天路面湿滑，走路时应该大步快跑。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "雪天要防滑，应小步慢走，不能大步快跑。",
+  "unit": "第一单元 天气",
+  "lesson": "8.天气的影响",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "大风天可以站在广告牌下面躲避大风。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "大风天要远离广告牌和高空物，避免被砸伤。",
+  "unit": "第一单元 天气",
+  "lesson": "8.天气的影响",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "天气会影响植物的生长和农民的生产活动。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "天气影响动植物和农业生产，如干旱会使庄稼缺水。",
+  "unit": "第一单元 天气",
+  "lesson": "8.天气的影响",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "雨天出门要带______，避免被雨淋湿。",
+  "options": null,
+  "answer": "雨伞|伞|雨衣",
+  "explanation": "雨天要带伞或穿雨衣，这是天气对生活的影响。",
+  "unit": "第一单元 天气",
+  "lesson": "8.天气的影响",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "遇到台风、暴雨等极端天气，要提前做好______。",
+  "options": null,
+  "answer": "防护|防范|准备",
+  "explanation": "极端天气要提前做好防护，减少危险。",
+  "unit": "第一单元 天气",
+  "lesson": "8.天气的影响",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "天气预报说明天有大风，小明打算去公园玩。请你给他提两条安全建议。",
+  "options": null,
+  "answer": "建议他关注天气预报，大风天尽量少外出；如果外出，要远离广告牌和高空悬挂物，不在大树下停留。",
+  "explanation": "大风天要远离广告牌和高空物，并随时关注天气预报。",
+  "unit": "第一单元 天气",
+  "lesson": "8.天气的影响",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "湿衣服晾在阳光下，过一段时间变干了。衣服里的水到哪里去了？",
+  "options": [
+   "变成了水蒸气，跑到空气中",
+   "被太阳光烧掉了",
+   "渗到衣服下面的地面里",
+   "变成了小水珠挂在衣服上"
+  ],
+  "answer": "0",
+  "explanation": "湿衣服变干是水蒸发成水蒸气进入空气。",
+  "unit": "第二单元 水",
+  "lesson": "1.水到哪里去了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于水蒸气，下面说法正确的是？",
+  "options": [
+   "水蒸气是白色的，像雾一样",
+   "水蒸气是气体，无色无味，看不见",
+   "水蒸气就是烧开水时冒出的白汽",
+   "水蒸气摸得着，像小水珠一样"
+  ],
+  "answer": "1",
+  "explanation": "水蒸气是气体，无色无味，看不见摸不着。",
+  "unit": "第二单元 水",
+  "lesson": "1.水到哪里去了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "冬天，玻璃窗内侧出现许多小水珠。这些小水珠是怎样形成的？",
+  "options": [
+   "水蒸气遇冷变成的小水珠",
+   "玻璃自己渗出来的水",
+   "空气中的灰尘变成的",
+   "水蒸气直接变成的冰"
+  ],
+  "answer": "0",
+  "explanation": "水蒸气遇冷会变成小水珠。",
+  "unit": "第二单元 水",
+  "lesson": "1.水到哪里去了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种情况中，水也会蒸发？",
+  "options": [
+   "只有水烧开时才会蒸发",
+   "只有夏天太阳晒时才会蒸发",
+   "只有水放在太阳下才会蒸发",
+   "任何温度下，水都会蒸发"
+  ],
+  "answer": "3",
+  "explanation": "蒸发在任何温度下都能发生。",
+  "unit": "第二单元 水",
+  "lesson": "1.水到哪里去了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "烧开水时，壶嘴上方冒出的“白汽”是什么？",
+  "options": [
+   "水蒸气，因为它是白色的",
+   "水蒸气遇冷变成的小水珠",
+   "空气受热变成的气体",
+   "壶里冒出的烟"
+  ],
+  "answer": "1",
+  "explanation": "白汽是水蒸气遇冷形成的小水珠，不是水蒸气。",
+  "unit": "第二单元 水",
+  "lesson": "1.水到哪里去了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水蒸气是白色的，所以烧开水时能看到白色的水蒸气。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "水蒸气无色无味，看到的白汽是小水珠。",
+  "unit": "第二单元 水",
+  "lesson": "1.水到哪里去了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "湿衣服变干，是因为水蒸发到空气中去了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "湿衣服变干是水蒸发进入空气。",
+  "unit": "第二单元 水",
+  "lesson": "1.水到哪里去了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水只有在加热到100℃时才会蒸发。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "蒸发在任何温度下都能发生。",
+  "unit": "第二单元 水",
+  "lesson": "1.水到哪里去了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水蒸气遇冷会变成小水珠。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "水蒸气遇冷会凝结成小水珠。",
+  "unit": "第二单元 水",
+  "lesson": "1.水到哪里去了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "水蒸发后变成______，它看不见也摸不着。",
+  "options": null,
+  "answer": "水蒸气",
+  "explanation": "水蒸发变成水蒸气，看不见摸不着。",
+  "unit": "第二单元 水",
+  "lesson": "1.水到哪里去了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "水蒸气是______（填“气体”或“液体”），不是白汽。",
+  "options": null,
+  "answer": "气体",
+  "explanation": "水蒸气是气体，白汽是小水珠。",
+  "unit": "第二单元 水",
+  "lesson": "1.水到哪里去了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "夏天从冰箱里拿出一瓶饮料，瓶外壁很快出现小水珠。请解释小水珠是怎样形成的。",
+  "options": null,
+  "answer": "空气中的水蒸气遇到冷的瓶壁，遇冷变成小水珠附着在瓶外壁上。",
+  "explanation": "水蒸气遇冷变成小水珠。",
+  "unit": "第二单元 水",
+  "lesson": "1.水到哪里去了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "夏天，从冰箱里拿出的冰饮料瓶外壁很快出现许多小水珠。这些小水珠来自哪里？",
+  "options": [
+   "瓶子里的饮料渗出来的",
+   "空气中的水蒸气遇冷变成的",
+   "瓶子本身融化出来的水",
+   "瓶盖里流出来的水"
+  ],
+  "answer": "1",
+  "explanation": "冰瓶外壁温度低，空气中的水蒸气遇冷凝结成小水珠。",
+  "unit": "第二单元 水",
+  "lesson": "2.水珠从哪里来",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "向一个干燥的玻璃杯里倒入热水，过一会儿杯壁内侧出现小水珠。这些小水珠主要来自哪里？",
+  "options": [
+   "杯子外面的空气",
+   "杯子里的水蒸气遇冷变成的",
+   "杯子的玻璃熔化出来的",
+   "桌面上的水溅进去的"
+  ],
+  "answer": "1",
+  "explanation": "杯内热水产生水蒸气，遇到较冷的杯壁凝结成小水珠。",
+  "unit": "第二单元 水",
+  "lesson": "2.水珠从哪里来",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种现象说明水蒸气遇冷会凝结成小水珠？",
+  "options": [
+   "湿衣服在太阳下变干",
+   "冬天窗玻璃内侧出现水珠",
+   "水在锅里沸腾冒泡",
+   "冰块放在碗里慢慢变小"
+  ],
+  "answer": "1",
+  "explanation": "窗玻璃内侧较冷，室内水蒸气遇冷凝结成小水珠。",
+  "unit": "第二单元 水",
+  "lesson": "2.水珠从哪里来",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用干燥的玻璃杯装冰块，杯外壁出现小水珠。下列说法正确的是：",
+  "options": [
+   "水珠是从冰块里渗过杯壁的",
+   "水珠是杯子外面的水蒸气遇冷变成的",
+   "水珠是杯子里的空气跑出来的",
+   "水珠是冰块融化后流到外面的"
+  ],
+  "answer": "1",
+  "explanation": "杯外壁温度低，空气中的水蒸气遇冷凝结成小水珠。",
+  "unit": "第二单元 水",
+  "lesson": "2.水珠从哪里来",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "同样多的水蒸气，在下面哪种情况下更容易凝结成小水珠？",
+  "options": [
+   "温度较高的玻璃表面",
+   "温度较低的玻璃表面",
+   "温度不变的玻璃表面",
+   "和温度没有关系的玻璃表面"
+  ],
+  "answer": "1",
+  "explanation": "温度越低，水蒸气越容易遇冷凝结成小水珠。",
+  "unit": "第二单元 水",
+  "lesson": "2.水珠从哪里来",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水珠是水蒸气遇冷变成的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "水蒸气遇冷会凝结成小水珠。",
+  "unit": "第二单元 水",
+  "lesson": "2.水珠从哪里来",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "冰杯外壁的小水珠是从杯子里渗出来的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "杯壁不会渗水，水珠来自空气中的水蒸气。",
+  "unit": "第二单元 水",
+  "lesson": "2.水珠从哪里来",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "温度越低，水蒸气越容易凝结成小水珠。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "温度低时水蒸气更容易遇冷凝结。",
+  "unit": "第二单元 水",
+  "lesson": "2.水珠从哪里来",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "杯壁上的小水珠是杯子里的水直接流到外面的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "水珠是水蒸气遇冷凝结的，不是水直接流出来的。",
+  "unit": "第二单元 水",
+  "lesson": "2.水珠从哪里来",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "水蒸气遇冷会变成小水珠，这种现象叫______。",
+  "options": null,
+  "answer": "凝结",
+  "explanation": "水蒸气遇冷变成小水珠的过程叫凝结。",
+  "unit": "第二单元 水",
+  "lesson": "2.水珠从哪里来",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "冰杯外壁的小水珠来自空气中的______。",
+  "options": null,
+  "answer": "水蒸气",
+  "explanation": "空气中的水蒸气遇到冷的杯壁凝结成水珠。",
+  "unit": "第二单元 水",
+  "lesson": "2.水珠从哪里来",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "用干燥的玻璃杯装冰块，过一会儿杯外壁出现小水珠。请解释这些小水珠是怎样形成的。",
+  "options": null,
+  "answer": "杯外壁温度低，空气中的水蒸气遇到冷的杯壁，凝结成小水珠附着在杯外壁上。",
+  "explanation": "冰使杯壁变冷，空气中的水蒸气遇冷凝结成水珠。",
+  "unit": "第二单元 水",
+  "lesson": "2.水珠从哪里来",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "水沸腾时，温度计的示数大约是（　　）。",
+  "options": [
+   "0℃",
+   "50℃",
+   "100℃",
+   "200℃"
+  ],
+  "answer": "2",
+  "explanation": "水沸腾时温度约为100摄氏度。",
+  "unit": "第二单元 水",
+  "lesson": "3.水沸腾了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "水沸腾时，水中会看到（　　）。",
+  "options": [
+   "大量气泡上升",
+   "水结成冰",
+   "水面结冰",
+   "水变成白色固体"
+  ],
+  "answer": "0",
+  "explanation": "沸腾时水中有大量气泡上升。",
+  "unit": "第二单元 水",
+  "lesson": "3.水沸腾了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "水沸腾时，水面上方冒出的白汽是（　　）。",
+  "options": [
+   "水蒸气",
+   "水蒸气遇冷凝结成的小水珠",
+   "空气",
+   "烟"
+  ],
+  "answer": "1",
+  "explanation": "白汽是水蒸气遇冷凝结成的小水珠。",
+  "unit": "第二单元 水",
+  "lesson": "3.水沸腾了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "水沸腾后继续加热，水的温度会（　　）。",
+  "options": [
+   "不断升高",
+   "不断降低",
+   "保持不变",
+   "先升高后降低"
+  ],
+  "answer": "2",
+  "explanation": "水沸腾后温度不再升高。",
+  "unit": "第二单元 水",
+  "lesson": "3.水沸腾了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用酒精灯加热水时，应该用（　　）加热。",
+  "options": [
+   "内焰",
+   "外焰",
+   "焰心",
+   "灯芯"
+  ],
+  "answer": "1",
+  "explanation": "加热时用酒精灯外焰，温度最高。",
+  "unit": "第二单元 水",
+  "lesson": "3.水沸腾了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水沸腾时，温度会一直升高到200℃。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "水沸腾后温度不再升高，约为100℃。",
+  "unit": "第二单元 水",
+  "lesson": "3.水沸腾了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水沸腾时，水面会冒白汽，这是水蒸气遇冷凝结形成的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "白汽是水蒸气遇冷凝结成的小水珠。",
+  "unit": "第二单元 水",
+  "lesson": "3.水沸腾了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水沸腾时，水会变成水蒸气，水量会减少。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "沸腾时水变成水蒸气，水量减少。",
+  "unit": "第二单元 水",
+  "lesson": "3.水沸腾了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水沸腾时，水中没有气泡产生。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "沸腾时水中有大量气泡上升。",
+  "unit": "第二单元 水",
+  "lesson": "3.水沸腾了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "水沸腾时的温度大约是______摄氏度。",
+  "options": null,
+  "answer": "100",
+  "explanation": "水沸腾时温度约为100摄氏度。",
+  "unit": "第二单元 水",
+  "lesson": "3.水沸腾了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "水沸腾时，水中会有大量______上升。",
+  "options": null,
+  "answer": "气泡",
+  "explanation": "沸腾时水中有大量气泡上升。",
+  "unit": "第二单元 水",
+  "lesson": "3.水沸腾了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "水沸腾时，水面上方为什么会出现白汽？",
+  "options": null,
+  "answer": "水沸腾时变成水蒸气，水蒸气上升遇到较冷的空气，凝结成小水珠，形成白汽。",
+  "explanation": "白汽是水蒸气遇冷凝结成的小水珠。",
+  "unit": "第二单元 水",
+  "lesson": "3.水沸腾了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "水开始结冰时的温度大约是（　　）。",
+  "options": [
+   "0摄氏度",
+   "4摄氏度",
+   "10摄氏度",
+   "零下10摄氏度"
+  ],
+  "answer": "0",
+  "explanation": "水在0摄氏度时开始结冰。",
+  "unit": "第二单元 水",
+  "lesson": "4.水结冰了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "水结冰后，体积会（　　）。",
+  "options": [
+   "变大",
+   "变小",
+   "不变",
+   "先变小后变大"
+  ],
+  "answer": "0",
+  "explanation": "水结冰后体积会变大。",
+  "unit": "第二单元 水",
+  "lesson": "4.水结冰了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "水结冰的过程，是物质从（　　）变成（　　）。",
+  "options": [
+   "液态变成固态",
+   "固态变成液态",
+   "液态变成气态",
+   "气态变成液态"
+  ],
+  "answer": "0",
+  "explanation": "水结冰是液态的水变成固态的冰。",
+  "unit": "第二单元 水",
+  "lesson": "4.水结冰了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "在标准大气压下，水正在结冰时，温度会（　　）。",
+  "options": [
+   "保持在0摄氏度",
+   "不断下降",
+   "不断上升",
+   "先上升后下降"
+  ],
+  "answer": "0",
+  "explanation": "水结冰过程中温度保持在0摄氏度。",
+  "unit": "第二单元 水",
+  "lesson": "4.水结冰了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面关于冰和水的说法，正确的是（　　）。",
+  "options": [
+   "冰是固体，水是液体",
+   "冰是液体，水是固体",
+   "冰和水都是固体",
+   "冰和水都是液体"
+  ],
+  "answer": "0",
+  "explanation": "冰是固体，水是液体。",
+  "unit": "第二单元 水",
+  "lesson": "4.水结冰了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水结冰时，温度必须降到0摄氏度以下。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "水结冰需要温度降到0摄氏度以下。",
+  "unit": "第二单元 水",
+  "lesson": "4.水结冰了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水结冰后，体积会变小。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "水结冰后体积会变大，不是变小。",
+  "unit": "第二单元 水",
+  "lesson": "4.水结冰了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "冰是固体，水是液体。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "冰是固体，水是液体。",
+  "unit": "第二单元 水",
+  "lesson": "4.水结冰了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水在结冰过程中，温度会一直下降。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "水结冰时温度保持在0摄氏度。",
+  "unit": "第二单元 水",
+  "lesson": "4.水结冰了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "水结冰时的温度是______摄氏度。",
+  "options": null,
+  "answer": "0",
+  "explanation": "水在0摄氏度时结冰。",
+  "unit": "第二单元 水",
+  "lesson": "4.水结冰了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "水结冰后，体积会______。",
+  "options": null,
+  "answer": "变大",
+  "explanation": "水结冰后体积变大。",
+  "unit": "第二单元 水",
+  "lesson": "4.水结冰了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "把装满水的塑料瓶放进冰箱冷冻室，第二天瓶子鼓起来了，这是为什么？",
+  "options": null,
+  "answer": "水结冰后体积变大，把瓶子撑鼓了。",
+  "explanation": "水结冰后体积变大。",
+  "unit": "第二单元 水",
+  "lesson": "4.水结冰了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "冰熔化时的温度是多少摄氏度？",
+  "options": [
+   "0摄氏度",
+   "4摄氏度",
+   "10摄氏度",
+   "100摄氏度"
+  ],
+  "answer": "0",
+  "explanation": "冰熔化时温度保持0摄氏度不变。",
+  "unit": "第二单元 水",
+  "lesson": "5.冰熔化了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把冰块放在手心里，冰块慢慢化成水，这个过程中冰块会怎样？",
+  "options": [
+   "吸收热量",
+   "放出热量",
+   "温度不断升高",
+   "温度不断降低"
+  ],
+  "answer": "0",
+  "explanation": "冰熔化需要吸收热量，温度保持0摄氏度。",
+  "unit": "第二单元 水",
+  "lesson": "5.冰熔化了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "冰熔化成水，物质的状态发生了什么变化？",
+  "options": [
+   "由固态变成液态",
+   "由液态变成固态",
+   "由固态变成气态",
+   "由液态变成气态"
+  ],
+  "answer": "0",
+  "explanation": "冰熔化是固态变成液态的过程。",
+  "unit": "第二单元 水",
+  "lesson": "5.冰熔化了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把一块冰完全熔化成水后，体积会怎样变化？",
+  "options": [
+   "变小",
+   "变大",
+   "不变",
+   "先变大后变小"
+  ],
+  "answer": "0",
+  "explanation": "冰熔化成水后体积变小。",
+  "unit": "第二单元 水",
+  "lesson": "5.冰熔化了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一杯冰水混合物放在室温下，杯中冰和水混合时的温度是多少摄氏度？",
+  "options": [
+   "0摄氏度",
+   "4摄氏度",
+   "10摄氏度",
+   "20摄氏度"
+  ],
+  "answer": "0",
+  "explanation": "冰水混合物的温度是0摄氏度。",
+  "unit": "第二单元 水",
+  "lesson": "5.冰熔化了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "冰在熔化过程中，温度会一直升高。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "冰熔化时温度保持0摄氏度不变。",
+  "unit": "第二单元 水",
+  "lesson": "5.冰熔化了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "冰熔化成水的过程中，需要从周围吸收热量。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "冰熔化需要吸收热量。",
+  "unit": "第二单元 水",
+  "lesson": "5.冰熔化了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "冰熔化成水后，体积会变大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "冰熔化成水后体积变小。",
+  "unit": "第二单元 水",
+  "lesson": "5.冰熔化了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "冰水混合物的温度是0摄氏度。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "冰水混合物的温度是0摄氏度。",
+  "unit": "第二单元 水",
+  "lesson": "5.冰熔化了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "冰熔化时，温度保持在______摄氏度。",
+  "options": null,
+  "answer": "0|零",
+  "explanation": "冰熔化时温度是0摄氏度。",
+  "unit": "第二单元 水",
+  "lesson": "5.冰熔化了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "冰熔化是物质由______态变成液态的过程。",
+  "options": null,
+  "answer": "固",
+  "explanation": "冰熔化是固态变液态。",
+  "unit": "第二单元 水",
+  "lesson": "5.冰熔化了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "把冰块放在烧杯里，用温度计测量冰熔化过程中的温度，会看到什么现象？请说明原因。",
+  "options": null,
+  "answer": "温度计示数保持在0摄氏度不变，因为冰熔化时吸热但温度保持0摄氏度。",
+  "explanation": "冰熔化吸热，温度保持0摄氏度。",
+  "unit": "第二单元 水",
+  "lesson": "5.冰熔化了",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "在同样多的水里，分别加入食盐和小苏打，都搅拌到不能再溶解，结果是（　）。",
+  "options": [
+   "食盐溶解得比小苏打多",
+   "小苏打溶解得比食盐多",
+   "两者溶解得一样多",
+   "无法比较"
+  ],
+  "answer": "0",
+  "explanation": "同样多的水中，食盐比小苏打溶解得多。",
+  "unit": "第二单元 水",
+  "lesson": "6.水能溶解多少物质",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "要比较食盐和小苏打谁的溶解量大，下面做法正确的是（　）。",
+  "options": [
+   "一杯水多，一杯水少",
+   "两杯水一样多，都搅拌到不能溶解",
+   "一杯搅拌，一杯不搅拌",
+   "一杯热水，一杯冷水"
+  ],
+  "answer": "1",
+  "explanation": "比较溶解量必须用同样多的水，并都溶解到饱和。",
+  "unit": "第二单元 水",
+  "lesson": "6.水能溶解多少物质",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一杯水里食盐已经溶解到不能再溶解了，这时（　）。",
+  "options": [
+   "水还能继续溶解很多食盐",
+   "这杯水已经饱和",
+   "再多搅拌就能溶解更多",
+   "这杯水不能再溶解任何物质"
+  ],
+  "answer": "1",
+  "explanation": "溶解到不能再溶解时，这杯水就达到饱和。",
+  "unit": "第二单元 水",
+  "lesson": "6.水能溶解多少物质",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "往一杯已经饱和的食盐水中不断搅拌，食盐溶解的总量会（　）。",
+  "options": [
+   "明显增加",
+   "增加一点",
+   "不变",
+   "减少"
+  ],
+  "answer": "2",
+  "explanation": "搅拌只能加快溶解，不能增加溶解的总量。",
+  "unit": "第二单元 水",
+  "lesson": "6.水能溶解多少物质",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用同样多的水溶解食盐，把水量增加到原来的两倍，能溶解的食盐（　）。",
+  "options": [
+   "和原来一样多",
+   "比原来多",
+   "比原来少",
+   "无法溶解"
+  ],
+  "answer": "1",
+  "explanation": "水越多，能溶解的物质越多。",
+  "unit": "第二单元 水",
+  "lesson": "6.水能溶解多少物质",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "不同物质在水中的溶解量是不同的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "不同物质在水中的溶解量不一样。",
+  "unit": "第二单元 水",
+  "lesson": "6.水能溶解多少物质",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "搅拌可以增加食盐在水中溶解的总量。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "搅拌只能加快溶解，不能增加溶解总量。",
+  "unit": "第二单元 水",
+  "lesson": "6.水能溶解多少物质",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "比较两种物质的溶解量时，两杯水的多少可以不同。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "比较溶解量必须在相同水量下进行。",
+  "unit": "第二单元 水",
+  "lesson": "6.水能溶解多少物质",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水越多，能溶解的食盐就越多。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "水量增加，能溶解的物质也增多。",
+  "unit": "第二单元 水",
+  "lesson": "6.水能溶解多少物质",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "食盐和小苏打相比，在同样多的水里______溶解得多。",
+  "options": null,
+  "answer": "食盐",
+  "explanation": "同样多的水中食盐比小苏打溶解得多。",
+  "unit": "第二单元 水",
+  "lesson": "6.水能溶解多少物质",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "物质在水中溶解到不能再溶解了，这杯水就达到了______状态。",
+  "options": null,
+  "answer": "饱和",
+  "explanation": "溶解到不能再溶解就是饱和。",
+  "unit": "第二单元 水",
+  "lesson": "6.水能溶解多少物质",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明想把一杯水里的食盐溶解得更多一些，他可以怎么做？为什么？",
+  "options": null,
+  "answer": "可以往杯里再加一些水，因为水越多，能溶解的食盐就越多。",
+  "explanation": "水量增加，能溶解的物质增多。",
+  "unit": "第二单元 水",
+  "lesson": "6.水能溶解多少物质",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把同样多的白糖分别放入两杯同样多的水中，一杯用玻璃棒轻轻搅拌，另一杯不搅拌。哪杯白糖溶解得更快？",
+  "options": [
+   "搅拌的那杯",
+   "不搅拌的那杯",
+   "两杯一样快",
+   "无法比较"
+  ],
+  "answer": "0",
+  "explanation": "搅拌能加快溶解，所以搅拌的那杯溶解得更快。",
+  "unit": "第二单元 水",
+  "lesson": "7.加快溶解",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把同样多的食盐分别放入两杯水中，一杯用热水，一杯用冷水。要比较水温对溶解快慢的影响，下面做法正确的是？",
+  "options": [
+   "两杯都搅拌，一杯热水一杯冷水",
+   "热水杯搅拌，冷水杯不搅拌",
+   "两杯都不搅拌，一杯热水一杯冷水",
+   "热水杯多放一些食盐"
+  ],
+  "answer": "2",
+  "explanation": "比较时只改变水温一个条件，其他条件都要相同。",
+  "unit": "第二单元 水",
+  "lesson": "7.加快溶解",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把一块方糖和同样多的碎糖分别放入两杯同样多的冷水中，都不搅拌。哪杯糖溶解得更快？",
+  "options": [
+   "方糖那杯",
+   "碎糖那杯",
+   "两杯一样快",
+   "无法比较"
+  ],
+  "answer": "1",
+  "explanation": "把物质弄碎能加快溶解，碎糖接触水的面积更大。",
+  "unit": "第二单元 水",
+  "lesson": "7.加快溶解",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用玻璃棒搅拌水中的食盐时，正确的做法是？",
+  "options": [
+   "用力快速搅拌，越快越好",
+   "用玻璃棒轻轻搅拌",
+   "把玻璃棒插在杯底不动",
+   "用玻璃棒把食盐压碎"
+  ],
+  "answer": "1",
+  "explanation": "搅拌时应用玻璃棒轻轻搅拌，避免水溅出。",
+  "unit": "第二单元 水",
+  "lesson": "7.加快溶解",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明想让一杯水里的食盐溶解得更快，下面做法中不能加快溶解的是？",
+  "options": [
+   "用玻璃棒轻轻搅拌",
+   "把水换成热水",
+   "把食盐弄碎再放入",
+   "把食盐整块放入冷水中静置"
+  ],
+  "answer": "3",
+  "explanation": "静置不搅拌、不加热、不弄碎，溶解不会加快。",
+  "unit": "第二单元 水",
+  "lesson": "7.加快溶解",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "搅拌、加热水、把物质弄碎，都能加快溶解。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这三种方法都是加快溶解的常用方法。",
+  "unit": "第二单元 水",
+  "lesson": "7.加快溶解",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "把食盐弄碎后放入水中，食盐溶解的总量会变多。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "加快溶解只改变快慢，不改变溶解总量。",
+  "unit": "第二单元 水",
+  "lesson": "7.加快溶解",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "比较搅拌能否加快溶解时，两杯水的水温应该相同。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "比较时只改变搅拌这一个条件，水温要相同。",
+  "unit": "第二单元 水",
+  "lesson": "7.加快溶解",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用玻璃棒搅拌时，用力越大、速度越快，溶解效果就越好。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "搅拌时应轻轻搅拌，用力过大会使水溅出。",
+  "unit": "第二单元 水",
+  "lesson": "7.加快溶解",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "把食盐放入水中，用玻璃棒轻轻______，可以加快食盐溶解。",
+  "options": null,
+  "answer": "搅拌",
+  "explanation": "搅拌是加快溶解的方法之一。",
+  "unit": "第二单元 水",
+  "lesson": "7.加快溶解",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "把同样多的白糖放入同样多的水中，用热水比用冷水溶解得______。",
+  "options": null,
+  "answer": "快",
+  "explanation": "加热水能加快溶解。",
+  "unit": "第二单元 水",
+  "lesson": "7.加快溶解",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "妈妈泡糖水时想快点让糖溶解，请你写出两种加快溶解的方法，并说明为什么能加快。",
+  "options": null,
+  "answer": "用热水泡，因为加热水能加快溶解；用勺子轻轻搅拌，因为搅拌能加快溶解。",
+  "explanation": "加热水和搅拌都是加快溶解的方法。",
+  "unit": "第二单元 水",
+  "lesson": "7.加快溶解",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "要把混在水里的沙子和水分开，应该用哪种方法？",
+  "options": [
+   "过滤",
+   "蒸发",
+   "搅拌",
+   "加热"
+  ],
+  "answer": "0",
+  "explanation": "沙子不溶于水，过滤能把沙子和水分开。",
+  "unit": "第二单元 水",
+  "lesson": "8.用水分离",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "要从食盐水中得到食盐，应该用哪种方法？",
+  "options": [
+   "过滤",
+   "静置",
+   "蒸发",
+   "搅拌"
+  ],
+  "answer": "2",
+  "explanation": "食盐溶解在水中，过滤分不开，蒸发水后能析出食盐。",
+  "unit": "第二单元 水",
+  "lesson": "8.用水分离",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "过滤时，漏斗下端管口应该怎样放？",
+  "options": [
+   "悬在烧杯中间",
+   "靠在烧杯内壁上",
+   "伸到烧杯底部",
+   "放在桌面上"
+  ],
+  "answer": "1",
+  "explanation": "漏斗下端靠烧杯内壁，液体能沿壁流下，防止飞溅。",
+  "unit": "第二单元 水",
+  "lesson": "8.用水分离",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "过滤时，要把液体倒入漏斗，正确做法是？",
+  "options": [
+   "直接快速倒入漏斗",
+   "沿玻璃棒慢慢流入漏斗",
+   "沿漏斗内壁快速倒入",
+   "用勺子舀入漏斗"
+  ],
+  "answer": "1",
+  "explanation": "液体沿玻璃棒流入漏斗，能防止液体溅出。",
+  "unit": "第二单元 水",
+  "lesson": "8.用水分离",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用蒸发的方法分离食盐水后，最后得到的是？",
+  "options": [
+   "只有水",
+   "只有食盐",
+   "食盐和水",
+   "沙子和水"
+  ],
+  "answer": "2",
+  "explanation": "蒸发时水变成水蒸气，冷却后得到水，同时留下食盐。",
+  "unit": "第二单元 水",
+  "lesson": "8.用水分离",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "过滤可以把溶解在水中的食盐分离出来。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "食盐溶解在水中，过滤不能分离，要用蒸发。",
+  "unit": "第二单元 水",
+  "lesson": "8.用水分离",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蒸发食盐水时，要用玻璃棒不断搅拌。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "不断搅拌能使液体受热均匀，防止液体飞溅。",
+  "unit": "第二单元 水",
+  "lesson": "8.用水分离",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "过滤时，漏斗下端管口可以悬在烧杯中间，不必靠内壁。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "漏斗下端要靠在烧杯内壁上，防止液体飞溅。",
+  "unit": "第二单元 水",
+  "lesson": "8.用水分离",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "过滤能分离不溶于水的物质。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "不溶于水的物质会被滤纸挡住，从而与水分开。",
+  "unit": "第二单元 水",
+  "lesson": "8.用水分离",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "把混在水中的沙子分离出来，可以用______的方法。",
+  "options": null,
+  "answer": "过滤",
+  "explanation": "沙子不溶于水，过滤能把沙子和水分开。",
+  "unit": "第二单元 水",
+  "lesson": "8.用水分离",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "要从食盐水中得到食盐，可以用______的方法。",
+  "options": null,
+  "answer": "蒸发",
+  "explanation": "蒸发水后，溶解的食盐会析出。",
+  "unit": "第二单元 水",
+  "lesson": "8.用水分离",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明要把混有沙子的水变干净，请写出过滤时的两个正确操作。",
+  "options": null,
+  "answer": "液体沿玻璃棒慢慢流入漏斗；漏斗下端管口靠在烧杯内壁上。",
+  "explanation": "这两点操作能防止液体溅出，保证过滤顺利进行。",
+  "unit": "第二单元 水",
+  "lesson": "8.用水分离",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明坐在行驶的公共汽车上，他说自己是静止的，他选择的参照物可能是（　　）。",
+  "options": [
+   "路边的树",
+   "公共汽车",
+   "地面",
+   "迎面走来的行人"
+  ],
+  "answer": "1",
+  "explanation": "小明相对于公共汽车位置不变，所以以车为参照物他是静止的。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "1.运动和位置",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "要准确描述一个物体的位置，下面说法正确的是（　　）。",
+  "options": [
+   "只要说清方向就行",
+   "只要说清距离就行",
+   "要说清参照物、方向和距离",
+   "只要说清参照物就行"
+  ],
+  "answer": "2",
+  "explanation": "描述位置必须同时说清参照物、方向和距离才准确。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "1.运动和位置",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于参照物，下列说法正确的是（　　）。",
+  "options": [
+   "只有运动的物体才能作参照物",
+   "参照物必须是地面",
+   "静止的物体也可以作参照物",
+   "参照物必须是很大的物体"
+  ],
+  "answer": "2",
+  "explanation": "静止的物体也能被选作参照物，如路边的树。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "1.运动和位置",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小红说：“教室里的课桌是静止的。”她是以（　　）为参照物。",
+  "options": [
+   "教室的地面",
+   "窗外飞过的小鸟",
+   "操场上跑步的同学",
+   "路上行驶的汽车"
+  ],
+  "answer": "0",
+  "explanation": "课桌相对于教室地面位置不变，所以以地面为参照物是静止的。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "1.运动和位置",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "描述“教学楼在操场的北面50米处”，这句话中缺少了（　　）。",
+  "options": [
+   "参照物",
+   "方向",
+   "距离",
+   "运动状态"
+  ],
+  "answer": "0",
+  "explanation": "这句话有方向和距离，但没有说清以什么为参照物。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "1.运动和位置",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "判断物体是否运动，要看它与参照物的位置是否发生变化。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "位置相对参照物变化就是运动，不变就是静止。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "1.运动和位置",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "同一物体，选择不同的参照物，它的运动状态一定相同。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "参照物不同，同一物体的运动状态可能不同。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "1.运动和位置",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "静止的物体不能选作参照物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "静止的物体也能被选作参照物。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "1.运动和位置",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "说“小明在那边”就能准确描述小明的位置。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "缺少参照物、方向和距离，位置描述不准确。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "1.运动和位置",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "判断一个物体是否在运动，要看它与______的位置是否发生变化。",
+  "options": null,
+  "answer": "参照物",
+  "explanation": "物体与参照物位置变化就是运动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "1.运动和位置",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "描述物体的位置时，要说清参照物、______和距离。",
+  "options": null,
+  "answer": "方向",
+  "explanation": "位置描述需要参照物、方向和距离三要素。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "1.运动和位置",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "坐在行驶的火车上，为什么说自己是运动的？请用参照物解释。",
+  "options": null,
+  "answer": "以路边的树或地面为参照物，自己与它们的位置不断变化，所以是运动的。",
+  "explanation": "位置相对参照物变化就是运动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "1.运动和位置",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "钟摆来回摆动的运动方式属于（　）。",
+  "options": [
+   "平动",
+   "转动",
+   "摆动",
+   "滚动"
+  ],
+  "answer": "2",
+  "explanation": "钟摆绕固定点来回摆动，运动方式是摆动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "2.各种各样的运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "汽车车轮在平直路面上向前行驶时，车轮的运动方式是（　）。",
+  "options": [
+   "只转动",
+   "只向前平动",
+   "既转动又向前移动",
+   "只摆动"
+  ],
+  "answer": "2",
+  "explanation": "车轮前进时一边转动一边向前移动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "2.各种各样的运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面物体的运动方式属于平动的是（　）。",
+  "options": [
+   "电风扇的扇叶",
+   "钟摆",
+   "抽屉被拉出",
+   "车轮"
+  ],
+  "answer": "2",
+  "explanation": "抽屉被拉出时各部分沿同一方向移动，是平动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "2.各种各样的运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于同一物体的运动方式，下列说法正确的是（　）。",
+  "options": [
+   "同一物体各部位运动方式一定相同",
+   "同一物体不同部位运动方式可能不同",
+   "只有转动没有平动",
+   "判断运动方式只看物体整体"
+  ],
+  "answer": "1",
+  "explanation": "同一物体不同部位运动方式可能不同，如车轮。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "2.各种各样的运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "判断一个物体的运动方式，主要看（　）。",
+  "options": [
+   "物体的大小",
+   "物体各部分怎样动",
+   "物体的颜色",
+   "物体放在哪里"
+  ],
+  "answer": "1",
+  "explanation": "判断运动方式要看物体各部分怎样动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "2.各种各样的运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "车轮前进时，它只做转动，没有向前移动。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "车轮前进时既转动又向前移动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "2.各种各样的运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "钟摆的运动方式是摆动。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "钟摆绕固定点来回摆动，是摆动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "2.各种各样的运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "同一物体上不同部位的运动方式一定完全相同。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "同一物体不同部位运动方式可能不同。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "2.各种各样的运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "抽屉被拉出时，它的运动方式是平动。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "抽屉被拉出时各部分沿同一方向移动，是平动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "2.各种各样的运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "钟摆来回摆动的运动方式是______。",
+  "options": null,
+  "answer": "摆动",
+  "explanation": "钟摆绕固定点来回摆动，运动方式是摆动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "2.各种各样的运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "车轮前进时，既______又向前移动。",
+  "options": null,
+  "answer": "转动",
+  "explanation": "车轮前进时一边转动一边向前移动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "2.各种各样的运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "请举例说明同一物体不同部位的运动方式可能不同，并说出判断运动方式要看什么。",
+  "options": null,
+  "answer": "例如车轮前进时，轮子转动，车轴向前移动，运动方式不同。判断运动方式要看物体各部分怎样动。",
+  "explanation": "同一物体不同部位运动方式可能不同，要看各部分怎样动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "2.各种各样的运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列物体的运动路线中，属于直线运动的是？",
+  "options": [
+   "荡秋千",
+   "钟摆的摆动",
+   "苹果从树上竖直落下",
+   "旋转的摩天轮"
+  ],
+  "answer": "2",
+  "explanation": "苹果竖直下落路线是直的，属于直线运动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "3.直线运动和曲线运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于曲线运动，下列说法正确的是？",
+  "options": [
+   "曲线运动一定比直线运动快",
+   "曲线运动的路线是弯曲的",
+   "曲线运动就是转圈运动",
+   "曲线运动的方向不会改变"
+  ],
+  "answer": "1",
+  "explanation": "曲线运动的判断依据是运动路线弯曲。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "3.直线运动和曲线运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "过山车轨道的特点是？",
+  "options": [
+   "只有直线段",
+   "只有曲线段",
+   "既有直线段也有曲线段",
+   "没有固定形状"
+  ],
+  "answer": "2",
+  "explanation": "过山车轨道由直线段和曲线段组成。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "3.直线运动和曲线运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小球沿着弯曲的轨道滚动，它的运动属于？",
+  "options": [
+   "直线运动",
+   "曲线运动",
+   "静止不动",
+   "无法判断"
+  ],
+  "answer": "1",
+  "explanation": "小球运动路线是弯曲的，属于曲线运动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "3.直线运动和曲线运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "判断一个物体做直线运动还是曲线运动，主要看什么？",
+  "options": [
+   "物体运动的快慢",
+   "物体运动的时间",
+   "物体运动的路线",
+   "物体的大小"
+  ],
+  "answer": "2",
+  "explanation": "判断依据是运动路线，不是快慢。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "3.直线运动和曲线运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "运动路线是直线的运动叫直线运动。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "直线运动的定义就是运动路线是直线。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "3.直线运动和曲线运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "物体运动得越快，就一定是直线运动。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "判断依据是路线，不是快慢。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "3.直线运动和曲线运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "小球在弯曲轨道上滚动时，运动路线是曲线。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "弯曲轨道的路线是曲线，属于曲线运动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "3.直线运动和曲线运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "过山车轨道只有曲线段，没有直线段。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "过山车轨道既有直线段也有曲线段。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "3.直线运动和曲线运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "运动路线是直线的叫______运动。",
+  "options": null,
+  "answer": "直线",
+  "explanation": "直线运动的路线是直线。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "3.直线运动和曲线运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "运动路线是曲线的叫______运动。",
+  "options": null,
+  "answer": "曲线",
+  "explanation": "曲线运动的路线是曲线。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "3.直线运动和曲线运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明说：“跑得快的就是直线运动。”你同意吗？请说明理由。",
+  "options": null,
+  "answer": "不同意。判断直线运动还是曲线运动要看运动路线，不是看快慢。跑得快也可能是曲线运动。",
+  "explanation": "判断依据是运动路线，不是快慢。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "3.直线运动和曲线运动",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明和小红在50米跑道上比赛，小明用时10秒，小红用时12秒。谁跑得快？",
+  "options": [
+   "小明",
+   "小红",
+   "一样快",
+   "无法判断"
+  ],
+  "answer": "0",
+  "explanation": "距离相同，用时短的运动快，小明用时更短。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "4.相同距离比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "在相同距离的比赛中，甲用时8秒，乙用时9秒，丙用时10秒。谁运动得最慢？",
+  "options": [
+   "甲",
+   "乙",
+   "丙",
+   "无法比较"
+  ],
+  "answer": "2",
+  "explanation": "距离相同，用时最长的运动最慢，丙用时最长。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "4.相同距离比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "比较两个物体在相同距离内运动的快慢，下面做法正确的是（ ）。",
+  "options": [
+   "一个先出发，一个后出发",
+   "同时出发，同时开始计时",
+   "只给跑得快的物体计时",
+   "不用秒表，凭感觉判断"
+  ],
+  "answer": "1",
+  "explanation": "比较快慢要同时出发、同时计时，结果才公平。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "4.相同距离比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "测量物体运动时间时，应该使用的工具是（ ）。",
+  "options": [
+   "直尺",
+   "秒表",
+   "天平",
+   "温度计"
+  ],
+  "answer": "1",
+  "explanation": "计时要用秒表，读数要准确。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "4.相同距离比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种情况可以直接用时间比较快慢？",
+  "options": [
+   "两个物体跑的距离不同",
+   "两个物体跑的距离相同",
+   "两个物体出发时间不同",
+   "两个物体运动方向不同"
+  ],
+  "answer": "1",
+  "explanation": "只有距离相同，才能用时间直接比较快慢。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "4.相同距离比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "相同距离比快慢时，用时越短的物体运动越快。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "距离相同，用时短说明运动快。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "4.相同距离比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "相同距离比快慢时，用时越长的物体运动越快。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "距离相同，用时长说明运动慢。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "4.相同距离比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "比较快慢时，可以让一个物体先出发，另一个物体后出发。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "比较时要同时出发，否则结果不公平。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "4.相同距离比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用秒表计时时，读数要准确，不能估读。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "计时要用秒表，读数要准确。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "4.相同距离比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "相同距离比快慢，用时短的物体运动______。",
+  "options": null,
+  "answer": "快",
+  "explanation": "距离相同，用时短的运动快。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "4.相同距离比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "比较物体运动快慢时，要用______计时，读数要准确。",
+  "options": null,
+  "answer": "秒表",
+  "explanation": "计时工具是秒表。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "4.相同距离比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "两个同学在相同距离的跑道上比赛，怎样做才能公平地比较谁快谁慢？",
+  "options": null,
+  "answer": "让两人同时出发，用秒表同时开始计时，到达终点时记录各自用时，用时短的跑得快。",
+  "explanation": "同时出发、同时计时，距离相同才能用时间比快慢。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "4.相同距离比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "在相同的时间内，甲、乙两个物体都从同一起点出发，甲运动了3米，乙运动了5米。谁运动得快？",
+  "options": [
+   "甲快",
+   "乙快",
+   "一样快",
+   "无法比较"
+  ],
+  "answer": "1",
+  "explanation": "相同时间内，运动距离长的物体快，乙距离长所以快。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "5.相同时间比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "比较两个物体谁跑得快，下列做法正确的是：",
+  "options": [
+   "一个先跑，一个后跑",
+   "同时开始，同时停止",
+   "一个跑完再让另一个跑",
+   "不用计时，随便比"
+  ],
+  "answer": "1",
+  "explanation": "比较快慢时要同时开始、同时停止，时间才相同。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "5.相同时间比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用尺子测量物体运动的距离时，应该怎样做？",
+  "options": [
+   "起点可以不同",
+   "从任意位置开始量",
+   "起点要相同，从起点量到终点",
+   "只量一半距离"
+  ],
+  "answer": "2",
+  "explanation": "测量距离要用尺子，起点要相同，才能公平比较。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "5.相同时间比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明和小红在相同时间内跑步，小明跑了8米，小红跑了6米。下面说法正确的是：",
+  "options": [
+   "小红跑得快",
+   "小明跑得快",
+   "两人一样快",
+   "无法判断谁快"
+  ],
+  "answer": "1",
+  "explanation": "相同时间内距离长的快，小明8米比小红6米长。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "5.相同时间比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "如果两个物体运动的时间不相同，还能直接用距离比快慢吗？",
+  "options": [
+   "能，距离长的就快",
+   "能，距离短的就快",
+   "不能，时间相同才能用距离直接比快慢",
+   "能，随便比"
+  ],
+  "answer": "2",
+  "explanation": "时间相同才能用距离直接比快慢，时间不同不能直接比。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "5.相同时间比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "相同时间内，运动距离长的物体运动得快。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是相同时间比快慢的基本结论。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "5.相同时间比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "比较快慢时，一个物体先开始运动，另一个后开始也可以。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "比较时要同时开始、同时停止，时间才相同。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "5.相同时间比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "相同时间内，运动距离短的物体运动得慢。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "相同时间内距离短的物体慢，符合考点。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "5.相同时间比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "测量运动距离时，两个物体的起点可以不一样。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "测量距离起点要相同，才能公平比较。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "5.相同时间比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "相同时间内，运动距离长的物体运动得______。",
+  "options": null,
+  "answer": "快",
+  "explanation": "相同时间内距离长的物体快。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "5.相同时间比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "比较物体快慢时，要让它们同时______、同时停止。",
+  "options": null,
+  "answer": "开始",
+  "explanation": "比较时要同时开始、同时停止。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "5.相同时间比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "在操场上比较两个同学谁跑得快，应该怎样做实验？请写出关键步骤。",
+  "options": null,
+  "answer": "让两人从同一起点同时开始跑，同时停止，用尺子量出各自跑的距离，距离长的跑得快。",
+  "explanation": "同时开始停止、起点相同、量距离，才能公平比快慢。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "5.相同时间比快慢",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小汽车从斜坡上滑下来，撞倒了斜坡底部的积木。这说明（　）。",
+  "options": [
+   "积木自己会动",
+   "运动的小汽车具有能量",
+   "小汽车没有能量",
+   "积木比小汽车重"
+  ],
+  "answer": "1",
+  "explanation": "运动的物体撞击其他物体使其运动，说明它具有能量。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "6.运动和能量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用同样的小球从不同高度滚下撞击木块，从较高处滚下的小球把木块撞得更远。这说明（　）。",
+  "options": [
+   "小球运动越快，具有的能量越大",
+   "小球运动越慢，具有的能量越大",
+   "小球的高度与能量无关",
+   "木块越轻，小球能量越大"
+  ],
+  "answer": "0",
+  "explanation": "小球从高处滚下运动更快，撞击木块更远，说明能量更大。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "6.运动和能量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列物体中，具有运动能量的是（　）。",
+  "options": [
+   "放在桌上的铅笔",
+   "停在路边的自行车",
+   "正在空中飞行的足球",
+   "挂在墙上的画"
+  ],
+  "answer": "2",
+  "explanation": "只有正在运动的物体才具有运动能量。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "6.运动和能量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "被撞击的木块由静止变成运动，这是因为（　）。",
+  "options": [
+   "木块自己产生了能量",
+   "撞击它的运动物体具有能量",
+   "木块受到了空气的推动",
+   "木块比撞击它的物体重"
+  ],
+  "answer": "1",
+  "explanation": "被撞物体运动，说明撞击它的运动物体具有能量。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "6.运动和能量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于运动的能量，下列说法正确的是（　）。",
+  "options": [
+   "物体运动越快，具有的能量越大",
+   "物体运动越慢，具有的能量越大",
+   "物体运动快慢与能量大小无关",
+   "静止的物体也具有运动能量"
+  ],
+  "answer": "0",
+  "explanation": "物体运动越快，具有的能量越大。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "6.运动和能量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "运动的物体具有能量。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "运动的物体具有能量，这是本课的基本结论。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "6.运动和能量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "物体停止运动后，仍然具有运动能量。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "物体停止运动后就不再具有运动能量。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "6.运动和能量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "运动的小球撞击木块，木块被撞得运动起来，说明小球具有能量。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "被撞物体运动，说明运动物体具有能量。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "6.运动和能量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "物体运动得越慢，具有的能量越大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "物体运动越快，具有的能量越大。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "6.运动和能量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "运动的物体具有______。",
+  "options": null,
+  "answer": "能量",
+  "explanation": "运动的物体具有能量。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "6.运动和能量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "物体运动越快，具有的能量越______。",
+  "options": null,
+  "answer": "大",
+  "explanation": "物体运动越快，具有的能量越大。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "6.运动和能量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "用小球从不同高度滚下撞击木块，你看到了什么现象？这说明了什么？",
+  "options": null,
+  "answer": "小球从高处滚下时运动更快，把木块撞得更远；说明物体运动越快，具有的能量越大。",
+  "explanation": "运动越快，撞击越远，说明能量越大。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "6.运动和能量",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "制作“过山车”时，第一步应该做什么？",
+  "options": [
+   "先画好设计图",
+   "先动手搭轨道",
+   "先找小球试滚",
+   "先量轨道长度"
+  ],
+  "answer": "0",
+  "explanation": "设计过山车要先画设计图，再按图制作。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "7.设计和制作“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "过山车的轨道应该怎样设计？",
+  "options": [
+   "只有直线段",
+   "只有曲线段",
+   "既有直线段又有曲线段",
+   "越弯越好"
+  ],
+  "answer": "2",
+  "explanation": "过山车轨道要有直线段和曲线段。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "7.设计和制作“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "要让小球从起点滚完全程，轨道起点应该怎样？",
+  "options": [
+   "起点低一些",
+   "起点高一些",
+   "起点和终点一样高",
+   "起点比终点低"
+  ],
+  "answer": "1",
+  "explanation": "起点要高，小球才能滚完全程。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "7.设计和制作“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "轨道连接处不平滑，小球经过时最可能出现什么情况？",
+  "options": [
+   "滚得更快",
+   "容易卡住或跳起来",
+   "轨道变直",
+   "小球变重"
+  ],
+  "answer": "1",
+  "explanation": "连接处要平滑，否则小球容易卡住或跳起。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "7.设计和制作“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "制作过山车时发现轨道总是倒，应该怎么办？",
+  "options": [
+   "不管它继续做",
+   "把轨道拆掉不做了",
+   "及时修改设计，让轨道更稳固",
+   "换一个更重的小球"
+  ],
+  "answer": "2",
+  "explanation": "制作中发现问题要及时修改设计。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "7.设计和制作“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "设计过山车时，可以先动手制作，做完再补画设计图。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "应先画设计图，再按图制作。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "7.设计和制作“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "过山车的轨道要稳固，连接处要平滑。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "轨道稳固、连接平滑，小球才能顺利滚动。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "7.设计和制作“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "过山车轨道全部做成直线段，小球会滚得更好。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "轨道要有直线段和曲线段。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "7.设计和制作“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "制作过程中发现问题，可以修改原来的设计。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "发现问题要及时修改设计。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "7.设计和制作“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "设计过山车时，要先画______，再动手制作。",
+  "options": null,
+  "answer": "设计图",
+  "explanation": "先画设计图再制作，是制作过山车的第一步。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "7.设计和制作“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "过山车的轨道要有直线段和______。",
+  "options": null,
+  "answer": "曲线段",
+  "explanation": "过山车轨道由直线段和曲线段组成。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "7.设计和制作“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明做的过山车小球总是滚不到终点，请你说说可能的原因和改进办法。",
+  "options": null,
+  "answer": "可能是起点太低或轨道连接处不平滑。可以把起点垫高，并把连接处修平滑，再试一次。",
+  "explanation": "起点要高、连接要平滑，小球才能滚完全程。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "7.设计和制作“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "测试过山车前，先要检查轨道，主要检查什么？",
+  "options": [
+   "轨道是否稳固、连接是否平滑",
+   "轨道颜色是否好看",
+   "小球是否最重",
+   "过山车是否最高"
+  ],
+  "answer": "0",
+  "explanation": "测试前要检查轨道稳固、连接平滑，保证小球能顺利滚完全程。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "8.测试“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "要测小球滚完全程用了多长时间，应该用什么工具？",
+  "options": [
+   "直尺",
+   "秒表",
+   "天平",
+   "放大镜"
+  ],
+  "answer": "1",
+  "explanation": "秒表能准确记录小球滚完全程所用的时间。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "8.测试“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小球在轨道中途停下来了，最可能说明什么？",
+  "options": [
+   "小球太重了",
+   "轨道有问题",
+   "秒表坏了",
+   "天气太热了"
+  ],
+  "answer": "1",
+  "explanation": "小球中途停下，说明轨道连接不平滑或有阻碍，需要检查改进。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "8.测试“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "做多次测试并比较结果，主要目的是什么？",
+  "options": [
+   "让小球滚得更快",
+   "让轨道变得更长",
+   "看看结果是否稳定",
+   "把秒表用得更久"
+  ],
+  "answer": "2",
+  "explanation": "多次测试取结果，可以比较每次结果是否稳定、可靠。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "8.测试“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "测试后，发现小球总是卡在同一个地方，接下来应该怎么做？",
+  "options": [
+   "不再测试，直接结束",
+   "换一个更大的小球",
+   "根据结果改进过山车设计",
+   "把秒表调快一些"
+  ],
+  "answer": "2",
+  "explanation": "测试后要根据结果改进设计，让小球顺利通过。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "8.测试“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "测试过山车前，要检查轨道是否稳固、连接是否平滑。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是测试前必须做的检查，能保证测试顺利进行。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "8.测试“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "小球在轨道中途停下，说明小球滚得太快了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "小球中途停下说明轨道有问题，不是滚得太快。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "8.测试“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "测试小球滚完全程的时间，可以用秒表来测量。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "秒表是测量时间的工具，适合测小球滚完全程的时间。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "8.测试“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "过山车只要测试一次，结果就一定可靠，不用再测。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "要多次测试并比较结果，才能判断是否稳定可靠。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "8.测试“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "测量小球滚完全程所用的时间，可以使用______。",
+  "options": null,
+  "answer": "秒表",
+  "explanation": "秒表能准确测量小球滚完全程的时间。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "8.测试“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "小球在轨道中途停下，说明轨道______有问题。",
+  "options": null,
+  "answer": "连接|平滑|轨道",
+  "explanation": "中途停下说明轨道连接不平滑或有阻碍。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "8.测试“过山车”",
+  "term": "A"
+ },
+ {
+  "grade": 3,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "测试过山车后，如果发现小球中途停下，你会怎样改进过山车？",
+  "options": null,
+  "answer": "先检查小球停下的地方，把轨道连接处弄平滑、固定稳固，再重新测试，直到小球能顺利滚完全程。",
+  "explanation": "测试后要根据结果改进设计，使轨道平滑稳固。",
+  "unit": "第三单元 物体的运动",
+  "lesson": "8.测试“过山车”",
+  "term": "A"
+ }
+]

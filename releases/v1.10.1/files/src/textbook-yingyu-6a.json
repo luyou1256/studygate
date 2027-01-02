@@ -1,0 +1,4174 @@
+[
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的单词补全句子：Look at the ______! It's so beautiful.",
+  "options": [
+   "waterfal",
+   "waterfall",
+   "waterfll",
+   "waterfalll"
+  ],
+  "answer": "1",
+  "explanation": "waterfall 拼写中间双写 l，不丢字母。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的冠词：This is ______ amazing place.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "/"
+  ],
+  "answer": "1",
+  "explanation": "amazing 以元音音素开头，用 an。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子表达赞叹：______ amazing place!",
+  "options": [
+   "What",
+   "What an",
+   "How",
+   "How an"
+  ],
+  "answer": "1",
+  "explanation": "感叹句结构：What + an + 形容词 + 名词。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的单词：I am ______ at the beautiful waterfall.",
+  "options": [
+   "amazing",
+   "amazed",
+   "amaze",
+   "amazingly"
+  ],
+  "answer": "1",
+  "explanation": "amazed 形容人感到惊奇，amazing 形容事物令人惊奇。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The desert is an amazing place.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "desert 是 amazing place，且 amazing 前用 an。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I am amazing at the waterfall.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "形容人感到惊奇应用 amazed，不是 amazing。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全单词：沙漠 ______",
+  "options": null,
+  "answer": "desert",
+  "explanation": "desert 意为沙漠。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The place is ______ (amaze).",
+  "options": null,
+  "answer": "amazing",
+  "explanation": "修饰事物 place 用 amazing。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：______ an amazing place!（感叹句）",
+  "options": null,
+  "answer": "What",
+  "explanation": "感叹句 What an amazing place! 中 What 开头。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：这是一个美丽的地方。It's a ______ place.",
+  "options": null,
+  "answer": "beautiful",
+  "explanation": "beautiful 意为美丽的。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：an, amazing, what, place (!)",
+  "options": null,
+  "answer": "What an amazing place!",
+  "explanation": "感叹句结构 What + an + 形容词 + 名词。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：瀑布是一个令人惊叹的地方。",
+  "options": null,
+  "answer": "The waterfall is an amazing place.",
+  "explanation": "waterfall 前用 the，amazing 前用 an。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Where is the museum? —It's ______ the east of the city.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "to"
+  ],
+  "answer": "0",
+  "explanation": "表示在某个范围内部用 in the east of。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How far is it from here? —______ about two kilometres.",
+  "options": [
+   "It's",
+   "They're",
+   "There are",
+   "It has"
+  ],
+  "answer": "0",
+  "explanation": "How far 问距离，用 It's 回答。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "There ______ a park and two shops near my home.",
+  "options": [
+   "is",
+   "are",
+   "have",
+   "has"
+  ],
+  "answer": "0",
+  "explanation": "there be 就近原则，a park 是单数用 is。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Is the lake in the north of the park? —______",
+  "options": [
+   "Yes, it is.",
+   "Yes, there is.",
+   "No, it isn't. It's in the south.",
+   "Yes, they are."
+  ],
+  "answer": "2",
+  "explanation": "一般疑问句用 Is it...? 回答，否定时说明位置。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The zoo is to the north of the school. It is not in the school.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "to the north of 表示在范围外，表述正确。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There are a library and two parks in the city.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "there be 就近原则，a library 是单数，应用 is。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—Where is the ______（博物馆）? —It's in the north of the city.",
+  "options": null,
+  "answer": "museum",
+  "explanation": "博物馆的英文是 museum。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There ______（be）two lakes in the park.",
+  "options": null,
+  "answer": "are",
+  "explanation": "two lakes 是复数，there be 用 are。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—How ______ is it? —It's about five kilometres.",
+  "options": null,
+  "answer": "far",
+  "explanation": "询问距离用 How far。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：The library is ______ the south of the city.（在……内部）",
+  "options": null,
+  "answer": "in",
+  "explanation": "在范围内部用 in the south of。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想问“公园在哪里？”，用英语怎么说？",
+  "options": null,
+  "answer": "Where is the park?",
+  "explanation": "询问地点用 Where is...?",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：它在城市的北部。",
+  "options": null,
+  "answer": "It's in the north of the city.",
+  "explanation": "方位表达用 in the north of。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part A Let's talk 对话与询问",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“mountain”意思相符的图片描述。",
+  "options": [
+   "a long river",
+   "a high mountain",
+   "a big lake",
+   "a green forest"
+  ],
+  "answer": "1",
+  "explanation": "mountain 意为“山”，与 high mountain 对应。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's learn 词汇与描述",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "The Changjiang River is very ______. It is the longest river in China.",
+  "options": [
+   "tall",
+   "high",
+   "long",
+   "big"
+  ],
+  "answer": "2",
+  "explanation": "描述河流“长”用 long，且与 longest 呼应。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's learn 词汇与描述",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Which sentence is correct?",
+  "options": [
+   "The tree is high.",
+   "The mountain is tall.",
+   "The building is high.",
+   "The river is tall."
+  ],
+  "answer": "2",
+  "explanation": "high 常用于山、建筑等；tall 多用于人、树等。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's learn 词汇与描述",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What is the biggest lake in China? —It is ______.",
+  "options": [
+   "Qinghai Lake",
+   "the Qinghai Lake",
+   "a Qinghai Lake",
+   "Qinghai lake"
+  ],
+  "answer": "0",
+  "explanation": "专有名词 Qinghai Lake 前一般不加 the，lake 首字母大写。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's learn 词汇与描述",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The Yellow River is the longest river in China.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "中国最长的河流是长江，不是黄河。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's learn 词汇与描述",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：It is the highest mountain in the world.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "最高级 highest 前加 the，句子表达正确。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's learn 词汇与描述",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：山 m______tain",
+  "options": null,
+  "answer": "oun",
+  "explanation": "mountain 拼写为 m-o-u-n-t-a-i-n，注意 ain 不写成 ean。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's learn 词汇与描述",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The Nile is the ______ (long) river in the world.",
+  "options": null,
+  "answer": "longest",
+  "explanation": "三者以上比较用最高级，long 的最高级是 longest。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's learn 词汇与描述",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：这是一片美丽的森林。This is a ______ forest.",
+  "options": null,
+  "answer": "beautiful",
+  "explanation": "“美丽的”对应形容词 beautiful。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's learn 词汇与描述",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The mountain is very ______ (high).",
+  "options": null,
+  "answer": "high",
+  "explanation": "描述山“高”用 high，此处用原级。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's learn 词汇与描述",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / the / river / longest / It / in / China / .",
+  "options": null,
+  "answer": "It is the longest river in China.",
+  "explanation": "最高级 longest 前加 the，语序为 It is the longest river in China.",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's learn 词汇与描述",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想告诉朋友“西湖是一个美丽的湖”，请用英语写一句话。",
+  "options": null,
+  "answer": "The West Lake is a beautiful lake.",
+  "explanation": "用 beautiful 描述湖，专有名词 West Lake 首字母大写。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's learn 词汇与描述",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What's the river like? —It's ______ than the lake.",
+  "options": [
+   "long",
+   "longer",
+   "longest",
+   "more long"
+  ],
+  "answer": "1",
+  "explanation": "比较级用 longer，than 前用比较级。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's talk 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "The mountain is ______ than the hill.",
+  "options": [
+   "high",
+   "higher",
+   "highest",
+   "more high"
+  ],
+  "answer": "1",
+  "explanation": "high 的比较级是 higher，不用 more。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's talk 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出 big 的正确比较级形式。",
+  "options": [
+   "biger",
+   "bigger",
+   "more big",
+   "biggest"
+  ],
+  "answer": "1",
+  "explanation": "big 变比较级要双写 g 再加 er。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's talk 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ would you like to visit? —I'd like to visit the Great Wall.",
+  "options": [
+   "What",
+   "Where",
+   "How",
+   "Who"
+  ],
+  "answer": "1",
+  "explanation": "询问想参观的地点用 Where。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's talk 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The lake is bigger than the river.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "bigger 是 big 的正确比较级形式。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's talk 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：What's the mountain like? It's higher than the hill.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "用 What's ... like? 询问并描述景物，比较级正确。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's talk 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The river is ______ (long) than the lake.",
+  "options": null,
+  "answer": "longer",
+  "explanation": "than 前用比较级 longer。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's talk 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The mountain is ______ (high) than the hill.",
+  "options": null,
+  "answer": "higher",
+  "explanation": "high 的比较级是 higher。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's talk 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：This lake is ______ (big) than that one.",
+  "options": null,
+  "answer": "bigger",
+  "explanation": "big 变比较级双写 g 加 er。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's talk 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I'd like to visit the ______ (长城).",
+  "options": null,
+  "answer": "Great Wall",
+  "explanation": "长城英文是 the Great Wall。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's talk 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想去参观长城，请用 I'd like to visit ... because ... 回答。",
+  "options": null,
+  "answer": "I'd like to visit the Great Wall because it is very long and amazing.",
+  "explanation": "用 I'd like to visit ... because ... 表达意愿。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's talk 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：like / What's / the / river / ?",
+  "options": null,
+  "answer": "What's the river like?",
+  "explanation": "用 What's the ... like? 询问景物，句首大写、句末问号。",
+  "unit": "Unit 1 Amazing places",
+  "lesson": "Unit 1 Part B Let's talk 与 Read and write",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ do you play football? —Twice a week.",
+  "options": [
+   "How many",
+   "How often",
+   "How long",
+   "How much"
+  ],
+  "answer": "1",
+  "explanation": "询问频率用 How often。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I go to the library ______ a week.",
+  "options": [
+   "two time",
+   "twice",
+   "two times",
+   "second"
+  ],
+  "answer": "2",
+  "explanation": "“两次”可说 twice 或 two times。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "She ______ goes to school by bus.",
+  "options": [
+   "usual",
+   "usually",
+   "usualy",
+   "usuallys"
+  ],
+  "answer": "1",
+  "explanation": "频率副词 usually 修饰动词，拼写正确。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ do you visit your grandparents? —Once a month.",
+  "options": [
+   "How often",
+   "How many times",
+   "How long",
+   "How many"
+  ],
+  "answer": "0",
+  "explanation": "问多久一次用 How often。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I always am happy at school.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "always 应放在 be 动词之后：I am always happy.",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He sometimes plays basketball after school.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "sometimes 放在实义动词前，第三人称单数加 s。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我一周看三次电视。I watch TV three ______ a week.",
+  "options": null,
+  "answer": "times",
+  "explanation": "三次用 three times。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He ______ (go) swimming twice a week.",
+  "options": null,
+  "answer": "goes",
+  "explanation": "第三人称单数动词加 es。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：我通常七点起床。I ______ get up at seven.",
+  "options": null,
+  "answer": "usually",
+  "explanation": "“通常”是 usually。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：她一个月去一次公园。She goes to the park ______ a month.",
+  "options": null,
+  "answer": "once",
+  "explanation": "“一次”用 once。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 How often do you read books? 请用“每天”回答。",
+  "options": null,
+  "answer": "I read books every day.",
+  "explanation": "回答频率可用 every day。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：他有时在周末踢足球。",
+  "options": null,
+  "answer": "He sometimes plays football on the weekend.",
+  "explanation": "sometimes 放动词前，play 加 s。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的词组：周末去远足",
+  "options": [
+   "go hiking",
+   "go hike",
+   "go to hiking",
+   "go a hiking"
+  ],
+  "answer": "0",
+  "explanation": "go hiking 是固定搭配，hiking 用动名词形式。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I play chess ______ a week. 表示“一周两次”。",
+  "options": [
+   "two",
+   "twice",
+   "two times",
+   "second"
+  ],
+  "answer": "1",
+  "explanation": "一周两次用 twice a week，不用 two times。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What do you usually do on weekends? —______",
+  "options": [
+   "I am go hiking.",
+   "I usually go hiking.",
+   "I usually hiking.",
+   "I go usually hiking."
+  ],
+  "answer": "1",
+  "explanation": "回答用实义动词 go，频度副词 usually 放在实义动词前。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "She ______ often late for school.",
+  "options": [
+   "does",
+   "is",
+   "are",
+   "do"
+  ],
+  "answer": "1",
+  "explanation": "often 是频度副词，放在 be 动词后，主语 She 用 is。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I go hiking three times a week.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "三次及以上用 times，three times a week 表达正确。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He plays chess twice times a week.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "twice 后不加 times，应为 twice a week。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：下棋 play ______",
+  "options": null,
+  "answer": "chess",
+  "explanation": "下棋的固定搭配是 play chess。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I go ______ (hike) on Sundays.",
+  "options": null,
+  "answer": "hiking",
+  "explanation": "go hiking 为固定词组，hike 变为 hiking。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "填上正确的频度表达：一周一次 ______ a week",
+  "options": null,
+  "answer": "once",
+  "explanation": "一周一次用 once a week。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He ______ (usual) plays chess after school.",
+  "options": null,
+  "answer": "usually",
+  "explanation": "修饰实义动词 plays 用频度副词 usually。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：you / what / do / usually / on / weekends / ?",
+  "options": null,
+  "answer": "What do you usually do on weekends?",
+  "explanation": "特殊疑问句 What 开头，usually 放在实义动词 do 前。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 What do you usually do on weekends? 请用 go hiking 和 twice a week 回答。",
+  "options": null,
+  "answer": "I usually go hiking twice a week.",
+  "explanation": "回答用 I usually go hiking，频度表达 twice a week 放句末。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子补全对话：—What are you going to do this weekend? —______",
+  "options": [
+   "I am going to visit my grandparents.",
+   "I visit my grandparents.",
+   "I am visit my grandparents.",
+   "I going to visit my grandparents."
+  ],
+  "answer": "0",
+  "explanation": "问将来计划用be going to，主语I后接am。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：______ going to play football tomorrow.",
+  "options": [
+   "She is",
+   "She are",
+   "She am",
+   "She be"
+  ],
+  "answer": "0",
+  "explanation": "主语She是第三人称单数，be动词用is。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—I am going to the library. —Why not ______ together?",
+  "options": [
+   "go",
+   "going",
+   "goes",
+   "to go"
+  ],
+  "answer": "0",
+  "explanation": "Why not后接动词原形，表示提出建议。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：______",
+  "options": [
+   "We are going to have a picnic tomorrow.",
+   "We are going to had a picnic tomorrow.",
+   "We is going to have a picnic tomorrow.",
+   "We going to have a picnic tomorrow."
+  ],
+  "answer": "0",
+  "explanation": "We后接are，be going to后接动词原形。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：They are going to watch a film this weekend.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "主语They后接are，be going to表示将来计划，句子正确。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He going to play basketball tomorrow.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "He后缺少be动词is，应为He is going to...",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (be) going to read a book tonight.",
+  "options": null,
+  "answer": "am",
+  "explanation": "主语I后be动词用am。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：—What are you going to do ______ (明天)? —I am going to swim.",
+  "options": null,
+  "answer": "tomorrow",
+  "explanation": "tomorrow表示明天，是将来时间状语。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Why not ______ (go) to the park with me?",
+  "options": null,
+  "answer": "go",
+  "explanation": "Why not后接动词原形go。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—______ are you going to do this weekend? —I am going to draw pictures.",
+  "options": null,
+  "answer": "What|what",
+  "explanation": "询问计划用What are you going to do?",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想问同学这个周末打算做什么，请写出问句。",
+  "options": null,
+  "answer": "What are you going to do this weekend?",
+  "explanation": "询问将来计划用What are you going to do?",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：going, are, we, to, a, have, picnic, tomorrow (.)",
+  "options": null,
+  "answer": "We are going to have a picnic tomorrow.",
+  "explanation": "主语We后接are，be going to后接动词原形。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's talk 对话与交际",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“看望祖父母”相符的词组。",
+  "options": [
+   "visit grandparents",
+   "take a trip",
+   "go fishing",
+   "go swimming"
+  ],
+  "answer": "0",
+  "explanation": "visit grandparents 意为看望祖父母。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's learn 词汇与读写",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "She ______ going to take a trip next week.",
+  "options": [
+   "am",
+   "is",
+   "are",
+   "be"
+  ],
+  "answer": "1",
+  "explanation": "主语 She 是第三人称单数，be 动词用 is。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's learn 词汇与读写",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Let's go ______ this Sunday.",
+  "options": [
+   "swim",
+   "swims",
+   "swimming",
+   "to swim"
+  ],
+  "answer": "2",
+  "explanation": "go 后接动名词，go swimming 表示去游泳。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's learn 词汇与读写",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What are you going to do this weekend? —I'm going to ______ my grandparents.",
+  "options": [
+   "visit",
+   "visits",
+   "visiting",
+   "visited"
+  ],
+  "answer": "0",
+  "explanation": "be going to 后接动词原形 visit。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's learn 词汇与读写",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I am going to go fishing with my father.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "go fishing 是正确搭配，be going to 后接动词原形。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's learn 词汇与读写",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：My sister are going to visit grandparents.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语 My sister 是第三人称单数，应用 is。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's learn 词汇与读写",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He is going to ______ (take) a trip.",
+  "options": null,
+  "answer": "take",
+  "explanation": "be going to 后接动词原形 take。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's learn 词汇与读写",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：去钓鱼 go ______",
+  "options": null,
+  "answer": "fishing",
+  "explanation": "go 后接动名词 fishing 表示去钓鱼。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's learn 词汇与读写",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：They ______ (be) going to visit grandparents.",
+  "options": null,
+  "answer": "are",
+  "explanation": "主语 They 是复数，be 动词用 are。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's learn 词汇与读写",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我打算这个周末去游泳。I'm going to go ______ this weekend.",
+  "options": null,
+  "answer": "swimming",
+  "explanation": "go swimming 表示去游泳。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's learn 词汇与读写",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：going / are / what / you / to / do / ?",
+  "options": null,
+  "answer": "What are you going to do?",
+  "explanation": "特殊疑问句语序：疑问词+be+主语+going to+动词原形。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's learn 词汇与读写",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：她打算去看望祖父母。",
+  "options": null,
+  "answer": "She is going to visit her grandparents.",
+  "explanation": "第三人称单数用 is going to，后接动词原形 visit。",
+  "unit": "Unit 2 Getting together",
+  "lesson": "Unit 2 Part B Let's learn 词汇与读写",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“健康”对应的单词。",
+  "options": [
+   "healthy",
+   "unhealthy",
+   "health",
+   "healthily"
+  ],
+  "answer": "0",
+  "explanation": "healthy 意为“健康的”，是本课核心词汇。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part A 词汇与对话（健康生活话题）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How do you keep healthy? —I ______ eat fruit every day.",
+  "options": [
+   "should",
+   "shouldn't",
+   "don't",
+   "not"
+  ],
+  "answer": "0",
+  "explanation": "should 表示“应该”，用于提出健康建议。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part A 词汇与对话（健康生活话题）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Eating too much candy is ______ for your teeth.",
+  "options": [
+   "healthy",
+   "good",
+   "unhealthy",
+   "nice"
+  ],
+  "answer": "2",
+  "explanation": "吃太多糖对牙齿不健康，用 unhealthy。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part A 词汇与对话（健康生活话题）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I ______ eat vegetables. They are good for me.",
+  "options": [
+   "never",
+   "often",
+   "don't",
+   "shouldn't"
+  ],
+  "answer": "1",
+  "explanation": "often 表示“经常”，符合吃蔬菜的健康习惯。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part A 词汇与对话（健康生活话题）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We should exercise every day.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "每天锻炼是健康的生活方式，句子正确。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part A 词汇与对话（健康生活话题）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：You shouldn't eat fruit. It's unhealthy.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "水果是健康食物，不应说 shouldn't eat fruit。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part A 词汇与对话（健康生活话题）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：蔬菜 v______",
+  "options": null,
+  "answer": "egetable|egetables",
+  "explanation": "vegetable 意为“蔬菜”，注意拼写。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part A 词汇与对话（健康生活话题）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He is ______ (health).",
+  "options": null,
+  "answer": "healthy",
+  "explanation": "health 的形容词形式是 healthy。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part A 词汇与对话（健康生活话题）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我们应该多锻炼。We ______ exercise more.",
+  "options": null,
+  "answer": "should",
+  "explanation": "should 表示“应该”，用于提建议。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part A 词汇与对话（健康生活话题）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (exercise) every morning.",
+  "options": null,
+  "answer": "exercise",
+  "explanation": "主语 I 后用动词原形 exercise。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part A 词汇与对话（健康生活话题）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：healthy / do / how / keep / you / ?",
+  "options": null,
+  "answer": "How do you keep healthy?",
+  "explanation": "特殊疑问句 How do you...? 询问保持健康的方式。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part A 词汇与对话（健康生活话题）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：你不应该吃太多糖果。",
+  "options": null,
+  "answer": "You shouldn't eat too much candy.",
+  "explanation": "shouldn't 表示“不应该”，用于健康建议。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part A 词汇与对话（健康生活话题）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“习惯”对应的单词。",
+  "options": [
+   "habit",
+   "hobby",
+   "health",
+   "homework"
+  ],
+  "answer": "0",
+  "explanation": "habit意为“习惯”，是本课核心词汇。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part B 词汇与对话（健康习惯与建议）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I have ______ homework today, so I can't play football.",
+  "options": [
+   "too much",
+   "too many",
+   "much too",
+   "many too"
+  ],
+  "answer": "0",
+  "explanation": "homework是不可数名词，用too much修饰。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part B 词汇与对话（健康习惯与建议）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—I often stay up late. —You ______ go to bed early.",
+  "options": [
+   "should",
+   "shouldn't",
+   "can't",
+   "don't"
+  ],
+  "answer": "0",
+  "explanation": "给建议用You should...，表示“应该”。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part B 词汇与对话（健康习惯与建议）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的句子。",
+  "options": [
+   "You should get enough sleep.",
+   "You should get sleep enough.",
+   "You should enough get sleep.",
+   "You should get enough sleeps."
+  ],
+  "answer": "0",
+  "explanation": "enough修饰名词时放在名词前，sleep不可数。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part B 词汇与对话（健康习惯与建议）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We shouldn't eat too many sweets.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "sweets是可数名词复数，用too many修饰，句子正确。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part B 词汇与对话（健康习惯与建议）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：You should stay up late every night.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "stay up late是坏习惯，不应建议每天熬夜。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part B 词汇与对话（健康习惯与建议）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：健康 h______",
+  "options": null,
+  "answer": "healthy",
+  "explanation": "healthy意为“健康的”，是本课词汇。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part B 词汇与对话（健康习惯与建议）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：He has a good ______ (habit).",
+  "options": null,
+  "answer": "habit",
+  "explanation": "a good habit表示“一个好习惯”，用单数。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part B 词汇与对话（健康习惯与建议）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用too much或too many填空：Don't eat ______ candy.",
+  "options": null,
+  "answer": "too much",
+  "explanation": "candy是不可数名词，用too much修饰。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part B 词汇与对话（健康习惯与建议）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：You should ______ ______ ______ (早点睡觉).",
+  "options": null,
+  "answer": "go to bed early",
+  "explanation": "go to bed early意为“早点睡觉”，是健康建议。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part B 词汇与对话（健康习惯与建议）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你的朋友说“I often stay up late.”请用You should...给他一条建议。",
+  "options": null,
+  "answer": "You should go to bed early and get enough sleep.",
+  "explanation": "针对熬夜问题，用You should...给出早睡建议。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part B 词汇与对话（健康习惯与建议）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：你应该多吃蔬菜，少吃糖。",
+  "options": null,
+  "answer": "You should eat more vegetables and eat less sugar.",
+  "explanation": "用You should...表达饮食建议，注意vegetables复数。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part B 词汇与对话（健康习惯与建议）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读故事，选出健康的生活习惯：",
+  "options": [
+   "eat too much candy",
+   "go to bed early",
+   "watch TV all day",
+   "drink too much cola"
+  ],
+  "answer": "1",
+  "explanation": "早睡是健康生活习惯，其余选项都不健康。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part C Story time 与语音",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 healthy 中字母组合 ea 发音相同的单词：",
+  "options": [
+   "bread",
+   "head",
+   "tea",
+   "breakfast"
+  ],
+  "answer": "2",
+  "explanation": "healthy 和 tea 中 ea 都发 /iː/，其余发 /e/。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part C Story time 与语音",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My sister ______ fruit every day.",
+  "options": [
+   "eat",
+   "eats",
+   "eating",
+   "to eat"
+  ],
+  "answer": "1",
+  "explanation": "主语 My sister 是第三人称单数，动词用 eats。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part C Story time 与语音",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How can we keep healthy?\n—We should ______ more vegetables.",
+  "options": [
+   "eat",
+   "eats",
+   "eating",
+   "to eat"
+  ],
+  "answer": "0",
+  "explanation": "should 后接动词原形，所以用 eat。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part C Story time 与语音",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He drink milk every morning.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语 He 是第三人称单数，drink 应为 drinks。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part C Story time 与语音",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We should do exercise every day.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "should 后接动词原形 do，句子正确。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part C Story time 与语音",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She ______ (have) a healthy breakfast every day.",
+  "options": null,
+  "answer": "has",
+  "explanation": "主语 She 是第三人称单数，have 变为 has。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part C Story time 与语音",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：健康的 h______",
+  "options": null,
+  "answer": "ealthy",
+  "explanation": "healthy 意为“健康的”，注意拼写。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part C Story time 与语音",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My father ______ (go) to bed early.",
+  "options": null,
+  "answer": "goes",
+  "explanation": "主语 My father 是第三人称单数，go 变为 goes。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part C Story time 与语音",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我们应该多吃蔬菜。We should ______ more vegetables.",
+  "options": null,
+  "answer": "eat",
+  "explanation": "should 后接动词原形 eat。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part C Story time 与语音",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据故事回答：What should we do to keep healthy?（用完整英文句子回答）",
+  "options": null,
+  "answer": "We should eat healthy food and do exercise every day.",
+  "explanation": "故事寓意是养成健康生活习惯，应吃健康食物并多运动。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part C Story time 与语音",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：healthy / we / keep / should / to / exercise / do",
+  "options": null,
+  "answer": "We should do exercise to keep healthy.",
+  "explanation": "should 后接动词原形，to keep healthy 表示目的。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 Part C Story time 与语音",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与healthy food同类的单词。",
+  "options": [
+   "vegetables",
+   "hamburger",
+   "chips",
+   "cola"
+  ],
+  "answer": "0",
+  "explanation": "vegetables是健康食物，其余是junk food。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 综合复习与运用",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "You ______ eat too much junk food.",
+  "options": [
+   "should",
+   "shouldn't",
+   "shoulds",
+   "shouldn't to"
+  ],
+  "answer": "1",
+  "explanation": "表示“不应该”用shouldn't，后接动词原形。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 综合复习与运用",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My brother ______ milk every morning.",
+  "options": [
+   "drink",
+   "drinks",
+   "drinking",
+   "to drink"
+  ],
+  "answer": "1",
+  "explanation": "第三人称单数主语后动词加-s，用drinks。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 综合复习与运用",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What should I do to keep healthy? —______",
+  "options": [
+   "You should eat more junk food.",
+   "You should do more exercise.",
+   "You shouldn't sleep.",
+   "You should drink more cola."
+  ],
+  "answer": "1",
+  "explanation": "健康建议应为多做运动，符合should用法。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 综合复习与运用",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We should eat fruit and vegetables every day.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "水果蔬菜是healthy food，每天吃是健康习惯。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 综合复习与运用",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He should eats more junk food.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "should后接动词原形，不能用eats。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 综合复习与运用",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She ______ (like) apples.",
+  "options": null,
+  "answer": "likes",
+  "explanation": "第三人称单数主语后动词加-s。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 综合复习与运用",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：You ______ (应该) do more exercise.",
+  "options": null,
+  "answer": "should",
+  "explanation": "表示建议“应该”用should。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 综合复习与运用",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：垃圾食品 j______ food",
+  "options": null,
+  "answer": "junk",
+  "explanation": "junk food意为“垃圾食品”，是本单元词汇。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 综合复习与运用",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据提示写一句健康建议：eat more fruit（用should）",
+  "options": null,
+  "answer": "You should eat more fruit.",
+  "explanation": "should后接动词原形，表达健康建议。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 综合复习与运用",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：healthy, we, should, eat, food",
+  "options": null,
+  "answer": "We should eat healthy food.",
+  "explanation": "should后接动词原形，healthy food作宾语。",
+  "unit": "Unit 3 Healthy life",
+  "lesson": "Unit 3 综合复习与运用",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出划线部分读音与其他三个不同的一项：s<u>a</u>ve, sp<u>e</u>nd, w<u>a</u>ste, b<u>u</u>dget",
+  "options": [
+   "save",
+   "spend",
+   "waste",
+   "budget"
+  ],
+  "answer": "1",
+  "explanation": "spend中e发/e/，其余三个词中a或u发/eɪ/或/ʌ/，需结合本课词汇辨音。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part A 词汇与对话（Manage money well）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How do you manage your money? —______",
+  "options": [
+   "I spend all my money on toys.",
+   "I save some money every week.",
+   "I waste money every day.",
+   "I have a money."
+  ],
+  "answer": "1",
+  "explanation": "问句询问理财方式，I save some money every week是合理回答。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part A 词汇与对话（Manage money well）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "She ______ some money on books every month.",
+  "options": [
+   "spend",
+   "spends",
+   "spending",
+   "to spend"
+  ],
+  "answer": "1",
+  "explanation": "主语She是第三人称单数，一般现在时动词加s。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part A 词汇与对话（Manage money well）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My brother spends money ______ computer games.",
+  "options": [
+   "on play",
+   "to play",
+   "playing",
+   "play"
+  ],
+  "answer": "2",
+  "explanation": "spend money doing sth表示花钱做某事，用动名词playing。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part A 词汇与对话（Manage money well）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I save some money every week.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "该句表达每周存一些钱，符合本课习惯表达。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part A 词汇与对话（Manage money well）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He spend money on snacks.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语He是第三人称单数，spend应改为spends。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part A 词汇与对话（Manage money well）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：预算 ______",
+  "options": null,
+  "answer": "budget",
+  "explanation": "budget意为“预算”，是本课核心词汇。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part A 词汇与对话（Manage money well）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Lily ______ (save) some money every week.",
+  "options": null,
+  "answer": "saves",
+  "explanation": "主语Lily是第三人称单数，一般现在时动词加s。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part A 词汇与对话（Manage money well）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我每周存一些钱。I ______ some money every week.",
+  "options": null,
+  "answer": "save",
+  "explanation": "save表示“存钱”，主语I用动词原形。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part A 词汇与对话（Manage money well）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Don't ______ (waste) money on toys.",
+  "options": null,
+  "answer": "waste",
+  "explanation": "Don't后接动词原形，waste意为“浪费”。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part A 词汇与对话（Manage money well）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你“How do you manage your money?”，请用英语回答你每周存一些钱。",
+  "options": null,
+  "answer": "I save some money every week.",
+  "explanation": "用I save some money every week回答理财方式，符合本课功能句。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part A 词汇与对话（Manage money well）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：money, on, she, spends, books (.)",
+  "options": null,
+  "answer": "She spends money on books.",
+  "explanation": "spend money on sth表示花钱买某物，主语She用spends。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part A 词汇与对话（Manage money well）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“预算”对应的单词。",
+  "options": [
+   "plan",
+   "budget",
+   "necessary",
+   "save"
+  ],
+  "answer": "1",
+  "explanation": "budget 意为“预算”。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part B 词汇与对话（Making a budget）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "We should ______ money for a new book.",
+  "options": [
+   "spend",
+   "save",
+   "saving",
+   "saved"
+  ],
+  "answer": "1",
+  "explanation": "should 后接动词原形，save money for 表示“为……存钱”。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part B 词汇与对话（Making a budget）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How much do you spend on snacks? —I ______ ten yuan on them yesterday.",
+  "options": [
+   "spend",
+   "spends",
+   "spent",
+   "spending"
+  ],
+  "answer": "2",
+  "explanation": "yesterday 表示过去，spend 的过去式是 spent。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part B 词汇与对话（Making a budget）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "There is ______ water in the bottle. Don't waste it.",
+  "options": [
+   "too many",
+   "too much",
+   "many",
+   "much too"
+  ],
+  "answer": "1",
+  "explanation": "water 是不可数名词，用 too much 修饰。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part B 词汇与对话（Making a budget）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We should save up for a bike.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "save up for 表示“为……存钱”，句子正确。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part B 词汇与对话（Making a budget）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We have too many homework today.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "homework 是不可数名词，应用 too much 修饰。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part B 词汇与对话（Making a budget）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全单词：We need a p______ for our money.",
+  "options": null,
+  "answer": "plan",
+  "explanation": "plan 意为“计划”，符合语境。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part B 词汇与对话（Making a budget）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (spend) five yuan on a pen last week.",
+  "options": null,
+  "answer": "spent",
+  "explanation": "last week 表示过去，spend 的过去式是 spent。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part B 词汇与对话（Making a budget）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全句子：Food and water are ______（必要的）for us.",
+  "options": null,
+  "answer": "necessary",
+  "explanation": "necessary 意为“必要的”。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part B 词汇与对话（Making a budget）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用 too much 或 too many 填空：There are ______ books on the desk.",
+  "options": null,
+  "answer": "too many",
+  "explanation": "books 是可数名词复数，用 too many 修饰。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part B 词汇与对话（Making a budget）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想建议同学为买新书包存钱，请用 We should... 写一句话。",
+  "options": null,
+  "answer": "We should save money for a new schoolbag.",
+  "explanation": "用 We should save money for... 提建议。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part B 词汇与对话（Making a budget）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：你每天在零食上花多少钱？",
+  "options": null,
+  "answer": "How much do you spend on snacks every day?",
+  "explanation": "How much do you spend on...? 询问花费。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part B 词汇与对话（Making a budget）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读一读：Tom gets some money. First he buys a toy car. Then he has no money for books. What does the story tell us?",
+  "options": [
+   "Tom is a wise spender.",
+   "Tom should think before he spends.",
+   "Tom needs to buy more toys.",
+   "Tom wants to save all his money."
+  ],
+  "answer": "1",
+  "explanation": "故事说明Tom花钱前应先想一想，符合should提建议的用法。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part C 阅读与故事（A wise spender）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Which word shows the order in the story?",
+  "options": [
+   "should",
+   "need",
+   "first",
+   "wise"
+  ],
+  "answer": "2",
+  "explanation": "first是顺序词，表示先后顺序。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part C 阅读与故事（A wise spender）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Amy ______ buy a new pencil. Her old one is broken.",
+  "options": [
+   "wants to",
+   "needs to",
+   "should to",
+   "need to"
+  ],
+  "answer": "1",
+  "explanation": "铅笔坏了是必须买，用need to do。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part C 阅读与故事（A wise spender）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "You have only five yuan. You ______ spend it on a big cake.",
+  "options": [
+   "should",
+   "shouldn't",
+   "need to",
+   "want to"
+  ],
+  "answer": "1",
+  "explanation": "钱少时不应乱花，用shouldn't提建议。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part C 阅读与故事（A wise spender）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "读句子判断对错：A wise spender thinks about what he needs first.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "明智的消费者先考虑需要，表述正确。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part C 阅读与故事（A wise spender）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "读句子判断对错：If you want to buy everything, you can save money well.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "什么都想买就存不下钱，表述错误。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part C 阅读与故事（A wise spender）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：明智的 w______",
+  "options": null,
+  "answer": "wise",
+  "explanation": "wise意为明智的，是本课核心词。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part C 阅读与故事（A wise spender）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：You should ______ (save) some money.",
+  "options": null,
+  "answer": "save",
+  "explanation": "should后接动词原形。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part C 阅读与故事（A wise spender）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据句意填顺序词：______, he makes a plan. Then he goes to the shop.",
+  "options": null,
+  "answer": "First|first",
+  "explanation": "first表示第一步，首字母可大写。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part C 阅读与故事（A wise spender）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I ______ ______ buy a new bag.（我需要）",
+  "options": null,
+  "answer": "need to",
+  "explanation": "need to do表示需要做某事。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part C 阅读与故事（A wise spender）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用英语回答：What should a wise spender do before buying things?",
+  "options": null,
+  "answer": "A wise spender should think about what he needs first.",
+  "explanation": "考查should提建议及顺序词first的运用。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part C 阅读与故事（A wise spender）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用英语写出你的理财建议（至少一句）。",
+  "options": null,
+  "answer": "I should save some money and only buy what I need.",
+  "explanation": "考查用should表达自己的理财建议。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 Part C 阅读与故事（A wise spender）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出划线部分读音不同的一项：",
+  "options": [
+   "money",
+   "honey",
+   "monkey",
+   "month"
+  ],
+  "answer": "2",
+  "explanation": "monkey中o读/ʌ/，其余读/ʌ/？需按教材规律判断。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 语音与综合运用（Revision）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ is the toy car? —It's twenty yuan.",
+  "options": [
+   "How many",
+   "How much",
+   "How old",
+   "How long"
+  ],
+  "answer": "1",
+  "explanation": "询问价格用How much。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 语音与综合运用（Revision）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I have ______ money in my piggy bank.",
+  "options": [
+   "a",
+   "many",
+   "some",
+   "an"
+  ],
+  "answer": "2",
+  "explanation": "money是不可数名词，用some修饰。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 语音与综合运用（Revision）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Which sentence is written correctly?",
+  "options": [
+   "how much is the book?",
+   "How much is the book?",
+   "How much is the book.",
+   "how much is the book."
+  ],
+  "answer": "1",
+  "explanation": "句子首字母大写，问句用问号。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 语音与综合运用（Revision）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：How many water do you need?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "water不可数，应用How much提问。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 语音与综合运用（Revision）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：零花钱 pocket m______",
+  "options": null,
+  "answer": "oney",
+  "explanation": "pocket money意为零花钱。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 语音与综合运用（Revision）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I have two ______ (box) of milk.",
+  "options": null,
+  "answer": "boxes",
+  "explanation": "two后接可数名词复数，box变boxes。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 语音与综合运用（Revision）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：How ______ is the pencil?（多少钱）",
+  "options": null,
+  "answer": "much",
+  "explanation": "询问价格用How much。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 语音与综合运用（Revision）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There ______ (be) some bread on the table.",
+  "options": null,
+  "answer": "is",
+  "explanation": "bread不可数，be动词用is。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 语音与综合运用（Revision）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：money, I, save, my, every, week",
+  "options": null,
+  "answer": "I save my money every week.",
+  "explanation": "按主语+谓语+宾语+时间顺序排列。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 语音与综合运用（Revision）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用3~5句话介绍你的零花钱计划。",
+  "options": null,
+  "answer": "I get some pocket money every week. I save half of it in my piggy bank. I buy books with the rest. I think it is a good plan.",
+  "explanation": "围绕零花钱计划，用3~5句完整英文表达。",
+  "unit": "Unit 4 Managing money well",
+  "lesson": "Unit 4 语音与综合运用（Revision）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“太空”对应的单词。",
+  "options": [
+   "space",
+   "star",
+   "moon",
+   "rocket"
+  ],
+  "answer": "0",
+  "explanation": "space 意为“太空”，是本课核心词汇。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 词汇与对话（太空探索）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的冠词填空：I want to be ______ astronaut.",
+  "options": [
+   "a",
+   "an",
+   "the",
+   "/"
+  ],
+  "answer": "1",
+  "explanation": "astronaut 以元音音素开头，前面用 an。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 词汇与对话（太空探索）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What do you know about space? —______",
+  "options": [
+   "I know there are many stars in space.",
+   "I want to be an astronaut.",
+   "It's a nice day today.",
+   "I like apples."
+  ],
+  "answer": "0",
+  "explanation": "问句询问对太空的了解，应回答太空中的事物。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 词汇与对话（太空探索）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的冠词填空：______ moon is bright tonight.",
+  "options": [
+   "A",
+   "An",
+   "The",
+   "/"
+  ],
+  "answer": "2",
+  "explanation": "moon 是独一无二的事物，前面用 the。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 词汇与对话（太空探索）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：An astronaut works in space.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "astronaut 是宇航员，在太空工作，表述正确。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 词汇与对话（太空探索）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I want to be a astronaut.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "astronaut 以元音音素开头，应用 an，不用 a。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 词汇与对话（太空探索）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：宇航员 a______",
+  "options": null,
+  "answer": "astronaut",
+  "explanation": "astronaut 意为“宇航员”，注意拼写。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 词汇与对话（太空探索）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There are many ______ (star) in the sky.",
+  "options": null,
+  "answer": "stars",
+  "explanation": "many 后接可数名词复数 stars。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 词汇与对话（太空探索）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我想成为一名宇航员。I want to be ______ astronaut.",
+  "options": null,
+  "answer": "an",
+  "explanation": "astronaut 以元音音素开头，用 an。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 词汇与对话（太空探索）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：火箭 r______",
+  "options": null,
+  "answer": "rocket",
+  "explanation": "rocket 意为“火箭”，是本课词汇。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 词汇与对话（太空探索）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：about, what, know, do, you, space (?)",
+  "options": null,
+  "answer": "What do you know about space?",
+  "explanation": "这是本课功能句，询问对太空的了解。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 词汇与对话（太空探索）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你“What do you know about space?”，请用一句话回答。",
+  "options": null,
+  "answer": "I know there are many stars and the moon in space.",
+  "explanation": "回答应说出太空中的事物，如星星和月亮。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 词汇与对话（太空探索）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 space 中字母组合发音相同的一项。",
+  "options": [
+   "cake",
+   "face",
+   "name",
+   "make"
+  ],
+  "answer": "1",
+  "explanation": "space 中 a-e 发 /eɪ/，face 中 a-e 也发 /eɪ/。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 语音与句型（How do we go to space?）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How do we go to space? —______",
+  "options": [
+   "We go to space by rocket.",
+   "We go to space in a rocket.",
+   "We go to space on rocket.",
+   "We go to space with rocket."
+  ],
+  "answer": "0",
+  "explanation": "询问方式用 How，回答用 by rocket 表示乘坐火箭。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 语音与句型（How do we go to space?）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出表达正确的一项。",
+  "options": [
+   "We go to the space by rocket.",
+   "We go to space in a spaceship.",
+   "We go to space by a spaceship.",
+   "We go to space on a spaceship."
+  ],
+  "answer": "1",
+  "explanation": "go to space 不加 the；in a spaceship 表示在飞船里。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 语音与句型（How do we go to space?）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ do we go to space? —We go to space by rocket.",
+  "options": [
+   "What",
+   "Where",
+   "How",
+   "Who"
+  ],
+  "answer": "2",
+  "explanation": "询问去太空的方式用 How。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 语音与句型（How do we go to space?）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We go to space by rocket.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "by rocket 表示乘坐火箭，句子正确。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 语音与句型（How do we go to space?）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We go to the space in a spaceship.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "go to space 中不加 the，应去掉 the。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 语音与句型（How do we go to space?）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：太空 s______",
+  "options": null,
+  "answer": "space",
+  "explanation": "space 意为“太空”，注意 a-e 发 /eɪ/。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 语音与句型（How do we go to space?）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We go to space by ______ (rocket).",
+  "options": null,
+  "answer": "rocket",
+  "explanation": "by 后接交通工具名词，用单数 rocket。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 语音与句型（How do we go to space?）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我们乘飞船去太空。We go to space ______ a spaceship.",
+  "options": null,
+  "answer": "in",
+  "explanation": "in a spaceship 表示“在飞船里”，用 in。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 语音与句型（How do we go to space?）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：—How do we go to space? —We go to space ______ rocket.",
+  "options": null,
+  "answer": "by",
+  "explanation": "by rocket 表示乘坐火箭的方式。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 语音与句型（How do we go to space?）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：space / do / how / we / go / to / ?",
+  "options": null,
+  "answer": "How do we go to space?",
+  "explanation": "特殊疑问句 How 开头，后接 do we go to space。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 语音与句型（How do we go to space?）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据答句提问：—______ —We go to space by rocket.",
+  "options": null,
+  "answer": "How do we go to space?",
+  "explanation": "答句说明方式，用 How 提问去太空的方式。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part A 语音与句型（How do we go to space?）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“太空飞船”对应的单词。",
+  "options": [
+   "spaceship",
+   "planet",
+   "Earth",
+   "travel"
+  ],
+  "answer": "0",
+  "explanation": "spaceship 意为“太空飞船”，是本课核心词汇。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 词汇与对话（太空生活）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What's it like in space? —______",
+  "options": [
+   "There is no air.",
+   "It's a big planet.",
+   "I like Mars.",
+   "It's on Earth."
+  ],
+  "answer": "0",
+  "explanation": "问太空生活什么样，用 There is no air 描述太空特征。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 词汇与对话（太空生活）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出拼写正确的单词：我们居住的“地球”。",
+  "options": [
+   "earth",
+   "Earth",
+   "Eearth",
+   "erth"
+  ],
+  "answer": "1",
+  "explanation": "表示“地球”时 Earth 首字母要大写。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 词汇与对话（太空生活）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ is it like on Mars? —It's cold and red.",
+  "options": [
+   "What",
+   "How",
+   "Where",
+   "Who"
+  ],
+  "answer": "0",
+  "explanation": "询问某地什么样用 What's it like 句型。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 词汇与对话（太空生活）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There is no air in space.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "太空没有空气，句子表述正确。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 词汇与对话（太空生活）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We can travel to the Mars by spaceship.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "Mars 是行星名，前面不加 the。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 词汇与对话（太空生活）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：行星 p______",
+  "options": null,
+  "answer": "planet",
+  "explanation": "planet 意为“行星”，注意与 plant 区分。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 词汇与对话（太空生活）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：旅行 tr______",
+  "options": null,
+  "answer": "travel",
+  "explanation": "travel 意为“旅行”，是本课核心词汇。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 词汇与对话（太空生活）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There ______ (be) no air in space.",
+  "options": null,
+  "answer": "is",
+  "explanation": "no air 为不可数名词，be 动词用 is。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 词汇与对话（太空生活）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：太空里没有空气。There is no ______ in space.",
+  "options": null,
+  "answer": "air",
+  "explanation": "air 意为“空气”，与 no 搭配。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 词汇与对话（太空生活）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你太空生活是什么样的，请用英文回答。",
+  "options": null,
+  "answer": "There is no air in space. It's very cold.",
+  "explanation": "用 There is no air 句型描述太空特征。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 词汇与对话（太空生活）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is, like, What, it, space, in (?)",
+  "options": null,
+  "answer": "What's it like in space?",
+  "explanation": "询问太空生活用 What's it like in space 句型。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 词汇与对话（太空生活）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读句子，选择正确的选项：I want to be an astronaut ______ I want to explore space.",
+  "options": [
+   "because",
+   "so",
+   "but",
+   "or"
+  ],
+  "answer": "0",
+  "explanation": "because 表示原因，符合“我想当宇航员，因为我想探索太空”。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 读写与故事（太空梦想）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "根据太空知识，选择正确的句子：In space, people ______.",
+  "options": [
+   "can walk easily",
+   "can't breathe without air",
+   "can fly like birds",
+   "can't see the stars"
+  ],
+  "answer": "1",
+  "explanation": "太空中没有空气，人不能直接呼吸，所以选 can't breathe without air。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 读写与故事（太空梦想）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择语序正确的句子：",
+  "options": [
+   "I want to be a scientist because I like stars.",
+   "I want to be a scientist because like I stars.",
+   "Because I like stars, so I want to be a scientist.",
+   "I want to be a scientist because I stars like."
+  ],
+  "answer": "0",
+  "explanation": "because 后接完整句子，语序为 I like stars。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 读写与故事（太空梦想）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读 Story time 后，选择正确的情节：The story is about ______.",
+  "options": [
+   "a boy who wants to go to space",
+   "a girl who wants to be a doctor",
+   "a teacher who likes reading",
+   "a dog who can fly a plane"
+  ],
+  "answer": "0",
+  "explanation": "Story time 讲述一个男孩梦想去太空的故事。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 读写与故事（太空梦想）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I want to be a pilot because I want to fly a plane.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "because 后接完整句子，表达梦想与理由，句子正确。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 读写与故事（太空梦想）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：In space, astronauts can breathe without air.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "太空中没有空气，宇航员不能直接呼吸，句子错误。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 读写与故事（太空梦想）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I want to be an ______ (宇航员).",
+  "options": null,
+  "answer": "astronaut",
+  "explanation": "astronaut 意为“宇航员”，注意首字母在句中用小写。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 读写与故事（太空梦想）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She wants to be a ______ (science) because she likes stars.",
+  "options": null,
+  "answer": "scientist",
+  "explanation": "science 变为表示人的名词 scientist，意为“科学家”。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 读写与故事（太空梦想）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：In space, we can't ______ (呼吸) without air.",
+  "options": null,
+  "answer": "breathe",
+  "explanation": "breathe 意为“呼吸”，can't 后接动词原形。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 读写与故事（太空梦想）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子，注意首字母大写和标点：______ want to be a pilot because I like planes.",
+  "options": null,
+  "answer": "I",
+  "explanation": "句子开头首字母要大写，主语 I 必须大写。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 读写与故事（太空梦想）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：want / I / to / be / a / scientist / because / I / like / stars",
+  "options": null,
+  "answer": "I want to be a scientist because I like stars.",
+  "explanation": "按 I want to be... because... 结构连句，because 后接完整句子。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 读写与故事（太空梦想）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据情景回答：What do you want to be? Why?（用 I want to be... because... 回答）",
+  "options": null,
+  "answer": "I want to be an astronaut because I want to explore space.",
+  "explanation": "用 I want to be... because... 表达梦想和理由，because 后接完整句子。",
+  "unit": "Unit 5 Exploring space",
+  "lesson": "Unit 5 Part B 读写与故事（太空梦想）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的单词填空：We get ______ from the sun.",
+  "options": [
+   "energy",
+   "energies",
+   "an energy",
+   "a energy"
+  ],
+  "answer": "0",
+  "explanation": "energy 是不可数名词，不加 a，也没有复数形式。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 词汇与对话（能源与自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的答语：What is energy?",
+  "options": [
+   "It's from the sun.",
+   "It's a kind of food.",
+   "It's a big animal.",
+   "It's a place in the park."
+  ],
+  "answer": "0",
+  "explanation": "What is energy? 可用 It's... 回答，说明能量来自哪里。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 词汇与对话（能源与自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：",
+  "options": [
+   "We should protect the nature.",
+   "We should protect nature.",
+   "We should protect a nature.",
+   "We should protect natures."
+  ],
+  "answer": "1",
+  "explanation": "nature 表示大自然时通常不加冠词，也不用复数。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 词汇与对话（能源与自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的问句：______ We can get electricity from the wind.",
+  "options": [
+   "What can we get from the wind?",
+   "What is the wind?",
+   "Where is the wind?",
+   "Who can get the wind?"
+  ],
+  "answer": "0",
+  "explanation": "询问从风里能得到什么，用 What can we get from...? 句型。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 词汇与对话（能源与自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Energy is very important to us.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "energy 是不可数名词，句中用法正确，表达也合理。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 词汇与对话（能源与自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We can get an energy from the water.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "energy 不可数，前面不能加 an。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 词汇与对话（能源与自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：能量 ______",
+  "options": null,
+  "answer": "energy",
+  "explanation": "energy 表示“能量”，是本课核心词汇。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 词汇与对话（能源与自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：电 ______",
+  "options": null,
+  "answer": "electricity",
+  "explanation": "electricity 表示“电”，是本课核心词汇。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 词汇与对话（能源与自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We get ______ (energy) from the sun.",
+  "options": null,
+  "answer": "energy",
+  "explanation": "energy 是不可数名词，此处用原形即可。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 词汇与对话（能源与自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：We should protect ______ (大自然).",
+  "options": null,
+  "answer": "nature",
+  "explanation": "nature 表示“大自然”，前面通常不加冠词。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 词汇与对话（能源与自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：What can we get from the sun?（用完整句子回答）",
+  "options": null,
+  "answer": "We can get energy from the sun.",
+  "explanation": "用 What can we get from...? 提问，可用 We can get...from... 回答。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 词汇与对话（能源与自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：能量来自太阳、风和水的说法对吗？请写出“能量来自太阳。”的英文。",
+  "options": null,
+  "answer": "Energy comes from the sun.",
+  "explanation": "表达“能量来自太阳”可用 Energy comes from the sun.",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 词汇与对话（能源与自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "We can use water ______ electricity.",
+  "options": [
+   "make",
+   "to make",
+   "making",
+   "for make"
+  ],
+  "answer": "1",
+  "explanation": "use sth. to do sth.表示用某物做某事。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 语音与句型（We use...）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "下列哪句表达“我们用风来发电”正确？",
+  "options": [
+   "We use wind to make electricity.",
+   "We use wind making electricity.",
+   "We use wind for make electricity.",
+   "We use wind make electricity."
+  ],
+  "answer": "0",
+  "explanation": "use...to...后接动词原形make。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 语音与句型（We use...）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Energy ______ important for us.",
+  "options": [
+   "are",
+   "is",
+   "be",
+   "am"
+  ],
+  "answer": "1",
+  "explanation": "energy作主语时谓语动词用单数is。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 语音与句型（We use...）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We use water to make electricity.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "use...to...结构正确，to后接动词原形。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 语音与句型（We use...）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We use energy for cook food.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "for后应接动名词cooking，不能用动词原形。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 语音与句型（We use...）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We use energy ______ (cook) food.",
+  "options": null,
+  "answer": "to cook",
+  "explanation": "use...to do sth.结构，to后接动词原形。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 语音与句型（We use...）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我们用水来发电。We use water ______ ______ electricity.",
+  "options": null,
+  "answer": "to make",
+  "explanation": "use...to...表示“用……来……”，to后接动词原形。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 语音与句型（We use...）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "填空：Energy ______ (be) very useful.",
+  "options": null,
+  "answer": "is",
+  "explanation": "energy作主语时谓语用单数is。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 语音与句型（We use...）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "填空：We can use wind ______ (make) electricity.",
+  "options": null,
+  "answer": "to make",
+  "explanation": "use...to...后接动词原形make。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 语音与句型（We use...）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：use, we, energy, to, cook, food (.)",
+  "options": null,
+  "answer": "We use energy to cook food.",
+  "explanation": "use...to...结构，to后接动词原形。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 语音与句型（We use...）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我们用水来发电。",
+  "options": null,
+  "answer": "We use water to make electricity.",
+  "explanation": "use...to...结构，to后接动词原形make。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part A 语音与句型（We use...）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Please turn off the light. —OK. I'll ______.",
+  "options": [
+   "turn off it",
+   "turn it off",
+   "turn off them",
+   "turn them off"
+  ],
+  "answer": "1",
+  "explanation": "代词it要放在turn和off中间。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 词汇与对话（节约能源）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "We should ______ energy every day.",
+  "options": [
+   "saving",
+   "saves",
+   "save",
+   "saved"
+  ],
+  "answer": "2",
+  "explanation": "should后接动词原形。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 词汇与对话（节约能源）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "The old man is ill. We should ______ him.",
+  "options": [
+   "save",
+   "waste",
+   "turn on",
+   "turn off"
+  ],
+  "answer": "0",
+  "explanation": "save有拯救的意思，符合语境。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 词汇与对话（节约能源）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Don't waste water.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "祈使句否定形式正确，waste用原形。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 词汇与对话（节约能源）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We should turns off the lights.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "should后应用动词原形turn。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 词汇与对话（节约能源）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全单词：节约能源 ______ energy",
+  "options": null,
+  "answer": "save",
+  "explanation": "save表示节约。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 词汇与对话（节约能源）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Don't ______ (waste) energy.",
+  "options": null,
+  "answer": "waste",
+  "explanation": "祈使句否定形式用动词原形。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 词汇与对话（节约能源）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文提示补全句子：请关灯。Please ______ ______ the light.",
+  "options": null,
+  "answer": "turn off",
+  "explanation": "turn off表示关闭。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 词汇与对话（节约能源）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用正确的代词填空：Turn ______ the TV, please. (it)",
+  "options": null,
+  "answer": "it off",
+  "explanation": "代词it放在turn和off中间。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 词汇与对话（节约能源）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我们应该节约能源。",
+  "options": null,
+  "answer": "We should save energy.",
+  "explanation": "should后接动词原形save。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 词汇与对话（节约能源）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：energy, don't, waste (.)",
+  "options": null,
+  "answer": "Don't waste energy.",
+  "explanation": "祈使句否定形式，waste用原形。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 词汇与对话（节约能源）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读句子，选出正确的单词：We should ______ the lights when we leave the room.",
+  "options": [
+   "turn on",
+   "turn off",
+   "put on",
+   "look at"
+  ],
+  "answer": "1",
+  "explanation": "离开房间时应关灯，turn off 表示关掉。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 读写与综合（保护自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "______ we go to school, we should turn off the lights.",
+  "options": [
+   "When",
+   "What",
+   "Who",
+   "Where"
+  ],
+  "answer": "0",
+  "explanation": "when 引导时间状语从句，表示当……时。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 读写与综合（保护自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "写作时，先写第一条环保建议，应该用哪个词开头？",
+  "options": [
+   "Finally",
+   "Then",
+   "First",
+   "Last"
+  ],
+  "answer": "2",
+  "explanation": "first 用于引出第一条建议，表示首先。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 读写与综合（保护自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We should turn off the lights when we leave.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "when 从句用一般现在时，句子正确。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 读写与综合（保护自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We should protect the nature.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "nature 前不加 the，应为 protect nature。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 读写与综合（保护自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：保护自然 protect ______",
+  "options": null,
+  "answer": "nature",
+  "explanation": "nature 意为自然，protect nature 表示保护自然。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 读写与综合（保护自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We should ______ (turn) off the lights when we leave.",
+  "options": null,
+  "answer": "turn",
+  "explanation": "should 后接动词原形，故填 turn。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 读写与综合（保护自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：When we ______ (leave) the room, we should turn off the lights.",
+  "options": null,
+  "answer": "leave",
+  "explanation": "when 从句用一般现在时，主语 we 后填 leave。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 读写与综合（保护自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：首先，我们应该节约用水。______, we should save water.",
+  "options": null,
+  "answer": "First|first",
+  "explanation": "first 表示首先，用于引出第一条建议。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 读写与综合（保护自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：should / we / off / turn / the lights / when / we / leave",
+  "options": null,
+  "answer": "We should turn off the lights when we leave.",
+  "explanation": "should 后接动词原形，when 从句用一般现在时。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 读写与综合（保护自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "用 should 写一条环保建议（不少于 5 个单词）。",
+  "options": null,
+  "answer": "We should protect nature and save water.",
+  "explanation": "should 后接动词原形，可提出环保建议。",
+  "unit": "Unit 6 Energy, nature and us",
+  "lesson": "Unit 6 Part B 读写与综合（保护自然）",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出画线部分读音不同的一项：museum",
+  "options": [
+   "music",
+   "mum",
+   "use",
+   "cute"
+  ],
+  "answer": "1",
+  "explanation": "museum 中 u 读 /juː/，mum 中 u 读 /ʌ/。",
+  "unit": "Revision Learning in museums",
+  "lesson": "Revision Learning in museums 复习",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "The _______ in the museum are old and beautiful.",
+  "options": [
+   "exhibition",
+   "exhibits",
+   "exhibit",
+   "exhibiting"
+  ],
+  "answer": "1",
+  "explanation": "exhibit 意为“展品”，复数用 exhibits。",
+  "unit": "Revision Learning in museums",
+  "lesson": "Revision Learning in museums 复习",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问恐龙馆在哪里，应该说：",
+  "options": [
+   "Where is the dinosaur hall?",
+   "What is the dinosaur hall?",
+   "Who is the dinosaur hall?",
+   "When is the dinosaur hall?"
+  ],
+  "answer": "0",
+  "explanation": "问地点用 Where is...?",
+  "unit": "Revision Learning in museums",
+  "lesson": "Revision Learning in museums 复习",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "在礼品店左转，应该说：",
+  "options": [
+   "Turn left in the gift shop.",
+   "Turn left on the gift shop.",
+   "Turn left at the gift shop.",
+   "Turn left to the gift shop."
+  ],
+  "answer": "2",
+  "explanation": "在某地点用介词 at，Turn left at the gift shop。",
+  "unit": "Revision Learning in museums",
+  "lesson": "Revision Learning in museums 复习",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Don't touch the exhibits.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "祈使句否定用 Don't，句子正确。",
+  "unit": "Revision Learning in museums",
+  "lesson": "Revision Learning in museums 复习",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：We can take photos in the museum.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "博物馆常用规则是 no photos，不能拍照。",
+  "unit": "Revision Learning in museums",
+  "lesson": "Revision Learning in museums 复习",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：博物馆 m______",
+  "options": null,
+  "answer": "museum",
+  "explanation": "museum 意为“博物馆”。",
+  "unit": "Revision Learning in museums",
+  "lesson": "Revision Learning in museums 复习",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：展品 e______",
+  "options": null,
+  "answer": "exhibit|exhibits",
+  "explanation": "exhibit 意为“展品”，注意与 exhibition 区分。",
+  "unit": "Revision Learning in museums",
+  "lesson": "Revision Learning in museums 复习",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Don't ______ (touch) the exhibits.",
+  "options": null,
+  "answer": "touch",
+  "explanation": "Don't 后接动词原形。",
+  "unit": "Revision Learning in museums",
+  "lesson": "Revision Learning in museums 复习",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：在博物馆里请保持安静。Please ______ quiet in the museum.",
+  "options": null,
+  "answer": "keep",
+  "explanation": "keep quiet 意为“保持安静”。",
+  "unit": "Revision Learning in museums",
+  "lesson": "Revision Learning in museums 复习",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你在博物馆想问恐龙馆在哪里，请用英文提问。",
+  "options": null,
+  "answer": "Where is the dinosaur hall?",
+  "explanation": "问地点用 Where is...?",
+  "unit": "Revision Learning in museums",
+  "lesson": "Revision Learning in museums 复习",
+  "term": "A"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：不要在博物馆里拍照。",
+  "options": null,
+  "answer": "Don't take photos in the museum.",
+  "explanation": "祈使句否定用 Don't，博物馆规则 no photos。",
+  "unit": "Revision Learning in museums",
+  "lesson": "Revision Learning in museums 复习",
+  "term": "A"
+ }
+]
