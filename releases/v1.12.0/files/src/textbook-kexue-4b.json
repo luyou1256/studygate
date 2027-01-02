@@ -1,0 +1,4329 @@
+[
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察蚕豆种子时，剥去外面的种皮后，里面最主要的部分是（　）。",
+  "options": [
+   "胚",
+   "种皮",
+   "子叶",
+   "胚乳"
+  ],
+  "answer": "0",
+  "explanation": "种子由种皮和胚组成，胚是新生命的幼体。",
+  "unit": "植物的生长变化",
+  "lesson": "1.种子里孕育着新生命",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列哪一组是胚的组成部分？（　）",
+  "options": [
+   "胚根、胚芽、子叶",
+   "种皮、胚根、胚芽",
+   "胚根、胚芽、胚乳",
+   "种皮、子叶、胚芽"
+  ],
+  "answer": "0",
+  "explanation": "胚包括胚根、胚芽和子叶，缺一不可。",
+  "unit": "植物的生长变化",
+  "lesson": "1.种子里孕育着新生命",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于蚕豆种子和玉米种子的子叶，说法正确的是（　）。",
+  "options": [
+   "蚕豆有两片子叶，玉米有一片",
+   "蚕豆有一片子叶，玉米有两片",
+   "两种种子都有两片子叶",
+   "两种种子都只有一片子叶"
+  ],
+  "answer": "0",
+  "explanation": "蚕豆种子有两片子叶，玉米种子只有一片。",
+  "unit": "植物的生长变化",
+  "lesson": "1.种子里孕育着新生命",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把种子放在温暖、有水和空气的地方，最先突破种皮的是（　）。",
+  "options": [
+   "胚根",
+   "胚芽",
+   "子叶",
+   "种皮"
+  ],
+  "answer": "0",
+  "explanation": "种子萌发时胚根先突破种皮，向下生长成根。",
+  "unit": "植物的生长变化",
+  "lesson": "1.种子里孕育着新生命",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "种子萌发时，为胚提供营养的主要是（　）。",
+  "options": [
+   "子叶",
+   "种皮",
+   "胚芽",
+   "胚根"
+  ],
+  "answer": "0",
+  "explanation": "子叶为种子萌发提供营养，不是种皮。",
+  "unit": "植物的生长变化",
+  "lesson": "1.种子里孕育着新生命",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "种子由种皮和胚两部分组成，胚是新生命的幼体。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "种子的基本结构是种皮和胚，胚是新生命的幼体。",
+  "unit": "植物的生长变化",
+  "lesson": "1.种子里孕育着新生命",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "种子萌发时，胚芽先突破种皮，向下生长成根。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "先突破种皮的是胚根，它向下生长成根。",
+  "unit": "植物的生长变化",
+  "lesson": "1.种子里孕育着新生命",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蚕豆种子有两片子叶，玉米种子只有一片子叶。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蚕豆种子有两片子叶，玉米种子只有一片。",
+  "unit": "植物的生长变化",
+  "lesson": "1.种子里孕育着新生命",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "种子萌发只需要水分，不需要适宜的温度和空气。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "种子萌发需要适宜温度、水分和空气。",
+  "unit": "植物的生长变化",
+  "lesson": "1.种子里孕育着新生命",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "种子由种皮和______组成，其中后者是新生命的幼体。",
+  "options": null,
+  "answer": "胚",
+  "explanation": "种子由种皮和胚组成，胚是新生命的幼体。",
+  "unit": "植物的生长变化",
+  "lesson": "1.种子里孕育着新生命",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "种子萌发时，胚根先突破种皮，向下生长成______。",
+  "options": null,
+  "answer": "根",
+  "explanation": "胚根先突破种皮，向下生长成根。",
+  "unit": "植物的生长变化",
+  "lesson": "1.种子里孕育着新生命",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "做种子萌发实验时，为什么要把种子放在温暖、有水和空气的地方？",
+  "options": null,
+  "answer": "因为种子萌发需要适宜的温度、水分和空气，缺少其中任何一个条件，种子都不能正常萌发。",
+  "explanation": "种子萌发需要适宜温度、水分和空气三个条件。",
+  "unit": "植物的生长变化",
+  "lesson": "1.种子里孕育着新生命",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "播种凤仙花时，应该选择怎样的种子？",
+  "options": [
+   "又大又饱满、没有损伤的种子",
+   "颜色鲜艳的种子",
+   "个头最小的种子",
+   "表面有裂纹的种子"
+  ],
+  "answer": "0",
+  "explanation": "饱满、无损伤的种子更容易萌发。",
+  "unit": "植物的生长变化",
+  "lesson": "2.种植凤仙花",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把凤仙花种子播在土里，大约埋多深比较合适？",
+  "options": [
+   "约1厘米",
+   "约5厘米",
+   "约10厘米",
+   "露出土面"
+  ],
+  "answer": "0",
+  "explanation": "播种深度约1厘米，太深不易出苗。",
+  "unit": "植物的生长变化",
+  "lesson": "2.种植凤仙花",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "播种后给凤仙花浇水，正确的做法是？",
+  "options": [
+   "浇适量水，保持土壤湿润",
+   "一次浇很多水，让土里积水",
+   "完全不浇水，等下雨",
+   "每天浇开水"
+  ],
+  "answer": "0",
+  "explanation": "适量浇水保持湿润，积水会影响种子呼吸。",
+  "unit": "植物的生长变化",
+  "lesson": "2.种植凤仙花",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "种子萌发需要哪些条件？",
+  "options": [
+   "适宜的温度、水分和空气",
+   "阳光、肥料和土壤",
+   "只靠水分就够了",
+   "只需要适宜的温度"
+  ],
+  "answer": "0",
+  "explanation": "种子萌发需要适宜温度、水分和空气。",
+  "unit": "植物的生长变化",
+  "lesson": "2.种植凤仙花",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "凤仙花种下后，应该放在哪里？",
+  "options": [
+   "光照充足的地方",
+   "黑暗的柜子里",
+   "阴冷潮湿的角落",
+   "密封的盒子里"
+  ],
+  "answer": "0",
+  "explanation": "凤仙花喜阳光，要放在光照充足处。",
+  "unit": "植物的生长变化",
+  "lesson": "2.种植凤仙花",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "播种凤仙花时，种子埋得越深越好。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "埋得太深种子不易出苗，约1厘米合适。",
+  "unit": "植物的生长变化",
+  "lesson": "2.种植凤仙花",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "种子萌发需要适宜的温度、水分和空气。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是种子萌发的基本条件。",
+  "unit": "植物的生长变化",
+  "lesson": "2.种植凤仙花",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "播种后要把花盆放在黑暗的地方，种子才长得快。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "凤仙花喜阳光，应放在光照充足处。",
+  "unit": "植物的生长变化",
+  "lesson": "2.种植凤仙花",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "播种后浇适量水，保持土壤湿润，有利于种子萌发。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "适量水分是种子萌发的必要条件。",
+  "unit": "植物的生长变化",
+  "lesson": "2.种植凤仙花",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "播种凤仙花时，应选择饱满、______的种子。",
+  "options": null,
+  "answer": "无损伤",
+  "explanation": "饱满无损伤的种子更容易萌发。",
+  "unit": "植物的生长变化",
+  "lesson": "2.种植凤仙花",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "凤仙花种子播种深度约为______厘米。",
+  "options": null,
+  "answer": "1|一",
+  "explanation": "播种深度约1厘米，太深不易出苗。",
+  "unit": "植物的生长变化",
+  "lesson": "2.种植凤仙花",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "种植凤仙花后，为什么要定期观察并记录种子萌发的过程？",
+  "options": null,
+  "answer": "可以了解种子萌发需要的时间、条件和变化过程，培养观察记录的习惯，也能及时发现问题并调整养护方法。",
+  "explanation": "定期观察记录有助于了解萌发过程和条件。",
+  "unit": "植物的生长变化",
+  "lesson": "2.种植凤仙花",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "种子萌发时，最先突破种皮、向下生长的结构是（　）。",
+  "options": [
+   "胚芽",
+   "胚根",
+   "子叶",
+   "胚轴"
+  ],
+  "answer": "1",
+  "explanation": "胚根先突破种皮，向下生长成根。",
+  "unit": "植物的生长变化",
+  "lesson": "3.种子长出了根",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "根尖上长有许多根毛，根毛的主要作用是（　）。",
+  "options": [
+   "固定植物",
+   "增大吸收水分和养分的面积",
+   "运输水分",
+   "保护根尖"
+  ],
+  "answer": "1",
+  "explanation": "根毛能增大根的吸收面积。",
+  "unit": "植物的生长变化",
+  "lesson": "3.种子长出了根",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把一株带根的植物横放在桌面上，一段时间后根会（　）。",
+  "options": [
+   "向上弯曲",
+   "向下弯曲",
+   "保持水平",
+   "向光弯曲"
+  ],
+  "answer": "1",
+  "explanation": "根有向地生长的特性。",
+  "unit": "植物的生长变化",
+  "lesson": "3.种子长出了根",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "给花盆里的植物浇水过多，植物容易死亡，主要原因是（　）。",
+  "options": [
+   "根被水冲走",
+   "根吸收不到阳光",
+   "根缺氧腐烂",
+   "茎被水泡软"
+  ],
+  "answer": "2",
+  "explanation": "浇水过多会使根缺氧而腐烂。",
+  "unit": "植物的生长变化",
+  "lesson": "3.种子长出了根",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察根的生长时，在根尖附近画上等距的横线，几天后（　）。",
+  "options": [
+   "根尖附近横线间距变大",
+   "根中部横线间距变大",
+   "根上所有横线间距都不变",
+   "根尖变粗但不变长"
+  ],
+  "answer": "0",
+  "explanation": "根的生长部位在根尖，根尖附近伸长明显。",
+  "unit": "植物的生长变化",
+  "lesson": "3.种子长出了根",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "根不仅能固定植物，还能吸收水分和养分。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "根有固定植物和吸收水分养分的作用。",
+  "unit": "植物的生长变化",
+  "lesson": "3.种子长出了根",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "根的生长部位在根的中部，根尖不再生长。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "根的生长部位在根尖，不是根的中部。",
+  "unit": "植物的生长变化",
+  "lesson": "3.种子长出了根",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "植物的茎会向光生长，根会向地生长。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "茎向光生长，根向地生长。",
+  "unit": "植物的生长变化",
+  "lesson": "3.种子长出了根",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "根毛越多，根吸收水分和养分的面积越小。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "根毛能增大吸收面积，根毛越多吸收面积越大。",
+  "unit": "植物的生长变化",
+  "lesson": "3.种子长出了根",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "种子萌发时，______先突破种皮，向下生长成根。",
+  "options": null,
+  "answer": "胚根",
+  "explanation": "胚根先突破种皮，向下生长成根。",
+  "unit": "植物的生长变化",
+  "lesson": "3.种子长出了根",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "根尖上的______能增大根吸收水分和养分的面积。",
+  "options": null,
+  "answer": "根毛",
+  "explanation": "根毛能增大根的吸收面积。",
+  "unit": "植物的生长变化",
+  "lesson": "3.种子长出了根",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明给花盆里的植物每天浇很多水，几天后植物叶子发黄、根发黑腐烂。请解释原因，并提出一条改进建议。",
+  "options": null,
+  "answer": "浇水过多使土壤中缺氧，根缺氧腐烂，影响吸收水分和养分。建议减少浇水次数，保持土壤湿润但不积水。",
+  "explanation": "浇水过多会使根缺氧腐烂，应合理浇水。",
+  "unit": "植物的生长变化",
+  "lesson": "3.种子长出了根",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把一段带叶的芹菜茎插入红墨水中，一段时间后，茎的横切面上被染红的部分是（　）。",
+  "options": [
+   "茎的表皮",
+   "茎中的导管",
+   "茎中的筛管",
+   "茎中的髓"
+  ],
+  "answer": "1",
+  "explanation": "茎中的导管运输水分，红墨水沿导管上升使导管染红。",
+  "unit": "植物的生长变化",
+  "lesson": "4.茎和叶",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于茎的作用，下列说法正确的是（　）。",
+  "options": [
+   "茎只负责运输水分",
+   "茎能支撑植物，并运输水分和养分",
+   "茎能制造养料",
+   "茎只负责支撑植物"
+  ],
+  "answer": "1",
+  "explanation": "茎有支撑植物和运输水分、养分的作用。",
+  "unit": "植物的生长变化",
+  "lesson": "4.茎和叶",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "叶是由（　）组成的。",
+  "options": [
+   "叶片和叶脉",
+   "叶片和叶柄",
+   "叶柄和叶脉",
+   "叶片和茎"
+  ],
+  "answer": "1",
+  "explanation": "叶由叶片和叶柄组成，叶片上有叶脉。",
+  "unit": "植物的生长变化",
+  "lesson": "4.茎和叶",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "植物叶片在茎上错开排列，这样排列的主要好处是（　）。",
+  "options": [
+   "让叶片更美观",
+   "减少水分蒸发",
+   "有利于接受更多阳光",
+   "方便运输水分"
+  ],
+  "answer": "2",
+  "explanation": "叶的排列方式有利于叶片接受更多阳光。",
+  "unit": "植物的生长变化",
+  "lesson": "4.茎和叶",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把一株植物的叶片全部摘除后，植物最可能出现的情况是（　）。",
+  "options": [
+   "长得更快",
+   "无法制造足够的养料",
+   "茎不再支撑植物",
+   "根不再吸收水分"
+  ],
+  "answer": "1",
+  "explanation": "叶是植物制造养料的主要器官，摘除叶片会影响养料制造。",
+  "unit": "植物的生长变化",
+  "lesson": "4.茎和叶",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "茎中的导管能运输水和无机盐。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "茎中的导管运输水和无机盐，表述正确。",
+  "unit": "植物的生长变化",
+  "lesson": "4.茎和叶",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "植物体内的养料是通过导管向上运输的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "导管运输水向上，养料向下运输，表述错误。",
+  "unit": "植物的生长变化",
+  "lesson": "4.茎和叶",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "叶是植物制造养料的主要器官。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "叶能利用阳光制造养料，是制造养料的主要器官。",
+  "unit": "植物的生长变化",
+  "lesson": "4.茎和叶",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "叶片上的叶脉只是装饰，没有作用。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "叶脉能运输水分和养料，并非装饰。",
+  "unit": "植物的生长变化",
+  "lesson": "4.茎和叶",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "茎中的______运输水和无机盐。",
+  "options": null,
+  "answer": "导管",
+  "explanation": "茎中的导管负责运输水和无机盐。",
+  "unit": "植物的生长变化",
+  "lesson": "4.茎和叶",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "叶由叶片和______组成。",
+  "options": null,
+  "answer": "叶柄",
+  "explanation": "叶由叶片和叶柄两部分组成。",
+  "unit": "植物的生长变化",
+  "lesson": "4.茎和叶",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "把带叶的枝条插入红墨水中，一段时间后取出观察，你看到了什么现象？这说明了什么？",
+  "options": null,
+  "answer": "茎的横切面有红色部分，叶片也变红；说明茎中的导管能运输水分，水向上运输。",
+  "explanation": "红墨水沿导管上升，证明茎能运输水分。",
+  "unit": "植物的生长变化",
+  "lesson": "4.茎和叶",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一朵凤仙花中，能产生花粉的结构是（　）。",
+  "options": [
+   "花瓣",
+   "萼片",
+   "花药",
+   "柱头"
+  ],
+  "answer": "2",
+  "explanation": "雄蕊的花药能产生花粉。",
+  "unit": "植物的生长变化",
+  "lesson": "5.凤仙花开花了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "雌蕊由哪三部分组成？（　）",
+  "options": [
+   "花丝、花药、柱头",
+   "柱头、花柱、子房",
+   "萼片、花瓣、花药",
+   "花柱、子房、花丝"
+  ],
+  "answer": "1",
+  "explanation": "雌蕊由柱头、花柱和子房组成。",
+  "unit": "植物的生长变化",
+  "lesson": "5.凤仙花开花了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "花粉落到雌蕊的柱头上，这个过程叫（　）。",
+  "options": [
+   "受精",
+   "传粉",
+   "开花",
+   "结果"
+  ],
+  "answer": "1",
+  "explanation": "花粉落到柱头上叫传粉，之后才受精。",
+  "unit": "植物的生长变化",
+  "lesson": "5.凤仙花开花了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "凤仙花的一朵花中既有雄蕊又有雌蕊，这样的花叫（　）。",
+  "options": [
+   "单性花",
+   "两性花",
+   "雄花",
+   "雌花"
+  ],
+  "answer": "1",
+  "explanation": "一朵花中雌雄蕊都有的是两性花。",
+  "unit": "植物的生长变化",
+  "lesson": "5.凤仙花开花了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "凤仙花凋谢后，子房会发育成（　）。",
+  "options": [
+   "花瓣",
+   "果实",
+   "花药",
+   "萼片"
+  ],
+  "answer": "1",
+  "explanation": "花凋谢后子房发育成果实。",
+  "unit": "植物的生长变化",
+  "lesson": "5.凤仙花开花了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "凤仙花的花由萼片、花瓣、雄蕊和雌蕊组成。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "花的基本组成包括萼片、花瓣、雄蕊和雌蕊。",
+  "unit": "植物的生长变化",
+  "lesson": "5.凤仙花开花了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "雄蕊由柱头、花柱和子房组成。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "柱头、花柱、子房组成的是雌蕊。",
+  "unit": "植物的生长变化",
+  "lesson": "5.凤仙花开花了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "传粉后，花粉中的精子与胚珠里的卵细胞结合，完成受精。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "传粉后花粉萌发，精子与卵细胞结合完成受精。",
+  "unit": "植物的生长变化",
+  "lesson": "5.凤仙花开花了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "凤仙花是单性花，一朵花中只有雄蕊或只有雌蕊。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "凤仙花一朵花中雌雄蕊都有，是两性花。",
+  "unit": "植物的生长变化",
+  "lesson": "5.凤仙花开花了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "雄蕊由花丝和______组成。",
+  "options": null,
+  "answer": "花药",
+  "explanation": "雄蕊包括花丝和花药两部分。",
+  "unit": "植物的生长变化",
+  "lesson": "5.凤仙花开花了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "花粉落到柱头上叫______。",
+  "options": null,
+  "answer": "传粉",
+  "explanation": "花粉落到柱头上的过程叫传粉。",
+  "unit": "植物的生长变化",
+  "lesson": "5.凤仙花开花了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "观察凤仙花时，怎样判断一朵花是两性花？请写出你的判断方法。",
+  "options": null,
+  "answer": "轻轻拨开花瓣，观察花中是否同时有雄蕊和雌蕊；若两者都有，就是两性花。",
+  "explanation": "两性花的判断依据是一朵花中雌雄蕊都有。",
+  "unit": "植物的生长变化",
+  "lesson": "5.凤仙花开花了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "果实是由哪两部分组成的？",
+  "options": [
+   "果皮和种子",
+   "果皮和果肉",
+   "种子和果肉",
+   "果皮和果核"
+  ],
+  "answer": "0",
+  "explanation": "果实由果皮和种子组成，果肉属于果皮的一部分。",
+  "unit": "植物的生长变化",
+  "lesson": "6.果实和种子",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "凤仙花的果实成熟后，种子会怎样？",
+  "options": [
+   "果实裂开，种子弹出",
+   "果实腐烂，种子掉出",
+   "果实一直不裂开",
+   "种子留在果实里不弹出"
+  ],
+  "answer": "0",
+  "explanation": "凤仙花果实成熟后会自行裂开，将种子弹出。",
+  "unit": "植物的生长变化",
+  "lesson": "6.果实和种子",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一个凤仙花果实里通常有多少粒种子？",
+  "options": [
+   "只有一粒",
+   "有多粒",
+   "没有种子",
+   "有两粒"
+  ],
+  "answer": "1",
+  "explanation": "一个果实里有多粒种子，不是只有一粒。",
+  "unit": "植物的生长变化",
+  "lesson": "6.果实和种子",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "花凋谢后，子房会逐渐膨大形成什么？",
+  "options": [
+   "果实",
+   "种子",
+   "花瓣",
+   "花萼"
+  ],
+  "answer": "0",
+  "explanation": "花凋谢后，子房逐渐膨大形成果实。",
+  "unit": "植物的生长变化",
+  "lesson": "6.果实和种子",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "果实对种子有什么作用？",
+  "options": [
+   "保护种子并帮助传播",
+   "让种子直接发芽",
+   "使种子变大",
+   "让种子变成花"
+  ],
+  "answer": "0",
+  "explanation": "果实能保护种子，并帮助种子传播。",
+  "unit": "植物的生长变化",
+  "lesson": "6.果实和种子",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "子房发育成果实，胚珠发育成种子。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "子房发育成果实，胚珠发育成种子。",
+  "unit": "植物的生长变化",
+  "lesson": "6.果实和种子",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "一个果实里只有一粒种子。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "一个果实里有多粒种子，不是只有一粒。",
+  "unit": "植物的生长变化",
+  "lesson": "6.果实和种子",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "凤仙花果实成熟后会自行裂开弹出种子。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "凤仙花果实成熟后会自行裂开弹出种子。",
+  "unit": "植物的生长变化",
+  "lesson": "6.果实和种子",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "花凋谢后，子房会逐渐缩小消失。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "花凋谢后，子房逐渐膨大形成果实。",
+  "unit": "植物的生长变化",
+  "lesson": "6.果实和种子",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "果实由______和种子组成。",
+  "options": null,
+  "answer": "果皮",
+  "explanation": "果实由果皮和种子组成。",
+  "unit": "植物的生长变化",
+  "lesson": "6.果实和种子",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "子房发育成______，胚珠发育成种子。",
+  "options": null,
+  "answer": "果实",
+  "explanation": "子房发育成果实。",
+  "unit": "植物的生长变化",
+  "lesson": "6.果实和种子",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "为什么说果实对种子有保护作用？请举例说明。",
+  "options": null,
+  "answer": "果实的外层果皮能保护里面的种子，防止种子受到伤害，还能帮助种子传播到远处。",
+  "explanation": "果实能保护种子，帮助种子传播。",
+  "unit": "植物的生长变化",
+  "lesson": "6.果实和种子",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "蒲公英的种子能传播到远处，主要依靠什么？",
+  "options": [
+   "风力",
+   "动物",
+   "弹射",
+   "水流"
+  ],
+  "answer": "0",
+  "explanation": "蒲公英种子有绒毛，能随风飘散。",
+  "unit": "植物的生长变化",
+  "lesson": "7.种子的传播",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "苍耳种子表面有钩刺，它传播种子主要靠什么？",
+  "options": [
+   "风力",
+   "动物",
+   "弹射",
+   "水流"
+  ],
+  "answer": "1",
+  "explanation": "苍耳种子钩刺能挂在动物皮毛上传播。",
+  "unit": "植物的生长变化",
+  "lesson": "7.种子的传播",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "凤仙花的种子成熟后，果皮会裂开，把种子弹出去，这种传播方式属于？",
+  "options": [
+   "风力传播",
+   "动物传播",
+   "弹射传播",
+   "水流传播"
+  ],
+  "answer": "2",
+  "explanation": "凤仙花果实成熟后弹裂，种子被弹出。",
+  "unit": "植物的生长变化",
+  "lesson": "7.种子的传播",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "椰子能随海水漂流到远方，主要是因为？",
+  "options": [
+   "椰子很轻，能被风吹走",
+   "椰子能漂浮在水上",
+   "椰子表面有钩刺",
+   "椰子会自己弹射"
+  ],
+  "answer": "1",
+  "explanation": "椰子能漂浮在水面，靠水流传播。",
+  "unit": "植物的生长变化",
+  "lesson": "7.种子的传播",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "植物传播种子有什么好处？",
+  "options": [
+   "让种子更快发芽",
+   "让种子长得更大",
+   "扩大植物的分布范围",
+   "让种子更美味"
+  ],
+  "answer": "2",
+  "explanation": "传播种子能扩大植物分布范围。",
+  "unit": "植物的生长变化",
+  "lesson": "7.种子的传播",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "蒲公英的种子有绒毛，能靠风力传播到远处。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "蒲公英种子有绒毛，靠风力传播。",
+  "unit": "植物的生长变化",
+  "lesson": "7.种子的传播",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "苍耳种子靠水流传播，因为它能漂浮在水上。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "苍耳靠动物传播，不是水流传播。",
+  "unit": "植物的生长变化",
+  "lesson": "7.种子的传播",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "凤仙花的种子成熟后，果实会弹裂，把种子弹射出去。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "凤仙花靠果实弹射传播种子。",
+  "unit": "植物的生长变化",
+  "lesson": "7.种子的传播",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "植物传播种子只能靠风力，不能靠其他方式。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "种子传播还有动物、弹射、水流等方式。",
+  "unit": "植物的生长变化",
+  "lesson": "7.种子的传播",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "蒲公英的种子靠______传播，因为种子上面有绒毛。",
+  "options": null,
+  "answer": "风力",
+  "explanation": "蒲公英种子有绒毛，靠风力传播。",
+  "unit": "植物的生长变化",
+  "lesson": "7.种子的传播",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "苍耳种子表面有______，能挂在动物皮毛上传播。",
+  "options": null,
+  "answer": "钩刺",
+  "explanation": "苍耳种子有钩刺，靠动物传播。",
+  "unit": "植物的生长变化",
+  "lesson": "7.种子的传播",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "为什么说种子传播有利于植物的生存？请简要回答。",
+  "options": null,
+  "answer": "种子传播到远处，可以扩大植物的分布范围，避免和母株争夺阳光、水分和养料，有利于植物繁衍。",
+  "explanation": "传播种子能扩大分布范围，利于植物生存。",
+  "unit": "植物的生长变化",
+  "lesson": "7.种子的传播",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "凤仙花的一生经历的顺序，正确的是（　）。",
+  "options": [
+   "种子→发芽→生长→开花→结果",
+   "种子→开花→发芽→生长→结果",
+   "发芽→种子→生长→开花→结果",
+   "种子→生长→发芽→开花→结果"
+  ],
+  "answer": "0",
+  "explanation": "凤仙花一生依次经历种子、发芽、生长、开花、结果。",
+  "unit": "植物的生长变化",
+  "lesson": "8.凤仙花的一生",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "从播种凤仙花到结出果实，大约需要（　）。",
+  "options": [
+   "几天",
+   "一两个月",
+   "几个月",
+   "一年"
+  ],
+  "answer": "2",
+  "explanation": "从播种到结果约需几个月时间。",
+  "unit": "植物的生长变化",
+  "lesson": "8.凤仙花的一生",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "凤仙花生长需要阳光、水分、空气和（　）。",
+  "options": [
+   "养分",
+   "声音",
+   "风",
+   "石头"
+  ],
+  "answer": "0",
+  "explanation": "植物生长需要阳光、水分、空气和养分。",
+  "unit": "植物的生长变化",
+  "lesson": "8.凤仙花的一生",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "凤仙花属于（　）。",
+  "options": [
+   "多年生植物",
+   "一年生植物",
+   "常绿植物",
+   "水生植物"
+  ],
+  "answer": "1",
+  "explanation": "凤仙花是一年生植物，生命周期约一年。",
+  "unit": "植物的生长变化",
+  "lesson": "8.凤仙花的一生",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "凤仙花果实成熟后，种子会（　）。",
+  "options": [
+   "永远留在果实里",
+   "散落出去",
+   "变成花",
+   "被阳光晒没"
+  ],
+  "answer": "1",
+  "explanation": "果实成熟后种子散落，完成一个生命周期。",
+  "unit": "植物的生长变化",
+  "lesson": "8.凤仙花的一生",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "凤仙花的一生要经历种子、发芽、生长、开花、结果等阶段。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是凤仙花一生的基本过程。",
+  "unit": "植物的生长变化",
+  "lesson": "8.凤仙花的一生",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "凤仙花是多年生植物，可以生长很多年。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "凤仙花是一年生植物，生命周期约一年。",
+  "unit": "植物的生长变化",
+  "lesson": "8.凤仙花的一生",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察记录凤仙花生长时，数据可以随意填写，不必真实。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "观察记录的数据要真实可靠。",
+  "unit": "植物的生长变化",
+  "lesson": "8.凤仙花的一生",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "凤仙花生长需要阳光、水分、空气和养分。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是植物生长所需的基本条件。",
+  "unit": "植物的生长变化",
+  "lesson": "8.凤仙花的一生",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "凤仙花是一年生植物，它的生命周期大约是______。",
+  "options": null,
+  "answer": "一年|1年",
+  "explanation": "凤仙花生命周期约一年。",
+  "unit": "植物的生长变化",
+  "lesson": "8.凤仙花的一生",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "凤仙花果实成熟后，种子会______，完成一个生命周期。",
+  "options": null,
+  "answer": "散落|散落出去",
+  "explanation": "果实成熟后种子散落。",
+  "unit": "植物的生长变化",
+  "lesson": "8.凤仙花的一生",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "观察凤仙花生长时，记录要注意什么？",
+  "options": null,
+  "answer": "要按时间顺序记录，数据要真实，不能随意填写。",
+  "explanation": "观察记录要按时间顺序，数据要真实。",
+  "unit": "植物的生长变化",
+  "lesson": "8.凤仙花的一生",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列电器中，不需要用电就能工作的是（ ）。",
+  "options": [
+   "电灯",
+   "电视机",
+   "手电筒",
+   "自行车"
+  ],
+  "answer": "3",
+  "explanation": "自行车靠人力驱动，不需要用电。",
+  "unit": "电路",
+  "lesson": "1.电和我们的生活",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于电的来源，下列说法正确的是（ ）。",
+  "options": [
+   "电只能从发电厂来",
+   "电池也能提供电",
+   "电是从水里直接产生的",
+   "电是从空气中产生的"
+  ],
+  "answer": "1",
+  "explanation": "电池是常见的电源之一，能提供电。",
+  "unit": "电路",
+  "lesson": "1.电和我们的生活",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列做法中，符合安全用电要求的是（ ）。",
+  "options": [
+   "用湿手摸开关",
+   "用湿布擦插座",
+   "用干手关电灯开关",
+   "在电线上晾衣服"
+  ],
+  "answer": "2",
+  "explanation": "干手关开关可以避免触电危险。",
+  "unit": "电路",
+  "lesson": "1.电和我们的生活",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "发现有人触电时，首先应该（ ）。",
+  "options": [
+   "立即用手拉他",
+   "马上切断电源",
+   "用水泼他",
+   "大声喊叫"
+  ],
+  "answer": "1",
+  "explanation": "先断电才能保证施救者安全。",
+  "unit": "电路",
+  "lesson": "1.电和我们的生活",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列行为中，属于节约用电的是（ ）。",
+  "options": [
+   "离开房间不关灯",
+   "电视不看时待机",
+   "随手关灯",
+   "开着空调开窗"
+  ],
+  "answer": "2",
+  "explanation": "随手关灯可以减少不必要的电能消耗。",
+  "unit": "电路",
+  "lesson": "1.电和我们的生活",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "电灯、电视等电器都要用电才能工作。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "电是驱动这些电器工作的能源。",
+  "unit": "电路",
+  "lesson": "1.电和我们的生活",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用湿手摸开关和插座是安全的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "湿手容易导电，摸开关插座有触电危险。",
+  "unit": "电路",
+  "lesson": "1.电和我们的生活",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "发现有人触电，应该先用手把他拉开。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "直接用手拉会让自己也触电，应先断电。",
+  "unit": "电路",
+  "lesson": "1.电和我们的生活",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "节约用电，应该随手关灯、关电器。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "随手关灯关电器是节约用电的好习惯。",
+  "unit": "电路",
+  "lesson": "1.电和我们的生活",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "电是一种重要的______，能驱动电器工作。",
+  "options": null,
+  "answer": "能源",
+  "explanation": "电是重要的能源，能驱动电器工作。",
+  "unit": "电路",
+  "lesson": "1.电和我们的生活",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "常见的电的来源有发电厂和______等。",
+  "options": null,
+  "answer": "电池",
+  "explanation": "电池是常见的电源之一。",
+  "unit": "电路",
+  "lesson": "1.电和我们的生活",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "在日常生活中，我们应该怎样做到安全用电和节约用电？请各举一例。",
+  "options": null,
+  "answer": "安全用电：不用湿手摸开关和插座；节约用电：随手关灯，离开房间关电器。",
+  "explanation": "安全用电要防触电，节约用电要减少浪费。",
+  "unit": "电路",
+  "lesson": "1.电和我们的生活",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小灯泡上有一个凸起的小圆点，它是什么？",
+  "options": [
+   "玻璃泡",
+   "灯丝",
+   "连接点",
+   "金属架"
+  ],
+  "answer": "2",
+  "explanation": "小灯泡有两个连接点，用于连接导线。",
+  "unit": "电路",
+  "lesson": "2.点亮小灯泡",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "电池上凸起的一端是什么极？",
+  "options": [
+   "正极",
+   "负极",
+   "北极",
+   "南极"
+  ],
+  "answer": "0",
+  "explanation": "电池凸起的一端是正极。",
+  "unit": "电路",
+  "lesson": "2.点亮小灯泡",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "电流在电路中流动的方向是？",
+  "options": [
+   "从负极流出，经过灯泡回到正极",
+   "从正极流出，经过灯泡回到负极",
+   "从正极流出，不经过灯泡直接回到负极",
+   "从负极流出，不经过灯泡直接回到正极"
+  ],
+  "answer": "1",
+  "explanation": "电流从电池正极流出，经灯泡回到负极。",
+  "unit": "电路",
+  "lesson": "2.点亮小灯泡",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小灯泡的灯丝发光是因为？",
+  "options": [
+   "灯丝被加热了",
+   "电流通过灯丝",
+   "灯泡里有空气",
+   "灯泡被太阳照射"
+  ],
+  "answer": "1",
+  "explanation": "电流通过灯丝时，灯丝发光。",
+  "unit": "电路",
+  "lesson": "2.点亮小灯泡",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "连接小灯泡时，导线应该连接哪里？",
+  "options": [
+   "电池一极和灯泡一个连接点",
+   "电池两极和灯泡一个连接点",
+   "电池一极和灯泡两个连接点",
+   "电池两极和灯泡两个连接点"
+  ],
+  "answer": "3",
+  "explanation": "导线要连接电池两极和灯泡两个连接点，形成通路。",
+  "unit": "电路",
+  "lesson": "2.点亮小灯泡",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "小灯泡的灯丝发光是因为电流通过了灯丝。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "电流通过灯丝时，灯丝发光。",
+  "unit": "电路",
+  "lesson": "2.点亮小灯泡",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "电池的负极是凸起的一端。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "电池凸起的一端是正极，不是负极。",
+  "unit": "电路",
+  "lesson": "2.点亮小灯泡",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "小灯泡不亮，可能是连接点没有接好。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "连接点没接好会导致电路不通，灯泡不亮。",
+  "unit": "电路",
+  "lesson": "2.点亮小灯泡",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "只要导线连接电池两极，小灯泡就一定会亮。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "导线还要连接灯泡的两个连接点，灯泡才会亮。",
+  "unit": "电路",
+  "lesson": "2.点亮小灯泡",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "小灯泡由玻璃泡、灯丝、金属架和两个______组成。",
+  "options": null,
+  "answer": "连接点",
+  "explanation": "小灯泡有两个连接点，用于连接导线。",
+  "unit": "电路",
+  "lesson": "2.点亮小灯泡",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "电池有正极和负极，凸起的一端是______极。",
+  "options": null,
+  "answer": "正",
+  "explanation": "电池凸起的一端是正极。",
+  "unit": "电路",
+  "lesson": "2.点亮小灯泡",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明连接好电路后，小灯泡不亮。请你帮他分析可能的原因，并写出一种检查方法。",
+  "options": null,
+  "answer": "可能连接点没接好或电池没电。检查方法：重新连接导线，确保连接点接好；或更换新电池试试。",
+  "explanation": "灯泡不亮可能是连接点没接好或电池没电。",
+  "unit": "电路",
+  "lesson": "2.点亮小灯泡",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一个完整的电路一般包括哪几部分？",
+  "options": [
+   "电源、用电器、导线、开关",
+   "电源、导线、开关",
+   "电源、用电器、导线",
+   "用电器、导线、开关"
+  ],
+  "answer": "0",
+  "explanation": "电路由电源、用电器、导线、开关四部分组成。",
+  "unit": "电路",
+  "lesson": "3.简易电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "在电路中，开关的主要作用是：",
+  "options": [
+   "提供电能",
+   "控制电路的通和断",
+   "连接各个元件",
+   "固定灯泡"
+  ],
+  "answer": "1",
+  "explanation": "开关用来控制电路的通和断。",
+  "unit": "电路",
+  "lesson": "3.简易电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小灯泡不亮，可能的原因是：",
+  "options": [
+   "电池没电了",
+   "导线太长了",
+   "灯泡太亮了",
+   "开关太新了"
+  ],
+  "answer": "0",
+  "explanation": "电池没电会导致电路中没有电流，灯泡不亮。",
+  "unit": "电路",
+  "lesson": "3.简易电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用电池盒和灯座连接电路的好处是：",
+  "options": [
+   "让灯泡更亮",
+   "让电流更大",
+   "固定元件，方便连接",
+   "减少导线数量"
+  ],
+  "answer": "2",
+  "explanation": "电池盒和灯座能固定元件，方便连接。",
+  "unit": "电路",
+  "lesson": "3.简易电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "画电路图时，表示灯泡的符号是：",
+  "options": [
+   "一个圆圈",
+   "一个圆圈里面画叉",
+   "一条直线",
+   "一个长方形"
+  ],
+  "answer": "1",
+  "explanation": "电路图中灯泡用圆圈内画叉的符号表示。",
+  "unit": "电路",
+  "lesson": "3.简易电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "电路必须形成闭合回路，电流才能通过。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "电路要形成闭合回路，电流才能通过。",
+  "unit": "电路",
+  "lesson": "3.简易电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "连接电路时，开关应该先闭合，再连接其他元件。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "连接电路时开关要先断开，防止短路。",
+  "unit": "电路",
+  "lesson": "3.简易电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "电池盒和灯座可以固定电池和灯泡，使连接更方便。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "电池盒、灯座能固定元件，方便连接。",
+  "unit": "电路",
+  "lesson": "3.简易电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "画电路图时，可以用不同的符号表示同一种元件。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "画电路图要用统一符号表示元件。",
+  "unit": "电路",
+  "lesson": "3.简易电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "电路由电源、用电器、导线和______组成。",
+  "options": null,
+  "answer": "开关",
+  "explanation": "电路由电源、用电器、导线、开关组成。",
+  "unit": "电路",
+  "lesson": "3.简易电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "开关用来控制电路的______和断。",
+  "options": null,
+  "answer": "通",
+  "explanation": "开关用来控制电路的通和断。",
+  "unit": "电路",
+  "lesson": "3.简易电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "连接电路时，为什么开关要先断开？",
+  "options": null,
+  "answer": "防止连接过程中电路意外接通造成短路，保护电池和元件，连接好后再闭合开关。",
+  "explanation": "连接电路时开关要先断开，防止短路。",
+  "unit": "电路",
+  "lesson": "3.简易电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小明发现手电筒不亮了，下面哪种情况不可能是电路出故障的原因？",
+  "options": [
+   "灯泡的灯丝断了",
+   "电池没电了",
+   "导线中间断了",
+   "灯泡装得太紧了"
+  ],
+  "answer": "3",
+  "explanation": "灯泡装紧是正常安装，不会造成电路故障。",
+  "unit": "电路",
+  "lesson": "4.电路出故障了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用电路检测器检测故障前，为什么要先自检？",
+  "options": [
+   "为了看清检测器的颜色",
+   "为了确认检测器本身是正常的",
+   "为了给检测器充电",
+   "为了把检测器擦干净"
+  ],
+  "answer": "1",
+  "explanation": "自检能确认检测器本身正常，避免误判。",
+  "unit": "电路",
+  "lesson": "4.电路出故障了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用电路检测器检测故障电路时，正确的做法是？",
+  "options": [
+   "先把故障电路断开，再逐个检测元件",
+   "不拆开电路，直接检测整个电路",
+   "只检测电池，不用检测导线",
+   "一边通电一边检测元件"
+  ],
+  "answer": "0",
+  "explanation": "检测前要断开电路，再逐个检测元件。",
+  "unit": "电路",
+  "lesson": "4.电路出故障了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "电路检测器是由下面哪三部分组成？",
+  "options": [
+   "电池、导线、开关",
+   "电池、导线、小灯泡",
+   "电池、小灯泡、开关",
+   "导线、小灯泡、开关"
+  ],
+  "answer": "1",
+  "explanation": "电路检测器由电池、导线和小灯泡组成。",
+  "unit": "电路",
+  "lesson": "4.电路出故障了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种情况不能用电路检测器去检测？",
+  "options": [
+   "玩具小汽车的电路",
+   "家里的220伏插座电路",
+   "手电筒的电路",
+   "小台灯的电池电路"
+  ],
+  "answer": "1",
+  "explanation": "检测器不能检测220伏电路，很危险。",
+  "unit": "电路",
+  "lesson": "4.电路出故障了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "电路出故障了，可能是灯泡坏了，也可能是电池没电了。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "灯泡坏、电池没电都是电路故障的常见原因。",
+  "unit": "电路",
+  "lesson": "4.电路出故障了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "用电路检测器检测故障时，可以不断开电路，直接检测。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "检测时要先断开电路，再逐个检测元件。",
+  "unit": "电路",
+  "lesson": "4.电路出故障了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "电路检测器使用前要先自检，看小灯泡能不能亮。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "检测前自检，确认检测器本身正常。",
+  "unit": "电路",
+  "lesson": "4.电路出故障了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "电路检测器可以安全地检测家里的220伏电路。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "检测器不能检测220伏电路，很危险。",
+  "unit": "电路",
+  "lesson": "4.电路出故障了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "电路检测器由电池、导线和______组成。",
+  "options": null,
+  "answer": "小灯泡",
+  "explanation": "电路检测器由电池、导线、小灯泡组成。",
+  "unit": "电路",
+  "lesson": "4.电路出故障了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "用电路检测器检测故障前，要先进行______，看它是否正常。",
+  "options": null,
+  "answer": "自检",
+  "explanation": "检测前要先自检，确认检测器正常。",
+  "unit": "电路",
+  "lesson": "4.电路出故障了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明的台灯不亮了，他想用电路检测器找出故障。请写出他检测前和检测时的正确做法。",
+  "options": null,
+  "answer": "先自检检测器是否正常；再断开电路，逐个检测灯泡、电池、导线等元件，找出故障元件。",
+  "explanation": "检测前自检，检测时断开电路逐个检测元件。",
+  "unit": "电路",
+  "lesson": "4.电路出故障了",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "接线盒内部的连接情况看不见，我们通常用什么方法来了解它？",
+  "options": [
+   "把接线盒拆开直接看",
+   "用检测器检测接线柱",
+   "用手摸接线柱的温度",
+   "用放大镜观察接线柱"
+  ],
+  "answer": "1",
+  "explanation": "内部连接看不见，要用检测器检测接线柱。",
+  "unit": "电路",
+  "lesson": "5.里面是怎样连接的",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用检测器检测两个接线柱时，灯泡亮了，说明这两个接线柱之间：",
+  "options": [
+   "没有连通",
+   "是连通的",
+   "一定短路了",
+   "一定断路了"
+  ],
+  "answer": "1",
+  "explanation": "接线柱连通时检测器灯泡会亮。",
+  "unit": "电路",
+  "lesson": "5.里面是怎样连接的",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "检测接线盒时，正确的做法是：",
+  "options": [
+   "只检测相邻的两个接线柱",
+   "随便选几组检测一下",
+   "把接线柱两两组合逐一检测",
+   "只检测灯泡亮的那一组"
+  ],
+  "answer": "2",
+  "explanation": "检测要全面，接线柱两两组合逐一检测。",
+  "unit": "电路",
+  "lesson": "5.里面是怎样连接的",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "检测接线盒时，如果漏掉了一组接线柱没有检测，可能会出现什么问题？",
+  "options": [
+   "检测器会损坏",
+   "灯泡会一直亮",
+   "无法知道这组接线柱是否连通",
+   "接线盒会自动接通"
+  ],
+  "answer": "2",
+  "explanation": "检测要全面，漏测就无法判断该组是否连通。",
+  "unit": "电路",
+  "lesson": "5.里面是怎样连接的",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "检测完接线盒后，根据检测结果我们应该做什么？",
+  "options": [
+   "画出接线盒内部连接图",
+   "把检测器拆掉",
+   "把接线柱重新排列",
+   "把接线盒装满水"
+  ],
+  "answer": "0",
+  "explanation": "根据检测结果画出接线盒内部连接图。",
+  "unit": "电路",
+  "lesson": "5.里面是怎样连接的",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "检测接线盒时，只要检测几组接线柱，就能知道全部连接情况。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "检测要全面，不能漏掉任何一组接线柱。",
+  "unit": "电路",
+  "lesson": "5.里面是怎样连接的",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "检测两个接线柱时灯泡不亮，说明这两个接线柱之间没有连通。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "灯泡亮说明连通，不亮说明没有连通。",
+  "unit": "电路",
+  "lesson": "5.里面是怎样连接的",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "接线盒内部的连接情况可以直接用眼睛看清楚。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "内部连接看不见，要用检测器检测。",
+  "unit": "电路",
+  "lesson": "5.里面是怎样连接的",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "检测接线柱时，要把接线柱两两组合逐一检测。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "两两组合逐一检测才能全面了解连接情况。",
+  "unit": "电路",
+  "lesson": "5.里面是怎样连接的",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "检测两个接线柱时，如果检测器的灯泡亮了，说明这两个接线柱之间是______的。",
+  "options": null,
+  "answer": "连通",
+  "explanation": "灯泡亮说明两个接线柱连通。",
+  "unit": "电路",
+  "lesson": "5.里面是怎样连接的",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "检测完接线盒后，要根据检测结果画出接线盒内部的______图。",
+  "options": null,
+  "answer": "连接",
+  "explanation": "根据检测结果画出内部连接图。",
+  "unit": "电路",
+  "lesson": "5.里面是怎样连接的",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "用检测器检测接线盒时，为什么要接线柱两两组合逐一检测，不能漏掉任何一组？",
+  "options": null,
+  "answer": "因为内部连接看不见，只有把接线柱两两组合逐一检测，才能全面了解哪些接线柱连通，不漏掉任何一组，才能正确画出内部连接图。",
+  "explanation": "检测要全面，才能正确判断内部连接情况。",
+  "unit": "电路",
+  "lesson": "5.里面是怎样连接的",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列物体中，属于导体的是（　　）。",
+  "options": [
+   "塑料尺",
+   "橡皮",
+   "铜钥匙",
+   "玻璃杯"
+  ],
+  "answer": "2",
+  "explanation": "铜钥匙是金属，容易导电，属于导体。",
+  "unit": "电路",
+  "lesson": "6.导体和绝缘体",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用电路检测器检测物体时，检测前必须先做什么？",
+  "options": [
+   "把物体擦干净",
+   "自检检测器是否正常",
+   "把物体放入水中",
+   "把检测器拆开看看"
+  ],
+  "answer": "1",
+  "explanation": "检测前要自检检测器，确保它本身能正常工作。",
+  "unit": "电路",
+  "lesson": "6.导体和绝缘体",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于人体和大地，下列说法正确的是（　　）。",
+  "options": [
+   "人体是绝缘体，大地是导体",
+   "人体是导体，大地是绝缘体",
+   "人体和大地都是导体",
+   "人体和大地都是绝缘体"
+  ],
+  "answer": "2",
+  "explanation": "人体和大地都容易导电，都是导体。",
+  "unit": "电路",
+  "lesson": "6.导体和绝缘体",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "电线外面包着一层塑料皮，这主要是因为塑料（　　）。",
+  "options": [
+   "是导体，能帮助导电",
+   "是绝缘体，能防止触电",
+   "比较轻，容易弯曲",
+   "颜色鲜艳，容易辨认"
+  ],
+  "answer": "1",
+  "explanation": "塑料是绝缘体，包在电线外可以防止触电。",
+  "unit": "电路",
+  "lesson": "6.导体和绝缘体",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用电路检测器检测一块干燥的木头，检测器的灯泡不亮，这说明木头（　　）。",
+  "options": [
+   "一定是导体",
+   "一定是绝缘体",
+   "不容易导电",
+   "检测器一定坏了"
+  ],
+  "answer": "2",
+  "explanation": "灯泡不亮说明木头不容易导电，但不能直接断定检测器坏了。",
+  "unit": "电路",
+  "lesson": "6.导体和绝缘体",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "水是导体，所以不纯净的水也容易导电。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "水是导体，不纯净的水也容易导电，说法正确。",
+  "unit": "电路",
+  "lesson": "6.导体和绝缘体",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "绝缘体在任何情况下都绝对不导电，所以可以随意接触。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "绝缘体只是不容易导电，并非绝对不导电，不能随意接触。",
+  "unit": "电路",
+  "lesson": "6.导体和绝缘体",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "检测导体和绝缘体时，可以使用电路检测器。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "电路检测器是检测导体和绝缘体的工具，说法正确。",
+  "unit": "电路",
+  "lesson": "6.导体和绝缘体",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "橡胶不容易导电，所以橡胶是导体。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "橡胶不容易导电，属于绝缘体，不是导体。",
+  "unit": "电路",
+  "lesson": "6.导体和绝缘体",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "容易导电的物体叫______，不容易导电的物体叫绝缘体。",
+  "options": null,
+  "answer": "导体",
+  "explanation": "容易导电的物体叫导体，这是基本概念。",
+  "unit": "电路",
+  "lesson": "6.导体和绝缘体",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "检测导体和绝缘体时，要使用______。",
+  "options": null,
+  "answer": "电路检测器",
+  "explanation": "电路检测器是检测导体和绝缘体的工具。",
+  "unit": "电路",
+  "lesson": "6.导体和绝缘体",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "用电路检测器检测一个物体时，为什么要先自检检测器？",
+  "options": null,
+  "answer": "先自检是为了确保检测器本身能正常工作，避免检测器故障影响检测结果，导致判断错误。",
+  "explanation": "自检能排除检测器故障，保证检测结果可靠。",
+  "unit": "电路",
+  "lesson": "6.导体和绝缘体",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把开关闭合后，电路中的小灯泡会怎样？",
+  "options": [
+   "小灯泡不亮，电路断了",
+   "小灯泡亮起来，电路通了",
+   "小灯泡忽亮忽灭",
+   "小灯泡先亮后灭"
+  ],
+  "answer": "1",
+  "explanation": "开关闭合时电路接通，小灯泡会亮。",
+  "unit": "电路",
+  "lesson": "7.电路中的开关",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "开关能控制电路的通和断，主要靠的是开关的哪一部分？",
+  "options": [
+   "绝缘体的手柄",
+   "导体的接触部分",
+   "底座的外壳",
+   "开关的颜色"
+  ],
+  "answer": "1",
+  "explanation": "开关靠导体接触部分的接通与分离来控制电路。",
+  "unit": "电路",
+  "lesson": "7.电路中的开关",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "制作小开关时，下面哪种材料适合做开关的接触部分？",
+  "options": [
+   "橡皮",
+   "塑料尺",
+   "铜片",
+   "木条"
+  ],
+  "answer": "2",
+  "explanation": "铜片是导体，适合做开关的接触部分。",
+  "unit": "电路",
+  "lesson": "7.电路中的开关",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "制作小开关时，开关的底座和手柄应该用什么材料？",
+  "options": [
+   "铁丝等导体",
+   "铜片等导体",
+   "绝缘体",
+   "任何材料都可以"
+  ],
+  "answer": "2",
+  "explanation": "底座和手柄要用绝缘体，防止触电和漏电。",
+  "unit": "电路",
+  "lesson": "7.电路中的开关",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下面哪种开关属于生活中常见的按钮式开关？",
+  "options": [
+   "电灯墙上的按键开关",
+   "教室里的闸刀开关",
+   "水龙头的旋钮",
+   "门上的插销"
+  ],
+  "answer": "0",
+  "explanation": "墙上按键开关按下即通、松开即断，是按钮式开关。",
+  "unit": "电路",
+  "lesson": "7.电路中的开关",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "开关断开时，电路是断开的，小灯泡不会亮。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "开关断开使电路断开，电流不能通过。",
+  "unit": "电路",
+  "lesson": "7.电路中的开关",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "开关全部用导体做成，使用起来更安全。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "开关的底座和手柄要用绝缘体，全部用导体不安全。",
+  "unit": "电路",
+  "lesson": "7.电路中的开关",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "生活中的开关只有一种样式，都是按钮式的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "生活中开关有按钮式、闸刀式等多种样式。",
+  "unit": "电路",
+  "lesson": "7.电路中的开关",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "开关闭合时，电路中的电流可以通过开关。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "开关闭合时接触部分相连，电流可以通过。",
+  "unit": "电路",
+  "lesson": "7.电路中的开关",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "开关由______和绝缘体两部分组成。",
+  "options": null,
+  "answer": "导体",
+  "explanation": "开关由导体和绝缘体两部分组成。",
+  "unit": "电路",
+  "lesson": "7.电路中的开关",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "开关闭合，电路______；开关断开，电路断开。",
+  "options": null,
+  "answer": "通|接通",
+  "explanation": "开关闭合时电路接通，开关断开时电路断开。",
+  "unit": "电路",
+  "lesson": "7.电路中的开关",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "用铜片、回形针、橡皮和木块制作一个小开关，说一说各部分应该用什么材料，为什么？",
+  "options": null,
+  "answer": "用铜片和回形针做接触部分，因为它们是导体；用橡皮和木块做底座和手柄，因为它们是绝缘体，使用安全。",
+  "explanation": "开关接触部分用导体，底座和手柄用绝缘体。",
+  "unit": "电路",
+  "lesson": "7.电路中的开关",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "安装照明电路前，第一步应该做什么？",
+  "options": [
+   "先画好电路图",
+   "先闭合开关",
+   "先把导线接好",
+   "先检查灯泡亮不亮"
+  ],
+  "answer": "0",
+  "explanation": "教材要求安装电路前先画好电路图，再按图连接。",
+  "unit": "电路",
+  "lesson": "8.模拟安装照明电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一个完整的照明电路必须有的元件是（　）。",
+  "options": [
+   "电源、开关、灯泡、导线",
+   "电源、灯泡、导线",
+   "开关、灯泡、导线",
+   "电源、开关、灯泡"
+  ],
+  "answer": "0",
+  "explanation": "照明电路要有电源、开关、灯泡和导线四部分。",
+  "unit": "电路",
+  "lesson": "8.模拟安装照明电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用导线连接灯泡和开关时，下列做法正确的是（　）。",
+  "options": [
+   "导线交叉缠绕在一起",
+   "导线尽量短，随意搭接",
+   "连接处接牢，导线不交叉缠绕",
+   "把导线直接放在桌面上"
+  ],
+  "answer": "2",
+  "explanation": "连接要牢固，导线不能交叉缠绕，以免接触不良或短路。",
+  "unit": "电路",
+  "lesson": "8.模拟安装照明电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "安装电路时，开关应该处于什么状态？",
+  "options": [
+   "闭合状态",
+   "断开状态",
+   "开关有没有都可以",
+   "先闭合再断开"
+  ],
+  "answer": "1",
+  "explanation": "安装时开关要断开，防止电路接通发生短路。",
+  "unit": "电路",
+  "lesson": "8.模拟安装照明电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "电路安装完成后，正确的做法是（　）。",
+  "options": [
+   "直接闭合开关看灯亮不亮",
+   "先检查电路，再闭合开关试亮",
+   "不用检查，灯不亮再拆",
+   "先用手摸导线看热不热"
+  ],
+  "answer": "1",
+  "explanation": "安装后要先检查连接是否正确，再闭合开关试亮。",
+  "unit": "电路",
+  "lesson": "8.模拟安装照明电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "安装照明电路前，要先画好电路图。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "画好电路图再安装，可以减少连接错误。",
+  "unit": "电路",
+  "lesson": "8.模拟安装照明电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "一个开关可以同时控制两盏灯，所以照明电路里开关越多越好。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "本课要求一个开关控制一盏灯，连接要正确。",
+  "unit": "电路",
+  "lesson": "8.模拟安装照明电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "安装电路时，开关要断开，防止发生短路。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "开关断开时电路不通，可避免短路。",
+  "unit": "电路",
+  "lesson": "8.模拟安装照明电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "导线连接处只要碰到一起就行，不需要接牢固。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "连接要牢固，接触不良会导致灯泡不亮。",
+  "unit": "电路",
+  "lesson": "8.模拟安装照明电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "照明电路要有电源、______、灯泡和导线。",
+  "options": null,
+  "answer": "开关",
+  "explanation": "开关是照明电路的必要组成部分。",
+  "unit": "电路",
+  "lesson": "8.模拟安装照明电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "安装电路时，开关要______，防止短路。",
+  "options": null,
+  "answer": "断开",
+  "explanation": "开关断开可防止安装时电路接通短路。",
+  "unit": "电路",
+  "lesson": "8.模拟安装照明电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "安装好照明电路后，为什么要先检查再闭合开关？",
+  "options": null,
+  "answer": "先检查连接是否正确、牢固，导线有没有交叉缠绕，确认无误再闭合开关，可以防止短路，保证安全。",
+  "explanation": "检查后再试亮，能避免短路和连接错误。",
+  "unit": "电路",
+  "lesson": "8.模拟安装照明电路",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于岩石和土壤，下列说法正确的是（　）。",
+  "options": [
+   "岩石和土壤都是地球的重要组成部分",
+   "岩石和土壤只存在于陆地上",
+   "土壤是天然形成的，与岩石没有关系",
+   "岩石和土壤都是人工制造出来的"
+  ],
+  "answer": "0",
+  "explanation": "岩石和土壤都是地球的重要组成部分，与人类生活密切相关。",
+  "unit": "岩石与土壤",
+  "lesson": "1.岩石与土壤的故事",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "岩石风化后能变成什么？（　）",
+  "options": [
+   "土壤",
+   "金属",
+   "塑料",
+   "玻璃"
+  ],
+  "answer": "0",
+  "explanation": "岩石长期风化后能逐渐变成土壤。",
+  "unit": "岩石与土壤",
+  "lesson": "1.岩石与土壤的故事",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "土壤是怎样形成的？（　）",
+  "options": [
+   "岩石长期风化的产物",
+   "植物直接长出来的",
+   "水直接变成的",
+   "人工加工出来的"
+  ],
+  "answer": "0",
+  "explanation": "土壤是岩石长期风化的产物。",
+  "unit": "岩石与土壤",
+  "lesson": "1.岩石与土壤的故事",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察岩石和土壤时，需要记录的内容是（　）。",
+  "options": [
+   "形状和颜色",
+   "价格和产地",
+   "重量和声音",
+   "味道和温度"
+  ],
+  "answer": "0",
+  "explanation": "观察岩石和土壤要记录形状、颜色等特征。",
+  "unit": "岩石与土壤",
+  "lesson": "1.岩石与土壤的故事",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列现象能说明岩石和土壤有悠久历史的是（　）。",
+  "options": [
+   "岩石和土壤的形成经历了漫长的时间",
+   "岩石和土壤每天都会变多",
+   "岩石和土壤都是昨天才出现的",
+   "岩石和土壤会自己移动"
+  ],
+  "answer": "0",
+  "explanation": "岩石和土壤的形成经历了漫长的时间，历史很悠久。",
+  "unit": "岩石与土壤",
+  "lesson": "1.岩石与土壤的故事",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "岩石风化后能变成土壤。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "岩石长期风化后能逐渐变成土壤。",
+  "unit": "岩石与土壤",
+  "lesson": "1.岩石与土壤的故事",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "土壤是岩石在很短时间内形成的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "土壤是岩石长期风化的产物，形成需要很长时间。",
+  "unit": "岩石与土壤",
+  "lesson": "1.岩石与土壤的故事",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察岩石和土壤时，要记录它们的形状和颜色。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "观察岩石和土壤要记录形状、颜色等特征。",
+  "unit": "岩石与土壤",
+  "lesson": "1.岩石与土壤的故事",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "岩石和土壤与人类生活没有关系。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "岩石和土壤与人类生活密切相关。",
+  "unit": "岩石与土壤",
+  "lesson": "1.岩石与土壤的故事",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "岩石长期风化后能变成______。",
+  "options": null,
+  "answer": "土壤",
+  "explanation": "岩石风化后能变成土壤。",
+  "unit": "岩石与土壤",
+  "lesson": "1.岩石与土壤的故事",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "土壤是岩石长期______的产物。",
+  "options": null,
+  "answer": "风化",
+  "explanation": "土壤是岩石长期风化的产物。",
+  "unit": "岩石与土壤",
+  "lesson": "1.岩石与土壤的故事",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "观察一块岩石时，我们应该记录哪些内容？请写出两点。",
+  "options": null,
+  "answer": "记录岩石的形状和颜色，还可以记录岩石的大小、表面是否光滑等特征。",
+  "explanation": "观察岩石要记录形状、颜色等特征。",
+  "unit": "岩石与土壤",
+  "lesson": "1.岩石与土壤的故事",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用放大镜观察一块岩石，看到它由几种颜色不同的颗粒组成，颗粒比较明显。这块岩石最可能是（　）。",
+  "options": [
+   "花岗岩",
+   "砂岩",
+   "大理岩",
+   "石灰岩"
+  ],
+  "answer": "0",
+  "explanation": "花岗岩由多种矿物组成，颗粒明显。",
+  "unit": "岩石与土壤",
+  "lesson": "2.认识几种常见的岩石",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用手摸一块岩石，感觉表面有细细的砂粒感。这块岩石最可能是（　）。",
+  "options": [
+   "花岗岩",
+   "砂岩",
+   "大理岩",
+   "石灰岩"
+  ],
+  "answer": "1",
+  "explanation": "砂岩颗粒较细，摸起来有砂感。",
+  "unit": "岩石与土壤",
+  "lesson": "2.认识几种常见的岩石",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把稀盐酸滴在岩石上，发现岩石表面冒泡。这块岩石可能是（　）。",
+  "options": [
+   "花岗岩",
+   "砂岩",
+   "大理岩",
+   "大理岩或石灰岩"
+  ],
+  "answer": "3",
+  "explanation": "大理岩和石灰岩遇盐酸都会冒泡。",
+  "unit": "岩石与土壤",
+  "lesson": "2.认识几种常见的岩石",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "观察岩石时，下列做法不正确的是（　）。",
+  "options": [
+   "用眼睛看岩石的颜色",
+   "用手摸岩石的颗粒",
+   "用放大镜观察岩石的颗粒",
+   "用舌头舔岩石来辨别岩石"
+  ],
+  "answer": "3",
+  "explanation": "观察岩石可用眼睛看、手摸和放大镜，不能用舌头舔。",
+  "unit": "岩石与土壤",
+  "lesson": "2.认识几种常见的岩石",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于大理岩，下列说法正确的是（　）。",
+  "options": [
+   "颗粒明显，由多种矿物组成",
+   "有花纹，遇盐酸会冒泡",
+   "颗粒较细，摸起来有砂感",
+   "没有花纹，遇盐酸不冒泡"
+  ],
+  "answer": "1",
+  "explanation": "大理岩有花纹，遇盐酸会冒泡。",
+  "unit": "岩石与土壤",
+  "lesson": "2.认识几种常见的岩石",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "花岗岩由多种矿物组成，颗粒明显。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "花岗岩由多种矿物组成，颗粒明显。",
+  "unit": "岩石与土壤",
+  "lesson": "2.认识几种常见的岩石",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "砂岩颗粒较细，摸起来有砂感。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "砂岩颗粒较细，摸起来有砂感。",
+  "unit": "岩石与土壤",
+  "lesson": "2.认识几种常见的岩石",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "石灰岩遇盐酸不会冒泡。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "石灰岩遇盐酸会冒泡。",
+  "unit": "岩石与土壤",
+  "lesson": "2.认识几种常见的岩石",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "观察岩石时，只能用手摸，不能用放大镜。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "观察岩石可用眼睛看、手摸和放大镜。",
+  "unit": "岩石与土壤",
+  "lesson": "2.认识几种常见的岩石",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "大理岩和石灰岩遇盐酸都会______。",
+  "options": null,
+  "answer": "冒泡",
+  "explanation": "大理岩和石灰岩遇盐酸都会冒泡。",
+  "unit": "岩石与土壤",
+  "lesson": "2.认识几种常见的岩石",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "观察岩石时，可以用眼睛看、用手摸，还可以用______观察。",
+  "options": null,
+  "answer": "放大镜",
+  "explanation": "观察岩石可用眼睛看、手摸和放大镜。",
+  "unit": "岩石与土壤",
+  "lesson": "2.认识几种常见的岩石",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "小明想区分一块大理岩和一块花岗岩，他可以用哪些方法观察？请写出两种方法。",
+  "options": null,
+  "answer": "用眼睛看花纹，大理岩有花纹；用放大镜看颗粒，花岗岩颗粒明显；滴盐酸，大理岩会冒泡。",
+  "explanation": "大理岩有花纹且遇盐酸冒泡，花岗岩颗粒明显。",
+  "unit": "岩石与土壤",
+  "lesson": "2.认识几种常见的岩石",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "岩石是由什么组成的？",
+  "options": [
+   "一种或多种矿物",
+   "一种或多种土壤",
+   "一种或多种气体",
+   "一种或多种液体"
+  ],
+  "answer": "0",
+  "explanation": "岩石由一种或多种矿物组成。",
+  "unit": "岩石与土壤",
+  "lesson": "3.岩石的组成",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "花岗岩主要由哪三种矿物组成？",
+  "options": [
+   "石英、长石、云母",
+   "石英、长石、方解石",
+   "长石、云母、石墨",
+   "石英、云母、石墨"
+  ],
+  "answer": "0",
+  "explanation": "花岗岩主要由石英、长石和云母组成。",
+  "unit": "岩石与土壤",
+  "lesson": "3.岩石的组成",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "小科观察一块矿物，发现它透明或半透明，硬度较大。这种矿物最可能是？",
+  "options": [
+   "石英",
+   "云母",
+   "长石",
+   "石墨"
+  ],
+  "answer": "0",
+  "explanation": "石英透明或半透明，硬度较大。",
+  "unit": "岩石与土壤",
+  "lesson": "3.岩石的组成",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "一块矿物呈肉红色或白色，它最可能是？",
+  "options": [
+   "长石",
+   "石英",
+   "云母",
+   "石墨"
+  ],
+  "answer": "0",
+  "explanation": "长石常呈肉红色或白色。",
+  "unit": "岩石与土壤",
+  "lesson": "3.岩石的组成",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "关于云母，下列说法正确的是？",
+  "options": [
+   "呈薄片状，有光泽，易剥落",
+   "透明或半透明，硬度较大",
+   "常呈肉红色或白色",
+   "由多种矿物组成"
+  ],
+  "answer": "0",
+  "explanation": "云母呈薄片状，有光泽，易剥落。",
+  "unit": "岩石与土壤",
+  "lesson": "3.岩石的组成",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "岩石只能由一种矿物组成。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "岩石可由一种或多种矿物组成。",
+  "unit": "岩石与土壤",
+  "lesson": "3.岩石的组成",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "矿物是组成岩石的基本单位。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "矿物是组成岩石的基本单位。",
+  "unit": "岩石与土壤",
+  "lesson": "3.岩石的组成",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "石英的硬度较小，容易剥落。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "石英硬度较大，云母才易剥落。",
+  "unit": "岩石与土壤",
+  "lesson": "3.岩石的组成",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "花岗岩中可以看到肉红色的长石。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "长石常呈肉红色或白色。",
+  "unit": "岩石与土壤",
+  "lesson": "3.岩石的组成",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "岩石由一种或多种______组成。",
+  "options": null,
+  "answer": "矿物",
+  "explanation": "岩石由一种或多种矿物组成。",
+  "unit": "岩石与土壤",
+  "lesson": "3.岩石的组成",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "花岗岩主要由石英、长石和______组成。",
+  "options": null,
+  "answer": "云母",
+  "explanation": "花岗岩主要由石英、长石、云母组成。",
+  "unit": "岩石与土壤",
+  "lesson": "3.岩石的组成",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "用放大镜观察花岗岩，你看到了哪些矿物？请写出其中两种并描述它们的样子。",
+  "options": null,
+  "answer": "看到石英透明或半透明、硬度较大；长石呈肉红色或白色；云母呈薄片状、有光泽、易剥落。",
+  "explanation": "花岗岩由石英、长石、云母组成，各有特征。",
+  "unit": "岩石与土壤",
+  "lesson": "3.岩石的组成",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "制作岩石和矿物标本时，标签上必须写清的内容是（　）。",
+  "options": [
+   "名称和采集地",
+   "名称和重量",
+   "颜色和重量",
+   "采集地和重量"
+  ],
+  "answer": "0",
+  "explanation": "教材要求标本标签写名称和采集地。",
+  "unit": "岩石与土壤",
+  "lesson": "4.制作岩石和矿物标本",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "制作标本的正确顺序是（　）。",
+  "options": [
+   "先编号再观察",
+   "先观察再编号",
+   "先贴标签再观察",
+   "先装盒再观察"
+  ],
+  "answer": "1",
+  "explanation": "制作标本要先观察特征，再编号。",
+  "unit": "岩石与土壤",
+  "lesson": "4.制作岩石和矿物标本",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把岩石标本放进标本盒时，最好的做法是（　）。",
+  "options": [
+   "随意摆放，方便拿取",
+   "按颜色深浅堆放",
+   "分类摆放，便于观察",
+   "全部叠放在一起"
+  ],
+  "answer": "2",
+  "explanation": "标本盒要分类摆放，便于观察比较。",
+  "unit": "岩石与土壤",
+  "lesson": "4.制作岩石和矿物标本",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "到野外采集岩石时，应该记录（　）。",
+  "options": [
+   "采集地点",
+   "岩石重量",
+   "采集人数",
+   "天气温度"
+  ],
+  "answer": "0",
+  "explanation": "采集岩石要记录采集地点。",
+  "unit": "岩石与土壤",
+  "lesson": "4.制作岩石和矿物标本",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "给标本贴标签时，下列做法正确的是（　）。",
+  "options": [
+   "只写名称",
+   "只写颜色",
+   "写清名称、颜色等特征",
+   "写清采集人姓名"
+  ],
+  "answer": "2",
+  "explanation": "标签要写清名称、颜色等特征。",
+  "unit": "岩石与土壤",
+  "lesson": "4.制作岩石和矿物标本",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "制作岩石标本时，要轻拿轻放，注意安全。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "教材强调制作标本要轻拿轻放、注意安全。",
+  "unit": "岩石与土壤",
+  "lesson": "4.制作岩石和矿物标本",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "标本盒里的岩石可以随意混放，不需要分类。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "标本盒要分类摆放，便于观察。",
+  "unit": "岩石与土壤",
+  "lesson": "4.制作岩石和矿物标本",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "制作标本时，应该先给岩石编号，再观察它的特征。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "应先观察再编号，顺序不能颠倒。",
+  "unit": "岩石与土壤",
+  "lesson": "4.制作岩石和矿物标本",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "采集岩石时，记录采集地点有助于了解岩石的来源。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "记录采集地点是采集岩石的要求。",
+  "unit": "岩石与土壤",
+  "lesson": "4.制作岩石和矿物标本",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "标本要贴标签，标签上要写名称和______。",
+  "options": null,
+  "answer": "采集地",
+  "explanation": "标签需写名称和采集地。",
+  "unit": "岩石与土壤",
+  "lesson": "4.制作岩石和矿物标本",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "制作标本时，要先观察岩石的特征，再给它______。",
+  "options": null,
+  "answer": "编号",
+  "explanation": "制作标本先观察再编号。",
+  "unit": "岩石与土壤",
+  "lesson": "4.制作岩石和矿物标本",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "制作岩石和矿物标本时，为什么要给标本贴标签并写清名称、颜色等特征？",
+  "options": null,
+  "answer": "贴标签写清名称、颜色等特征，便于识别和观察，也方便以后查找和比较。",
+  "explanation": "标签写清特征便于识别和观察。",
+  "unit": "岩石与土壤",
+  "lesson": "4.制作岩石和矿物标本",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "岩石风化后，会变成什么？",
+  "options": [
+   "沙和黏土",
+   "水和空气",
+   "铁和铜",
+   "煤和石油"
+  ],
+  "answer": "0",
+  "explanation": "岩石风化后变成沙和黏土。",
+  "unit": "岩石与土壤",
+  "lesson": "5.岩石、 沙和黏土",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "比较沙和黏土的颗粒大小，下列说法正确的是？",
+  "options": [
+   "沙颗粒较大，黏土颗粒细小",
+   "沙颗粒细小，黏土颗粒较大",
+   "沙和黏土颗粒一样大",
+   "沙颗粒比黏土颗粒更小"
+  ],
+  "answer": "0",
+  "explanation": "沙颗粒较大，黏土颗粒细小。",
+  "unit": "岩石与土壤",
+  "lesson": "5.岩石、 沙和黏土",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "往沙和黏土中分别加水，哪种能搓成条？",
+  "options": [
+   "沙",
+   "黏土",
+   "沙和黏土都能",
+   "沙和黏土都不能"
+  ],
+  "answer": "1",
+  "explanation": "黏土加水后能搓成条，沙不能。",
+  "unit": "岩石与土壤",
+  "lesson": "5.岩石、 沙和黏土",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把同样多的水分别倒入沙和黏土中，渗水情况是？",
+  "options": [
+   "沙渗水快，黏土渗水慢",
+   "沙渗水慢，黏土渗水快",
+   "沙和黏土渗水一样快",
+   "沙和黏土都不渗水"
+  ],
+  "answer": "0",
+  "explanation": "沙渗水快，黏土渗水慢。",
+  "unit": "岩石与土壤",
+  "lesson": "5.岩石、 沙和黏土",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "沙和黏土都是什么形成的？",
+  "options": [
+   "岩石风化",
+   "植物腐烂",
+   "动物尸体分解",
+   "水蒸发"
+  ],
+  "answer": "0",
+  "explanation": "沙和黏土都是岩石风化的产物。",
+  "unit": "岩石与土壤",
+  "lesson": "5.岩石、 沙和黏土",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "沙的颗粒比黏土的颗粒大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "沙颗粒较大，黏土颗粒细小。",
+  "unit": "岩石与土壤",
+  "lesson": "5.岩石、 沙和黏土",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "黏土加水后不能搓成条。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "黏土加水后能搓成条。",
+  "unit": "岩石与土壤",
+  "lesson": "5.岩石、 沙和黏土",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "沙渗水比黏土慢。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "沙渗水快，黏土渗水慢。",
+  "unit": "岩石与土壤",
+  "lesson": "5.岩石、 沙和黏土",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "沙和黏土都是岩石风化形成的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "沙和黏土都是岩石风化的产物。",
+  "unit": "岩石与土壤",
+  "lesson": "5.岩石、 沙和黏土",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "岩石风化后变成______和黏土。",
+  "options": null,
+  "answer": "沙",
+  "explanation": "岩石风化后变成沙和黏土。",
+  "unit": "岩石与土壤",
+  "lesson": "5.岩石、 沙和黏土",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "比较沙和黏土时，可以用手摸，还可以加水______。",
+  "options": null,
+  "answer": "试|试一试",
+  "explanation": "比较沙和黏土要用手摸、加水试。",
+  "unit": "岩石与土壤",
+  "lesson": "5.岩石、 沙和黏土",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "怎样用实验比较沙和黏土的渗水快慢？",
+  "options": null,
+  "answer": "取同样多的沙和黏土，分别放入漏斗，同时倒入同样多的水，观察哪个渗得快。",
+  "explanation": "沙渗水快，黏土渗水慢。",
+  "unit": "岩石与土壤",
+  "lesson": "5.岩石、 沙和黏土",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把一块土壤放进水中，会看到有气泡冒出来，这说明土壤中含有（　）。",
+  "options": [
+   "水",
+   "空气",
+   "腐殖质",
+   "黏土"
+  ],
+  "answer": "1",
+  "explanation": "土壤中的空气被水挤出，形成气泡。",
+  "unit": "岩石与土壤",
+  "lesson": "6.观察土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "把土壤放入水中搅拌后静置，颗粒会分层沉降。沉降在最下面的一层通常是（　）。",
+  "options": [
+   "沙粒",
+   "黏土",
+   "腐殖质",
+   "水"
+  ],
+  "answer": "0",
+  "explanation": "沙粒颗粒较大较重，先沉到最下面。",
+  "unit": "岩石与土壤",
+  "lesson": "6.观察土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "土壤中腐殖质的主要来源是（　）。",
+  "options": [
+   "岩石风化",
+   "动植物腐烂",
+   "雨水冲刷",
+   "空气进入"
+  ],
+  "answer": "1",
+  "explanation": "腐殖质是动植物腐烂后形成的。",
+  "unit": "岩石与土壤",
+  "lesson": "6.观察土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "两块土壤，一块颜色较深，一块颜色较浅。颜色较深的那块通常（　）。",
+  "options": [
+   "腐殖质较多",
+   "沙粒较多",
+   "水分较少",
+   "空气较多"
+  ],
+  "answer": "0",
+  "explanation": "土壤颜色深浅与腐殖质多少有关，颜色深腐殖质多。",
+  "unit": "岩石与土壤",
+  "lesson": "6.观察土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "用放大镜观察土壤时，主要能看清（　）。",
+  "options": [
+   "土壤颗粒的大小和形状",
+   "土壤中空气的数量",
+   "土壤的温度",
+   "土壤的重量"
+  ],
+  "answer": "0",
+  "explanation": "放大镜能帮助看清土壤颗粒的大小和形状。",
+  "unit": "岩石与土壤",
+  "lesson": "6.观察土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "土壤是由沙、黏土、腐殖质、水和空气组成的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是土壤的基本组成。",
+  "unit": "岩石与土壤",
+  "lesson": "6.观察土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "土壤中的腐殖质是岩石直接风化形成的。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "腐殖质是动植物腐烂后形成的，不是岩石风化形成的。",
+  "unit": "岩石与土壤",
+  "lesson": "6.观察土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "把土壤放入水中会冒气泡，说明土壤中有空气。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "气泡是土壤中的空气被水挤出的现象。",
+  "unit": "岩石与土壤",
+  "lesson": "6.观察土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "土壤颗粒大小相同，所以放入水中不会分层。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "土壤颗粒大小不同，放入水中会分层沉降。",
+  "unit": "岩石与土壤",
+  "lesson": "6.观察土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "土壤中动植物腐烂后形成的物质叫______。",
+  "options": null,
+  "answer": "腐殖质",
+  "explanation": "腐殖质是动植物腐烂后形成的。",
+  "unit": "岩石与土壤",
+  "lesson": "6.观察土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "把土壤放入水中搅拌后静置，颗粒会按大小______沉降。",
+  "options": null,
+  "answer": "分层",
+  "explanation": "土壤颗粒大小不同，会分层沉降。",
+  "unit": "岩石与土壤",
+  "lesson": "6.观察土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "要观察土壤，可以用哪些方法？请写出两种。",
+  "options": null,
+  "answer": "可以用放大镜观察颗粒，用手摸感受颗粒粗细，还可以加水观察气泡和分层。",
+  "explanation": "观察土壤可用放大镜、手摸、加水等方法。",
+  "unit": "岩石与土壤",
+  "lesson": "6.观察土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列土壤中，渗水最快的是？",
+  "options": [
+   "沙质土",
+   "黏质土",
+   "壤土",
+   "一样快"
+  ],
+  "answer": "0",
+  "explanation": "沙质土颗粒大，空隙多，渗水快。",
+  "unit": "岩石与土壤",
+  "lesson": "7.比较不同的土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "保水能力最好的土壤是？",
+  "options": [
+   "沙质土",
+   "黏质土",
+   "壤土",
+   "一样好"
+  ],
+  "answer": "1",
+  "explanation": "黏质土颗粒小，空隙小，保水好。",
+  "unit": "岩石与土壤",
+  "lesson": "7.比较不同的土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "壤土的渗水和保水能力特点是？",
+  "options": [
+   "渗水快，保水差",
+   "渗水慢，保水好",
+   "渗水和保水都适中",
+   "渗水慢，保水差"
+  ],
+  "answer": "2",
+  "explanation": "壤土介于沙质土和黏质土之间，渗水和保水都适中。",
+  "unit": "岩石与土壤",
+  "lesson": "7.比较不同的土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "做土壤渗水实验时，为了保证公平，必须控制相同的是？",
+  "options": [
+   "土壤的颜色",
+   "水量",
+   "土壤的颗粒大小",
+   "容器的形状"
+  ],
+  "answer": "1",
+  "explanation": "渗水实验要控制水量相同，才能比较渗水快慢。",
+  "unit": "岩石与土壤",
+  "lesson": "7.比较不同的土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "比较不同土壤时，不需要观察的是？",
+  "options": [
+   "颜色",
+   "颗粒大小",
+   "渗水性",
+   "土壤的气味"
+  ],
+  "answer": "3",
+  "explanation": "比较土壤主要观察颜色、颗粒和渗水性。",
+  "unit": "岩石与土壤",
+  "lesson": "7.比较不同的土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "沙质土保水能力差，适合种耐旱的植物。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "沙质土渗水快、保水差，适合种耐旱植物。",
+  "unit": "岩石与土壤",
+  "lesson": "7.比较不同的土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "黏质土渗水快，保水差。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "黏质土渗水慢，保水好。",
+  "unit": "岩石与土壤",
+  "lesson": "7.比较不同的土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "壤土的渗水和保水能力都比较适中。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "壤土渗水和保水都适中。",
+  "unit": "岩石与土壤",
+  "lesson": "7.比较不同的土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "做渗水实验时，水量可以不同，不影响结果。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "渗水实验要控制水量相同。",
+  "unit": "岩石与土壤",
+  "lesson": "7.比较不同的土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "渗水最快、保水最差的土壤是______。",
+  "options": null,
+  "answer": "沙质土",
+  "explanation": "沙质土渗水快，保水差。",
+  "unit": "岩石与土壤",
+  "lesson": "7.比较不同的土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "渗水慢、保水好的土壤是______。",
+  "options": null,
+  "answer": "黏质土",
+  "explanation": "黏质土渗水慢，保水好。",
+  "unit": "岩石与土壤",
+  "lesson": "7.比较不同的土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "做土壤渗水实验时，为什么要控制水量相同？",
+  "options": null,
+  "answer": "控制水量相同，才能公平比较不同土壤的渗水快慢，避免水量不同影响实验结果。",
+  "explanation": "水量相同是渗水实验公平比较的条件。",
+  "unit": "岩石与土壤",
+  "lesson": "7.比较不同的土壤",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列物品中，不是用岩石制作的是（　　）。",
+  "options": [
+   "大理石桌面",
+   "砖墙",
+   "陶瓷碗",
+   "水泥路"
+  ],
+  "answer": "2",
+  "explanation": "陶瓷碗由黏土烧制，不是岩石制品。",
+  "unit": "岩石与土壤",
+  "lesson": "8.岩石、 土壤和我们",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "土壤对植物生长的主要作用是（　　）。",
+  "options": [
+   "提供水分和养分",
+   "提供阳光",
+   "提供空气",
+   "提供温度"
+  ],
+  "answer": "0",
+  "explanation": "土壤能固定植物并提供水分、养分。",
+  "unit": "岩石与土壤",
+  "lesson": "8.岩石、 土壤和我们",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "下列做法中，有利于保护土壤的是（　　）。",
+  "options": [
+   "在坡地上开垦种植",
+   "植树造林",
+   "过度放牧",
+   "随意挖土"
+  ],
+  "answer": "1",
+  "explanation": "植树造林能减少水土流失，保护土壤。",
+  "unit": "岩石与土壤",
+  "lesson": "8.岩石、 土壤和我们",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "choice",
+  "prompt": "乱采岩石、乱挖土壤会（　　）。",
+  "options": [
+   "增加土壤肥力",
+   "破坏环境",
+   "让植物长得更好",
+   "减少水土流失"
+  ],
+  "answer": "1",
+  "explanation": "乱采乱挖会破坏植被和土壤，造成环境破坏。",
+  "unit": "岩石与土壤",
+  "lesson": "8.岩石、 土壤和我们",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "岩石可以用来铺路、建房和做工艺品。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "岩石是重要的建筑材料，也可制作工艺品。",
+  "unit": "岩石与土壤",
+  "lesson": "8.岩石、 土壤和我们",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "土壤是取之不尽的，不需要保护。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "土壤形成缓慢，是宝贵资源，需要保护。",
+  "unit": "岩石与土壤",
+  "lesson": "8.岩石、 土壤和我们",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "植树造林可以防止水土流失。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "植物根系能固定土壤，减少水土流失。",
+  "unit": "岩石与土壤",
+  "lesson": "8.岩石、 土壤和我们",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "judge",
+  "prompt": "节约资源、保护环境只是大人的责任。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "节约资源、保护环境是每个人的责任。",
+  "unit": "岩石与土壤",
+  "lesson": "8.岩石、 土壤和我们",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "土壤是植物生长的______。",
+  "options": null,
+  "answer": "基础",
+  "explanation": "土壤为植物提供水分、养分和固定作用。",
+  "unit": "岩石与土壤",
+  "lesson": "8.岩石、 土壤和我们",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "fill",
+  "prompt": "保护土壤要防止______。",
+  "options": null,
+  "answer": "水土流失",
+  "explanation": "水土流失会带走肥沃的表土，破坏土壤。",
+  "unit": "岩石与土壤",
+  "lesson": "8.岩石、 土壤和我们",
+  "term": "B"
+ },
+ {
+  "grade": 4,
+  "subject": "科学",
+  "type": "short",
+  "prompt": "我们应该怎样保护岩石和土壤资源？请写出两条做法。",
+  "options": null,
+  "answer": "不乱采岩石、不乱挖土壤；植树造林防止水土流失；节约使用岩石和土壤资源。",
+  "explanation": "保护资源要合理利用并防止破坏环境。",
+  "unit": "岩石与土壤",
+  "lesson": "8.岩石、 土壤和我们",
+  "term": "B"
+ }
+]
