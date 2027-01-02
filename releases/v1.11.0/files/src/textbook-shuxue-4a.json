@@ -1,0 +1,4449 @@
+[
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各数中，一个零也不读出来的是（ ）。",
+  "options": [
+   "3040000",
+   "3004000",
+   "3400000",
+   "3000400"
+  ],
+  "answer": "2",
+  "explanation": "每级末尾的0不读，3400000的0都在个级末尾，所以不读。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以内数的认识与数位顺序表",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个七位数的最高位是（ ）。",
+  "options": [
+   "十万位",
+   "百万位",
+   "千万位",
+   "亿位"
+  ],
+  "answer": "1",
+  "explanation": "七位数最高位是百万位，位数与数位要区分。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以内数的认识与数位顺序表",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面说法正确的是（ ）。",
+  "options": [
+   "万位的计数单位是万位",
+   "10个十万是一千万",
+   "数位和计数单位是同一个意思",
+   "千万位的计数单位是千万"
+  ],
+  "answer": "3",
+  "explanation": "千万位上的计数单位是千万，数位和计数单位不同。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以内数的认识与数位顺序表",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "10个一千万是一亿。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "相邻计数单位间的进率是10，10个一千万是一亿。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以内数的认识与数位顺序表",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "读数时，每级中间的0都不读出来。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "每级中间连续几个0只读一个0，不是都不读。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以内数的认识与数位顺序表",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "10个一万是______。",
+  "options": null,
+  "answer": "十万|100000|10万",
+  "explanation": "万和十万是相邻计数单位，进率是10。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以内数的认识与数位顺序表",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "10个一千万是______。",
+  "options": null,
+  "answer": "一亿|亿",
+  "explanation": "千万和亿是相邻计数单位，进率是10。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以内数的认识与数位顺序表",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个数由5个千万、3个万和8个一组成，这个数写作______。",
+  "options": null,
+  "answer": "50030008",
+  "explanation": "从高位写起，哪一位没有单位就写0占位。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以内数的认识与数位顺序表",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：125×8＝______。",
+  "options": null,
+  "answer": "1000",
+  "explanation": "125×8=1000，注意末尾0的个数。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以内数的认识与数位顺序表",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "脱式计算：3600÷40＋25＝______。",
+  "options": null,
+  "answer": "115",
+  "explanation": "先算3600÷40=90，再算90+25=115。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以内数的认识与数位顺序表",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校图书馆有图书350000本，又新买来50000本。现在图书馆一共有多少本图书？",
+  "options": null,
+  "answer": "350000+50000=400000（本），答：现在一共有400000本图书。",
+  "explanation": "把两个数相加，注意相同数位对齐。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以内数的认识与数位顺序表",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一个数有七位，最高位是百万位，百万位上是6，其余各位都是0。这个数是多少？读作什么？",
+  "options": null,
+  "answer": "这个数是6000000，读作六百万。",
+  "explanation": "七位数最高位是百万位，6在百万位上，其余写0。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以内数的认识与数位顺序表",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各数中，读作“三十亿零五百万”的是（　）。",
+  "options": [
+   "3050000000",
+   "3005000000",
+   "3000500000",
+   "3500000000"
+  ],
+  "answer": "1",
+  "explanation": "亿级是30，万级是0500，个级是0000，写作3005000000。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以上数的认识与读写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "关于“8000000000”的读法，正确的是（　）。",
+  "options": [
+   "八十亿",
+   "八百亿",
+   "八十亿零",
+   "八亿"
+  ],
+  "answer": "0",
+  "explanation": "8在十亿位，末尾的0都不读，读作八十亿。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以上数的认识与读写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把“50600000000”省略亿位后面的尾数，约是（　）亿。",
+  "options": [
+   "506",
+   "507",
+   "500",
+   "510"
+  ],
+  "answer": "0",
+  "explanation": "50600000000是整亿数，亿位后全是0，直接改写成506亿。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以上数的认识与读写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "读亿以上的数时，每级末尾的0都不读，中间连续的0只读一个0。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是亿以上数读法中0的读法规则。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以上数的认识与读写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "写“二百亿零三十万”时，万级和个级都要写满四个0。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "万级是0030，个级是0000，万级不能写成四个0。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以上数的认识与读写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：5000000000＋3000000000＝______。",
+  "options": null,
+  "answer": "8000000000|80亿",
+  "explanation": "50亿加30亿等于80亿，即8000000000。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以上数的认识与读写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：9000000000－4000000000＝______。",
+  "options": null,
+  "answer": "5000000000|50亿",
+  "explanation": "90亿减40亿等于50亿，即5000000000。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以上数的认识与读写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：1250000000×4＝______。",
+  "options": null,
+  "answer": "5000000000|50亿",
+  "explanation": "12.5亿乘4等于50亿，即5000000000。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以上数的认识与读写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个数由7个十亿、3个百万和5个千组成，这个数写作______。",
+  "options": null,
+  "answer": "7003005000",
+  "explanation": "十亿位写7，百万位写3，千位写5，其余补0。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以上数的认识与读写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把“40600000000”改写成用“亿”作单位的数是______亿。",
+  "options": null,
+  "answer": "406",
+  "explanation": "40600000000是整亿数，去掉8个0后加“亿”，是406亿。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以上数的认识与读写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "某图书馆有图书1200000000册，平均分给30个分馆，每个分馆分得多少册？",
+  "options": null,
+  "answer": "1200000000÷30=40000000（册），答：每个分馆分得40000000册。",
+  "explanation": "12亿除以30得4千万，即40000000册。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以上数的认识与读写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "我国某年粮食产量约6500000000吨，如果每吨装1车，每车装50吨，大约需要多少车？",
+  "options": null,
+  "answer": "6500000000÷50=130000000（车），答：大约需要130000000车。",
+  "explanation": "65亿除以50得1.3亿，即130000000车。",
+  "unit": "一 万以上数的认识",
+  "lesson": "亿以上数的认识与读写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各数中，与 400000 最接近的数是（　）。",
+  "options": [
+   "399999",
+   "400001",
+   "399990",
+   "400100"
+  ],
+  "answer": "0",
+  "explanation": "399999与400000相差1，差最小所以最接近。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的大小比较与求近似数",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把 386500 四舍五入到万位，得到的近似数是（　）。",
+  "options": [
+   "38万",
+   "39万",
+   "386万",
+   "40万"
+  ],
+  "answer": "1",
+  "explanation": "千位是6，满5向万位进1，约等于39万。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的大小比较与求近似数",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "比较两个数的大小时，位数多的数一定比位数少的数大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "位数多的数最高位更高，所以一定大。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的大小比较与求近似数",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "把 480000 改写成用“万”作单位的数是 48万，这个数的大小没有变化。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "改写只改变计数单位，数的大小不变。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的大小比较与求近似数",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写出得数：60000＋40000＝______。",
+  "options": null,
+  "answer": "100000",
+  "explanation": "6万加4万等于10万，即100000。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的大小比较与求近似数",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写出得数：1亿－3000万＝______。",
+  "options": null,
+  "answer": "7000万|70000000",
+  "explanation": "1亿是10000万，减去3000万得7000万。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的大小比较与求近似数",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：125×80＝______。",
+  "options": null,
+  "answer": "10000",
+  "explanation": "125×8=1000，再添一个0得10000。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的大小比较与求近似数",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把 7090000 改写成用“万”作单位的数是______。",
+  "options": null,
+  "answer": "709万",
+  "explanation": "去掉末尾4个0，改写后加“万”字。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的大小比较与求近似数",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个数四舍五入到万位约是 60万，这个数最大是______。",
+  "options": null,
+  "answer": "604999",
+  "explanation": "千位最大取4，后面各位取9，得604999。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的大小比较与求近似数",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校图书室有故事书 125000 本，科技书 98000 本。故事书比科技书多多少本？",
+  "options": null,
+  "answer": "125000－98000＝27000（本），答：故事书比科技书多27000本。",
+  "explanation": "位数相同，从高位减起，结果27000本。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的大小比较与求近似数",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "某市去年接待游客 386500 人次，四舍五入到万位约是多少万人次？",
+  "options": null,
+  "answer": "386500≈39万，答：约是39万人次。",
+  "explanation": "千位是6，满5进1，约等于39万。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的大小比较与求近似数",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "关于数的产生，下面说法正确的是（　　）。",
+  "options": [
+   "数从古至今一直都有，只是古人不会写",
+   "古人用结绳、刻痕等方法记数，后来才逐渐产生数字",
+   "结绳记数只能记1，不能记其他数",
+   "刻痕记数就是现在的阿拉伯数字"
+  ],
+  "answer": "1",
+  "explanation": "古人用结绳、刻痕等方法记数，后来才逐渐产生数字。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的产生、十进制计数法与计算工具",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "在十进制计数法中，每相邻两个计数单位之间的进率是（　　）。",
+  "options": [
+   "一",
+   "五",
+   "十",
+   "一百"
+  ],
+  "answer": "2",
+  "explanation": "十进制计数法规定相邻两个计数单位之间的进率是十。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的产生、十进制计数法与计算工具",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用算盘表示数时，一颗上珠表示（　　）。",
+  "options": [
+   "1",
+   "2",
+   "5",
+   "10"
+  ],
+  "answer": "2",
+  "explanation": "算盘上珠表示5，下珠表示1。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的产生、十进制计数法与计算工具",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "在算盘上，一颗下珠表示1，一颗上珠表示5。（　　）",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "算盘上珠表示5，下珠表示1，说法正确。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的产生、十进制计数法与计算工具",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "用计算器计算时，按“AC”键可以清除屏幕上显示的数。（　　）",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "AC键是清除键，可以清除显示的数。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的产生、十进制计数法与计算工具",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1个亿里面有______个千万。",
+  "options": null,
+  "answer": "10",
+  "explanation": "亿和千万是相邻计数单位，进率是十。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的产生、十进制计数法与计算工具",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：3200×10＝______。",
+  "options": null,
+  "answer": "32000",
+  "explanation": "3200乘10，在末尾添一个0得32000。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的产生、十进制计数法与计算工具",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：450000÷100＝______。",
+  "options": null,
+  "answer": "4500",
+  "explanation": "除以100，去掉末尾两个0得4500。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的产生、十进制计数法与计算工具",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：356×24＝______。",
+  "options": null,
+  "answer": "8544",
+  "explanation": "356×24＝356×20＋356×4＝7120＋1424＝8544。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的产生、十进制计数法与计算工具",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校图书室有故事书1250本，科技书的本数是故事书的10倍。科技书有多少本？",
+  "options": null,
+  "answer": "1250×10=12500（本），答：科技书有12500本。",
+  "explanation": "求一个数的10倍，用乘法计算。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的产生、十进制计数法与计算工具",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一台计算器售价48元，学校买了25台。一共要付多少元？",
+  "options": null,
+  "answer": "48×25=1200（元），答：一共要付1200元。",
+  "explanation": "单价乘数量等于总价，48×25=1200。",
+  "unit": "一 万以上数的认识",
+  "lesson": "数的产生、十进制计数法与计算工具",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "1亿写作下面哪个数？",
+  "options": [
+   "10000000",
+   "100000000",
+   "1000000000",
+   "10000000000"
+  ],
+  "answer": "1",
+  "explanation": "1亿是9位数，写作100000000。",
+  "unit": "综合与实践",
+  "lesson": "1亿有多大",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "1亿等于多少万？",
+  "options": [
+   "100万",
+   "1000万",
+   "10000万",
+   "100000万"
+  ],
+  "answer": "2",
+  "explanation": "1亿=10000万，末尾有8个0。",
+  "unit": "综合与实践",
+  "lesson": "1亿有多大",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "在数位顺序表中，亿位在哪个数位的左边？",
+  "options": [
+   "万位",
+   "十万位",
+   "百万位",
+   "千万位"
+  ],
+  "answer": "3",
+  "explanation": "从右往左数，亿位紧挨在千万位的左边。",
+  "unit": "综合与实践",
+  "lesson": "1亿有多大",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "1亿是9位数，它的最高位是亿位。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "100000000有9位，最高位是亿位。",
+  "unit": "综合与实践",
+  "lesson": "1亿有多大",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "100张纸约厚1厘米，那么1亿张纸约厚1万米。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "1亿是100的100万倍，1厘米×100万=1万米。",
+  "unit": "综合与实践",
+  "lesson": "1亿有多大",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：100×100000＝______",
+  "options": null,
+  "answer": "10000000",
+  "explanation": "100个十万是一千万，即10000000。",
+  "unit": "综合与实践",
+  "lesson": "1亿有多大",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：1亿－1万＝______万",
+  "options": null,
+  "answer": "9999",
+  "explanation": "1亿=10000万，10000万－1万=9999万。",
+  "unit": "综合与实践",
+  "lesson": "1亿有多大",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1亿秒大约是多少年？约______年多。",
+  "options": null,
+  "answer": "3",
+  "explanation": "1年约31536000秒，1亿秒约3年多。",
+  "unit": "综合与实践",
+  "lesson": "1亿有多大",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "100张纸约厚1厘米，1亿张纸约厚______米。",
+  "options": null,
+  "answer": "10000",
+  "explanation": "1亿张是100张的100万倍，1厘米×100万=1万米。",
+  "unit": "综合与实践",
+  "lesson": "1亿有多大",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明数100粒黄豆约用1分钟。照这样计算，数1亿粒黄豆大约需要多少分钟？合多少天？（1天=1440分钟）",
+  "options": null,
+  "answer": "1亿÷100=1000000（分钟），1000000÷1440≈694（天），答：约需1000000分钟，合694天。",
+  "explanation": "先求1亿里有几个100，再换算成天数。",
+  "unit": "综合与实践",
+  "lesson": "1亿有多大",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一本数学书约厚1厘米，100本这样的书约厚1米。照这样推算，1亿本这样的书摞起来约高多少米？",
+  "options": null,
+  "answer": "1亿÷100=1000000（米），答：约高1000000米。",
+  "explanation": "1亿本里有100万个100本，每100本高1米。",
+  "unit": "综合与实践",
+  "lesson": "1亿有多大",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明在藏宝图上量得宝箱在观测点的北偏东30°方向，距离观测点4厘米。图上1厘米代表实际50米，宝箱实际距离观测点多少米？",
+  "options": [
+   "4米",
+   "50米",
+   "200米",
+   "250米"
+  ],
+  "answer": "2",
+  "explanation": "4×50=200（米），图上距离乘比例尺得实际距离。",
+  "unit": "综合与实践",
+  "lesson": "寻找宝藏",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "描述宝箱的位置时，下面说法最完整的是（　）。",
+  "options": [
+   "宝箱在东北方向",
+   "宝箱在观测点东偏北30°方向200米处",
+   "宝箱在观测点东边",
+   "宝箱在观测点北偏东方向"
+  ],
+  "answer": "1",
+  "explanation": "描述位置要说清方向、角度和距离。",
+  "unit": "综合与实践",
+  "lesson": "寻找宝藏",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "藏宝图上，观测点的正南方画着宝箱，宝箱应在观测点的（　）方向。",
+  "options": [
+   "上方",
+   "下方",
+   "左方",
+   "右方"
+  ],
+  "answer": "1",
+  "explanation": "图上方向是上北下南，正南在下方。",
+  "unit": "综合与实践",
+  "lesson": "寻找宝藏",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "用方向和距离确定位置时，要先确定观测点，再确定方向，最后量出距离。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "确定位置的顺序是先观测点、再方向、最后距离。",
+  "unit": "综合与实践",
+  "lesson": "寻找宝藏",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "在藏宝图上，宝箱在观测点的东偏北40°方向，也可以说宝箱在观测点的北偏东40°方向。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "东偏北40°与北偏东40°方向不同，角度要从不同方向量。",
+  "unit": "综合与实践",
+  "lesson": "寻找宝藏",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：50×6＝______",
+  "options": null,
+  "answer": "300",
+  "explanation": "50×6=300。",
+  "unit": "综合与实践",
+  "lesson": "寻找宝藏",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：120÷4＝______",
+  "options": null,
+  "answer": "30",
+  "explanation": "120÷4=30。",
+  "unit": "综合与实践",
+  "lesson": "寻找宝藏",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "藏宝图上1厘米代表实际80米，图上量得3厘米，实际距离是______米。",
+  "options": null,
+  "answer": "240",
+  "explanation": "3×80=240（米）。",
+  "unit": "综合与实践",
+  "lesson": "寻找宝藏",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "地图上通常按“上北下南、左西右东”确定方向，那么右方是______方。",
+  "options": null,
+  "answer": "东",
+  "explanation": "图上方向左西右东，右方是东方。",
+  "unit": "综合与实践",
+  "lesson": "寻找宝藏",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小红从营地出发寻宝：先向东走200米，再向北走150米到达宝箱处。请按顺序说清小红每段路的方向和距离。",
+  "options": null,
+  "answer": "先向东走200米，再向北走150米，到达宝箱处。",
+  "explanation": "路线描述要按顺序说清每段方向和距离。",
+  "unit": "综合与实践",
+  "lesson": "寻找宝藏",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "藏宝图上1厘米代表实际50米。小刚量得宝箱在观测点东偏北30°方向，图上距离6厘米。宝箱实际距离观测点多少米？",
+  "options": null,
+  "answer": "6×50=300（米），答：宝箱实际距离观测点300米。",
+  "explanation": "图上距离乘比例尺得实际距离。",
+  "unit": "综合与实践",
+  "lesson": "寻找宝藏",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面关于线段、直线和射线的说法，正确的是（　）。",
+  "options": [
+   "线段有两个端点，可以量出长度",
+   "直线有一个端点，可以向一端无限延伸",
+   "射线有两个端点，不能量出长度",
+   "线段没有端点，可以向两端无限延伸"
+  ],
+  "answer": "0",
+  "explanation": "线段有两个端点，可以量出长度；直线没有端点，射线只有一个端点。",
+  "unit": "二 角的度量",
+  "lesson": "线段、直线、射线和角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "从一点引出两条射线所组成的图形是（　）。",
+  "options": [
+   "线段",
+   "直线",
+   "角",
+   "射线"
+  ],
+  "answer": "2",
+  "explanation": "从一点引出两条射线所组成的图形叫做角。",
+  "unit": "二 角的度量",
+  "lesson": "线段、直线、射线和角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "关于角的大小，下面说法正确的是（　）。",
+  "options": [
+   "角的两边越长，角就越大",
+   "角的大小与两边张开程度有关，与边长无关",
+   "角的大小与两边张开程度无关，与边长有关",
+   "角的两边越短，角就越大"
+  ],
+  "answer": "1",
+  "explanation": "角的大小只与两边张开程度有关，与边的长短无关。",
+  "unit": "二 角的度量",
+  "lesson": "线段、直线、射线和角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "直线没有端点，可以向两端无限延伸。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "直线没有端点，可以向两端无限延伸，说法正确。",
+  "unit": "二 角的度量",
+  "lesson": "线段、直线、射线和角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "射线有两个端点，可以量出长度。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "射线只有一个端点，可以向一端无限延伸，不能量出长度。",
+  "unit": "二 角的度量",
+  "lesson": "线段、直线、射线和角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "线段有______个端点，可以量出长度。",
+  "options": null,
+  "answer": "两|2",
+  "explanation": "线段有两个端点，可以量出长度。",
+  "unit": "二 角的度量",
+  "lesson": "线段、直线、射线和角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "从一点引出两条射线所组成的图形叫做______。",
+  "options": null,
+  "answer": "角",
+  "explanation": "从一点引出两条射线所组成的图形是角。",
+  "unit": "二 角的度量",
+  "lesson": "线段、直线、射线和角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用直尺画一条长5厘米的线段，需要标出______个端点。",
+  "options": null,
+  "answer": "两|2",
+  "explanation": "线段有两个端点，画线段时要标出两个端点。",
+  "unit": "二 角的度量",
+  "lesson": "线段、直线、射线和角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：45＋38＝______",
+  "options": null,
+  "answer": "83",
+  "explanation": "45加38等于83。",
+  "unit": "二 角的度量",
+  "lesson": "线段、直线、射线和角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：72－26＝______",
+  "options": null,
+  "answer": "46",
+  "explanation": "72减26等于46。",
+  "unit": "二 角的度量",
+  "lesson": "线段、直线、射线和角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用直尺画了一条长8厘米的线段，小华画了一条长12厘米的线段。小华画的线段比小明画的长多少厘米？",
+  "options": null,
+  "answer": "12－8＝4（厘米），答：小华画的线段比小明画的长4厘米。",
+  "explanation": "用减法计算两条线段的长度差。",
+  "unit": "二 角的度量",
+  "lesson": "线段、直线、射线和角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一个角的两边分别长3厘米和5厘米，另一个角的两边分别长4厘米和6厘米，但第一个角的两边张开得更大。哪个角大？为什么？",
+  "options": null,
+  "answer": "第一个角大，因为角的大小与两边张开程度有关，与边长无关。",
+  "explanation": "角的大小只与两边张开程度有关，与边长无关。",
+  "unit": "二 角的度量",
+  "lesson": "线段、直线、射线和角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用量角器量角时，量角器的中心应该与角的什么重合？",
+  "options": [
+   "角的顶点",
+   "角的一条边",
+   "角的另一条边",
+   "角的内部任意一点"
+  ],
+  "answer": "0",
+  "explanation": "量角器的中心要与角的顶点重合，才能正确量角。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个角的度数是90°，这个角是（　）。",
+  "options": [
+   "锐角",
+   "直角",
+   "钝角",
+   "平角"
+  ],
+  "answer": "1",
+  "explanation": "直角是90°，这是角的分类中的基本知识。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用量角器量角时，角的一条边与量角器的0刻度线重合后，另一条边对着内圈刻度60°，这个角是（　）。",
+  "options": [
+   "60°",
+   "120°",
+   "30°",
+   "180°"
+  ],
+  "answer": "0",
+  "explanation": "另一边对着内圈60°，读数就是60°。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "平角是180°，周角是360°。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "平角180°、周角360°是教材规定。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "用量角器量角时，角的一条边只要和量角器上的任意一条刻度线重合就可以读数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "角的一边必须与0刻度线重合才能正确读数。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直角是______°。",
+  "options": null,
+  "answer": "90",
+  "explanation": "直角是90°。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "平角是______°，周角是______°。",
+  "options": null,
+  "answer": "180|360",
+  "explanation": "平角180°，周角360°。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1周角＝______个平角＝______个直角。",
+  "options": null,
+  "answer": "2|4",
+  "explanation": "360°÷180°=2，360°÷90°=4。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：180°－90°＝______°。",
+  "options": null,
+  "answer": "90",
+  "explanation": "180－90=90。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：360°÷4＝______°。",
+  "options": null,
+  "answer": "90",
+  "explanation": "360÷4=90。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用量角器量一个角，量角器的中心与角的顶点重合，0刻度线与角的一条边重合，另一条边对着内圈刻度75°。这个角是多少度？",
+  "options": null,
+  "answer": "这个角是75°。因为另一边对着内圈75°，所以读数为75°。",
+  "explanation": "读数时看另一边所对刻度，注意内外圈。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一个平角被分成两个角，其中一个角是65°，另一个角是多少度？",
+  "options": null,
+  "answer": "180°－65°=115°，答：另一个角是115°。",
+  "explanation": "平角是180°，用180°减去已知角。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面关于角的说法，正确的是（　）。",
+  "options": [
+   "锐角一定小于90°",
+   "钝角一定大于180°",
+   "直角的两条边成一条直线",
+   "平角的两条边互相重合"
+  ],
+  "answer": "0",
+  "explanation": "锐角小于90°，钝角在90°和180°之间。",
+  "unit": "二 角的度量",
+  "lesson": "角的分类和画角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "关于平角和周角，下列说法正确的是（　）。",
+  "options": [
+   "平角的两条边成一条直线",
+   "周角的两条边成一条直线",
+   "平角比周角大",
+   "周角的两条边互相垂直"
+  ],
+  "answer": "0",
+  "explanation": "平角两边成一条直线，周角两边重合。",
+  "unit": "二 角的度量",
+  "lesson": "角的分类和画角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用量角器画一个75°的角，正确的操作顺序是（　）。",
+  "options": [
+   "先画一条射线，再把量角器中心与射线端点重合，量出75°后画另一条射线",
+   "先画一个点，再直接画出75°的角",
+   "先画一条直线，再在直线上量出75°",
+   "先画两条射线，再量出它们之间的度数"
+  ],
+  "answer": "0",
+  "explanation": "画角要先画射线，再用量角器量出度数画另一边。",
+  "unit": "二 角的度量",
+  "lesson": "角的分类和画角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "1周角＝2平角＝4直角。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "周角360°，平角180°，直角90°，所以相等。",
+  "unit": "二 角的度量",
+  "lesson": "角的分类和画角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "钝角一定比直角大，所以比直角大的角都是钝角。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "平角、周角也比直角大，但它们不是钝角。",
+  "unit": "二 角的度量",
+  "lesson": "角的分类和画角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：180°－90°＝______。",
+  "options": null,
+  "answer": "90°|90度",
+  "explanation": "平角180°减直角90°等于90°。",
+  "unit": "二 角的度量",
+  "lesson": "角的分类和画角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：360°÷4＝______。",
+  "options": null,
+  "answer": "90°|90度",
+  "explanation": "周角360°平均分成4份，每份是90°。",
+  "unit": "二 角的度量",
+  "lesson": "角的分类和画角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1个周角＝______个直角。",
+  "options": null,
+  "answer": "4",
+  "explanation": "周角360°，直角90°，360°÷90°＝4。",
+  "unit": "二 角的度量",
+  "lesson": "角的分类和画角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个角是125°，它是______角。",
+  "options": null,
+  "answer": "钝",
+  "explanation": "125°大于90°且小于180°，是钝角。",
+  "unit": "二 角的度量",
+  "lesson": "角的分类和画角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用一副三角尺拼角，他把一个45°的角和一个30°的角拼在一起（不重叠），拼成的角是多少度？是什么角？",
+  "options": null,
+  "answer": "45°＋30°＝75°，答：拼成的角是75°，是锐角。",
+  "explanation": "75°小于90°，所以是锐角。",
+  "unit": "二 角的度量",
+  "lesson": "角的分类和画角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "钟面上3时整，时针和分针组成的角是多少度？是什么角？",
+  "options": null,
+  "answer": "30°×3＝90°，答：组成的角是90°，是直角。",
+  "explanation": "钟面每大格30°，3大格是90°。",
+  "unit": "二 角的度量",
+  "lesson": "角的分类和画角",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各角中，比直角大的角是（　）。",
+  "options": [
+   "一个角的两边张开得比较小",
+   "一个角的两边张开得比较小，但两边画得长",
+   "一个角的两边张开得比直角的两边更开",
+   "一个角的两边画得比直角的两边长"
+  ],
+  "answer": "2",
+  "explanation": "角的大小看两边张开的程度，与边画多长无关。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量单元整理与练习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用量角器量一个角，角的顶点与量角器中心重合，一条边与0°刻度线重合，另一条边对着内圈刻度130°，这个角是（　）。",
+  "options": [
+   "50°",
+   "130°",
+   "180°",
+   "230°"
+  ],
+  "answer": "1",
+  "explanation": "与0°刻度线重合时，读同一圈刻度，内圈130°就是130°。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量单元整理与练习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用一副三角尺拼角，下面拼出的角中，度数最大的是（　）。",
+  "options": [
+   "30°和45°拼成的角",
+   "60°和45°拼成的角",
+   "90°和30°拼成的角",
+   "90°和60°拼成的角"
+  ],
+  "answer": "3",
+  "explanation": "拼角时度数相加，90°+60°=150°最大。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量单元整理与练习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "判断：比较两个角的大小时，要先统一度量单位。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "比较角的大小要先统一度量单位，才能比较。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量单元整理与练习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "判断：一个角的两条边画得越长，这个角就越大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "角的大小与两边张开的程度有关，与边的长短无关。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量单元整理与练习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：45°＋45°＝______。",
+  "options": null,
+  "answer": "90°",
+  "explanation": "45°加45°等于90°。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量单元整理与练习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个角是直角，它的度数是______。",
+  "options": null,
+  "answer": "90°",
+  "explanation": "直角的度数是90°。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量单元整理与练习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "量角时，角的顶点要与量角器的______重合。",
+  "options": null,
+  "answer": "中心|中心点",
+  "explanation": "量角时角的顶点要与量角器中心重合。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量单元整理与练习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明用三角尺拼角，他把30°的角和45°的角拼在一起，拼成的角是多少度？",
+  "options": null,
+  "answer": "30°+45°=75°，答：拼成的角是75°。",
+  "explanation": "拼角时度数相加，30°+45°=75°。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量单元整理与练习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一个角是直角的一半，这个角是多少度？它是什么角？",
+  "options": null,
+  "answer": "90°÷2=45°，答：这个角是45°，是锐角。",
+  "explanation": "直角90°的一半是45°，小于90°是锐角。",
+  "unit": "二 角的度量",
+  "lesson": "角的度量单元整理与练习",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 236×45 时，用十位上的 4 去乘 236，得到的积的末位应与（　）对齐。",
+  "options": [
+   "个位",
+   "十位",
+   "百位",
+   "千位"
+  ],
+  "answer": "1",
+  "explanation": "十位上的4乘236得到的是多少个十，末位应与十位对齐。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "三位数乘两位数的笔算（含因数中间或末尾有0）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 305×24 时，下面说法正确的是（　）。",
+  "options": [
+   "中间的0不用乘，直接写0",
+   "中间的0也要乘，不能漏乘",
+   "只乘个位，不乘十位",
+   "先把0去掉再计算"
+  ],
+  "answer": "1",
+  "explanation": "因数中间的0也要参与相乘，不能漏乘。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "三位数乘两位数的笔算（含因数中间或末尾有0）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "三位数乘两位数，积的位数是（　）。",
+  "options": [
+   "一定是四位数",
+   "一定是五位数",
+   "可能是四位数，也可能是五位数",
+   "可能是三位数，也可能是四位数"
+  ],
+  "answer": "2",
+  "explanation": "三位数乘两位数，积最少四位数，最多五位数。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "三位数乘两位数的笔算（含因数中间或末尾有0）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算 240×30 时，可以先算 24×3=72，再在积的末尾添上两个0，得 7200。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "因数末尾有0，先算0前面的数，再添上相应个数的0。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "三位数乘两位数的笔算（含因数中间或末尾有0）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "三位数乘两位数，积一定是五位数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "如100×10=1000，积是四位数，不一定都是五位数。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "三位数乘两位数的笔算（含因数中间或末尾有0）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：120×30＝______",
+  "options": null,
+  "answer": "3600",
+  "explanation": "先算12×3=36，再在末尾添两个0。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "三位数乘两位数的笔算（含因数中间或末尾有0）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：205×20＝______",
+  "options": null,
+  "answer": "4100",
+  "explanation": "205×2=410，再在末尾添一个0。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "三位数乘两位数的笔算（含因数中间或末尾有0）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "估算 198×21 时，可以把198看作200，把21看作20，积大约是______。",
+  "options": null,
+  "answer": "4000",
+  "explanation": "200×20=4000，用估算检验笔算结果是否合理。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "三位数乘两位数的笔算（含因数中间或末尾有0）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "计算 408×25 时，用十位上的2去乘408，得到的积是______。",
+  "options": null,
+  "answer": "8160",
+  "explanation": "408×20=8160，十位上的2乘408得816个十。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "三位数乘两位数的笔算（含因数中间或末尾有0）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校买来24箱图书，每箱有125本。一共买来多少本图书？",
+  "options": null,
+  "answer": "125×24=3000（本），答：一共买来3000本图书。",
+  "explanation": "用每箱本数乘箱数，125×24=3000。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "三位数乘两位数的笔算（含因数中间或末尾有0）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一辆客车每小时行驶105千米，从甲地到乙地用了12小时。甲、乙两地相距多少千米？",
+  "options": null,
+  "answer": "105×12=1260（千米），答：甲、乙两地相距1260千米。",
+  "explanation": "速度乘时间等于路程，105×12=1260。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "三位数乘两位数的笔算（含因数中间或末尾有0）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "已知 25×16=400，那么 25×32 的积是（ ）。",
+  "options": [
+   "400",
+   "800",
+   "200",
+   "1600"
+  ],
+  "answer": "1",
+  "explanation": "一个因数25不变，另一个因数16乘2得32，积也乘2。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "积的变化规律",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "已知 48×15=720，那么 48×5 的积是（ ）。",
+  "options": [
+   "240",
+   "720",
+   "1440",
+   "360"
+  ],
+  "answer": "0",
+  "explanation": "一个因数48不变，另一个因数15除以3得5，积也除以3。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "积的变化规律",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "两个因数相乘，一个因数乘4，另一个因数除以2，积（ ）。",
+  "options": [
+   "乘2",
+   "除以2",
+   "乘8",
+   "不变"
+  ],
+  "answer": "0",
+  "explanation": "积先乘4再除以2，相当于乘2。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "积的变化规律",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "一个因数不变，另一个因数乘几，积也乘几。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是积的变化规律，因数不为0时成立。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "积的变化规律",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "两个因数都乘2，积也乘2。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "两个因数都乘2，积应乘4。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "积的变化规律",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "已知 16×25=400，直接写出 16×50=______。",
+  "options": null,
+  "answer": "800",
+  "explanation": "因数16不变，25乘2得50，积也乘2。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "积的变化规律",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "已知 32×40=1280，直接写出 32×20=______。",
+  "options": null,
+  "answer": "640",
+  "explanation": "因数32不变，40除以2得20，积也除以2。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "积的变化规律",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "两个因数相乘，一个因数乘5，另一个因数乘3，积就乘______。",
+  "options": null,
+  "answer": "15",
+  "explanation": "积的变化要分别考虑，5×3=15。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "积的变化规律",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个因数不变，另一个因数扩大到原来的3倍，积就扩大到原来的______倍。",
+  "options": null,
+  "answer": "3",
+  "explanation": "扩大到原来的3倍就是乘3，积也乘3。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "积的变化规律",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每箱苹果重25千克，买16箱共重400千克。如果买32箱，共重多少千克？请用积的变化规律解答。",
+  "options": null,
+  "answer": "32是16的2倍，400×2=800（千克），答：共重800千克。",
+  "explanation": "箱数乘2，每箱质量不变，总质量也乘2。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "积的变化规律",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一辆汽车每小时行80千米，3小时行240千米。照这样计算，6小时行多少千米？",
+  "options": null,
+  "answer": "6是3的2倍，240×2=480（千米），答：6小时行480千米。",
+  "explanation": "速度不变，时间乘2，路程也乘2。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "积的变化规律",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "每本笔记本4元，买6本一共多少元？下面数量关系正确的是（　　）",
+  "options": [
+   "单价÷数量=总价",
+   "单价×数量=总价",
+   "总价×数量=单价",
+   "总价÷数量=总价"
+  ],
+  "answer": "1",
+  "explanation": "每本4元是单价，6本是数量，求总价用单价×数量。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：单价、数量、总价",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "妈妈买3千克苹果用了24元，每千克苹果多少元？求的是（　　）",
+  "options": [
+   "总价",
+   "数量",
+   "单价",
+   "总价和单价"
+  ],
+  "answer": "2",
+  "explanation": "24元是总价，3千克是数量，求每千克多少元是单价。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：单价、数量、总价",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一支钢笔8元，用56元可以买几支？下面列式正确的是（　　）",
+  "options": [
+   "56×8",
+   "56÷8",
+   "8÷56",
+   "56+8"
+  ],
+  "answer": "1",
+  "explanation": "求数量用总价÷单价，即56÷8。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：单价、数量、总价",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "单价×数量=总价，所以总价÷单价=数量。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "由单价×数量=总价可推出总价÷单价=数量。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：单价、数量、总价",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "买5个同样的书包用了150元，每个书包的单价是750元。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "单价=总价÷数量=150÷5=30（元），不是750元。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：单价、数量、总价",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：每支铅笔2元，买7支一共______元。",
+  "options": null,
+  "answer": "14",
+  "explanation": "单价×数量=总价，2×7=14（元）。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：单价、数量、总价",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：买4个同样的杯子用了36元，每个杯子______元。",
+  "options": null,
+  "answer": "9",
+  "explanation": "单价=总价÷数量，36÷4=9（元）。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：单价、数量、总价",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：一箱牛奶48元，买15箱一共______元。",
+  "options": null,
+  "answer": "720",
+  "explanation": "48×15=720（元），用竖式计算得720。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：单价、数量、总价",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "每盒彩笔12元，用60元可以买______盒。",
+  "options": null,
+  "answer": "5",
+  "explanation": "数量=总价÷单价，60÷12=5（盒）。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：单价、数量、总价",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "每千克香蕉6元，买3千克应付______元，这里的“6元”表示______。",
+  "options": null,
+  "answer": "18|单价",
+  "explanation": "6×3=18（元）；每千克6元是单价。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：单价、数量、总价",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校买8个同样的足球，每个足球65元。一共要付多少元？",
+  "options": null,
+  "answer": "65×8=520（元），答：一共要付520元。",
+  "explanation": "已知单价和数量，用单价×数量求总价。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：单价、数量、总价",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "王老师用90元买了6本同样的书，每本书多少元？",
+  "options": null,
+  "answer": "90÷6=15（元），答：每本书15元。",
+  "explanation": "已知总价和数量，用总价÷数量求单价。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：单价、数量、总价",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一辆汽车的速度是80千米/时，读作（　）。",
+  "options": [
+   "80千米每时",
+   "80千米每小时时",
+   "80千米一时",
+   "80千米/小时时"
+  ],
+  "answer": "0",
+  "explanation": "速度单位“千米/时”读作“千米每时”。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：速度、时间、路程",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明每分钟走60米，走了5分钟，一共走了多少米？正确列式是（　）。",
+  "options": [
+   "60÷5",
+   "60×5",
+   "60+5",
+   "5÷60"
+  ],
+  "answer": "1",
+  "explanation": "速度×时间=路程，60×5。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：速度、时间、路程",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "甲、乙两人同时从两地相向而行，甲每分钟走60米，乙每分钟走50米，3分钟后相遇。两地相距（　）米。",
+  "options": [
+   "330",
+   "180",
+   "150",
+   "30"
+  ],
+  "answer": "0",
+  "explanation": "路程和=速度和×时间，(60+50)×3=330。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：速度、时间、路程",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "已知路程和时间，求速度，用路程÷时间。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "路程÷时间=速度，表述正确。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：速度、时间、路程",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "一辆车2小时行120千米，它的速度是120千米/时。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "速度=120÷2=60千米/时，不是120千米/时。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：速度、时间、路程",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：70×8＝______",
+  "options": null,
+  "answer": "560",
+  "explanation": "70×8=560。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：速度、时间、路程",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：360÷6＝______",
+  "options": null,
+  "answer": "60",
+  "explanation": "360÷6=60。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：速度、时间、路程",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一辆汽车3小时行240千米，它的速度是______千米/时。",
+  "options": null,
+  "answer": "80",
+  "explanation": "240÷3=80（千米/时）。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：速度、时间、路程",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "声音在空气中传播的速度约是340米/秒，5秒能传播______米。",
+  "options": null,
+  "answer": "1700",
+  "explanation": "340×5=1700（米）。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：速度、时间、路程",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一辆客车每小时行90千米，从甲地到乙地用了4小时。甲、乙两地相距多少千米？",
+  "options": null,
+  "answer": "90×4=360（千米），答：甲、乙两地相距360千米。",
+  "explanation": "速度×时间=路程。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：速度、时间、路程",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小华和小丽同时从相距600米的两地相向而行，小华每分钟走70米，小丽每分钟走50米。几分钟后两人相遇？",
+  "options": null,
+  "answer": "600÷(70+50)=5（分钟），答：5分钟后两人相遇。",
+  "explanation": "路程和÷速度和=相遇时间。",
+  "unit": "三 多位数乘两位数",
+  "lesson": "常见的数量关系：速度、时间、路程",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "三年级有男生18人，女生16人。求三年级一共有多少人，正确的数量关系是（　）。",
+  "options": [
+   "男生人数－女生人数＝总人数",
+   "男生人数＋女生人数＝总人数",
+   "总人数－男生人数＝女生人数",
+   "男生人数×女生人数＝总人数"
+  ],
+  "answer": "1",
+  "explanation": "男生和女生都是部分数，部分数加部分数等于总数。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型：加法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "图书角有故事书25本，科技书比故事书多8本。求两种书一共有多少本，下面列式正确的是（　）。",
+  "options": [
+   "25＋8",
+   "25－8",
+   "25＋8＋25",
+   "25＋25"
+  ],
+  "answer": "2",
+  "explanation": "先求科技书25＋8，再与故事书25相加求总数。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型：加法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一盒彩笔有12支，用去5支。求还剩多少支，应该用（　）。",
+  "options": [
+   "加法，因为要求总数",
+   "减法，因为已知总数和一个部分数，求另一个部分数",
+   "乘法，因为每盒有12支",
+   "加法，因为用去的要加回来"
+  ],
+  "answer": "1",
+  "explanation": "已知总数和一部分，求另一部分用减法，不能用加法。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型：加法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "“部分数＋部分数＝总数”是加法数量关系的基本形式。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "两个部分数合起来就是总数，这是加法模型的基本关系。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型：加法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "已知总数和其中一个部分数，求另一个部分数时，应该用加法计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "已知总数和一个部分数，求另一个部分数要用减法。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型：加法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：36＋48＝______",
+  "options": null,
+  "answer": "84",
+  "explanation": "个位6＋8＝14，向十位进1，结果是84。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型：加法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：125＋75＝______",
+  "options": null,
+  "answer": "200",
+  "explanation": "125＋75正好凑成200。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型：加法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：356＋289＝______",
+  "options": null,
+  "answer": "645",
+  "explanation": "个位6＋9＝15进1，十位5＋8＋1＝14进1，百位3＋2＋1＝6。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型：加法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "根据“苹果有42个，梨有38个”，补全数量关系式：苹果的个数＋梨的个数＝______",
+  "options": null,
+  "answer": "水果的总个数|总数",
+  "explanation": "苹果和梨都是部分数，合起来是水果的总数。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型：加法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "学校买来跳绳60根，其中长绳24根，短绳有______根。",
+  "options": null,
+  "answer": "36",
+  "explanation": "已知总数和一部分，求另一部分用减法：60－24＝36。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型：加法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明有邮票35张，小红有邮票28张。两人一共有多少张邮票？",
+  "options": null,
+  "answer": "35＋28＝63（张），答：两人一共有63张邮票。",
+  "explanation": "求总数，把两人的邮票张数相加。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型：加法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "停车场原有45辆车，开走了18辆，又开来了27辆。现在停车场有多少辆车？",
+  "options": null,
+  "answer": "45－18＋27＝54（辆），答：现在停车场有54辆车。",
+  "explanation": "先求开走后剩下的，再加上开来的，注意运算顺序。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型：加法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "每盒有12支铅笔，5盒一共有多少支？下面数量关系式正确的是（　）。",
+  "options": [
+   "每盒支数×盒数=总支数",
+   "总支数×盒数=每盒支数",
+   "总支数×每盒支数=盒数",
+   "每盒支数÷盒数=总支数"
+  ],
+  "answer": "0",
+  "explanation": "已知每份数和份数，求总数用乘法：每份数×份数=总数。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "乘法模型：乘法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "图书角有8个书架，每个书架放45本书。求一共有多少本书，正确的列式是（　）。",
+  "options": [
+   "45÷8",
+   "8÷45",
+   "45×8",
+   "45+8"
+  ],
+  "answer": "2",
+  "explanation": "每个书架45本是每份数，8个是份数，求总数用45×8。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "乘法模型：乘法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "每箱牛奶有24盒，一共买了96盒。求买了几箱，正确的列式是（　）。",
+  "options": [
+   "24×96",
+   "96÷24",
+   "96+24",
+   "96-24"
+  ],
+  "answer": "1",
+  "explanation": "已知总数和每份数，求份数用除法：96÷24。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "乘法模型：乘法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "“每份数×份数=总数”是乘法数量关系式，已知每份数和份数可以求总数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "乘法模型的基本数量关系就是每份数×份数=总数。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "乘法模型：乘法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "已知总数和每份数，求份数时可以用乘法计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "求份数要用除法：总数÷每份数=份数，不能用乘法。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "乘法模型：乘法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：25×4＝______",
+  "options": null,
+  "answer": "100",
+  "explanation": "25×4=100，是常用口算。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "乘法模型：乘法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：120×3＝______",
+  "options": null,
+  "answer": "360",
+  "explanation": "120×3=360，先算12×3再添0。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "乘法模型：乘法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "每袋大米重25千克，8袋大米重______千克。",
+  "options": null,
+  "answer": "200",
+  "explanation": "每份数25×份数8=总数200。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "乘法模型：乘法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "每排有15个座位，一共有6排，座位总数是______个。",
+  "options": null,
+  "answer": "90",
+  "explanation": "15×6=90，每份数×份数=总数。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "乘法模型：乘法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校买来6箱矿泉水，每箱24瓶。一共买来多少瓶矿泉水？",
+  "options": null,
+  "answer": "24×6=144（瓶），答：一共买来144瓶矿泉水。",
+  "explanation": "每箱24瓶是每份数，6箱是份数，求总数用乘法。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "乘法模型：乘法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "文具店有48支钢笔，每盒装6支。这些钢笔可以装多少盒？",
+  "options": null,
+  "answer": "48÷6=8（盒），答：可以装8盒。",
+  "explanation": "已知总数48和每份数6，求份数用除法。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "乘法模型：乘法数量关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "学校买来4盒彩笔，每盒12支。求一共有多少支彩笔，用哪种模型最合适？",
+  "options": [
+   "加法模型，因为4和12合起来",
+   "乘法模型，因为求4个12是多少",
+   "加法模型，因为每盒支数相同",
+   "乘法模型，因为4盒和12支是两部分"
+  ],
+  "answer": "1",
+  "explanation": "求4个12是多少，用乘法模型。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型与乘法模型的对比应用",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算5+5+5+5+5+5时，下面哪种方法最简便？",
+  "options": [
+   "5×6",
+   "5+6",
+   "5×5",
+   "6+6+6+6+6"
+  ],
+  "answer": "0",
+  "explanation": "6个5相加可写成5×6，乘法是相同加数相加的简便运算。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型与乘法模型的对比应用",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "每张桌子坐8人，有5张桌子。下面数量关系式正确的是？",
+  "options": [
+   "每张人数＋桌子数＝总人数",
+   "每张人数×桌子数＝总人数",
+   "总人数÷每张人数＝桌子数",
+   "每张人数－桌子数＝总人数"
+  ],
+  "answer": "1",
+  "explanation": "求5个8是多少，用每张人数×桌子数。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型与乘法模型的对比应用",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求几个相同加数的和，可以用乘法计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "乘法是相同加数相加的简便运算。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型与乘法模型的对比应用",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "计算3+3+3+3时，只能写成3+3+3+3，不能写成3×4。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "4个3相加可写成3×4，连加不是唯一方法。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型与乘法模型的对比应用",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：125×8＝______",
+  "options": null,
+  "answer": "1000",
+  "explanation": "125×8=1000，是常用口算。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型与乘法模型的对比应用",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "脱式计算：48×5＋120＝______",
+  "options": null,
+  "answer": "360",
+  "explanation": "先算48×5=240，再算240+120=360。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型与乘法模型的对比应用",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "7个6相加，写成乘法算式是______。",
+  "options": null,
+  "answer": "6×7|7×6",
+  "explanation": "7个6相加可写成6×7或7×6。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型与乘法模型的对比应用",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角有3层书架，每层放25本书，另外还借出18本。图书角原来一共有多少本书？",
+  "options": null,
+  "answer": "25×3=75（本），75+18=93（本），答：原来一共有93本书。",
+  "explanation": "先求3个25是多少，再加上借出的18本。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型与乘法模型的对比应用",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "每盒装6个鸡蛋，妈妈买了4盒，还剩下10个鸡蛋。妈妈一共买了多少个鸡蛋？",
+  "options": null,
+  "answer": "6×4=24（个），24+10=34（个），答：一共买了34个鸡蛋。",
+  "explanation": "先求4盒共多少个，再加上剩下的10个。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "加法模型与乘法模型的对比应用",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "每盒彩笔有12支，5盒彩笔一共有多少支？先写数量关系式，正确的是（　）。",
+  "options": [
+   "每盒支数÷盒数＝总支数",
+   "每盒支数×盒数＝总支数",
+   "总支数÷盒数＝每盒支数",
+   "每盒支数＋盒数＝总支数"
+  ],
+  "answer": "1",
+  "explanation": "求总数用每份数×份数。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "用数量关系解决实际问题",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一本书共96页，小明每天看8页，看完这本书需要多少天？列式正确的是（　）。",
+  "options": [
+   "96×8",
+   "96＋8",
+   "96÷8",
+   "96－8"
+  ],
+  "answer": "2",
+  "explanation": "求份数用总数÷每份数。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "用数量关系解决实际问题",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各题中，列式后必须写单位名称和答语的是（　）。",
+  "options": [
+   "口算：25×4",
+   "判断：0乘任何数都得0",
+   "解决问题：买3个书包一共多少元",
+   "填空：7个8相加是56"
+  ],
+  "answer": "2",
+  "explanation": "解决问题列式后要写单位和答语。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "用数量关系解决实际问题",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求“一共多少”的问题，通常用乘法或加法计算；求“每份多少”的问题，通常用除法计算。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "求总数用乘法或加法，求每份数用除法。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "用数量关系解决实际问题",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "解决问题时，只要算出得数就可以，不需要写单位名称和答语。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "解决问题要写单位名称和答语。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "用数量关系解决实际问题",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：25×4＝______",
+  "options": null,
+  "answer": "100",
+  "explanation": "25×4=100。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "用数量关系解决实际问题",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：360÷9＝______",
+  "options": null,
+  "answer": "40",
+  "explanation": "360÷9=40。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "用数量关系解决实际问题",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "每箱牛奶有24盒，8箱一共有______盒。",
+  "options": null,
+  "answer": "192",
+  "explanation": "24×8=192。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "用数量关系解决实际问题",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把120个苹果平均分给6个班，每班分______个。",
+  "options": null,
+  "answer": "20",
+  "explanation": "120÷6=20。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "用数量关系解决实际问题",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校买来4箱矿泉水，每箱24瓶，每瓶2元。买这些矿泉水一共花了多少元？",
+  "options": null,
+  "answer": "24×4=96（瓶），96×2=192（元），答：一共花了192元。",
+  "explanation": "先求总瓶数，再求总价。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "用数量关系解决实际问题",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角有故事书和科技书共150本，其中故事书有90本。科技书有多少本？如果把科技书平均放在5个书架上，每个书架放多少本？",
+  "options": null,
+  "answer": "150－90=60（本），60÷5=12（本），答：科技书有60本，每个书架放12本。",
+  "explanation": "先求部分数，再求每份数。",
+  "unit": "四 加法模型和乘法模型",
+  "lesson": "用数量关系解决实际问题",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "在同一平面内，两条直线的位置关系有（　）种。",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "无数"
+  ],
+  "answer": "1",
+  "explanation": "同一平面内两条直线只有相交和不相交两种位置关系。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行与垂直",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "关于平行线，下面说法正确的是（　）。",
+  "options": [
+   "平行线间的距离处处相等",
+   "平行线间的距离有长有短",
+   "两条平行线一定在同一个平面内相交",
+   "画平行线时只能用量角器"
+  ],
+  "answer": "0",
+  "explanation": "平行线间的距离处处相等，这是平行线的重要特征。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行与垂直",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "在同一平面内，不相交的两条直线互相平行。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "同一平面内不相交的两条直线互相平行，表述正确。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行与垂直",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "两条线段不相交，它们就一定互相平行。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "线段不相交不一定平行，还要看它们所在直线是否相交。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行与垂直",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "脱式计算：480÷（6×8）＝______",
+  "options": null,
+  "answer": "10",
+  "explanation": "先算括号里的6×8=48，再算480÷48=10。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行与垂直",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：720÷80＝______",
+  "options": null,
+  "answer": "9",
+  "explanation": "720÷80=72÷8=9。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行与垂直",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "两条直线相交成直角时，这两条直线互相______。",
+  "options": null,
+  "answer": "垂直",
+  "explanation": "两条直线相交成直角时互相垂直，交点叫垂足。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行与垂直",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明家到学校有一条笔直的小路，路边有两根电线杆，两根电线杆之间的距离是15米。如果从第一根电线杆到第二根电线杆之间等距离地栽了4棵树（两端不栽），每两棵树之间相距多少米？",
+  "options": null,
+  "answer": "15÷（4+1）=3（米），答：每两棵树之间相距3米。",
+  "explanation": "两端不栽时，间隔数比棵数多1，15÷5=3米。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行与垂直",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一块长方形菜地长20米，宽15米。在菜地四周每隔5米插一面彩旗（四个角都插），一共要插多少面彩旗？",
+  "options": null,
+  "answer": "（20+15）×2=70（米），70÷5=14（面），答：一共要插14面彩旗。",
+  "explanation": "先求长方形周长70米，再除以间隔5米得14面。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行与垂直",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个平行四边形的两组对边分别长6厘米和4厘米，它的周长是（ ）厘米。",
+  "options": [
+   "10",
+   "20",
+   "24",
+   "12"
+  ],
+  "answer": "1",
+  "explanation": "平行四边形对边相等，周长是(6+4)×2=20厘米。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行四边形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "关于平行四边形的高，下面说法正确的是（ ）。",
+  "options": [
+   "平行四边形只有一条高",
+   "画高时不用三角尺也可以",
+   "高与底互相垂直",
+   "高一定比底长"
+  ],
+  "answer": "2",
+  "explanation": "高是从底边上一点向对边作的垂线段，与底垂直。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行四边形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "平行四边形的对角相等。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "平行四边形两组对角分别相等。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行四边形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "平行四边形具有稳定性，不容易变形。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "平行四边形易变形，具有不稳定性。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行四边形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：120÷3＝______",
+  "options": null,
+  "answer": "40",
+  "explanation": "120÷3=40。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行四边形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个平行四边形相邻两条边的长分别是8厘米和5厘米，它的周长是______厘米。",
+  "options": null,
+  "answer": "26",
+  "explanation": "对边相等，周长(8+5)×2=26厘米。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行四边形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "从平行四边形一条边上的一点向对边作垂线，这点和垂足之间的线段叫做平行四边形的______。",
+  "options": null,
+  "answer": "高",
+  "explanation": "这点到垂足间的垂线段就是平行四边形的高。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行四边形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校有一块平行四边形花坛，相邻两边分别长12米和8米。给花坛围一圈护栏，护栏长多少米？",
+  "options": null,
+  "answer": "(12+8)×2=40（米），答：护栏长40米。",
+  "explanation": "对边相等，周长是(12+8)×2=40米。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行四边形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一个平行四边形的一条底是9厘米，对应的高是4厘米。另一条底是6厘米，它对应的高是多少厘米？（提示：平行四边形面积=底×高）",
+  "options": null,
+  "answer": "9×4=36（平方厘米），36÷6=6（厘米），答：对应的高是6厘米。",
+  "explanation": "同一平行四边形面积不变，底×高相等。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "平行四边形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "关于梯形的上底、下底和腰，说法正确的是（　）。",
+  "options": [
+   "梯形中互相平行的一组对边是上底和下底",
+   "梯形中互相平行的一组对边是两条腰",
+   "梯形中不平行的一组对边是上底和下底",
+   "梯形的四条边都互相平行"
+  ],
+  "answer": "0",
+  "explanation": "互相平行的一组对边是上底和下底，另一组对边是腰。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "梯形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个梯形有两个角是直角，这个梯形是（　）。",
+  "options": [
+   "等腰梯形",
+   "直角梯形",
+   "平行四边形",
+   "一般梯形"
+  ],
+  "answer": "1",
+  "explanation": "有两个直角的梯形叫直角梯形。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "梯形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "两腰相等的梯形叫等腰梯形。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是等腰梯形的定义。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "梯形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "梯形的高是连接两条腰的垂直线段。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "梯形的高是两底之间的垂直线段，不是连接两腰。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "梯形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：360÷9＝______",
+  "options": null,
+  "answer": "40",
+  "explanation": "360÷9=40。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "梯形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "只有______组对边平行的四边形叫梯形。",
+  "options": null,
+  "answer": "一|1",
+  "explanation": "梯形只有一组对边平行。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "梯形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "梯形中互相平行的一组对边分别叫______和______。",
+  "options": null,
+  "answer": "上底|下底",
+  "explanation": "互相平行的一组对边是上底和下底。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "梯形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校花坛是梯形，上底长8米，下底长12米，两底之间的高是5米。这个花坛的面积是多少平方米？",
+  "options": null,
+  "answer": "(8+12)×5÷2=50（平方米），答：这个花坛的面积是50平方米。",
+  "explanation": "梯形面积=（上底+下底）×高÷2。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "梯形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一块梯形菜地，上底长6米，下底长10米，高是4米。每平方米收白菜3千克，这块地一共收白菜多少千克？",
+  "options": null,
+  "answer": "(6+10)×4÷2=32（平方米），32×3=96（千克），答：一共收白菜96千克。",
+  "explanation": "先求梯形面积，再乘每平方米产量。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "梯形",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "关于四边形之间的关系，下面说法错误的是（ ）。",
+  "options": [
+   "平行四边形和梯形都属于四边形",
+   "长方形是特殊的平行四边形",
+   "正方形是特殊的长方形",
+   "梯形是特殊的平行四边形"
+  ],
+  "answer": "3",
+  "explanation": "梯形只有一组对边平行，平行四边形两组对边平行，二者不同。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "四边形之间的关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用集合图表示四边形之间的关系，下面说法正确的是（ ）。",
+  "options": [
+   "正方形集合在长方形集合里面",
+   "长方形集合在正方形集合里面",
+   "梯形集合在平行四边形集合里面",
+   "平行四边形集合在梯形集合里面"
+  ],
+  "answer": "0",
+  "explanation": "正方形是特殊的长方形，所以正方形包含在长方形中。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "四边形之间的关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "正方形是特殊的长方形，也是特殊的平行四边形。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "正方形具备长方形和平行四边形的所有特征。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "四边形之间的关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "梯形是特殊的平行四边形。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "梯形只有一组对边平行，不是平行四边形。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "四边形之间的关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "四边形、平行四边形、梯形中，包含关系最广的是______。",
+  "options": null,
+  "answer": "四边形",
+  "explanation": "平行四边形和梯形都属于四边形。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "四边形之间的关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "正方形是特殊的______，也是特殊的平行四边形。",
+  "options": null,
+  "answer": "长方形",
+  "explanation": "正方形四条边相等且四个角是直角，是特殊的长方形。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "四边形之间的关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校花坛是长方形，长8米，宽5米。花坛的周长是多少米？",
+  "options": null,
+  "answer": "（8+5）×2=26（米），答：花坛的周长是26米。",
+  "explanation": "长方形周长=（长+宽）×2。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "四边形之间的关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一块平行四边形菜地，底是12米，高是7米。这块菜地的面积是多少平方米？",
+  "options": null,
+  "answer": "12×7=84（平方米），答：这块菜地的面积是84平方米。",
+  "explanation": "平行四边形面积=底×高。",
+  "unit": "五 平行四边形和梯形",
+  "lesson": "四边形之间的关系",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "观察条形统计图时，纵轴上的刻度应该从（　）开始。",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "10"
+  ],
+  "answer": "0",
+  "explanation": "纵轴刻度从0开始，才能正确表示数量。",
+  "unit": "六 条形统计图",
+  "lesson": "认识条形统计图（1格表示1个单位）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "条形统计图中1格表示1个单位，某类别的条形涂了6格，表示的数量是（　）。",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "60"
+  ],
+  "answer": "1",
+  "explanation": "1格表示1个单位，6格就是6个单位。",
+  "unit": "六 条形统计图",
+  "lesson": "认识条形统计图（1格表示1个单位）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "读条形统计图时，判断条形表示的数量应该（　）。",
+  "options": [
+   "看条形有多宽",
+   "看条形顶端的刻度",
+   "凭眼睛估计高度",
+   "看条形涂了什么颜色"
+  ],
+  "answer": "1",
+  "explanation": "条形高度要与纵轴刻度对齐，看顶端刻度读数。",
+  "unit": "六 条形统计图",
+  "lesson": "认识条形统计图（1格表示1个单位）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "条形统计图中，条形越高，表示的数量越多。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "1格表示1个单位，条形越高格数越多，数量越多。",
+  "unit": "六 条形统计图",
+  "lesson": "认识条形统计图（1格表示1个单位）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "条形统计图的纵轴刻度可以从1开始，不必标0。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "纵轴刻度必须从0开始，起点要标注0。",
+  "unit": "六 条形统计图",
+  "lesson": "认识条形统计图（1格表示1个单位）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：8×7＝______",
+  "options": null,
+  "answer": "56",
+  "explanation": "七八五十六，8×7=56。",
+  "unit": "六 条形统计图",
+  "lesson": "认识条形统计图（1格表示1个单位）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：63÷9＝______",
+  "options": null,
+  "answer": "7",
+  "explanation": "七九六十三，63÷9=7。",
+  "unit": "六 条形统计图",
+  "lesson": "认识条形统计图（1格表示1个单位）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "条形统计图中1格表示1个单位，某类别涂了9格，表示______个单位。",
+  "options": null,
+  "answer": "9",
+  "explanation": "1格表示1个单位，9格就是9个单位。",
+  "unit": "六 条形统计图",
+  "lesson": "认识条形统计图（1格表示1个单位）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "条形统计图的纵轴上，表示数量的刻度起点应标注______。",
+  "options": null,
+  "answer": "0",
+  "explanation": "纵轴刻度从0开始，起点标0。",
+  "unit": "六 条形统计图",
+  "lesson": "认识条形统计图（1格表示1个单位）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "四（1）班同学最喜欢的运动统计如下：跳绳8人，踢球12人，跑步6人。用条形统计图表示时，1格表示1个单位，踢球的条形要涂多少格？踢球比跑步多多少人？",
+  "options": null,
+  "answer": "踢球涂12格；12-6=6（人），答：踢球比跑步多6人。",
+  "explanation": "1格表示1个单位，12人涂12格，再求差。",
+  "unit": "六 条形统计图",
+  "lesson": "认识条形统计图（1格表示1个单位）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明统计了家里一周丢弃的塑料袋数量：周一5个，周二3个，周三7个。用条形统计图表示，1格表示1个单位，周三的条形比周一多涂几格？三天一共丢弃多少个？",
+  "options": null,
+  "answer": "7-5=2（格）；5+3+7=15（个），答：多涂2格，一共15个。",
+  "explanation": "格数差等于数量差，三天数量相加求总数。",
+  "unit": "六 条形统计图",
+  "lesson": "认识条形统计图（1格表示1个单位）",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "四年级四个班参加植树，统计图显示：一班18棵，二班24棵，三班15棵，四班21棵。植树最多的班比最少的班多多少棵？",
+  "options": [
+   "6棵",
+   "9棵",
+   "3棵",
+   "24棵"
+  ],
+  "answer": "1",
+  "explanation": "最多24棵，最少15棵，24-15=9（棵）。",
+  "unit": "六 条形统计图",
+  "lesson": "条形统计图的数据分析与简单比较",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "统计表中“图书角借书情况”为：故事书32本，科技书25本，漫画书40本。下面说法正确的是（ ）。",
+  "options": [
+   "漫画书借得最多，故事书借得最少",
+   "科技书借得最多",
+   "故事书比漫画书多8本",
+   "三种书一共借了97本"
+  ],
+  "answer": "0",
+  "explanation": "40最大、25最小，漫画书最多，科技书最少。",
+  "unit": "六 条形统计图",
+  "lesson": "条形统计图的数据分析与简单比较",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "小明看条形统计图时，把“跳绳”和“踢毽子”两项的数据看反了。他比较两项时最可能出现的问题是（ ）。",
+  "options": [
+   "把两项的总数算多了",
+   "把两项的相差量算错了",
+   "把单位看成了米",
+   "把项目名称写成了班级"
+  ],
+  "answer": "1",
+  "explanation": "数据看反会使较大数与较小数颠倒，相差量算错。",
+  "unit": "六 条形统计图",
+  "lesson": "条形统计图的数据分析与简单比较",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "求两类数量的相差量，用较大数减较小数。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "相差量就是大数减小数的差。",
+  "unit": "六 条形统计图",
+  "lesson": "条形统计图的数据分析与简单比较",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "比较统计图中的数据时，只看条形的高低，不用管项目名称和单位。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "比较时要看清项目名称和单位，不能张冠李戴。",
+  "unit": "六 条形统计图",
+  "lesson": "条形统计图的数据分析与简单比较",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：48-25=______",
+  "options": null,
+  "answer": "23",
+  "explanation": "48减25等于23。",
+  "unit": "六 条形统计图",
+  "lesson": "条形统计图的数据分析与简单比较",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：36+27=______",
+  "options": null,
+  "answer": "63",
+  "explanation": "36加27等于63。",
+  "unit": "六 条形统计图",
+  "lesson": "条形统计图的数据分析与简单比较",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "统计图显示：一班12人，二班18人，三班15人。三个班一共有______人。",
+  "options": null,
+  "answer": "45",
+  "explanation": "12+18+15=45（人）。",
+  "unit": "六 条形统计图",
+  "lesson": "条形统计图的数据分析与简单比较",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "统计表中：苹果28箱，梨35箱。梨比苹果多______箱。",
+  "options": null,
+  "answer": "7",
+  "explanation": "35-28=7（箱）。",
+  "unit": "六 条形统计图",
+  "lesson": "条形统计图的数据分析与简单比较",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校图书角一周借书情况：故事书35本，科技书28本，漫画书42本。漫画书比科技书多借多少本？三种书一共借了多少本？",
+  "options": null,
+  "answer": "42-28=14（本），答：漫画书比科技书多借14本。35+28+42=105（本），答：三种书一共借了105本。",
+  "explanation": "先求相差量，再把三类数量相加求总数。",
+  "unit": "六 条形统计图",
+  "lesson": "条形统计图的数据分析与简单比较",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "四（1）班同学最喜欢的运动统计：跳绳16人，踢毽子9人，跑步12人。喜欢跳绳的比喜欢踢毽子的多多少人？你还能提出一个数学问题并解答吗？",
+  "options": null,
+  "answer": "16-9=7（人），答：多7人。问题：喜欢跑步的比喜欢踢毽子的多多少人？12-9=3（人），答：多3人。",
+  "explanation": "用较大数减较小数求相差量，再根据数据提问解答。",
+  "unit": "六 条形统计图",
+  "lesson": "条形统计图的数据分析与简单比较",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个条形统计图的纵轴上，从0到2之间只有1格，那么1格表示（　）。",
+  "options": [
+   "1个单位",
+   "2个单位",
+   "4个单位",
+   "5个单位"
+  ],
+  "answer": "1",
+  "explanation": "相邻刻度0和2相差2，1格表示2个单位。",
+  "unit": "六 条形统计图",
+  "lesson": "1格表示多个单位的条形统计图",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "条形统计图中，1格表示5个单位。某直条正好占3格，它表示的数量是（　）。",
+  "options": [
+   "3",
+   "5",
+   "8",
+   "15"
+  ],
+  "answer": "3",
+  "explanation": "用格数乘每格代表数：3×5=15。",
+  "unit": "六 条形统计图",
+  "lesson": "1格表示多个单位的条形统计图",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "要统计四年级各班图书角的图书数量，最多的班有48本。纵轴每格表示（　）比较合适。",
+  "options": [
+   "1本",
+   "2本",
+   "10本",
+   "100本"
+  ],
+  "answer": "2",
+  "explanation": "数据较大，每格10本，48本约5格，画起来合适。",
+  "unit": "六 条形统计图",
+  "lesson": "1格表示多个单位的条形统计图",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "条形统计图的纵轴刻度必须按等距递增，不能跳格乱标。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "纵轴刻度要等距递增，否则读图会出错。",
+  "unit": "六 条形统计图",
+  "lesson": "1格表示多个单位的条形统计图",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "1格表示5个单位时，半格表示2个单位。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "半格是5÷2=2.5个单位，不是2个单位。",
+  "unit": "六 条形统计图",
+  "lesson": "1格表示多个单位的条形统计图",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：1格表示2个单位，4格表示______个单位。",
+  "options": null,
+  "answer": "8",
+  "explanation": "4×2=8，用格数乘每格代表数。",
+  "unit": "六 条形统计图",
+  "lesson": "1格表示多个单位的条形统计图",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：1格表示10个单位，7格表示______个单位。",
+  "options": null,
+  "answer": "70",
+  "explanation": "7×10=70，格数乘每格代表数。",
+  "unit": "六 条形统计图",
+  "lesson": "1格表示多个单位的条形统计图",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：125×6＝______",
+  "options": null,
+  "answer": "750",
+  "explanation": "125×6=750，竖式计算注意进位。",
+  "unit": "六 条形统计图",
+  "lesson": "1格表示多个单位的条形统计图",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "纵轴上相邻两个刻度分别是20和30，1格表示______个单位。",
+  "options": null,
+  "answer": "10",
+  "explanation": "相邻刻度差30-20=10，即每格10个单位。",
+  "unit": "六 条形统计图",
+  "lesson": "1格表示多个单位的条形统计图",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "1格表示5个单位，某直条占2格半，它表示______个单位。",
+  "options": null,
+  "answer": "12.5|12个半",
+  "explanation": "2格是10，半格是2.5，共12.5个单位。",
+  "unit": "六 条形统计图",
+  "lesson": "1格表示多个单位的条形统计图",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校统计各年级参加跳绳比赛的人数，1格表示5人。三年级直条占4格，四年级直条占6格。三、四年级一共有多少人参加？",
+  "options": null,
+  "answer": "三年级4×5=20（人），四年级6×5=30（人），20+30=50（人）。答：一共有50人参加。",
+  "explanation": "先分别用格数乘5求人数，再相加。",
+  "unit": "六 条形统计图",
+  "lesson": "1格表示多个单位的条形统计图",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书角统计一周借书情况，1格表示10本。星期一占3格，星期二占5格。星期二比星期一多借多少本？",
+  "options": null,
+  "answer": "星期二5×10=50（本），星期一3×10=30（本），50-30=20（本）。答：多借20本。",
+  "explanation": "分别求出两天借书本数，再求差。",
+  "unit": "六 条形统计图",
+  "lesson": "1格表示多个单位的条形统计图",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用画“正”字的方法记录数据，一个“正”字表示5个数据。记录“跳绳”的人数时画了3个“正”字，再画了2笔，跳绳的一共有多少人？",
+  "options": [
+   "15人",
+   "16人",
+   "17人",
+   "18人"
+  ],
+  "answer": "2",
+  "explanation": "3个“正”字是15人，再加2笔是2人，共17人。",
+  "unit": "六 条形统计图",
+  "lesson": "数据的收集整理与条形统计图的绘制",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "绘制条形统计图时，如果数据最大是48，最小是6，纵轴每格表示多少比较合适？",
+  "options": [
+   "每格表示1",
+   "每格表示5",
+   "每格表示10",
+   "每格表示50"
+  ],
+  "answer": "2",
+  "explanation": "数据在6到48之间，每格表示10，纵轴格数适中，便于绘制。",
+  "unit": "六 条形统计图",
+  "lesson": "数据的收集整理与条形统计图的绘制",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "关于条形统计图，下面说法正确的是（　）。",
+  "options": [
+   "条形越宽，表示的数量越多",
+   "条形的高度表示数量的多少",
+   "相邻两个条形之间可以不留间隔",
+   "纵轴每格只能表示1"
+  ],
+  "answer": "1",
+  "explanation": "条形统计图中条形的高度表示数量多少，宽度应一致。",
+  "unit": "六 条形统计图",
+  "lesson": "数据的收集整理与条形统计图的绘制",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "条形统计图中，每个条形的宽度要一致，相邻条形之间的间隔要均匀。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "条形宽度一致、间隔均匀是绘制条形统计图的基本要求。",
+  "unit": "六 条形统计图",
+  "lesson": "数据的收集整理与条形统计图的绘制",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "用画“正”字记录数据时，一个“正”字表示10个数据。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "一个“正”字有5笔，表示5个数据，不是10个。",
+  "unit": "六 条形统计图",
+  "lesson": "数据的收集整理与条形统计图的绘制",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用画“正”字的方法记录：4个“正”字表示______个数据。",
+  "options": null,
+  "answer": "20",
+  "explanation": "一个“正”字表示5个数据，4×5=20。",
+  "unit": "六 条形统计图",
+  "lesson": "数据的收集整理与条形统计图的绘制",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "四（1）班同学最喜欢的运动项目统计如下：跳绳12人，踢毽子8人，打篮球16人，跑步6人。喜欢打篮球的比喜欢跑步的多多少人？",
+  "options": null,
+  "answer": "16-6=10（人），答：喜欢打篮球的比喜欢跑步的多10人。",
+  "explanation": "用打篮球人数减去跑步人数，16-6=10。",
+  "unit": "六 条形统计图",
+  "lesson": "数据的收集整理与条形统计图的绘制",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校图书角一周借出图书情况：周一15本，周二20本，周三18本，周四25本，周五22本。这一周一共借出多少本图书？",
+  "options": null,
+  "answer": "15+20+18+25+22=100（本），答：这一周一共借出100本图书。",
+  "explanation": "把五天的借书本数相加，15+20+18+25+22=100。",
+  "unit": "六 条形统计图",
+  "lesson": "数据的收集整理与条形统计图的绘制",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各数中，最接近1亿的数是（　）。",
+  "options": [
+   "99999999",
+   "100000001",
+   "99990000",
+   "100010000"
+  ],
+  "answer": "0",
+  "explanation": "99999999与1亿相差1，是四个数中相差最小的。",
+  "unit": "七 复习与关联",
+  "lesson": "大数的认识与数的读写、改写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "把3060000改写成用“万”作单位的数是（　）。",
+  "options": [
+   "306万",
+   "3060万",
+   "30万",
+   "306000万"
+  ],
+  "answer": "0",
+  "explanation": "去掉末尾4个0，写上“万”，得306万。",
+  "unit": "七 复习与关联",
+  "lesson": "大数的认识与数的读写、改写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "读数时，每级末尾的0都不读出来。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "分级后每级末尾的0不读，这是读数规则。",
+  "unit": "七 复习与关联",
+  "lesson": "大数的认识与数的读写、改写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "比较两个数的大小，位数多的数一定比位数少的数小。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "位数多的数一定比位数少的数大。",
+  "unit": "七 复习与关联",
+  "lesson": "大数的认识与数的读写、改写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：40000×5＝______。",
+  "options": null,
+  "answer": "200000",
+  "explanation": "4万乘5等于20万，即200000。",
+  "unit": "七 复习与关联",
+  "lesson": "大数的认识与数的读写、改写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：720000÷9＝______。",
+  "options": null,
+  "answer": "80000",
+  "explanation": "72万除以9等于8万，即80000。",
+  "unit": "七 复习与关联",
+  "lesson": "大数的认识与数的读写、改写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个数由5个亿、3个万和8个一组成，这个数写作______。",
+  "options": null,
+  "answer": "500030008",
+  "explanation": "亿位写5，万位写3，个位写8，其余位补0。",
+  "unit": "七 复习与关联",
+  "lesson": "大数的认识与数的读写、改写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "把987654000四舍五入到亿位，约是______亿。",
+  "options": null,
+  "answer": "10",
+  "explanation": "看千万位是8，向亿位进1，9亿约成10亿。",
+  "unit": "七 复习与关联",
+  "lesson": "大数的认识与数的读写、改写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校图书馆有图书320000册，平均分给8个年级，每个年级分得多少册？",
+  "options": null,
+  "answer": "320000÷8=40000（册），答：每个年级分得40000册。",
+  "explanation": "用总数除以年级数，32万÷8=4万。",
+  "unit": "七 复习与关联",
+  "lesson": "大数的认识与数的读写、改写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一台电脑售价4500元，学校买20台共需多少元？把结果改写成用“万”作单位的数。",
+  "options": null,
+  "answer": "4500×20=90000（元），90000元=9万元，答：共需9万元。",
+  "explanation": "先算总价，再去掉末尾4个0写成9万。",
+  "unit": "七 复习与关联",
+  "lesson": "大数的认识与数的读写、改写",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "1公顷等于多少平方米？",
+  "options": [
+   "100平方米",
+   "1000平方米",
+   "10000平方米",
+   "100000平方米"
+  ],
+  "answer": "2",
+  "explanation": "1公顷=10000平方米，进率是10000。",
+  "unit": "七 复习与关联",
+  "lesson": "公顷与平方千米、角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用放大镜看一个30°的角，看到的角是（　）。",
+  "options": [
+   "30°",
+   "60°",
+   "90°",
+   "比30°大"
+  ],
+  "answer": "0",
+  "explanation": "角的大小与边的长短无关，放大镜不改变角的度数。",
+  "unit": "七 复习与关联",
+  "lesson": "公顷与平方千米、角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "下面各角中，是钝角的是（　）。",
+  "options": [
+   "45°",
+   "90°",
+   "120°",
+   "180°"
+  ],
+  "answer": "2",
+  "explanation": "钝角大于90°且小于180°，120°符合。",
+  "unit": "七 复习与关联",
+  "lesson": "公顷与平方千米、角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "1平方千米=100公顷。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "1平方千米=100公顷，进率正确。",
+  "unit": "七 复习与关联",
+  "lesson": "公顷与平方千米、角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "角的两条边画得越长，这个角就越大。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "角的大小只与张口大小有关，与边的长短无关。",
+  "unit": "七 复习与关联",
+  "lesson": "公顷与平方千米、角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：3公顷=______平方米",
+  "options": null,
+  "answer": "30000",
+  "explanation": "大化小乘进率，3×10000=30000。",
+  "unit": "七 复习与关联",
+  "lesson": "公顷与平方千米、角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：500公顷=______平方千米",
+  "options": null,
+  "answer": "5",
+  "explanation": "小化大除进率，500÷100=5。",
+  "unit": "七 复习与关联",
+  "lesson": "公顷与平方千米、角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "用竖式计算：125×24＝______",
+  "options": null,
+  "answer": "3000",
+  "explanation": "125×24=125×20+125×4=2500+500=3000。",
+  "unit": "七 复习与关联",
+  "lesson": "公顷与平方千米、角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个平角是______度。",
+  "options": null,
+  "answer": "180",
+  "explanation": "平角的两条边成一条直线，度数是180°。",
+  "unit": "七 复习与关联",
+  "lesson": "公顷与平方千米、角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "量角时，量角器的中心要与角的______重合。",
+  "options": null,
+  "answer": "顶点",
+  "explanation": "量角器量角要做到中心对顶点。",
+  "unit": "七 复习与关联",
+  "lesson": "公顷与平方千米、角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一块长方形菜地长200米，宽150米。这块菜地的面积是多少平方米？合多少公顷？",
+  "options": null,
+  "answer": "200×150=30000（平方米），30000平方米=3公顷。答：面积是30000平方米，合3公顷。",
+  "explanation": "先求长方形面积，再按1公顷=10000平方米换算。",
+  "unit": "七 复习与关联",
+  "lesson": "公顷与平方千米、角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "小明量一个角时，量角器的中心没有对准角的顶点，量出的度数是50°。这个角的实际度数可能比50°大还是小？请说明理由。",
+  "options": null,
+  "answer": "可能比50°大，也可能比50°小。因为中心没有对准顶点，量角器刻度线没有正确对应角的两边，读数不准确。",
+  "explanation": "量角必须中心对顶点、0刻度线对一边，否则读数不准。",
+  "unit": "七 复习与关联",
+  "lesson": "公顷与平方千米、角的度量",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 356×24 时，用十位上的 2 去乘 356，得到的积的末位应与哪一位对齐？",
+  "options": [
+   "个位",
+   "十位",
+   "百位",
+   "千位"
+  ],
+  "answer": "1",
+  "explanation": "用十位上的数去乘，积的末位要与十位对齐。",
+  "unit": "七 复习与关联",
+  "lesson": "三位数乘两位数与除数是两位数的除法",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "计算 240×30 时，下面哪种算法正确？",
+  "options": [
+   "24×3=72，再在末尾添1个0",
+   "24×3=72，再在末尾添2个0",
+   "240×3=720，再添1个0",
+   "24×30=720，再添1个0"
+  ],
+  "answer": "1",
+  "explanation": "先算0前面的数24×3=72，两个因数末尾共有2个0。",
+  "unit": "七 复习与关联",
+  "lesson": "三位数乘两位数与除数是两位数的除法",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "用“四舍五入”法把除数看作整十数试商，如果商大了，应该怎样调整？",
+  "options": [
+   "把商调大",
+   "把商调小",
+   "把除数调大",
+   "把被除数调大"
+  ],
+  "answer": "1",
+  "explanation": "试商后商大了，要把商调小再乘。",
+  "unit": "七 复习与关联",
+  "lesson": "三位数乘两位数与除数是两位数的除法",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "一个因数不变，另一个因数乘 5，积也乘 5。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "这是积的变化规律，表述正确。",
+  "unit": "七 复习与关联",
+  "lesson": "三位数乘两位数与除数是两位数的除法",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "被除数和除数同时乘或除以同一个数，商一定不变。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "必须同时乘或除以相同的数，且这个数不能是0。",
+  "unit": "七 复习与关联",
+  "lesson": "三位数乘两位数与除数是两位数的除法",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：120×40＝______",
+  "options": null,
+  "answer": "4800",
+  "explanation": "先算12×4=48，再在末尾添2个0。",
+  "unit": "七 复习与关联",
+  "lesson": "三位数乘两位数与除数是两位数的除法",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "直接写得数：360÷40＝______",
+  "options": null,
+  "answer": "9",
+  "explanation": "36÷4=9，被除数和除数同时除以10，商不变。",
+  "unit": "七 复习与关联",
+  "lesson": "三位数乘两位数与除数是两位数的除法",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个因数不变，另一个因数乘 3，积就乘______。",
+  "options": null,
+  "answer": "3",
+  "explanation": "积的变化规律：一个因数不变，另一个因数乘几，积就乘几。",
+  "unit": "七 复习与关联",
+  "lesson": "三位数乘两位数与除数是两位数的除法",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "在有余数的除法中，验算时用商×除数+______＝被除数。",
+  "options": null,
+  "answer": "余数",
+  "explanation": "有余数除法的验算方法是商×除数+余数=被除数。",
+  "unit": "七 复习与关联",
+  "lesson": "三位数乘两位数与除数是两位数的除法",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "学校买来 24 箱矿泉水，每箱 36 瓶。一共买来多少瓶？",
+  "options": null,
+  "answer": "36×24=864（瓶），答：一共买来864瓶。",
+  "explanation": "用每箱瓶数乘箱数，36×24=864。",
+  "unit": "七 复习与关联",
+  "lesson": "三位数乘两位数与除数是两位数的除法",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "图书室有 480 本书，平均放在 32 个书架上，每个书架放多少本？",
+  "options": null,
+  "answer": "480÷32=15（本），答：每个书架放15本。",
+  "explanation": "把480平均分成32份，480÷32=15。",
+  "unit": "七 复习与关联",
+  "lesson": "三位数乘两位数与除数是两位数的除法",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "一个平行四边形，相邻两条边的长分别是6厘米和4厘米，它的周长是（ ）厘米。",
+  "options": [
+   "10",
+   "14",
+   "20",
+   "24"
+  ],
+  "answer": "2",
+  "explanation": "平行四边形对边相等，周长是(6+4)×2=20厘米。",
+  "unit": "七 复习与关联",
+  "lesson": "平行四边形和梯形、条形统计图与优化",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "choice",
+  "prompt": "条形统计图中1格表示5人，某直条画了4格，表示（ ）人。",
+  "options": [
+   "4",
+   "5",
+   "9",
+   "20"
+  ],
+  "answer": "3",
+  "explanation": "1格表示5人，4格就是5×4=20人。",
+  "unit": "七 复习与关联",
+  "lesson": "平行四边形和梯形、条形统计图与优化",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "从直线外一点到这条直线所画的线段中，垂直线段最短。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "点到直线的距离就是垂直线段的长度，它最短。",
+  "unit": "七 复习与关联",
+  "lesson": "平行四边形和梯形、条形统计图与优化",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "judge",
+  "prompt": "梯形只有一组对边平行，所以梯形的两腰一定相等。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "梯形两腰不一定相等，只有等腰梯形两腰才相等。",
+  "unit": "七 复习与关联",
+  "lesson": "平行四边形和梯形、条形统计图与优化",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "口算：480÷8＝______",
+  "options": null,
+  "answer": "60",
+  "explanation": "48÷8=6，所以480÷8=60。",
+  "unit": "七 复习与关联",
+  "lesson": "平行四边形和梯形、条形统计图与优化",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "脱式计算：720÷(15－6)＝______",
+  "options": null,
+  "answer": "80",
+  "explanation": "先算括号里15－6=9，再算720÷9=80。",
+  "unit": "七 复习与关联",
+  "lesson": "平行四边形和梯形、条形统计图与优化",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "fill",
+  "prompt": "一个梯形，上底3厘米，下底7厘米，两腰分别是4厘米和5厘米，它的周长是______厘米。",
+  "options": null,
+  "answer": "19",
+  "explanation": "周长=3+7+4+5=19厘米。",
+  "unit": "七 复习与关联",
+  "lesson": "平行四边形和梯形、条形统计图与优化",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "妈妈要沏茶：洗水壶1分钟，接水1分钟，烧水8分钟，洗茶杯2分钟，找茶叶1分钟，沏茶1分钟。怎样安排最省时间？最少需要多少分钟？",
+  "options": null,
+  "answer": "洗水壶1分→接水1分→烧水8分（同时洗茶杯2分、找茶叶1分）→沏茶1分，1+1+8+1=11（分），答：最少需要11分钟。",
+  "explanation": "烧水时同时做洗茶杯、找茶叶，节省3分钟。",
+  "unit": "七 复习与关联",
+  "lesson": "平行四边形和梯形、条形统计图与优化",
+  "term": "A"
+ },
+ {
+  "grade": 4,
+  "subject": "数学",
+  "type": "short",
+  "prompt": "一个平底锅每次最多烙2张饼，每张饼两面都要烙，每面3分钟。烙3张饼最少需要多少分钟？",
+  "options": null,
+  "answer": "先烙第1、2张的正面3分，再烙第1张反面和第3张正面3分，最后烙第2、3张反面3分，3×3=9（分），答：最少需要9分钟。",
+  "explanation": "3张饼交替烙，共需3次，每次3分钟，共9分钟。",
+  "unit": "七 复习与关联",
+  "lesson": "平行四边形和梯形、条形统计图与优化",
+  "term": "A"
+ }
+]
