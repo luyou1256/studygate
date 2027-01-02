@@ -49,8 +49,8 @@
    "repo": "releases/v1.10.0/files/scripts/analyze-taxonomy.js"
   },
   "scripts/build-taxonomy-seed.js": {
-   "sha256": "7d16bbbc29e9ab0979447a221c6e6f2411ef4823e5e5d04bf5cf95ec9bbfe833",
-   "size": 4850,
+   "sha256": "165edf70741b13af9d5c678249ff5297940738b412b4bd76436dbc9df64cebe7",
+   "size": 4849,
    "repo": "releases/v1.10.0/files/scripts/build-taxonomy-seed.js"
   },
   "scripts/check-pages.js": {
@@ -59,8 +59,8 @@
    "repo": "releases/v1.10.0/files/scripts/check-pages.js"
   },
   "scripts/clean-mulan-math.js": {
-   "sha256": "727fcb8eeab6fb2f9a5ceb9efa037e06aa8a9585affda0147fc9e5fd3970ec79",
-   "size": 5180,
+   "sha256": "d2b9256ecd26a38ec0a55acd7e3fdabcbc0b9d8b2f0643b694e2b02ca725c9fa",
+   "size": 5048,
    "repo": "releases/v1.10.0/files/scripts/clean-mulan-math.js"
   },
   "scripts/doctor.ps1": {
@@ -74,23 +74,23 @@
    "repo": "releases/v1.10.0/files/scripts/enrich-textbook-outlines.js"
   },
   "scripts/extract-mulan-math.py": {
-   "sha256": "247bd219df1d9180497f4f405f965724c85663566d7b3608ef7e27273ad234d9",
-   "size": 16072,
+   "sha256": "3cb03cac4738bc563d3ffe8a1b040468598a43b11d14b7067a11fda475a7489a",
+   "size": 15651,
    "repo": "releases/v1.10.0/files/scripts/extract-mulan-math.py"
   },
   "scripts/fetch-textbook-outlines.js": {
-   "sha256": "7f28ce1097e6b2b07ca30c57cc654a3d6918b8d60bc11787bdadf0dd8cbd855d",
-   "size": 8971,
+   "sha256": "2abf3b578029870a7165aad28d9e288470a006d5f6b6166a5a0fbfba490e7fb8",
+   "size": 8794,
    "repo": "releases/v1.10.0/files/scripts/fetch-textbook-outlines.js"
   },
   "scripts/gen-math-figures.js": {
-   "sha256": "2aa968f0992e386387572c7cad2fd974a86fce22b46d11f2ffb5fa65add965c4",
-   "size": 35303,
+   "sha256": "24fa2e170ac054d98db8d79f7f1a87ade0ac38bd6cce465944fc358949ea65d1",
+   "size": 34730,
    "repo": "releases/v1.10.0/files/scripts/gen-math-figures.js"
   },
   "scripts/gen-math-special.js": {
-   "sha256": "f5cdee627bf62f90c6e6b65c624d6467e1e6f5808e6244bac1d1d8b2c8d0f4a8",
-   "size": 9761,
+   "sha256": "31e1c2482b5df780605c0fc7cff8b78e04cf023b8603bdeb9623960b44dd3f91",
+   "size": 9599,
    "repo": "releases/v1.10.0/files/scripts/gen-math-special.js"
   },
   "scripts/gen-subject-figures.js": {
@@ -99,8 +99,8 @@
    "repo": "releases/v1.10.0/files/scripts/gen-subject-figures.js"
   },
   "scripts/gen-textbook-bank.js": {
-   "sha256": "9478bb36a0cea6b6b36c4a7b1c5fce8804716973f3e7121b872ed0782ed874b8",
-   "size": 16846,
+   "sha256": "81022c6ae6f9e9736a830383ff584dd45a509c82bbd572e27975ba51e4811012",
+   "size": 16547,
    "repo": "releases/v1.10.0/files/scripts/gen-textbook-bank.js"
   },
   "scripts/harden.ps1": {
@@ -119,8 +119,8 @@
    "repo": "releases/v1.10.0/files/scripts/import-essays.js"
   },
   "scripts/import-mulan-math.js": {
-   "sha256": "273106130e54e540c68ca76aff1746fdb7a2ccf704a823c22f07f0033da891e0",
-   "size": 3116,
+   "sha256": "dbfd17ff513dc8a7345e158a9a8830fed27f9cc40ffcf4f3a9c7d0ccf0396d87",
+   "size": 3041,
    "repo": "releases/v1.10.0/files/scripts/import-mulan-math.js"
   },
   "scripts/import-taxonomy.js": {
@@ -149,8 +149,8 @@
    "repo": "releases/v1.10.0/files/scripts/list-windows.ps1"
   },
   "scripts/math-special-outline.json": {
-   "sha256": "69865435b661350d52159f9f9c8296d085b9765b2d77c17799f920f2813bb74d",
-   "size": 8667,
+   "sha256": "ddce4f5088b5619b58c71a3fead6b989747271e7bdcdd46890e69528afea8190",
+   "size": 8631,
    "repo": "releases/v1.10.0/files/scripts/math-special-outline.json"
   },
   "scripts/public-shortcuts.ps1": {
@@ -939,8 +939,8 @@
    "repo": "releases/v1.10.0/files/src/warn.js"
   },
   "安装与验证指南.md": {
-   "sha256": "0cb2a93281e31eed38dab61f3e910713a2994c9e5560685a5cb3316bbc05f3c8",
-   "size": 18360,
+   "sha256": "ad73699a262e39f6a7efeaa72c3ea016b94b0f57bf5d8c6d2c78c4fe314f02e5",
+   "size": 17971,
    "repo": "releases/v1.10.0/files/安装与验证指南.md"
   }
  },
