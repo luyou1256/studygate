@@ -1,0 +1,254 @@
+{
+ "subject": "英语",
+ "grade": 3,
+ "term": "B",
+ "book": "小学三年级下册",
+ "edition": "人教PEP版 2025春版",
+ "source": "dzkbw.com/books/rjb/yingyu/pep3x_2025/",
+ "units": [
+  {
+   "title": "Unit 1 Meeting new people",
+   "lessons": [
+    {
+     "title": "Part A How do we greet new people?",
+     "points": [
+      "Hi/Hello 用于熟人、新朋友都可",
+      "Good morning 用于上午见面问候",
+      "Good afternoon 用于下午见面问候",
+      "介绍自己用 I'm + 名字，不用 My name is 也可",
+      "问对方名字用 What's your name?",
+      "Nice to meet you. 回答 Nice to meet you, too."
+     ]
+    },
+    {
+     "title": "Part B How can we be polite?",
+     "points": [
+      "请别人帮忙说 Please，别忘加在句末",
+      "别人帮忙后说 Thank you. 回答 You're welcome.",
+      "打扰别人先说 Excuse me.",
+      "道歉说 I'm sorry.，回答 That's OK.",
+      "告别说 Goodbye./Bye.，不说 Good night",
+      "称呼老师用 Miss/Mr + 姓，不加名字"
+     ]
+    },
+    {
+     "title": "Part C (optional) — Grammar",
+     "points": [
+      "be 动词 am 只跟 I 连用",
+      "is 跟 he/she/it 及单数名词连用",
+      "are 跟 you/we/they 及复数连用",
+      "I'm = I am，What's = What is 缩写别漏撇号",
+      "一般疑问句把 be 动词提到句首",
+      "答语用 Yes, I am./No, I'm not. 不用 Yes, I'm."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 2 Expressing yourself",
+   "lessons": [
+    {
+     "title": "Part A How do we describe things?",
+     "points": [
+      "描述事物用 It's + 形容词，如 It's big.",
+      "形容词要放在名词前，如 a cute dog。",
+      "It's 与 Its 不同，It's 是 It is 的缩写。",
+      "问颜色用 What colour is it? 答 It's red.",
+      "描述多个事物用 They're + 形容词。",
+      "big 与 small、long 与 short 是反义词。"
+     ]
+    },
+    {
+     "title": "Part B How do we express our feelings?",
+     "points": [
+      "表达感受用 I'm + 形容词，如 I'm happy.",
+      "happy、sad、tired、angry 是常见感受词。",
+      "问感受用 How do you feel? 答 I feel...",
+      "feel 后接形容词，不接名词。",
+      "I'm 与 I am 意思相同，I'm 是缩写。",
+      "表达喜欢用 I like...，如 I like my dog."
+     ]
+    },
+    {
+     "title": "Part C (optional) — Grammar",
+     "points": [
+      "be 动词 am、is、are 要与主语搭配。",
+      "I 用 am，he/she/it 用 is，you/we/they 用 are。",
+      "形容词前要加 be 动词，如 She is tall.",
+      "名词单数前用 a 或 an，如 an apple。",
+      "一般疑问句把 be 动词提到句首。",
+      "否定句在 be 动词后加 not，如 It's not big."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 3 Learning better",
+   "lessons": [
+    {
+     "title": "Part A What tools help us learn?",
+     "points": [
+      "pen、pencil、ruler、book 等文具单词会认会读",
+      "a pen 用 a，an eraser 用 an，注意冠词",
+      "What's this? 回答 It's a ruler. 不用 This is",
+      "What are these? 回答 They're books. 用复数",
+      "these 指近处复数，those 指远处复数，别混",
+      "I have a ruler. 中 have 表示“有”，不写 has"
+     ]
+    },
+    {
+     "title": "Part B How do our senses help us learn?",
+     "points": [
+      "eye、ear、nose、mouth、hand 五个感官单词会读",
+      "see with eyes，hear with ears，介词用 with",
+      "smell 用 nose，taste 用 mouth，touch 用 hand",
+      "I can see with my eyes. 中 my 不能换成 I",
+      "Can you hear? 回答 Yes, I can. 或 No, I can't.",
+      "感官词后接名词复数，如 I see two birds."
+     ]
+    },
+    {
+     "title": "Part C (optional) — Grammar",
+     "points": [
+      "a 用于辅音音素前，an 用于元音音素前",
+      "名词单数前要加 a/an，不能光写 book",
+      "this/that 配 is，these/those 配 are，别配错",
+      "I/you/we/they 用 have，he/she/it 用 has",
+      "can 后接动词原形，不加 s，也不加 to",
+      "一般疑问句 Can you...? 用 Yes, I can. 回答"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 4 Healthy food",
+   "lessons": [
+    {
+     "title": "Part A What do we eat?",
+     "points": [
+      "区分可数名词与不可数名词：egg可数，milk不可数。",
+      "不可数名词前不加a/an，如a milk错误。",
+      "复数名词加s：egg→eggs，apple→apples。",
+      "句型What do we eat?用We eat...回答。",
+      "I like apples.中like后接名词复数表泛指。",
+      "bread、rice、water是不可数名词，无复数。"
+     ]
+    },
+    {
+     "title": "Part B What shall we eat?",
+     "points": [
+      "What shall we eat?用Let's...或We can...回答。",
+      "Let's后接动词原形，如Let's have salad.",
+      "Would you like...?回答Yes, please.或No, thanks.",
+      "some用于肯定句，any用于否定和疑问句。",
+      "区分healthy food与junk food，如apple健康。",
+      "too much后接不可数名词，如too much sugar。"
+     ]
+    },
+    {
+     "title": "Part C (optional) — Grammar",
+     "points": [
+      "like后接名词复数或不可数名词，如like milk。",
+      "don't like用于否定，如I don't like cola.",
+      "Do you like...?用Yes, I do.或No, I don't.回答。",
+      "名词复数规则加s，如banana→bananas。",
+      "a/an用法：a apple错误，应为an apple。",
+      "some与any：疑问句一般用any，如Do you have any...?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 5 Old toys",
+   "lessons": [
+    {
+     "title": "Part A What kinds of old things do you have?",
+     "points": [
+      "问句用What kinds of old things do you have?",
+      "答句用I have...，不能用I am...",
+      "kinds of后接名词复数，如old toys",
+      "have表示“有”，注意与has区分",
+      "old things是复数，回答用they或some",
+      "toys、books等可数名词要加s"
+     ]
+    },
+    {
+     "title": "Part B How can old things be reused?",
+     "points": [
+      "问句How can...be reused?用can提问",
+      "答句用We can...，can后动词用原形",
+      "reuse意为“再利用”，不是“扔掉”",
+      "can后不能加to，如can make不是can to make",
+      "回答用We can make a toy car等具体做法",
+      "old boxes可reuse成收纳盒等新用途"
+     ]
+    },
+    {
+     "title": "Part C (optional) — Grammar",
+     "points": [
+      "can是情态动词，后接动词原形",
+      "主语是he/she/it时，have变has",
+      "名词复数一般加s，如toy→toys",
+      "How can...?问方式，答用can句型",
+      "I have后接名词，不能接形容词",
+      "be动词与实义动词have不能连用"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unit 6 Numbers in life",
+   "lessons": [
+    {
+     "title": "Part A How do numbers help us count and sort?",
+     "points": [
+      "数数时用 How many...? 提问，答语用数字。",
+      "one 到 twenty 的拼写要记牢，注意 twelve、fifteen。",
+      "按类别分类时用 sort，如 sort the books by colour。",
+      "count 后接可数名词复数，如 count the apples。",
+      "问数量用 How many，不用 How much。",
+      "回答数量时数字后要加名词，如 six pens。"
+     ]
+    },
+    {
+     "title": "Part B How do numbers help us make decisions?",
+     "points": [
+      "比较价格用 How much is it? 和 It's ... yuan。",
+      "比较大小用 cheaper、more expensive 等词。",
+      "做决定时用 I'll take... 表达选择。",
+      "数字加 yuan 表示价格，如 ten yuan。",
+      "问价钱用 How much，不用 How many。",
+      "比较两个物品用 ... than ...，如 cheaper than。"
+     ]
+    },
+    {
+     "title": "Part C (optional) — Grammar",
+     "points": [
+      "名词变复数一般加 s，如 book—books。",
+      "以 s、x、ch、sh 结尾加 es，如 box—boxes。",
+      "不规则复数要记牢，如 child—children。",
+      "How many 后接可数名词复数形式。",
+      "数字 one 后接单数，two 后接复数。",
+      "be 动词与主语一致，如 It is、They are。"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Revision Going to a school fair",
+   "lessons": [
+    {
+     "title": "Revision Going to a school fair 复习",
+     "points": [
+      "school fair 是“学校游园会”，不是“学校集市”",
+      "Where is the school fair? 问地点，答 It's in/on...",
+      "What can you do at the fair? 用 I can... 回答",
+      "can 后接动词原形，不能说 I can to sing",
+      "Let's go to the fair. 中 go to 后接地点",
+      "数字与价格：How much is it? It's five yuan."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3344 @@
+[
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 tall 的比较级形式相同的一项。",
+  "options": [
+   "taller",
+   "tallest",
+   "more tall",
+   "talls"
+  ],
+  "answer": "0",
+  "explanation": "tall 的比较级是 taller，直接加 -er。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A 词汇与对话（taller/shorter/older/younger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How tall are you? —______",
+  "options": [
+   "I'm 1.5 metres tall.",
+   "I'm 12 years old.",
+   "I'm taller than you.",
+   "I'm 40 kilograms."
+  ],
+  "answer": "0",
+  "explanation": "How tall are you? 问身高，回答用 I'm ... metres tall.",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A 词汇与对话（taller/shorter/older/younger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My sister is two years ______ than me.",
+  "options": [
+   "old",
+   "older",
+   "oldest",
+   "more old"
+  ],
+  "answer": "1",
+  "explanation": "old 的比较级是 older，后接 than 引出比较对象。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A 词汇与对话（taller/shorter/older/younger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Tom is a little ______ than his brother.",
+  "options": [
+   "short",
+   "shorter",
+   "shortest",
+   "the shorter"
+  ],
+  "answer": "1",
+  "explanation": "比较级前可用 a little 修饰，shorter 后接 than。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A 词汇与对话（taller/shorter/older/younger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I'm 1.6 metres tall.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "metres 用复数，句子表达正确。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A 词汇与对话（taller/shorter/older/younger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She is taller than I.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "than 后接人称代词宾格，应为 than me。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A 词汇与对话（taller/shorter/older/younger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My father is ______ (tall) than my mother.",
+  "options": null,
+  "answer": "taller",
+  "explanation": "tall 的比较级是 taller。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A 词汇与对话（taller/shorter/older/younger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Amy is two years ______ (young) than me.",
+  "options": null,
+  "answer": "younger",
+  "explanation": "young 的比较级是 younger。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A 词汇与对话（taller/shorter/older/younger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我身高 1.5 米。I'm 1.5 ______ tall.",
+  "options": null,
+  "answer": "metres|meters",
+  "explanation": "metres 用复数形式。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A 词汇与对话（taller/shorter/older/younger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：他比我高得多。He is a lot ______ than me.",
+  "options": null,
+  "answer": "taller",
+  "explanation": "a lot 修饰比较级 taller。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A 词汇与对话（taller/shorter/older/younger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 How tall are you? 请根据实际身高用完整英文句子回答。",
+  "options": null,
+  "answer": "I'm 1.5 metres tall.",
+  "explanation": "用 I'm ... metres tall. 回答身高。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A 词汇与对话（taller/shorter/older/younger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：taller, is, than, me, he (.)",
+  "options": null,
+  "answer": "He is taller than me.",
+  "explanation": "比较级 taller 后接 than me，than 后用宾格。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A 词汇与对话（taller/shorter/older/younger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与taller意思相反的词。",
+  "options": [
+   "longer",
+   "shorter",
+   "smaller",
+   "younger"
+  ],
+  "answer": "1",
+  "explanation": "taller与shorter是一对反义词，分别表示更高和更矮。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A Let's learn 与 Let's talk 巩固",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Amy is 1.60 metres. I'm 1.55 metres. I'm ______ than Amy.",
+  "options": [
+   "taller",
+   "shorter",
+   "older",
+   "longer"
+  ],
+  "answer": "1",
+  "explanation": "1.55米比1.60米矮，用shorter。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A Let's learn 与 Let's talk 巩固",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How old are you? —______",
+  "options": [
+   "I'm 1.5 metres.",
+   "I'm 11 years old.",
+   "I'm shorter.",
+   "I'm 11."
+  ],
+  "answer": "1",
+  "explanation": "How old询问年龄，完整回答用years old。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A Let's learn 与 Let's talk 巩固",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I'm taller than my sister.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "比较级句子中有than，结构正确。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A Let's learn 与 Let's talk 巩固",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She are taller than me.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语She是第三人称单数，be动词应用is。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A Let's learn 与 Let's talk 巩固",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Tom is ______ (tall) than Mike.",
+  "options": null,
+  "answer": "taller",
+  "explanation": "than前用比较级taller。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A Let's learn 与 Let's talk 巩固",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：更矮的 sh______",
+  "options": null,
+  "answer": "shorter",
+  "explanation": "shorter意为更矮的，注意拼写。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A Let's learn 与 Let's talk 巩固",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：I'm 1.58 ______. (填单位)",
+  "options": null,
+  "answer": "metres|meters",
+  "explanation": "描述身高用数字加metres，不写cm缩写。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A Let's learn 与 Let's talk 巩固",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：I'm taller ______ you.",
+  "options": null,
+  "answer": "than",
+  "explanation": "比较级句子中than不可省略。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A Let's learn 与 Let's talk 巩固",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你How tall are you? 请用1.55 metres回答。",
+  "options": null,
+  "answer": "I'm 1.55 metres.",
+  "explanation": "How tall询问身高，用数字加metres回答。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A Let's learn 与 Let's talk 巩固",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：taller, I'm, than, you (.)",
+  "options": null,
+  "answer": "I'm taller than you.",
+  "explanation": "比较级句子结构为主语+be+比较级+than+宾语。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part A Let's learn 与 Let's talk 巩固",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的比较级拼写：heavy → ______",
+  "options": [
+   "heavyer",
+   "heavier",
+   "heaveer",
+   "heavyier"
+  ],
+  "answer": "1",
+  "explanation": "heavy 以辅音字母加 y 结尾，变 y 为 i 再加 er。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B 词汇与对话（heavier/thinner/longer/bigger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的比较级拼写：thin → ______",
+  "options": [
+   "thiner",
+   "thinner",
+   "thineer",
+   "thinier"
+  ],
+  "answer": "1",
+  "explanation": "thin 是重读闭音节，双写 n 再加 er。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B 词汇与对话（heavier/thinner/longer/bigger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How heavy are you? —______",
+  "options": [
+   "I'm 40 kilograms.",
+   "I'm 40 kilogram.",
+   "I'm 40 cm.",
+   "I'm 40 years old."
+  ],
+  "answer": "0",
+  "explanation": "询问体重用 How heavy，回答用 kilograms 复数。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B 词汇与对话（heavier/thinner/longer/bigger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Lily is 35 kg. Amy is 30 kg. Lily is ______ than Amy.",
+  "options": [
+   "thin",
+   "thinner",
+   "heavier",
+   "heavy"
+  ],
+  "answer": "2",
+  "explanation": "两者比较用比较级，35 kg 比 30 kg 重，用 heavier。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B 词汇与对话（heavier/thinner/longer/bigger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：My brother is heavier than me.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "两人比较用 heavy 的比较级 heavier，句子正确。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B 词汇与对话（heavier/thinner/longer/bigger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Tom is the thinnest than Jack.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "两者比较用比较级 thinner，不用最高级 thinnest。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B 词汇与对话（heavier/thinner/longer/bigger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：big → ______（比较级）",
+  "options": null,
+  "answer": "bigger",
+  "explanation": "big 是重读闭音节，双写 g 再加 er。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B 词汇与对话（heavier/thinner/longer/bigger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：long → ______（比较级）",
+  "options": null,
+  "answer": "longer",
+  "explanation": "long 直接加 er 构成比较级。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B 词汇与对话（heavier/thinner/longer/bigger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "—How heavy are you? —I'm 45 ______.（填单位词）",
+  "options": null,
+  "answer": "kilograms",
+  "explanation": "体重单位 kilogram 在数字后要用复数 kilograms。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B 词汇与对话（heavier/thinner/longer/bigger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：更瘦的 th______",
+  "options": null,
+  "answer": "inner",
+  "explanation": "thin 变比较级双写 n 再加 er，即 thinner。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B 词汇与对话（heavier/thinner/longer/bigger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：heavy / How / you / are / ?",
+  "options": null,
+  "answer": "How heavy are you?",
+  "explanation": "询问体重的句型是 How heavy are you?",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B 词汇与对话（heavier/thinner/longer/bigger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我比你重。",
+  "options": null,
+  "answer": "I'm heavier than you.",
+  "explanation": "两者比较用比较级 heavier，than 引出比较对象。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B 词汇与对话（heavier/thinner/longer/bigger）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的单词填空：The elephant is ______ than the monkey.",
+  "options": [
+   "big",
+   "bigger",
+   "more big",
+   "very bigger"
+  ],
+  "answer": "1",
+  "explanation": "比较级用bigger，且不能与very或more连用。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B Let's learn 与 Story time 综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的单词填空：The soup is ______ than the ice cream.",
+  "options": [
+   "hot",
+   "hoter",
+   "hotter",
+   "more hot"
+  ],
+  "answer": "2",
+  "explanation": "hot变比较级要双写t再加er，即hotter。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B Let's learn 与 Story time 综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问同桌的铅笔有多长，应该说：",
+  "options": [
+   "How long is your pencil?",
+   "How big is your pencil?",
+   "How tall is your pencil?",
+   "How heavy is your pencil?"
+  ],
+  "answer": "0",
+  "explanation": "询问长度用How long is your ...?",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B Let's learn 与 Story time 综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的句子：",
+  "options": [
+   "My ruler is 2 cm longer than yours.",
+   "My ruler is 2 cm long than yours.",
+   "My ruler is longer 2 cm than yours.",
+   "My ruler is very longer than yours."
+  ],
+  "answer": "0",
+  "explanation": "比较级与数字连用表示差距，数字放在比较级前。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B Let's learn 与 Story time 综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：The giraffe is taller than the deer.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "用... is ... than ... 描述动物差异，句子正确。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B Let's learn 与 Story time 综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This box is very bigger than that one.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "比较级不能与very同时使用。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B Let's learn 与 Story time 综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The bear is ______ (big) than the cat.",
+  "options": null,
+  "answer": "bigger",
+  "explanation": "big变比较级双写g再加er。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B Let's learn 与 Story time 综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The tea is ______ (hot) than the milk.",
+  "options": null,
+  "answer": "hotter",
+  "explanation": "hot变比较级双写t再加er。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B Let's learn 与 Story time 综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：How long is your ______?（尺子）",
+  "options": null,
+  "answer": "ruler",
+  "explanation": "ruler意为尺子，符合询问长度的语境。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B Let's learn 与 Story time 综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：My pencil is 3 cm ______ than yours.（更长）",
+  "options": null,
+  "answer": "longer",
+  "explanation": "long变比较级加er，与数字连用表差距。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B Let's learn 与 Story time 综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is / than / the / taller / giraffe / deer / the",
+  "options": null,
+  "answer": "The giraffe is taller than the deer.",
+  "explanation": "按... is ... than ... 结构排列句子。",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B Let's learn 与 Story time 综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你How long is your pencil? 请用英文回答（你的铅笔长15厘米）。",
+  "options": null,
+  "answer": "It is 15 cm long.",
+  "explanation": "回答长度用It is ... cm long.",
+  "unit": "Unit 1 How tall are you?",
+  "lesson": "Unit 1 Part B Let's learn 与 Story time 综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的单词：I ______ my clothes last Sunday.",
+  "options": [
+   "wash",
+   "washed",
+   "washes",
+   "washing"
+  ],
+  "answer": "1",
+  "explanation": "last Sunday表示过去，动词用过去式washed。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的单词：He ______ TV yesterday evening.",
+  "options": [
+   "watch",
+   "watched",
+   "watches",
+   "watching"
+  ],
+  "answer": "1",
+  "explanation": "yesterday evening是过去时间，watch用过去式watched。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出拼写正确的单词：stay的过去式是______。",
+  "options": [
+   "stayed",
+   "staied",
+   "stayd",
+   "stayeded"
+  ],
+  "answer": "0",
+  "explanation": "stay以元音字母加y结尾，直接加ed变成stayed。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的时间标志：She cleaned the room ______.",
+  "options": [
+   "every day",
+   "now",
+   "last weekend",
+   "tomorrow"
+  ],
+  "answer": "2",
+  "explanation": "cleaned是过去式，应搭配过去时间last weekend。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I washed my clothes last Saturday.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "last Saturday是过去时间，washed用法正确。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He watch TV every day.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "every day表示经常，主语He后应用watches。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (clean) my room yesterday.",
+  "options": null,
+  "answer": "cleaned",
+  "explanation": "yesterday表示过去，clean的过去式是cleaned。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She ______ (stay) at home last night.",
+  "options": null,
+  "answer": "stayed",
+  "explanation": "last night是过去时间，stay去y加ed变stayed。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：洗我的衣服 w______ my clothes",
+  "options": null,
+  "answer": "washed",
+  "explanation": "“洗”的过去式是washed，与my clothes搭配。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：他昨天看电视了。He ______ TV yesterday.",
+  "options": null,
+  "answer": "watched",
+  "explanation": "yesterday表示过去，watch的过去式是watched。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：clothes, I, my, washed, yesterday",
+  "options": null,
+  "answer": "I washed my clothes yesterday.",
+  "explanation": "主语I后接过去式washed，时间yesterday放句末。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：她上周末打扫了房间。",
+  "options": null,
+  "answer": "She cleaned the room last weekend.",
+  "explanation": "主语She加过去式cleaned，last weekend表示上周末。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What did you do last weekend? —I ______ TV at home.",
+  "options": [
+   "watch",
+   "watched",
+   "watches",
+   "watching"
+  ],
+  "answer": "1",
+  "explanation": "last weekend 是过去时间，动词要用过去式 watched。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's talk 对话与运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What ______ you do yesterday? —I cleaned my room.",
+  "options": [
+   "do",
+   "does",
+   "did",
+   "are"
+  ],
+  "answer": "2",
+  "explanation": "问过去做了什么用 What did you do?",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's talk 对话与运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Did you read a book last night? —Yes, I ______.",
+  "options": [
+   "do",
+   "did",
+   "does",
+   "am"
+  ],
+  "answer": "1",
+  "explanation": "Did 提问用 did 回答。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's talk 对话与运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想问同学上周末做了什么，应该说：",
+  "options": [
+   "What do you do last weekend?",
+   "What did you do last weekend?",
+   "What are you doing last weekend?",
+   "What does you do last weekend?"
+  ],
+  "answer": "1",
+  "explanation": "问过去活动用 What did you do last weekend?",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's talk 对话与运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I watched TV last weekend.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "last weekend 表过去，watched 是过去式，句子正确。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's talk 对话与运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：What did you did last weekend?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "did 后动词要用原形，应为 What did you do?",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's talk 对话与运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (visit) my grandparents yesterday.",
+  "options": null,
+  "answer": "visited",
+  "explanation": "yesterday 表过去，visit 的过去式是 visited。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's talk 对话与运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全单词：I w______ TV last weekend.",
+  "options": null,
+  "answer": "atched",
+  "explanation": "watch TV 的过去式是 watched。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's talk 对话与运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：—What did you do? —I ______ (clean) my room.",
+  "options": null,
+  "answer": "cleaned",
+  "explanation": "问句用 did，答句动词用过去式 cleaned。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's talk 对话与运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：上周末我洗了衣服。I ______ my clothes last weekend.",
+  "options": null,
+  "answer": "washed",
+  "explanation": "wash 的过去式是 washed。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's talk 对话与运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：did / what / you / last / do / weekend (?)",
+  "options": null,
+  "answer": "What did you do last weekend?",
+  "explanation": "疑问词 What 开头，did 后动词用原形 do。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's talk 对话与运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 What did you do yesterday? 请用 I 加过去式回答（如看电视）。",
+  "options": null,
+  "answer": "I watched TV yesterday.",
+  "explanation": "用 I + 过去式 + 时间短语回答周末活动。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part A Let's talk 对话与运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的过去式：I ______ a film last Sunday.",
+  "options": [
+   "see",
+   "saw",
+   "seed",
+   "sees"
+  ],
+  "answer": "1",
+  "explanation": "see 的过去式是不规则变化 saw。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How was your weekend? —______",
+  "options": [
+   "It was great.",
+   "I went boating.",
+   "Yes, I did.",
+   "No, I didn't."
+  ],
+  "answer": "0",
+  "explanation": "How was...? 问周末怎么样，用 It was... 回答。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Did you read a book yesterday? —______",
+  "options": [
+   "Yes, I do.",
+   "Yes, I did.",
+   "No, I don't.",
+   "It was good."
+  ],
+  "answer": "1",
+  "explanation": "Did you...? 的肯定回答是 Yes, I did.",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "下列哪个动词的过去式是规则变化？",
+  "options": [
+   "go",
+   "drink",
+   "sleep",
+   "watch"
+  ],
+  "answer": "3",
+  "explanation": "watch 的过去式是 watched，属规则变化。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I went boating last Saturday.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "went boating 是正确短语，last Saturday 用过去式。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He drinked water yesterday.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "drink 的过去式是 drank，不是 drinked。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (see) a film last night.",
+  "options": null,
+  "answer": "saw",
+  "explanation": "see 的过去式是 saw。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：去划船 went ______",
+  "options": null,
+  "answer": "boating",
+  "explanation": "went boating 意为“去划船”。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She ______ (sleep) at nine o'clock last night.",
+  "options": null,
+  "answer": "slept",
+  "explanation": "sleep 的过去式是 slept。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子：—Did you read a book? —Yes, I ______.",
+  "options": null,
+  "answer": "did",
+  "explanation": "Did you...? 的肯定回答用 Yes, I did.",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：your, how, was, weekend (?)",
+  "options": null,
+  "answer": "How was your weekend?",
+  "explanation": "询问周末情况的句型是 How was your weekend?",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你 Did you go boating last weekend? 你去了，请用英文回答。",
+  "options": null,
+  "answer": "Yes, I did. I went boating last weekend.",
+  "explanation": "Did you...? 肯定回答用 Yes, I did.",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's learn 词汇与句型",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How ______ your weekend?\n—It was great.",
+  "options": [
+   "is",
+   "was",
+   "were",
+   "did"
+  ],
+  "answer": "1",
+  "explanation": "问上周末情况用过去时was，主语your weekend是单数。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's talk 对话与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Did you do anything else?\n—______",
+  "options": [
+   "Yes, I did.",
+   "Yes, I was.",
+   "Yes, I do.",
+   "Yes, I am."
+  ],
+  "answer": "0",
+  "explanation": "Did引导的一般疑问句用did回答。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's talk 对话与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I ______ my grandparents last weekend.",
+  "options": [
+   "visit",
+   "visits",
+   "visited",
+   "visiting"
+  ],
+  "answer": "2",
+  "explanation": "last weekend表示过去，动词用过去式visited。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's talk 对话与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Where ______ you last Sunday?\n—I was at the park.",
+  "options": [
+   "was",
+   "were",
+   "did",
+   "are"
+  ],
+  "answer": "1",
+  "explanation": "主语you是复数，过去时be动词用were。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's talk 对话与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I didn't watched TV last night.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "didn't后应用动词原形watch，不用过去式。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's talk 对话与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：How was your weekend? It was good.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "How was your weekend?用It was...回答，表述正确。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's talk 对话与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (stay) at home last weekend.",
+  "options": null,
+  "answer": "stayed",
+  "explanation": "last weekend是过去时间，stay的过去式为stayed。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's talk 对话与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：—Did you ______ (watch) TV?\n—No, I didn't.",
+  "options": null,
+  "answer": "watch",
+  "explanation": "Did后接动词原形，故填watch。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's talk 对话与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—你做了别的事情吗？\n—Did you do ______ else?",
+  "options": null,
+  "answer": "anything",
+  "explanation": "Did you do anything else?是固定问句，意为“还做了别的事吗”。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's talk 对话与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你“How was your weekend?”，请用英语回答并说出一项活动。",
+  "options": null,
+  "answer": "It was great. I visited my grandparents.",
+  "explanation": "先回答周末感受，再用过去式说一项活动。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's talk 对话与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我上周末没有看电视。",
+  "options": null,
+  "answer": "I didn't watch TV last weekend.",
+  "explanation": "否定句用didn't加动词原形watch。",
+  "unit": "Unit 2 Last weekend",
+  "lesson": "Unit 2 Part B Let's talk 对话与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Where ______ you go last Sunday?\n—I went to the park.",
+  "options": [
+   "do",
+   "did",
+   "are",
+   "were"
+  ],
+  "answer": "1",
+  "explanation": "询问过去去向用 Where did you go?，did 后动词用原形。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I ______ a horse with my father last weekend.",
+  "options": [
+   "ride",
+   "rides",
+   "rode",
+   "riding"
+  ],
+  "answer": "2",
+  "explanation": "ride 的过去式是 rode，last weekend 表示过去。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What did you do yesterday?\n—I ______ camping with my friends.",
+  "options": [
+   "go",
+   "goes",
+   "went",
+   "going"
+  ],
+  "answer": "2",
+  "explanation": "go 的过去式是 went，did 提问后回答用过去式。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ did you go on your holiday?\n—I went to Xinjiang.",
+  "options": [
+   "What",
+   "Where",
+   "When",
+   "Who"
+  ],
+  "answer": "1",
+  "explanation": "询问去向用 Where，答语 I went to... 表示地点。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I went to the farm and rode a horse.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "went 后接地点，rode 是 ride 的过去式，句子正确。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Where did you went last summer?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "did 后动词要用原形 go，不能用过去式 went。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (go) camping last Sunday.",
+  "options": null,
+  "answer": "went",
+  "explanation": "last Sunday 表示过去，go 的过去式是 went。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：骑（过去式）r______",
+  "options": null,
+  "answer": "rode",
+  "explanation": "ride 的过去式是 rode，注意拼写。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I went to the ______ (农场) last week.",
+  "options": null,
+  "answer": "farm",
+  "explanation": "went to 后接地点名词，农场是 farm。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My uncle ______ (ride) a horse yesterday.",
+  "options": null,
+  "answer": "rode",
+  "explanation": "yesterday 表示过去，ride 的过去式是 rode。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：did, where, go, you, holiday, on, your (?)",
+  "options": null,
+  "answer": "Where did you go on your holiday?",
+  "explanation": "特殊疑问句 Where did you go...? 结构正确。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：别人问你 Where did you go last Sunday? 请用 I went to... 回答。",
+  "options": null,
+  "answer": "I went to the park last Sunday.",
+  "explanation": "went 后接地点名词，回答过去去向。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part A 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项补全句子：I ______ fresh food at the farm last holiday.",
+  "options": [
+   "eat",
+   "ate",
+   "eats",
+   "eating"
+  ],
+  "answer": "1",
+  "explanation": "last holiday 表示过去，eat 的过去式是 ate。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项补全句子：______ did you go over the holiday?",
+  "options": [
+   "What",
+   "Where",
+   "When",
+   "Who"
+  ],
+  "answer": "1",
+  "explanation": "询问去了哪里用 Where，语序为 Where did you go。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项补全对话：—How was your holiday? —______",
+  "options": [
+   "It was great.",
+   "I went swimming.",
+   "Yes, I did.",
+   "Last holiday."
+  ],
+  "answer": "0",
+  "explanation": "How was your holiday? 询问感受，用 It was great 回答。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项补全句子：We ______ swimming in the sea last holiday.",
+  "options": [
+   "go",
+   "goes",
+   "went",
+   "going"
+  ],
+  "answer": "2",
+  "explanation": "last holiday 配过去式，go 的过去式是 went。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I bought some gifts for my friends last holiday.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "last holiday 用过去式，buy 的过去式是 bought。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：How was your holiday? —It was good. I take many pictures.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "描述过去假期，take 应变为过去式 took。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (eat) fresh food at the farm last holiday.",
+  "options": null,
+  "answer": "ate",
+  "explanation": "last holiday 表示过去，eat 的过去式是 ate。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We ______ (take) many pictures in Sanya last holiday.",
+  "options": null,
+  "answer": "took",
+  "explanation": "last holiday 表示过去，take 的过去式是 took。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全短语：去游泳 ______ swimming",
+  "options": null,
+  "answer": "went",
+  "explanation": "go swimming 的过去式短语是 went swimming。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—How was your holiday? —It was ______ (好极了).",
+  "options": null,
+  "answer": "great",
+  "explanation": "回答假期感受可用 It was great。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：did / where / go / you / holiday / over / the / ?",
+  "options": null,
+  "answer": "Where did you go over the holiday?",
+  "explanation": "特殊疑问句语序为 Where + did + 主语 + 动词原形。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：朋友问你 How was your holiday? 请用 It was good 回答，并说出去游泳了。",
+  "options": null,
+  "answer": "It was good. I went swimming.",
+  "explanation": "用 It was good 回答感受，went swimming 表示过去去游泳。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part B 词汇与对话",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Zoom 和 Zip 在故事中去了哪里度假？",
+  "options": [
+   "海滩",
+   "山区",
+   "森林",
+   "城市"
+  ],
+  "answer": "0",
+  "explanation": "故事中他们去了海滩。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part C 故事与语音",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Zip 在海滩上做了什么？",
+  "options": [
+   "游泳",
+   "拍照",
+   "吃冰淇淋",
+   "骑自行车"
+  ],
+  "answer": "1",
+  "explanation": "Zip 在海滩上拍照。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part C 故事与语音",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Zoom 在海滩上做了什么？",
+  "options": [
+   "游泳",
+   "拍照",
+   "吃冰淇淋",
+   "骑自行车"
+  ],
+  "answer": "2",
+  "explanation": "Zoom 在海滩上吃冰淇淋。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part C 故事与语音",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "字母组合 'ea' 在单词 'beach' 中发什么音？",
+  "options": [
+   "/i:/",
+   "/e/",
+   "/ei/",
+   "/æ/"
+  ],
+  "answer": "0",
+  "explanation": "beach 中的 ea 发长音 /i:/。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part C 故事与语音",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "Zoom 和 Zip 去了山区度假。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "故事中他们去了海滩，不是山区。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part C 故事与语音",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "Zip 在海滩上拍了照片。",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "故事中 Zip 确实拍了照片。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part C 故事与语音",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据故事内容填空：Zoom ______ (go) to the beach last holiday.",
+  "options": null,
+  "answer": "went",
+  "explanation": "go 的过去式是 went。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part C 故事与语音",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据故事内容填空：Zip ______ (take) many pictures.",
+  "options": null,
+  "answer": "took",
+  "explanation": "take 的过去式是 took。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part C 故事与语音",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据故事内容填空：Zoom ______ (eat) ice cream on the beach.",
+  "options": null,
+  "answer": "ate",
+  "explanation": "eat 的过去式是 ate。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part C 故事与语音",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据故事内容填空：They ______ (have) a good time.",
+  "options": null,
+  "answer": "had",
+  "explanation": "have 的过去式是 had。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part C 故事与语音",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据故事内容，回答：What did Zip do on the beach?",
+  "options": null,
+  "answer": "Zip took many pictures on the beach.",
+  "explanation": "故事中 Zip 在海滩上拍照。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part C 故事与语音",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据故事内容，回答：Did Zoom and Zip have a good time?",
+  "options": null,
+  "answer": "Yes, they did. They had a good time.",
+  "explanation": "故事结尾他们玩得很开心。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 Part C 故事与语音",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 went 同类的一项：",
+  "options": [
+   "see",
+   "saw",
+   "go",
+   "goes"
+  ],
+  "answer": "1",
+  "explanation": "went 是 go 的过去式，saw 也是过去式。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 复习与检测",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How ______ your holiday? —It was great.",
+  "options": [
+   "is",
+   "was",
+   "were",
+   "did"
+  ],
+  "answer": "1",
+  "explanation": "问假期怎么样用 How was...，主语是单数。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 复习与检测",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ did you go there? —By train.",
+  "options": [
+   "What",
+   "Where",
+   "How",
+   "When"
+  ],
+  "answer": "2",
+  "explanation": "答语 By train 表示方式，问句用 How。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 复习与检测",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I went to Sanya by plane last winter.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "went 是过去式，by plane 表交通方式，句子正确。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 复习与检测",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Did you went to the zoo yesterday?",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "did 后动词用原形，应为 Did you go...",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 复习与检测",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (ride) a bike in the park yesterday.",
+  "options": null,
+  "answer": "rode",
+  "explanation": "ride 的过去式是不规则变化 rode。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 复习与检测",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：She ______ (take) many pictures last week.",
+  "options": null,
+  "answer": "took",
+  "explanation": "take 的过去式是不规则变化 took。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 复习与检测",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：I went c______ (野营) with my family.",
+  "options": null,
+  "answer": "amping",
+  "explanation": "go camping 意为去野营，填 amping。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 复习与检测",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—Where did you go? —I ______ ______ (去了) Beijing.",
+  "options": null,
+  "answer": "went to",
+  "explanation": "go 的过去式是 went，后接地点用 to。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 复习与检测",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据答语写问句：—______ —I went to Hainan last summer.",
+  "options": null,
+  "answer": "Where did you go last summer?",
+  "explanation": "答语说去了海南，问句用 Where did you go。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 复习与检测",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我昨天去公园骑了自行车。",
+  "options": null,
+  "answer": "I rode a bike in the park yesterday.",
+  "explanation": "rode 是 ride 的过去式，yesterday 表过去。",
+  "unit": "Unit 3 Where did you go",
+  "lesson": "Unit 3 复习与检测",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出正确的比较级形式：big → ______",
+  "options": [
+   "biger",
+   "bigger",
+   "bigest",
+   "more big"
+  ],
+  "answer": "1",
+  "explanation": "big重读闭音节结尾，双写g再加-er。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's learn 词汇（tall—taller等比较级）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My hair is ______ than yours.",
+  "options": [
+   "long",
+   "longer",
+   "longest",
+   "more long"
+  ],
+  "answer": "1",
+  "explanation": "两者比较用比较级longer，后接than。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's learn 词汇（tall—taller等比较级）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Tom is 1.60 metres. Jack is 1.55 metres. Tom is ______ than Jack.",
+  "options": [
+   "tall",
+   "taller",
+   "tallest",
+   "the tallest"
+  ],
+  "answer": "1",
+  "explanation": "两人比较用比较级taller than。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's learn 词汇（tall—taller等比较级）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I ______ short five years ago. Now I ______ tall.",
+  "options": [
+   "am; was",
+   "was; am",
+   "were; are",
+   "was; were"
+  ],
+  "answer": "1",
+  "explanation": "描述过去用was，描述现在用am。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's learn 词汇（tall—taller等比较级）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She is taller than me.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "两者比较用比较级taller than，句子正确。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's learn 词汇（tall—taller等比较级）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：My hair is short than yours.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "比较级应为shorter，short不能直接接than。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's learn 词汇（tall—taller等比较级）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：My sister is ______ (tall) than me.",
+  "options": null,
+  "answer": "taller",
+  "explanation": "两者比较用tall的比较级taller。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's learn 词汇（tall—taller等比较级）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：The elephant is ______ (big) than the monkey.",
+  "options": null,
+  "answer": "bigger",
+  "explanation": "big双写g再加-er变bigger。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's learn 词汇（tall—taller等比较级）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：短的（头发）→ sh______",
+  "options": null,
+  "answer": "ort",
+  "explanation": "short既指身高矮也指头发短。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's learn 词汇（tall—taller等比较级）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用was或were填空：I ______ short then. Now I am tall.",
+  "options": null,
+  "answer": "was",
+  "explanation": "主语I在过去时用was。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's learn 词汇（tall—taller等比较级）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is, than, taller, me, Tom (.)",
+  "options": null,
+  "answer": "Tom is taller than me.",
+  "explanation": "比较级taller than用于两者比较。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's learn 词汇（tall—taller等比较级）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：五年前我很矮，现在我很高。",
+  "options": null,
+  "answer": "I was short five years ago. Now I am tall.",
+  "explanation": "过去用was，现在用am，对比描述变化。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's learn 词汇（tall—taller等比较级）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Before, I ______ short. Now I'm tall.",
+  "options": [
+   "am",
+   "is",
+   "was",
+   "were"
+  ],
+  "answer": "2",
+  "explanation": "Before后接过去时，主语I用was。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's talk 对话（Before, I was... Now I'm...）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Now you ______ taller than before.",
+  "options": [
+   "was",
+   "were",
+   "are",
+   "is"
+  ],
+  "answer": "2",
+  "explanation": "Now后接现在时，主语you用are。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's talk 对话（Before, I was... Now I'm...）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—How tall are you? —I'm 1.5 ______.",
+  "options": [
+   "metre",
+   "metres",
+   "meter",
+   "meters"
+  ],
+  "answer": "1",
+  "explanation": "数字1.5后metre用复数metres。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's talk 对话（Before, I was... Now I'm...）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Before, I ______ long hair. Now I have short hair.",
+  "options": [
+   "have",
+   "has",
+   "had",
+   "am"
+  ],
+  "answer": "2",
+  "explanation": "Before后接过去时，have的过去式是had。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's talk 对话（Before, I was... Now I'm...）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Before, I was short. Now I'm tall.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "Before接过去时was，Now接现在时am，正确。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's talk 对话（Before, I was... Now I'm...）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Now I was 1.6 metres tall.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "Now后应接现在时，不能用was。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's talk 对话（Before, I was... Now I'm...）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Before, I ______ (be) short.",
+  "options": null,
+  "answer": "was",
+  "explanation": "Before后接过去时，I用was。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's talk 对话（Before, I was... Now I'm...）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Now I ______ (be) 1.55 metres tall.",
+  "options": null,
+  "answer": "am",
+  "explanation": "Now后接现在时，I用am。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's talk 对话（Before, I was... Now I'm...）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—How tall are you? —I'm 1.4 ______（米）.",
+  "options": null,
+  "answer": "metres",
+  "explanation": "数字1.4后metre用复数metres。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's talk 对话（Before, I was... Now I'm...）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Before, I ______ (have) long hair.",
+  "options": null,
+  "answer": "had",
+  "explanation": "Before后接过去时，have的过去式是had。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's talk 对话（Before, I was... Now I'm...）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你How tall are you? 请用英语回答（1.5米）。",
+  "options": null,
+  "answer": "I'm 1.5 metres tall.",
+  "explanation": "How tall are you?用I'm...metres tall.回答。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's talk 对话（Before, I was... Now I'm...）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：以前我很矮，现在我很高。",
+  "options": null,
+  "answer": "Before, I was short. Now I'm tall.",
+  "explanation": "Before接过去时was，Now接现在时am。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part A Let's talk 对话（Before, I was... Now I'm...）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与“go cycling”意思相同的选项。",
+  "options": [
+   "骑自行车",
+   "去游泳",
+   "去跑步",
+   "去滑冰"
+  ],
+  "answer": "0",
+  "explanation": "go cycling 意为“骑自行车”。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's learn 词汇（go cycling等过去活动）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I couldn't ______ before. Now I can.",
+  "options": [
+   "to ice-skate",
+   "ice-skate",
+   "ice-skated",
+   "ice-skating"
+  ],
+  "answer": "1",
+  "explanation": "couldn't 后接动词原形，不能加 to。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's learn 词汇（go cycling等过去活动）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "I ______ ice-skate before. Now I can.",
+  "options": [
+   "can't",
+   "couldn't",
+   "can",
+   "could"
+  ],
+  "answer": "1",
+  "explanation": "表示过去不能做某事用 couldn't。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's learn 词汇（go cycling等过去活动）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What did you do last Sunday? —I ______ badminton with my father.",
+  "options": [
+   "play",
+   "plays",
+   "played",
+   "playing"
+  ],
+  "answer": "2",
+  "explanation": "last Sunday 是过去时间，play 用过去式 played。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's learn 词汇（go cycling等过去活动）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I couldn't go cycling before. Now I can go cycling.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "couldn't 后接动词原形，句子表达过去与现在的变化，正确。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's learn 词汇（go cycling等过去活动）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He ice-skated last winter.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "ice-skate 的过去式是 ice-skated，句子正确。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's learn 词汇（go cycling等过去活动）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：骑自行车 go ______",
+  "options": null,
+  "answer": "cycling",
+  "explanation": "go cycling 意为“骑自行车”。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's learn 词汇（go cycling等过去活动）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "写出 ice-skate 的过去式：______",
+  "options": null,
+  "answer": "ice-skated",
+  "explanation": "ice-skate 的过去式是 ice-skated，注意连字符。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's learn 词汇（go cycling等过去活动）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (can not) swim before. Now I can.",
+  "options": null,
+  "answer": "couldn't|could not",
+  "explanation": "表示过去不能做某事用 couldn't。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's learn 词汇（go cycling等过去活动）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I ______ badminton last weekend. (打羽毛球)",
+  "options": null,
+  "answer": "played",
+  "explanation": "last weekend 是过去时间，play 用过去式 played。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's learn 词汇（go cycling等过去活动）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：couldn't, I, before, swim",
+  "options": null,
+  "answer": "I couldn't swim before.",
+  "explanation": "couldn't 后接动词原形，before 放句末。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's learn 词汇（go cycling等过去活动）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：我以前不会骑自行车。现在我会了。",
+  "options": null,
+  "answer": "I couldn't go cycling before. Now I can.",
+  "explanation": "用 couldn't...before 和 Now I can... 表达变化。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's learn 词汇（go cycling等过去活动）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项填空：There ______ a small park near my home before.",
+  "options": [
+   "is",
+   "was",
+   "were",
+   "are"
+  ],
+  "answer": "1",
+  "explanation": "before表示过去，a small park是单数，用There was。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's talk 对话与Read and write（Changes in me）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项填空：There ______ many trees in our school now.",
+  "options": [
+   "was",
+   "were",
+   "is",
+   "are"
+  ],
+  "answer": "3",
+  "explanation": "now表示现在，many trees是复数，用There are。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's talk 对话与Read and write（Changes in me）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选择正确的选项填空：I ______ ride a bike five years ago.",
+  "options": [
+   "can",
+   "could",
+   "couldn't",
+   "can't"
+  ],
+  "answer": "2",
+  "explanation": "five years ago表示过去，否定能力用couldn't加动词原形。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's talk 对话与Read and write（Changes in me）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "你想告诉同学“以前我家附近没有图书馆”，应该说：",
+  "options": [
+   "There is no library near my home before.",
+   "There wasn't a library near my home before.",
+   "There weren't a library near my home before.",
+   "There was a library near my home before."
+  ],
+  "answer": "1",
+  "explanation": "before用过去式，a library是单数，否定用wasn't。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's talk 对话与Read and write（Changes in me）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：There were two small shops before. Now there is a big supermarket.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "before用were，now用is，单复数与名词一致，句子正确。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's talk 对话与Read and write（Changes in me）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I could swam when I was five.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "could后接动词原形，swam应改为swim。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's talk 对话与Read and write（Changes in me）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There ______ (be) a small lake here before.",
+  "options": null,
+  "answer": "was",
+  "explanation": "before表示过去，a small lake是单数，be动词用was。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's talk 对话与Read and write（Changes in me）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There ______ (be) many flowers in the garden now.",
+  "options": null,
+  "answer": "are",
+  "explanation": "now表示现在，many flowers是复数，be动词用are。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's talk 对话与Read and write（Changes in me）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：我五岁时不会游泳。I ______ swim when I was five.",
+  "options": null,
+  "answer": "couldn't|could not",
+  "explanation": "过去不会做某事用couldn't加动词原形。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's talk 对话与Read and write（Changes in me）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：以前我们学校没有体育馆。There ______ no gym in our school before.",
+  "options": null,
+  "answer": "was",
+  "explanation": "before用过去式，no gym视为单数，用was。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's talk 对话与Read and write（Changes in me）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据提示回答问题：What could you do when you were six?（提示：ride a bike）",
+  "options": null,
+  "answer": "I could ride a bike when I was six.",
+  "explanation": "问过去能力，用could加动词原形回答。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's talk 对话与Read and write（Changes in me）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：以前我家附近有一个小公园，现在有一个大超市。",
+  "options": null,
+  "answer": "There was a small park near my home before. Now there is a big supermarket.",
+  "explanation": "按过去—现在顺序，before用was，now用is。",
+  "unit": "Unit 4 Then and now",
+  "lesson": "Unit 4 Part B Let's talk 对话与Read and write（Changes in me）",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与 tall 同类的一项。",
+  "options": [
+   "long",
+   "run",
+   "sing",
+   "swim"
+  ],
+  "answer": "0",
+  "explanation": "tall 是形容外貌的形容词，long 也是形容词。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "My sister ______ TV every evening.",
+  "options": [
+   "watch",
+   "watches",
+   "watching",
+   "watched"
+  ],
+  "answer": "1",
+  "explanation": "主语 My sister 是第三人称单数，一般现在时动词加 -es。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Yesterday I ______ a book in the library.",
+  "options": [
+   "read",
+   "reads",
+   "reading",
+   "readed"
+  ],
+  "answer": "0",
+  "explanation": "read 的过去式仍是 read，拼写不变。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What does your father do? —He is a doctor. He is very ______.",
+  "options": [
+   "kind",
+   "tall",
+   "short",
+   "young"
+  ],
+  "answer": "0",
+  "explanation": "kind 描述性格，符合“医生很和蔼”的语境。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：She is a helpful girl.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "helpful 是形容性格的形容词，句子正确。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：He go to school by bike every day.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "主语 He 是第三人称单数，go 应变为 goes。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Amy ______ (like) singing.",
+  "options": null,
+  "answer": "likes",
+  "explanation": "主语 Amy 是第三人称单数，一般现在时动词加 -s。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "写出下列动词的过去式：stop → ______",
+  "options": null,
+  "answer": "stopped",
+  "explanation": "stop 是重读闭音节，过去式双写 p 再加 -ed。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：My grandpa is very ______ (有礼貌的).",
+  "options": null,
+  "answer": "polite",
+  "explanation": "polite 意为“有礼貌的”，描述人物性格。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：We ______ (play) football last Sunday.",
+  "options": null,
+  "answer": "played",
+  "explanation": "last Sunday 表示过去，play 的过去式是 played。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：is, my, tall, father, and, strong.",
+  "options": null,
+  "answer": "My father is tall and strong.",
+  "explanation": "tall and strong 并列描述外貌，主语后接 is。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "翻译句子：她每天下午做作业。",
+  "options": null,
+  "answer": "She does her homework every afternoon.",
+  "explanation": "主语 She 是第三人称单数，do 变为 does。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 1 词汇与句型复习",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ is the library? —It's next to the post office.",
+  "options": [
+   "What",
+   "Where",
+   "When",
+   "Who"
+  ],
+  "answer": "1",
+  "explanation": "问地点用 Where，答语 next to 表示位置。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 2 对话与情景交际",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ did you go last Sunday? —I went to the zoo.",
+  "options": [
+   "Where",
+   "What",
+   "How",
+   "Who"
+  ],
+  "answer": "0",
+  "explanation": "last Sunday 是过去时间，问去了哪里用 Where。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 2 对话与情景交际",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—______ did you do yesterday? —I visited my grandparents.",
+  "options": [
+   "Where",
+   "When",
+   "What",
+   "Who"
+  ],
+  "answer": "2",
+  "explanation": "问做了什么事用 What，答语是具体活动。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 2 对话与情景交际",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—Can I help you? —______",
+  "options": [
+   "Yes, I can.",
+   "I'd like a hamburger, please.",
+   "No, I don't.",
+   "You're welcome."
+  ],
+  "answer": "1",
+  "explanation": "购物或点餐时用 I'd like... 表达想要的东西。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 2 对话与情景交际",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：—How did you go to Beijing? —I went there by train.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "问出行方式用 How，答语 by train 与之对应。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 2 对话与情景交际",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：—Where did you go last week? —I go to the park.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "last week 是过去时间，答语应用 went 而非 go。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 2 对话与情景交际",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—______ is the museum? —It's near the cinema.（博物馆在哪里？）",
+  "options": null,
+  "answer": "Where",
+  "explanation": "问地点用特殊疑问词 Where，句首大写。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 2 对话与情景交际",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (visit) my aunt last weekend.",
+  "options": null,
+  "answer": "visited",
+  "explanation": "last weekend 表示过去，动词用过去式 visited。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 2 对话与情景交际",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—______ did you go last summer? —I went to Sanya.（你去年夏天去了哪里？）",
+  "options": null,
+  "answer": "Where",
+  "explanation": "问去了哪里用 Where，与 last summer 对应。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 2 对话与情景交际",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：—______ would you like to eat? —I'd like some noodles.（你想吃什么？）",
+  "options": null,
+  "answer": "What",
+  "explanation": "点餐时问想吃什么用 What would you like to eat?",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 2 对话与情景交际",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：你想知道对方昨天做了什么，请用英文提问。",
+  "options": null,
+  "answer": "What did you do yesterday?",
+  "explanation": "问过去做了什么用 What did you do...? 句型。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 2 对话与情景交际",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：别人问你去图书馆怎么走，请用英文指路：直走，在邮局左转。",
+  "options": null,
+  "answer": "Go straight and turn left at the post office.",
+  "explanation": "指路常用 Go straight 和 turn left at... 句型。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 2 对话与情景交际",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读一读：Yesterday Mike went to the park. He played football with his friends. What did Mike do yesterday?",
+  "options": [
+   "He went to the zoo.",
+   "He played football.",
+   "He went swimming.",
+   "He read a book."
+  ],
+  "answer": "1",
+  "explanation": "短文说他在公园和朋友踢足球。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 3 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出与句子时态一致的一项：Last Sunday, I ______ my grandparents.",
+  "options": [
+   "visit",
+   "visits",
+   "visited",
+   "am visiting"
+  ],
+  "answer": "2",
+  "explanation": "Last Sunday 表示过去，动词用过去式 visited。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 3 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "读一读：Amy is my friend. She likes reading. What does Amy like?",
+  "options": [
+   "She likes singing.",
+   "She likes reading.",
+   "She likes dancing.",
+   "She likes drawing."
+  ],
+  "answer": "1",
+  "explanation": "短文明确说 She likes reading。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 3 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "Mike 想写日记记录昨天的事，下面哪句最合适？",
+  "options": [
+   "I go to the library every day.",
+   "I will go to the library tomorrow.",
+   "I went to the library yesterday.",
+   "I am going to the library now."
+  ],
+  "answer": "2",
+  "explanation": "日记写昨天的事，要用过去时 went。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 3 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Yesterday I go to the park with my mother.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "1",
+  "explanation": "Yesterday 是过去时间，go 应改为 went。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 3 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：Mike and I played basketball last Saturday.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "last Saturday 用过去式 played，主语复数用 played 正确。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 3 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：I ______ (go) to the zoo last Sunday.",
+  "options": null,
+  "answer": "went",
+  "explanation": "last Sunday 是过去时间，go 的过去式是 went。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 3 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：昨天我读了一本书。I ______ a book yesterday.",
+  "options": null,
+  "answer": "read",
+  "explanation": "read 的过去式仍是 read，表示“读了”。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 3 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "补全句子，注意首字母大写：______ was a sunny day. I went to the park.",
+  "options": null,
+  "answer": "It",
+  "explanation": "句子首字母要大写，指天气用 It。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 3 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Amy ______ (like) singing. She sang a song yesterday.",
+  "options": null,
+  "answer": "likes",
+  "explanation": "主语 Amy 是第三人称单数，一般现在时用 likes。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 3 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "根据提示写一句话：昨天你和朋友踢了足球。用过去时写英文句子。",
+  "options": null,
+  "answer": "I played football with my friends yesterday.",
+  "explanation": "用过去式 played，注意 with my friends 和 yesterday 的位置。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 3 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "连词成句：went / I / to / the / zoo / yesterday",
+  "options": null,
+  "answer": "I went to the zoo yesterday.",
+  "explanation": "按主语+动词+地点+时间排序，句首大写，句末加句号。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 3 阅读与写作",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出画线部分发音不同的一项：",
+  "options": [
+   "b<u>ea</u>ch",
+   "t<u>ea</u>ch",
+   "br<u>ea</u>d",
+   "r<u>ea</u>d"
+  ],
+  "answer": "2",
+  "explanation": "bread中ea发/e/，其余发/iː/。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 4 语音与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "选出画线部分发音相同的一组：",
+  "options": [
+   "c<u>ow</u> / sn<u>ow</u>",
+   "n<u>ow</u> / h<u>ow</u>",
+   "sl<u>ow</u> / d<u>ow</u>n",
+   "kn<u>ow</u> / br<u>ow</u>n"
+  ],
+  "answer": "1",
+  "explanation": "now和how中ow都发/aʊ/。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 4 语音与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "—What did you do last Sunday? —I ______ to the park with my parents.",
+  "options": [
+   "go",
+   "goes",
+   "went",
+   "going"
+  ],
+  "answer": "2",
+  "explanation": "last Sunday用一般过去时，go的过去式是went。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 4 语音与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "choice",
+  "prompt": "There are many ______ on the farm.",
+  "options": [
+   "sheep",
+   "sheeps",
+   "a sheep",
+   "sheepes"
+  ],
+  "answer": "0",
+  "explanation": "sheep单复数同形，复数不加s。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 4 语音与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：I can see two boxes under the desk.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "box以x结尾，复数加es，boxes正确。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 4 语音与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "judge",
+  "prompt": "判断句子正误：This is my sister. Her name is Amy.",
+  "options": [
+   "对",
+   "错"
+  ],
+  "answer": "0",
+  "explanation": "sister是女性，用her指代正确。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 4 语音与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全单词：星期天 Sun______",
+  "options": null,
+  "answer": "day",
+  "explanation": "Sunday意为星期天。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 4 语音与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：There are three ______ (child) in the room.",
+  "options": null,
+  "answer": "children",
+  "explanation": "child的复数是不规则形式children。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 4 语音与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "用所给词的适当形式填空：Look! She ______ (be) my new friend.",
+  "options": null,
+  "answer": "is",
+  "explanation": "主语she是第三人称单数，be动词用is。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 4 语音与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "fill",
+  "prompt": "根据中文补全句子：I like ______ (春天) best.",
+  "options": null,
+  "answer": "spring",
+  "explanation": "spring意为春天。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 4 语音与综合运用",
+  "term": "B"
+ },
+ {
+  "grade": 6,
+  "subject": "英语",
+  "type": "short",
+  "prompt": "情景问答：同学问你“How was your weekend?”，请用一句英文回答。",
+  "options": null,
+  "answer": "It was great. I went to the park with my family.",
+  "explanation": "用一般过去时回答周末过得怎样。",
+  "unit": "Recycle Mike's happy days",
+  "lesson": "Recycle Mike's happy days Day 4 语音与综合运用",
+  "term": "B"
+ }
+]
